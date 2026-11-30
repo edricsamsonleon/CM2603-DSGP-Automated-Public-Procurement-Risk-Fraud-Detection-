@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROMISE.LK // Tier 4 OKF & Audit Reports</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="sharedTopbar" class="topbar"></header>
+
+  <div class="app-shell">
+    <aside id="sharedLeftSidebar" class="sidebar-left"></aside>
+
+    <main class="main-workspace">
+      <div class="page-header">
+        <div>
+          <h1>Tier 4: Open Knowledge Format (OKF) & RAG Grounding Layer</h1>
+          <p>Deterministic conversion of OCDS 1.1 JSON into semantic knowledge triples stored in Supabase pgvector.</p>
+        </div>
+        <button class="btn btn-primary" onclick="exportAiAuditReviewPdf()">📄 Export Formal Audit PDF</button>
+      </div>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>OCDS JSON → Open Knowledge Format (OKF) Transformation Pipeline</h2>
+          <span class="badge badge-low">Zero-Hallucination Grounding</span>
+        </div>
+        <div class="card-body forensic-grid">
+          <div>
+            <strong style="font-size:12px; display:block; margin-bottom:6px;">1. Extracted Semantic Triples (Stored in pgvector)</strong>
+            <div class="code-block mono">(Contract:DHS/P/WW/114/26) -[procuredBy]-> (Ministry_of_Health)
+(Contract:DHS/P/WW/114/26) -[awardedTo]-> (MedCore_Lanka)
+(Contract:DHS/P/WW/114/26) -[belongsToCPV]-> (33000000-0)
+(MedCore_Lanka) -[winConcentration]-> (6_of_7_Recent_Tenders)
+(UnitPrice:Reagent_Kit) -[exceedsCPIBaseline]-> (+85.1%)</div>
+          </div>
+          <div>
+            <strong style="font-size:12px; display:block; margin-bottom:6px;">2. RAG Prompt Grounding Constraint</strong>
+            <div class="code-block mono">SYSTEM_GUARDRAIL:
+- Answer strictly from retrieved OKF triples & OCDS fields.
+- Cite exact contract reference IDs and NPA rule numbers.
+- Never infer criminal guilt; frame outputs as statistical & procedural risk indicators for auditor review.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside id="sharedRightSidebar" class="sidebar-right"></aside>
+  </div>
+
+  <script src="js/supabase-config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

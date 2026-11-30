@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROMISE.LK // Tier 2 Rules & ML Engines</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="sharedTopbar" class="topbar"></header>
+
+  <div class="app-shell">
+    <aside id="sharedLeftSidebar" class="sidebar-left"></aside>
+
+    <main class="main-workspace">
+      <div class="page-header">
+        <div>
+          <h1>Tier 2: Localized Cardinal Rules & CPV-Clustered Isolation Forest</h1>
+          <p>Configure Sri Lankan procurement red-flag rules, CPV peer clustering, and synthetic data augmentation ratios.</p>
+        </div>
+        <button class="btn btn-primary" onclick="alert('Engine parameters saved and queued for Supabase RPC update.')">💾 Save Engine Config</button>
+      </div>
+
+      <section class="forensic-grid">
+        <!-- Localized Sri Lankan Cardinal Rules -->
+        <div class="card">
+          <div class="card-header">
+            <h2>Localized Sri Lankan Cardinal Rules</h2>
+          </div>
+          <div class="card-body">
+            <div class="toggle-row">
+              <div>
+                <strong>SL-R01: Abbreviated Bidding Window</strong>
+                <div style="font-size:11.5px; color:var(--text-muted);">Flags NCB tenders open &lt; 14 days (NPA Guideline 4.2)</div>
+              </div>
+              <input type="checkbox" checked />
+            </div>
+            <div class="toggle-row">
+              <div>
+                <strong>SL-R02: Single-Bidder Competitive Award</strong>
+                <div style="font-size:11.5px; color:var(--text-muted);">Flags open tenders receiving only 1 valid bid</div>
+              </div>
+              <input type="checkbox" checked />
+            </div>
+            <div class="toggle-row">
+              <div>
+                <strong>SL-R03: Shopping Threshold Split-Clustering</strong>
+                <div style="font-size:11.5px; color:var(--text-muted);">Detects repeated awards just below ministry approval caps</div>
+              </div>
+              <input type="checkbox" checked />
+            </div>
+            <div class="toggle-row">
+              <div>
+                <strong>SL-R04: 20-Yr CPI Inflation Price Variance</strong>
+                <div style="font-size:11.5px; color:var(--text-muted);">Compares unit prices against CPI-discounted retail baselines</div>
+              </div>
+              <input type="checkbox" checked />
+            </div>
+          </div>
+        </div>
+
+        <!-- Isolation Forest & Synthetic Augmentation -->
+        <div class="card">
+          <div class="card-header">
+            <h2>CPV-Clustered Isolation Forest & Augmentation</h2>
+          </div>
+          <div class="card-body">
+            <div class="range-group">
+              <div class="range-header">
+                <span>Anomaly Contamination Threshold</span>
+                <span class="mono" id="contamVal">0.08 (8%)</span>
+              </div>
+              <input type="range" min="1" max="20" value="8" oninput="document.getElementById('contamVal').textContent = (this.value/100).toFixed(2) + ' (' + this.value + '%)'" />
+            </div>
+
+            <div class="range-group">
+              <div class="range-header">
+                <span>Synthetic Data Augmentation (Sparse CPVs)</span>
+                <span class="mono" id="synthVal">+445 Synthetic Records</span>
+              </div>
+              <input type="range" min="0" max="1000" step="25" value="445" oninput="document.getElementById('synthVal').textContent = '+' + this.value + ' Synthetic Records'" />
+            </div>
+
+            <div class="code-block mono" style="margin-top:10px;">Active Strategy:
+1. Partition 675 real contracts by 8-digit CPV code.
+2. Inject SMOTE/copula synthetic records for CPVs &lt; 100 samples.
+3. Fit per-CPV IsolationForest(n_estimators=200, random_state=42).</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside id="sharedRightSidebar" class="sidebar-right"></aside>
+  </div>
+
+  <script src="js/supabase-config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
