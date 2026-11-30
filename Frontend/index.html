@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROMISE.LK // Audit & Risk Queue</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="sharedTopbar" class="topbar"></header>
+
+  <div class="app-shell">
+    <aside id="sharedLeftSidebar" class="sidebar-left"></aside>
+
+    <main class="main-workspace">
+      <div class="page-header">
+        <div>
+          <h1>Procurement Audit & Risk Triage Queue</h1>
+          <p>Prioritized anomaly detection combining localized Cardinal rules, CPV-clustered Isolation Forest, and CPI pricing.</p>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Data Lake Volume</div>
+          <div class="kpi-value">675</div>
+          <div class="kpi-sub">OCDS 1.1 Normalized Tenders</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">High-Risk Anomalies</div>
+          <div class="kpi-value" style="color: var(--risk-high-text);">43</div>
+          <div class="kpi-sub">Score ≥ 0.80 Threshold</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">CPV Clusters Active</div>
+          <div class="kpi-value">6</div>
+          <div class="kpi-sub">Peer-Grouped ML Cohorts</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Flagged Exposure</div>
+          <div class="kpi-value">LKR 1.42B</div>
+          <div class="kpi-sub">Above 20-Yr CPI Baseline</div>
+        </div>
+      </section>
+
+      <!-- Flagged Contracts Table -->
+      <section class="card">
+        <div class="card-header">
+          <h2>Flagged Contracts Queue</h2>
+          <div class="filter-bar">
+            <select id="cpvFilterSelect" class="filter-select" onchange="renderContractsTable()">
+              <option value="ALL">All CPV Categories (675)</option>
+              <option value="33000000-0">33000000-0 • Medical & Pharma (184)</option>
+              <option value="45000000-7">45000000-7 • Civil & Roads (162)</option>
+              <option value="30000000-9">30000000-9 • IT Hardware (129)</option>
+              <option value="09000000-3">09000000-3 • Fuel & Energy (98)</option>
+            </select>
+            <select id="riskFilterSelect" class="filter-select" onchange="renderContractsTable()">
+              <option value="ALL">All Risk Levels</option>
+              <option value="HIGH">High Risk Only</option>
+              <option value="MEDIUM">Medium Risk</option>
+              <option value="LOW">Low / Compliant</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="overflow-x: auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Ref Code</th>
+                <th>Procuring Entity & Title</th>
+                <th>CPV Cohort</th>
+                <th>Awarded (LKR)</th>
+                <th>Risk Score</th>
+              </tr>
+            </thead>
+            <tbody id="contractsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Forensic Breakdown Drawer -->
+      <section class="card" id="forensicDetailCard">
+        <div class="card-header">
+          <h2 id="detailTitle">Forensic Evidence & OCDS / OKF Payload</h2>
+          <span class="badge badge-high" id="detailBadge">HIGH RISK</span>
+        </div>
+        <div class="card-body forensic-grid">
+          <div>
+            <strong style="font-size:12px; display:block; margin-bottom:6px;">Triggered Sri Lankan Cardinal Rules & OKF Triples</strong>
+            <div class="code-block mono" id="detailOkfBox"></div>
+          </div>
+          <div>
+            <strong style="font-size:12px; display:block; margin-bottom:6px;">Normalized OCDS 1.1 JSON Record</strong>
+            <div class="code-block mono" id="detailOcdsBox"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside id="sharedRightSidebar" class="sidebar-right"></aside>
+  </div>
+
+  <script src="js/supabase-config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    function renderContractsTable() {
+      const tbody = document.getElementById("contractsTableBody");
+      const cpvFilter = document.getElementById("cpvFilterSelect").value;
+      const riskFilter = document.getElementById("riskFilterSelect").value;
+
+      const filtered = AppState.contracts.filter((c) => {
+        const matchCpv = cpvFilter === "ALL" || c.cpv === cpvFilter;
+        const matchRisk = riskFilter === "ALL" || c.riskLevel === riskFilter;
+        return matchCpv && matchRisk;
+      });
+
+      tbody.innerHTML = filtered
+        .map((c) => {
+          const badgeClass =
+            c.riskLevel === "HIGH" ? "badge-high" : c.riskLevel === "MEDIUM" ? "badge-med" : "badge-low";
+          const isSelected = AppState.selectedContract.ocid === c.ocid ? "selected-row" : "";
+          return `
+            <tr class="${isSelected}" onclick="selectContractRow('${c.ocid}')">
+              <td class="mono" style="font-weight:600;">${c.refNo}</td>
+              <td>
+                <div style="font-weight:600;">${c.entity}</div>
+                <div style="font-size:11.5px; color:var(--text-muted);">${c.title}</div>
+              </td>
+              <td class="mono" style="font-size:11.5px;">${c.cpv}</td>
+              <td style="font-weight:600;">${(c.awardAmountLkr / 1000000).toFixed(2)}M</td>
+              <td><span class="badge ${badgeClass}">${c.riskScore.toFixed(2)} • ${c.riskLevel}</span></td>
+            </tr>
+          `;
+        })
+        .join("");
+
+      if (filtered.length > 0) {
+        updateForensicDrawer(AppState.selectedContract);
+      }
+    }
+
+    function selectContractRow(ocid) {
+      const found = AppState.contracts.find((c) => c.ocid === ocid);
+      if (!found) return;
+      updateAssistantContext(found);
+      renderContractsTable();
+    }
+
+    function updateForensicDrawer(c) {
+      document.getElementById("detailTitle").textContent = `Forensic Breakdown: ${c.refNo} (${c.supplier})`;
+      const badge = document.getElementById("detailBadge");
+      badge.textContent = `${c.riskScore.toFixed(2)} • ${c.riskLevel}`;
+      badge.className = `badge ${c.riskLevel === "HIGH" ? "badge-high" : c.riskLevel === "MEDIUM" ? "badge-med" : "badge-low"}`;
+
+      document.getElementById("detailOkfBox").textContent =
+        "CARDINAL FLAGS:\n" + c.cardinalFlags.join("\n") + "\n\nOKF TRIPLES:\n" + c.okfTriples.join("\n");
+      document.getElementById("detailOcdsBox").textContent = JSON.stringify(c.ocdsJson, null, 2);
+    }
+  </script>
+</body>
+</html>
