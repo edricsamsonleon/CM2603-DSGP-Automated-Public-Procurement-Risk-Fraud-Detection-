@@ -1,0 +1,17 @@
+﻿feature,meaning
+log_total_value,"log10 of total awarded value (LKR, excl. tax)"
+value_vs_cpv_median,log10 value minus the median log10 value of procurements in the same CPV division
+log_unit_price_vs_cpv,"log10 unit price minus the CPV-division median (single-item, single-award only)"
+n_items,number of tender items
+n_awards,number of award lots
+n_suppliers,number of distinct winning suppliers
+min_bids,lowest bid count over the lots
+single_bid,1 if any lot received a single bid
+bidding_window_days,days between tender opening and closing
+days_close_to_award,days from bid closing to first award
+validity_days,bid validity period in days
+brand_named_share,share of items whose spec names a brand (not just 'Genuine')
+brand_lockout_words,"1 if any item's brand text says 'only', 'no equivalent', 'no alternative' or 'must be'"
+cpv_frequency,share of procurements in the same main CPV division (rare categories score low)
+top_supplier_wins,most procurements won in the dataset by any winning supplier of this procurement
+<name>_missing,1 if that feature was blank and filled with the real-data median
