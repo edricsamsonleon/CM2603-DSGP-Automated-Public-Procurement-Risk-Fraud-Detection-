@@ -1,0 +1,312 @@
+{
+  "ref_no": "20260818105151",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Institute of Textile & Apparel",
+    "title": "Printing & Supplying of Letterheads to Lab",
+    "quotation_no": "SLITA/PRO/LAB/LH/01",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-24T15:30:00+05:30",
+    "opening_date": "2026-09-08T14:00:00+05:30",
+    "closing_date": "2026-09-08T14:00:00+05:30",
+    "invitation_time": "2026-08-21T11:35:45+05:30",
+    "ref_no": "20260818105151",
+    "dates_original": {
+      "submission_start": "2026-08-24 15:30:00",
+      "opening_date": "2026-09-08 14:00:00",
+      "closing_date": "2026-09-08 14:00:00",
+      "invitation_time": "2026-08-21 11:35:45"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-07",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-08 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Institute of Textile & Apparel",
+    "validity_days": 60,
+    "validity_until": "2026-11-07",
+    "submission_deadline": "2026-09-08T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:56:00+05:30",
+  "item_count": 3,
+  "technical_item_count": 3,
+  "annexure_item_count": 3,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Letterhead Front: Portrait Orientation",
+      "cpv_code": "79800000-2",
+      "quantity": 5000.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Printing & Supplying",
+      "delivery_location": "Printing & Supplying",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Paper Type",
+          "required_specification": "White Bank Paper",
+          "mandatory": true
+        },
+        {
+          "component": "GSM",
+          "required_specification": "100 gsm",
+          "mandatory": true
+        },
+        {
+          "component": "Paper size",
+          "required_specification": "Standard A4 size",
+          "mandatory": true
+        },
+        {
+          "component": "Color",
+          "required_specification": "4 color",
+          "mandatory": true
+        },
+        {
+          "component": "Artwork",
+          "required_specification": "Should be done by supplier as per the attached sample",
+          "mandatory": true
+        },
+        {
+          "component": "Numbering",
+          "required_specification": "Bottom left side corner as per our numbering order",
+          "mandatory": true
+        },
+        {
+          "component": "Quantity",
+          "required_specification": "5000 Nos",
+          "mandatory": true
+        },
+        {
+          "component": "Printing type",
+          "required_specification": "Offset",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Paper Type\nWhite Bank Paper\nMandatory\nGSM\n100 gsm\nMandatory\nPaper size\nStandard A4 size\nMandatory\nColor\n4 color\nMandatory\nArtwork\nShould be done by supplier as per\nthe attached sample\nMandatory\nNumbering\nBottom left side corner as per our\nnumbering order\nMandatory\nQuantity\n5000 Nos\nMandatory\nPrinting type\nOffset\nMandatory\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Letterhead Back: Portrait Orientation",
+      "cpv_code": "79800000-2",
+      "quantity": 5000.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Printing & Supplying",
+      "delivery_location": "Printing & Supplying",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Paper Type",
+          "required_specification": "White Bank Paper",
+          "mandatory": true
+        },
+        {
+          "component": "GSM",
+          "required_specification": "100 gsm",
+          "mandatory": true
+        },
+        {
+          "component": "Paper size",
+          "required_specification": "Standard A4 size",
+          "mandatory": true
+        },
+        {
+          "component": "Color",
+          "required_specification": "4 color",
+          "mandatory": true
+        },
+        {
+          "component": "Artwork",
+          "required_specification": "Should be done by supplier as per the attached sample",
+          "mandatory": true
+        },
+        {
+          "component": "Numbering",
+          "required_specification": "Bottom left side corner as per our numbering order",
+          "mandatory": true
+        },
+        {
+          "component": "Quantity",
+          "required_specification": "5000 Nos",
+          "mandatory": true
+        },
+        {
+          "component": "Printing type",
+          "required_specification": "Offset",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Paper Type\nWhite Bank Paper\nMandatory\nGSM\n100 gsm\nMandatory\nPaper size\nStandard A4 size\nMandatory\nColor\n4 color\nMandatory\nArtwork\nShould be done by supplier as per\nthe attached sample\nMandatory\nNumbering\nBottom left side corner as per our\nnumbering order\nMandatory\nQuantity\n5000 Nos\nMandatory\nPrinting type\nOffset\nMandatory\nNon Mandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Letterhead Landscape Orientation",
+      "cpv_code": "79800000-2",
+      "quantity": 2000.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Printing & Supplying",
+      "delivery_location": "Printing & Supplying",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Paper Type",
+          "required_specification": "White Bank Paper",
+          "mandatory": true
+        },
+        {
+          "component": "GSM",
+          "required_specification": "100 gsm",
+          "mandatory": true
+        },
+        {
+          "component": "Paper size",
+          "required_specification": "Standard A4 size",
+          "mandatory": true
+        },
+        {
+          "component": "Color",
+          "required_specification": "4 color",
+          "mandatory": true
+        },
+        {
+          "component": "Artwork",
+          "required_specification": "Should be done by supplier as per the attached sample",
+          "mandatory": true
+        },
+        {
+          "component": "Numbering",
+          "required_specification": "Bottom left side corner as per our numbering order",
+          "mandatory": true
+        },
+        {
+          "component": "Quantity",
+          "required_specification": "2000 Nos",
+          "mandatory": true
+        },
+        {
+          "component": "Printing type",
+          "required_specification": "Offset",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Paper Type\nWhite Bank Paper\nMandatory\nGSM\n100 gsm\nMandatory\nPaper size\nStandard A4 size\nMandatory\nColor\n4 color\nMandatory\nArtwork\nShould be done by supplier as per\nthe attached sample\nMandatory\nNumbering\nBottom left side corner as per our\nnumbering order\nMandatory\nQuantity\n2000 Nos\nMandatory\nPrinting type\nOffset\nMandatory\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Institute of Textile & Apparel"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Printing & Supplying of Letterheads to Lab"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "SLITA/PRO/LAB/LH/01"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 15:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-08 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-08 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "79800000-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "3 Letterhead formats"
+  ],
+  "documents": [
+    {
+      "filename": "20260818105151.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Item 1: 1 empty specification row(s) in the PDF (flag only, no text)",
+    "Item 2: 1 empty specification row(s) in the PDF (flag only, no text)",
+    "Item 3: 1 empty specification row(s) in the PDF (flag only, no text)",
+    "Portal lists downloadable documents that are not in the folder: 3 Letterhead formats (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

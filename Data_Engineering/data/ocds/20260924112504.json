@@ -1,0 +1,385 @@
+{
+  "ocid": "ocds-promise-lk-20260924112504",
+  "id": "20260924112504-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WP-COL-CO-2026-00350",
+      "name": "MARUTHI TRADE CENTRE",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WP/COL/CO/2026/00350"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-122129",
+      "name": "Listec Holdings Pvt Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "122129"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20260924112504",
+    "title": "Purchase of 02 Nos. of 30-Inch Industrial Fans",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-24T19:15:00+05:30",
+      "endDate": "2026-10-02T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "30 Inch Industrial Wall Fan (3 Blades)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39717000-1",
+          "description": "Fans and air-conditioning appliances"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 1-Year comprehensive warranty",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Manufacture",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Fan Size (Diameter)",
+              "required_specification": "30 Inches (750 mm)",
+              "mandatory": true
+            },
+            {
+              "component": "Number of Blades",
+              "required_specification": "3 Blades (High durability metal/aluminum blades)",
+              "mandatory": true
+            },
+            {
+              "component": "Air Volume Delivery",
+              "required_specification": "7800 – 18000 m³/h (High-capacity air circulation)",
+              "mandatory": true
+            },
+            {
+              "component": "Speed Control",
+              "required_specification": "3 adjustable speeds",
+              "mandatory": true
+            },
+            {
+              "component": "Oscillation",
+              "required_specification": "Wide angle oscillation (Adjustable angle)",
+              "mandatory": true
+            },
+            {
+              "component": "Type / Mounting",
+              "required_specification": "Pedestal Stand Type (Adjustable height) / Wall Mount Type",
+              "mandatory": true
+            },
+            {
+              "component": "Motor Specifications",
+              "required_specification": "Heavy-duty motor with long service life and low noise levels",
+              "mandatory": true
+            },
+            {
+              "component": "Power Supply",
+              "required_specification": "220V - 240V AC, 50Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Safety Features",
+              "required_specification": "Protective powder-coated finger guard grill mesh",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To Be Provided When Requested",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 1-Year comprehensive warranty",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "30 Inch Industrial Stand Fan (2 Blades)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39717000-1",
+          "description": "Fans and air-conditioning appliances"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 1-Year comprehensive warranty",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Manufacture",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Motor Specifications",
+              "required_specification": "100# Copper Motor",
+              "mandatory": true
+            },
+            {
+              "component": "Fan Size (Diameter)",
+              "required_specification": "30 Inches",
+              "mandatory": true
+            },
+            {
+              "component": "Number of Blades",
+              "required_specification": "2 Blades (High durability metal blades)",
+              "mandatory": true
+            },
+            {
+              "component": "Speed Control",
+              "required_specification": "3 adjustable speeds",
+              "mandatory": true
+            },
+            {
+              "component": "Rated Power / Wattage",
+              "required_specification": "220W",
+              "mandatory": true
+            },
+            {
+              "component": "Type / Mounting",
+              "required_specification": "Pedestal Stand Type (Adjustable height)",
+              "mandatory": true
+            },
+            {
+              "component": "Motor Specifications",
+              "required_specification": "Heavy-duty motor with long service life and low noise levels",
+              "mandatory": true
+            },
+            {
+              "component": "Power Supply",
+              "required_specification": "220V - 240V AC, 50Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Oscillation",
+              "required_specification": "Wide angle oscillation (Adjustable)",
+              "mandatory": true
+            },
+            {
+              "component": "Safety Features",
+              "required_specification": "Protective powder-coated finger guard grill mesh",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To Be Provided When Requested",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 1-Year comprehensive warranty",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 16
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14733-01-bids",
+        "measure": "bids",
+        "value": 16
+      },
+      {
+        "id": "AW14732-01-bids",
+        "measure": "bids",
+        "value": 16
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14733-01",
+      "status": "active",
+      "date": "2026-10-23T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WP-COL-CO-2026-00350",
+          "name": "MARUTHI TRADE CENTRE"
+        }
+      ],
+      "value": {
+        "amount": 46900.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14733",
+        "contract_file_no": "STF/LOG/P/295/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 42990.0,
+        "lkr_column_value": 46900.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14732-01",
+      "status": "active",
+      "date": "2026-10-23T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-122129",
+          "name": "Listec Holdings Pvt Ltd"
+        }
+      ],
+      "value": {
+        "amount": 41440.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14732",
+        "contract_file_no": "STF/LOG/P/295/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 91890.0,
+        "lkr_column_value": 41440.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/295/2026",
+    "funding": "Local",
+    "opening_date": "2026-10-02T10:30:00+05:30",
+    "invitation_time": "2026-09-24T19:02:56+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-12-01",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization Letter",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-01",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-02 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 2,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 2,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.635,
+    "total_award_value_lkr": 88340.0
+  }
+}

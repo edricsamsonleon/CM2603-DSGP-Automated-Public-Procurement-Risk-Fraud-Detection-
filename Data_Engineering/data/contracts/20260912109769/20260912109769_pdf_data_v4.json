@@ -1,0 +1,224 @@
+{
+  "ref_no": "20260912109769",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Base Hospital - Wathupitiwala - Admin Division : Western Province",
+    "title": "Supply & Delivery of Mosquito Net",
+    "quotation_no": "BHW/AF/P/2026/06/05",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-15T10:00:00+05:30",
+    "opening_date": "2026-09-28T10:00:00+05:30",
+    "closing_date": "2026-09-28T10:00:00+05:30",
+    "invitation_time": "2026-09-14T12:42:01+05:30",
+    "ref_no": "20260912109769",
+    "dates_original": {
+      "submission_start": "2026-09-15 10:00:00",
+      "opening_date": "2026-09-28 10:00:00",
+      "closing_date": "2026-09-28 10:00:00",
+      "invitation_time": "2026-09-14 12:42:01"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-28 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements Annexure-2"
+    },
+    "purchaser": "Base Hospital - Wathupitiwala - Admin Division : Western Province",
+    "validity_days": 49,
+    "validity_until": "2026-11-16",
+    "submission_deadline": "2026-09-28T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Non Collusion Affidavit (Should be provideed according to the format attched under other related document ) Yes Annexure-2 ALL ITEM Other factors that will be considered for evaluation are # Factor Proof Document Mandatory 1 Delivery terms - The supplier shall bear all costs and risks associated with the delivery of the goods to Base Hospital, Wathupitiwala No",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "All decisions related to the selection of suppliers,and award rest solely with the Procurement Committee. The committee reserves the right to award the contract to a single supplier or to multiple suppliers, as deemed most advantageous to government No",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:15:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "MOSQUITO NET SINGLE BED BLUE",
+      "cpv_code": "39500000-7",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": "Nittambuwa",
+      "transportation_services": "transport required",
+      "delivery_location": "Nittambuwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Dimensions",
+          "required_specification": "Fits standard single beds (3 ft x 6 ft mattresses)",
+          "mandatory": true
+        },
+        {
+          "component": "Maintenance",
+          "required_specification": "Hand or gentle machine washable, quick-drying fabric",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Frame",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Hanging",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Blue",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Dimensions\nFits standard single beds (3 ft x 6 ft\nmattresses)\nMandatory\nMaintenance\nHand or gentle machine washable,\nquick-drying fabric\nMandatory\n\nMaterial\nspecify\nMandatory\nFrame\nspecify\nMandatory\nHanging\nspecify\nMandatory\nColour\nBlue\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "MOSQUITO NET SINGLE BED PINK",
+      "cpv_code": "39500000-7",
+      "quantity": 7.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": "Nittambuwa",
+      "transportation_services": "Transport Required",
+      "delivery_location": "Nittambuwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Dimensions",
+          "required_specification": "Fits standard single beds (3 ft x 6 ft mattresses)",
+          "mandatory": true
+        },
+        {
+          "component": "Maintenance",
+          "required_specification": "Hand or gentle machine washable, quick-drying fabric",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Frame",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Hanging",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "colour",
+          "required_specification": "Pink",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Dimensions\nFits standard single beds (3 ft x 6 ft\nmattresses)\nMandatory\nMaintenance\nHand or gentle machine washable,\nquick-drying fabric\nMandatory\nMaterial\nspecify\nMandatory\nFrame\nspecify\nMandatory\nHanging\nspecify\nMandatory\ncolour\nPink\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Base Hospital - Wathupitiwala - Admin Division : Western Province"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supply & Delivery of Mosquito Net"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "BHW/AF/P/2026/06/05"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-15 10:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-28 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-28 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39500000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "affidavit Format"
+  ],
+  "documents": [
+    {
+      "filename": "20260912109769.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: affidavit Format (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,159 @@
+{
+  "ref_no": "2026072099952",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - SLEME Base Workshop ( UDAWALAWA)",
+    "title": "Purchase of Spare Parts for ASHOK LEYLAND 4X4 WATER BOWSER- UHA 27342 (ENG NO: ZPH464264/CHASSIS NO: YPR242072) (UDW/HV3/26/LA/P/032)",
+    "quotation_no": "UDW/HV3/26/LA/P/032",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-20T17:00:00+05:30",
+    "opening_date": "2026-07-27T11:00:00+05:30",
+    "closing_date": "2026-07-27T11:00:00+05:30",
+    "invitation_time": "2026-07-20T16:41:43+05:30",
+    "ref_no": "2026072099952",
+    "dates_original": {
+      "submission_start": "2026-07-20 17:00:00",
+      "opening_date": "2026-07-27 11:00:00",
+      "closing_date": "2026-07-27 11:00:00",
+      "invitation_time": "2026-07-20 16:41:43"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-25",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-27 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - SLEME Base Workshop ( UDAWALAWA)",
+    "validity_days": 90,
+    "validity_until": "2026-10-25",
+    "submission_deadline": "2026-07-27T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:39:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "RADIATOR RESERVOIR TANK ASSY (WITH PRESSURE CAP)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Udawalawe",
+      "delivery_location": "Udawalawe",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Layparts",
+          "required_specification": "Layparts",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Layparts\nLayparts\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "DASHBOARD INDICATOR",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Udawalawe",
+      "delivery_location": "Udawalawe",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Layparts",
+          "required_specification": "Layparts",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Layparts\nLayparts\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - SLEME Base Workshop ( UDAWALAWA)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Spare Parts for ASHOK LEYLAND 4X4 WATER BOWSER- UHA 27342 (ENG NO: ZPH464264/CHASSIS NO: YPR242072) (UDW/HV3/26/LA/P/032)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "UDW/HV3/26/LA/P/032"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-20 17:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-27 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-27 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026072099952.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

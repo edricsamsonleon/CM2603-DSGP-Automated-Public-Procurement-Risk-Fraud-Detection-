@@ -1,0 +1,875 @@
+{
+  "ocid": "ocds-promise-lk-20260728101328",
+  "id": "20260728101328-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000494"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WC9964",
+      "name": "VITHMA AUTO SPARES",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WC9964"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-P-V-1897",
+      "name": "willys Trading company pvt ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P.V.1897"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-K-12066",
+      "name": "IROMA MOTOR SUPPLIERS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "K/12066"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000494",
+    "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+  },
+  "tender": {
+    "id": "20260728101328",
+    "title": "Purchase of Spare Parts for Land Rover Difender Puma 300TDI Jeep - UHA 8962 (ENG NO: 21L53494A/CHASSIS NO: SALLD11MF7TA996434)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-28T15:00:00+05:30",
+      "endDate": "2026-08-05T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PROPELLER SHAFT ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "PROPELLER SHAFT NUT AND BOLT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 8.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "DROP ARM REPAIR KIT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "TIE ROD BALL JOINT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "STEERING BOX REPAIR KIT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "TAPPET COVER PACKING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "TAPPET COVER CAP",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "DIESEL TANK CAP",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "WIPER ARM GROO TYPE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "SIGNAL FLASHER UNIT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "REVERSE LIGHT ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "4PIN RELAY WITH HOLDER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Recondition",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Recondition",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "12V 10W LED PIN TYPE BULB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "12V 10/5W BULB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "WIPER SWITCH (BULB TYPE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "SIDE MIRROR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "SAFETY LOCK KNOB, COWL, BASE SET L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "18",
+        "description": "FRONT L/R CENTER PLASTIC COWL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "19",
+        "description": "BONNET CABLE WITH HANDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "20",
+        "description": "INNER DOOR HANDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "21",
+        "description": "BONNET LOCK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "22",
+        "description": "REAR L/R DRIVE CHAMBER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 6
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14390-01-bids",
+        "measure": "bids",
+        "value": 6
+      },
+      {
+        "id": "AW14390-02-bids",
+        "measure": "bids",
+        "value": 6
+      },
+      {
+        "id": "AW14390-03-bids",
+        "measure": "bids",
+        "value": 6
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14390-01",
+      "status": "active",
+      "date": "2026-10-13T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WC9964",
+          "name": "VITHMA AUTO SPARES"
+        }
+      ],
+      "value": {
+        "amount": 11623.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14390",
+        "contract_file_no": "2026 CBO 241",
+        "lot_no": "03 L/I",
+        "original_currency": "LKR",
+        "original_value": 11623.0,
+        "lkr_column_value": 11623.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14390-02",
+      "status": "active",
+      "date": "2026-10-13T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-P-V-1897",
+          "name": "willys Trading company pvt ltd"
+        }
+      ],
+      "value": {
+        "amount": 26721.1,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14390",
+        "contract_file_no": "2026 CBO 241",
+        "lot_no": "03 L/I",
+        "original_currency": "LKR",
+        "original_value": 26721.1,
+        "lkr_column_value": 26721.1,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14390-03",
+      "status": "active",
+      "date": "2026-10-13T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-K-12066",
+          "name": "IROMA MOTOR SUPPLIERS"
+        }
+      ],
+      "value": {
+        "amount": 160070.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14390",
+        "contract_file_no": "2026 CBO 241",
+        "lot_no": "16 L/I",
+        "original_currency": "LKR",
+        "original_value": 160070.0,
+        "lkr_column_value": 160070.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "2026 CBO 241",
+    "funding": "Local",
+    "opening_date": "2026-08-05T11:00:00+05:30",
+    "invitation_time": "2026-07-28T14:31:51+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-03",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-03",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-05 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 22,
+    "award_count": 3,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.833,
+    "total_award_value_lkr": 198414.1
+  }
+}

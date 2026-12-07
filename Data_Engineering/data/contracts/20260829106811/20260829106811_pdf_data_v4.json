@@ -1,0 +1,331 @@
+{
+  "ref_no": "20260829106811",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchase of Stationery Items",
+    "quotation_no": "STF/LOG/P/331/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-29T12:30:00+05:30",
+    "opening_date": "2026-09-07T10:30:00+05:30",
+    "closing_date": "2026-09-07T10:30:00+05:30",
+    "invitation_time": "2026-08-29T12:20:51+05:30",
+    "ref_no": "20260829106811",
+    "dates_original": {
+      "submission_start": "2026-08-29 12:30:00",
+      "opening_date": "2026-09-07 10:30:00",
+      "closing_date": "2026-09-07 10:30:00",
+      "invitation_time": "2026-08-29 12:20:51"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-06",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-07 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-06",
+    "submission_deadline": "2026-09-07T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer Authorization Letter",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:56:00+05:30",
+  "item_count": 3,
+  "technical_item_count": 3,
+  "annexure_item_count": 3,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Carbon Paper (Royal Blue)",
+      "cpv_code": "30000000-9",
+      "quantity": 20000.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "YES - KADAWATHA",
+      "delivery_location": "YES - KADAWATHA",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Should be stated by the bidder.",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Universal Copy (Royal Blue - No. 045) or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Product Type",
+          "required_specification": "Hand Writing / Pencil Carbon Paper - Single Sided (One Side Blue)",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Size",
+          "required_specification": "210mm x 330mm",
+          "mandatory": true
+        },
+        {
+          "component": "Base Paper Weight",
+          "required_specification": "16 - 21 GSM",
+          "mandatory": true
+        },
+        {
+          "component": "Coating Type",
+          "required_specification": "High-grade, non-curling, non-smudging carbon coating",
+          "mandatory": true
+        },
+        {
+          "component": "Color",
+          "required_specification": "Royal Blue",
+          "mandatory": true
+        },
+        {
+          "component": "Performance & Quality",
+          "required_specification": "Long-lasting, dark, crisp, and sharp impressions",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nUniversal Copy (Royal Blue - No. 045) or\nequivalent\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\nProduct Type\nHand Writing / Pencil Carbon Paper -\nSingle Sided (One Side Blue)\nMandatory\nPaper Size\n210mm x 330mm\nMandatory\nBase Paper Weight\n16 - 21 GSM\nMandatory\nCoating Type\nHigh-grade, non-curling, non-smudging\ncarbon coating\nMandatory\n\nColor\nRoyal Blue\nMandatory\nPerformance &\nQuality\nLong-lasting, dark, crisp, and sharp\nimpressions\nMandatory\nSample\nTo Be Provided When Requested\nMandatory\nWarranty\nShould be stated by the bidder.\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "File Tag / File Lace",
+      "cpv_code": "30000000-9",
+      "quantity": 20000.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "YES - KADAWATHA",
+      "delivery_location": "YES - KADAWATHA",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Should be stated by the bidder.",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Dolphin or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "High-tensile braided cotton / synthetic blend thread",
+          "mandatory": true
+        },
+        {
+          "component": "Length",
+          "required_specification": "24 Inches",
+          "mandatory": true
+        },
+        {
+          "component": "Thickness / Quality",
+          "required_specification": "Thick / Heavy-duty grade (Non-fraying and durable for binding heavy documents)",
+          "mandatory": true
+        },
+        {
+          "component": "End Finish",
+          "required_specification": "Metal / Hard Plastic Tipped Ends on both sides (for easy insertion through file punch holes)",
+          "mandatory": true
+        },
+        {
+          "component": "Color",
+          "required_specification": "Dark Green / Navy Blue / Standard Office Color",
+          "mandatory": true
+        },
+        {
+          "component": "Purpose",
+          "required_specification": "Heavy-duty binding and securing of office paper files, folders, and archives",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nDolphin or equivalent\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\nMaterial\nHigh-tensile braided cotton / synthetic\nblend thread\nMandatory\nLength\n24 Inches\nMandatory\nThickness / Quality\nThick / Heavy-duty grade (Non-fraying\nand durable for binding heavy documents)\nMandatory\nEnd Finish\nMetal / Hard Plastic Tipped Ends on both\nsides (for easy insertion through file punch\nholes)\nMandatory\nColor\nDark Green / Navy Blue / Standard Office\nColor\nMandatory\nPurpose\nHeavy-duty binding and securing of office\npaper files, folders, and archives\nMandatory\nSample\nTo Be Provided When Requested\nMandatory\nWarranty\nShould be stated by the bidder.\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Sealing Wax Sticks",
+      "cpv_code": "30000000-9",
+      "quantity": 500.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "YES - KADAWATHA",
+      "delivery_location": "YES - KADAWATHA",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Should be stated by the bidder.",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Crown or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Material / Composition",
+          "required_specification": "High-grade natural resin/wax formulation suitable for official document sealing",
+          "mandatory": true
+        },
+        {
+          "component": "Color",
+          "required_specification": "Standard Red / Maroon",
+          "mandatory": true
+        },
+        {
+          "component": "Properties",
+          "required_specification": "Fast-melting, strong adhesion, tamper- evident, non-brittle upon setting",
+          "mandatory": true
+        },
+        {
+          "component": "Purpose",
+          "required_specification": "Official sealing of confidential envelopes, parcels, files, and tender boxes",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nCrown or equivalent\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\n\nMaterial /\nComposition\nHigh-grade natural resin/wax formulation\nsuitable for official document sealing\nMandatory\nColor\nStandard Red / Maroon\nMandatory\nProperties\nFast-melting, strong adhesion, tamper-\nevident, non-brittle upon setting\nMandatory\nPurpose\nOfficial sealing of confidential envelopes,\nparcels, files, and tender boxes\nMandatory\nSample\nTo Be Provided When Requested\nMandatory\nWarranty\nShould be stated by the bidder.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Stationery Items"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/331/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-29 12:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260829106811.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

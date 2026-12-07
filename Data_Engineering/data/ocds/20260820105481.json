@@ -1,0 +1,343 @@
+{
+  "ocid": "ocds-promise-lk-20260820105481",
+  "id": "20260820105481-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000426"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV603",
+      "name": "Paperline Trading (PVT)Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV603"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000426",
+    "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+  },
+  "tender": {
+    "id": "20260820105481",
+    "title": "SUPPLY OF SAFETY EQUIPMENT(320)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-24T15:25:00+05:30",
+      "endDate": "2026-09-02T10:35:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Protective Gloves (Pair)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 30.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Supplier should specify maximum warranty period from the date of supply.",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Material",
+              "required_specification": "Nylon Fabric with Latex Coating(Shrink -enhanced)",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "a.Hand circumference (mm) :175 - 280 mm b.Hand Length :170 - 205 mm c.Weight (Pairs) :45 - 90 g",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Supplier should specify maximum warranty period from the date of supply.",
+              "mandatory": true
+            },
+            {
+              "component": "Specification",
+              "required_specification": "See Annex 'A'",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Clear Eye Goggle",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Product Name",
+              "required_specification": "Clear Safety Goggle (Direct Ventilation Economy Type)",
+              "mandatory": true
+            },
+            {
+              "component": "Lens Material",
+              "required_specification": "High-transparency, impact-resistant, optical-grade Polycarbonate (PC) lens",
+              "mandatory": true
+            },
+            {
+              "component": "Frame Material",
+              "required_specification": "Soft, flexible, medical-grade clear PVC (molds comfortably to the shape of the face to ensure a proper seal)",
+              "mandatory": true
+            },
+            {
+              "component": "Ventilation Type",
+              "required_specification": "Direct Perforated Ventilation (multiple micro-holes engineered on the top and sides of the frame for continuous airflow and fog reduction)",
+              "mandatory": true
+            },
+            {
+              "component": "Impact Protection",
+              "required_specification": "Shatter-proof design providing full protection against high-speed flying particles (wood chips, metal filings, dust, and masonry fragments)",
+              "mandatory": true
+            },
+            {
+              "component": "Safety Standards",
+              "required_specification": "Conforms to international industrial safety standards (ANSI Z87.1 / CE EN166)",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "Over-The-Glass (OTG) design; features a spacious inner cavity to fit comfortably over standard prescription eyeglasses",
+              "mandatory": true
+            },
+            {
+              "component": "Fastening Type Adjustable, heavy-duty elastic headband (latex-free) for",
+              "required_specification": "a secure, non-slip fit",
+              "mandatory": true
+            },
+            {
+              "component": "See",
+              "required_specification": "Annex 'B' Picture No.01",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "Welding Hand Shield with Glass",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Specifications",
+              "required_specification": "Product Type Hand-held welding shield Material High- impact polypropylene (PP) or fiberglass-reinforced plastic Shield Type Hand-held with ergonomic handle Lens Type Fixed welding glass lens Lens Size 108 mm × 51 mm (4¼\" × 2\") or equivalent Outer Cover Lens Clear impact-resistant protective lens Protection UV and IR radiation protection during welding Viewing Window Approx. 108 mm × 51 mm Weight Maximum 350 g Heat Resistance Suitable for welding sparks and radiant heat Application Arc welding, MIG, MAG, TIG, gas welding, cutting operations Features Lightweight, durable, easy lens replacement, full face coverage",
+              "mandatory": true
+            },
+            {
+              "component": "See",
+              "required_specification": "Annex 'B' Picture No.02",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14221-01-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14221-01",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV603",
+          "name": "Paperline Trading (PVT)Ltd"
+        }
+      ],
+      "value": {
+        "amount": 8125.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14221",
+        "contract_file_no": "DES/04/2026/100 (320 )",
+        "lot_no": "1-3",
+        "original_currency": "LKR",
+        "original_value": 8125.0,
+        "lkr_column_value": 8124.99,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 3, (1,2,3) were awarded.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "DES/04/2026/100 (320 )",
+    "funding": "Local",
+    "opening_date": "2026-09-02T10:35:00+05:30",
+    "invitation_time": "2026-08-24T15:21:57+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-10-21",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 28 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-02 at 10:35",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 8.799,
+    "total_award_value_lkr": 8125.0
+  }
+}

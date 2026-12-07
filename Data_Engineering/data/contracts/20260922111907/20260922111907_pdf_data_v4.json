@@ -1,0 +1,432 @@
+{
+  "ref_no": "20260922111907",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Police Supplies Division",
+    "title": "Procurement of Stationery Items for Sri lanka police (supplies division)",
+    "quotation_no": "LA/S1/489/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-22T13:30:00+05:30",
+    "opening_date": "2026-09-29T14:00:00+05:30",
+    "closing_date": "2026-09-29T14:00:00+05:30",
+    "invitation_time": "2026-09-22T13:19:51+05:30",
+    "ref_no": "20260922111907",
+    "dates_original": {
+      "submission_start": "2026-09-22 13:30:00",
+      "opening_date": "2026-09-29 14:00:00",
+      "closing_date": "2026-09-29 14:00:00",
+      "invitation_time": "2026-09-22 13:19:51"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Sri Lanka Police Supplies Division",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-11-17",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-29 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-29 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Police Supplies Division",
+    "validity_days": 49,
+    "validity_until": "2026-11-17",
+    "submission_deadline": "2026-09-29T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Technical Specifications & Compliance with Specifications",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:18:00+05:30",
+  "item_count": 12,
+  "technical_item_count": 12,
+  "annexure_item_count": 12,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "CARBON PEN - (BLACK)",
+      "cpv_code": "30000000-9",
+      "quantity": 200.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Carbon Pen Black",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Carbon Pen Black\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "CARBON PEN (BLUE)",
+      "cpv_code": "30000000-9",
+      "quantity": 500.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Carbon Pen (Blue)",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Carbon Pen (Blue)\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "CARBON PEN (RED)",
+      "cpv_code": "30000000-9",
+      "quantity": 500.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Carbon Pen (Red)",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Carbon Pen (Red)\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "CARBON PEN GEL (BLUE)",
+      "cpv_code": "30000000-9",
+      "quantity": 50.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Carbon Pen Gel (Blue)",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Carbon Pen Gel (Blue)\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "GUM BOTTLE (500ML)",
+      "cpv_code": "30000000-9",
+      "quantity": 10.0,
+      "unit": "Bottle",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Gum Bottle (500ml)",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Gum Bottle (500ml)\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "ENVELOP 9X4 (50 COMPLETE SET)",
+      "cpv_code": "30000000-9",
+      "quantity": 100.0,
+      "unit": "Pack",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Envelop 9X4 (50 Complete Set)",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Envelop 9X4 (50\nComplete Set)\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "HIGH LIGHT PEN (THREE COLOR)",
+      "cpv_code": "30000000-9",
+      "quantity": 30.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "High Light pen (Three Color)",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "High Light pen (Three\nColor)\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "FILE TAG (PCS.100 IN PACK)",
+      "cpv_code": "30000000-9",
+      "quantity": 25.0,
+      "unit": "Pack",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "File Tag (Pcs.100 in Pack)",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "File Tag (Pcs.100 in Pack)\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "NOTE STICK PAD - SMALL",
+      "cpv_code": "30000000-9",
+      "quantity": 10.0,
+      "unit": "Pack",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Note Stick Pad -Small",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Note Stick Pad -Small\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "TIP-EX",
+      "cpv_code": "30000000-9",
+      "quantity": 60.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Tip-Ex",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Tip-Ex\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "CARBON PAPER (BLUE/BLACK (SHEET 100 IN 1 PKT)",
+      "cpv_code": "30000000-9",
+      "quantity": 5.0,
+      "unit": "Packet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Carbon Paper (Blue/Black 100 Sheet in 01 Pkt)",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Carbon Paper\n(Blue/Black 100 Sheet in\n01 Pkt)\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "FILE COVER",
+      "cpv_code": "30000000-9",
+      "quantity": 3000.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "File Cover",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "File Cover\nBidders should complete and submit\nthe technical specifications mentioned\nin the annexure\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Police Supplies Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of Stationery Items for Sri lanka police (supplies division)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LA/S1/489/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-22 13:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-29 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-29 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Specification"
+  ],
+  "documents": [
+    {
+      "filename": "20260922111907.pdf",
+      "role": "main",
+      "page_count": 13,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Specification (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

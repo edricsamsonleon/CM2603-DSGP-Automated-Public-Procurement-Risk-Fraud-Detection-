@@ -1,0 +1,189 @@
+{
+  "ocid": "ocds-promise-lk-20260928112876",
+  "id": "20260928112876-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000614",
+      "name": "National Hospital - Kandy",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000614"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PB335",
+      "name": "Sunshine Healthcare Lanka Limited",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PB335"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000614",
+    "name": "National Hospital - Kandy"
+  },
+  "tender": {
+    "id": "20260928112876",
+    "title": "15402202 Self-Adhesive wrap- size 2\"",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000614",
+      "name": "National Hospital - Kandy"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-28T13:45:00+05:30",
+      "endDate": "2026-10-02T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "15402202 SELF-ADHESIVE WRAP- SIZE 2\"",
+        "classification": {
+          "scheme": "CPV",
+          "id": "33500000-0"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "15402202 Self- Adhesive wrap- size 2\"",
+              "required_specification": "Only suppliers registered with the Medical Supplies Division (MSD) Swastha System are eligible to submit quotations for this tender. Please note that registration with the MSD Swastha System is a mandatory requirement for participation in this tender.",
+              "mandatory": true
+            },
+            {
+              "component": "15402202 Self- Adhesive wrap- size 2\"",
+              "required_specification": "Valid NMRA Registration Certificate",
+              "mandatory": true
+            },
+            {
+              "component": "15402202 Self- Adhesive wrap- size 2\"",
+              "required_specification": "Please be informed that, as per the tender conditions, product samples must be submitted prior to the tender opening date for technical evaluation. Kindly note thatif the required samples are not received before the specified deadline, sometimes it will be a reason for the disqualification from the evaluation process. Deadline for Sample Submission: 2026.10.01 – 5.30 pm Send your Sample to : G M B Rathnayake LP Unit National Hospital Kandy 0769053701 0758860926",
+              "mandatory": false
+            },
+            {
+              "component": "15402202 Self- Adhesive wrap- size 2\"",
+              "required_specification": "Self-Adhesive wrap- size 2\"",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 2
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14343-01-bids",
+        "measure": "bids",
+        "value": 2
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14343-01",
+      "status": "active",
+      "date": "2026-10-09T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PB335",
+          "name": "Sunshine Healthcare Lanka Limited"
+        }
+      ],
+      "value": {
+        "amount": 64500.57,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14343",
+        "contract_file_no": "LP-LKY0001008-1093-2026",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 1093.23,
+        "lkr_column_value": 64500.57,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "LP-LKY0001008-1093-2026",
+    "funding": "Local",
+    "opening_date": "2026-10-02T10:30:00+05:30",
+    "invitation_time": "2026-09-28T13:39:39+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-12-01",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Hospital - Kandy",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-01",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 0 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-10-02 at 10:30",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 10-02 at 10:30",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "award_style",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 3.865,
+    "total_award_value_lkr": 64500.57
+  }
+}

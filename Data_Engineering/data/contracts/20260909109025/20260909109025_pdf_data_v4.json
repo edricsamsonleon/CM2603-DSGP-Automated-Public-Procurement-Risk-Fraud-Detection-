@@ -1,0 +1,821 @@
+{
+  "ref_no": "20260909109025",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Department of Education, Central Province",
+    "title": "Purchasing of Stationery 2026 - Stage 03",
+    "quotation_no": "CP/EDU/F21/10",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-11T10:00:00+05:30",
+    "opening_date": "2026-09-24T10:00:00+05:30",
+    "closing_date": "2026-09-24T10:00:00+05:30",
+    "invitation_time": "2026-09-10T14:20:00+05:30",
+    "ref_no": "20260909109025",
+    "dates_original": {
+      "submission_start": "2026-09-11 10:00:00",
+      "opening_date": "2026-09-24 10:00:00",
+      "closing_date": "2026-09-24 10:00:00",
+      "invitation_time": "2026-09-10 14:20:00"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Department of Education, Central Province",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Other Documents None",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 91 days from the date of e-Quotation Closing, till 2026-12-24",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-24 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-24 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Department of Education, Central Province",
+    "validity_days": 91,
+    "validity_until": "2026-12-24",
+    "submission_deadline": "2026-09-24T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T12:22:00+05:30",
+  "item_count": 22,
+  "technical_item_count": 22,
+  "annexure_item_count": 22,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Stapler Machines",
+      "cpv_code": "30000000-9",
+      "quantity": 50.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand Should be Specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Brand Should be Specified",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory\n\nBrand\nBrand Should be Specified\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Stapler Pin – 369(Packets)",
+      "cpv_code": "30000000-9",
+      "quantity": 1500.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand should be Specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Brand should be Specified",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory\nBrand\nBrand should be Specified\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Glue Bottle – 35 ml",
+      "cpv_code": "30000000-9",
+      "quantity": 250.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand should be Specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Brand should be Specified",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory\nBrand\nBrand should be Specified\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Correction Pen –Liquid(Tipex)",
+      "cpv_code": "30000000-9",
+      "quantity": 150.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand Should be Specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand Should be Specified",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand Should be Specified\nMandatory\nSample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Paper Clips Packet",
+      "cpv_code": "30000000-9",
+      "quantity": 1000.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand should be Specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand should be Specified",
+          "mandatory": true
+        },
+        {
+          "component": "sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand should be Specified\nMandatory\nsample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "Signature Pen - Black",
+      "cpv_code": "30000000-9",
+      "quantity": 50.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand Should be specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand Should be specified",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand Should be specified\nMandatory\nSample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "Signature Pen - Blue",
+      "cpv_code": "30000000-9",
+      "quantity": 50.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand should be Specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand should be Specified",
+          "mandatory": true
+        },
+        {
+          "component": "sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand should be Specified\nMandatory\nsample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "Gel Pen- Blue",
+      "cpv_code": "30000000-9",
+      "quantity": 50.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand should be specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand should be specified",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand should be specified\nMandatory\nSample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "Extension Wire Cord",
+      "cpv_code": "30000000-9",
+      "quantity": 20.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand Should be specified",
+      "warranty_text": "Life Time",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Type",
+          "required_specification": "Extention Wire Cord with multiplug design",
+          "mandatory": true
+        },
+        {
+          "component": "Length",
+          "required_specification": "7 Meters",
+          "mandatory": true
+        },
+        {
+          "component": "Sockets",
+          "required_specification": "4way",
+          "mandatory": true
+        },
+        {
+          "component": "Current Rating",
+          "required_specification": "13 A",
+          "mandatory": true
+        },
+        {
+          "component": "Design",
+          "required_specification": "Bright orange colour for easy identification",
+          "mandatory": true
+        },
+        {
+          "component": "Durability",
+          "required_specification": "Made with high quality materials for long lasting performance",
+          "mandatory": true
+        },
+        {
+          "component": "Usage",
+          "required_specification": "Ideal for officers,Workshop and outdoor activities",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Life Time",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Brand Should be specified",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Type\nExtention Wire Cord with multiplug design\nMandatory\nLength\n7 Meters\nMandatory\nSockets\n4way\nMandatory\nCurrent Rating\n13 A\nMandatory\nDesign\nBright orange colour for easy identification\nMandatory\n\nDurability\nMade with high quality materials for long\nlasting performance\nMandatory\nUsage\nIdeal for officers,Workshop and outdoor\nactivities\nMandatory\nWarranty\nLife Time\nMandatory\nSample\nRequired\nMandatory\nBrand\nBrand Should be specified\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "Platignum Single Color Pack",
+      "cpv_code": "30000000-9",
+      "quantity": 250.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand Should be specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand Should be specified",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand Should be specified\nMandatory\nSample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "Key Board",
+      "cpv_code": "30000000-9",
+      "quantity": 25.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "brand Should be specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "brand Should be specified",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nbrand Should be specified\nMandatory\nSample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "Soap",
+      "cpv_code": "30000000-9",
+      "quantity": 200.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand Should be specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand Should be specified",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand Should be specified\nMandatory\nSample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "LED Bulb 15 W",
+      "cpv_code": "30000000-9",
+      "quantity": 50.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand Should be specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "voltage",
+          "required_specification": "15 W",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Brand Should be specified",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "voltage\n15 W\nMandatory\nBrand\nBrand Should be specified\nMandatory\nSample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "Pantum TL 410X Toner",
+      "cpv_code": "30000000-9",
+      "quantity": 6.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Other Requirements",
+          "required_specification": "Product Should be Genuine and Manufacturer Authorization Letter is required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory\nOther Requirements\nProduct Should be Genuine and\nManufacturer Authorization Letter is\nrequired\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "10x7 Envelop",
+      "cpv_code": "30000000-9",
+      "quantity": 10000.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "One side carbon paper packet",
+      "cpv_code": "30000000-9",
+      "quantity": 100.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "Buldo Clips - Small",
+      "cpv_code": "30000000-9",
+      "quantity": 100.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "Buldo Clips - Medium",
+      "cpv_code": "30000000-9",
+      "quantity": 100.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "Paper Cutter Blade",
+      "cpv_code": "30000000-9",
+      "quantity": 100.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "sample",
+          "required_specification": "Required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "sample\nRequired\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "Samsung ML 1666 Toner",
+      "cpv_code": "30000000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Other requirements",
+          "required_specification": "Product should be Genuine and Manufacturer Authoraization letter is required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory\nOther requirements\nProduct should be Genuine and\nManufacturer Authoraization letter is\nrequired\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "Hand Wash bottle– 200ml",
+      "cpv_code": "30000000-9",
+      "quantity": 100.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand Should be specified",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "required",
+          "mandatory": true
+        },
+        {
+          "component": "volume",
+          "required_specification": "200 ml",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Brand Should be specified",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nrequired\nMandatory\nvolume\n200 ml\nMandatory\nBrand\nBrand Should be specified\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "P 3300 DL 410 Toner",
+      "cpv_code": "30000000-9",
+      "quantity": 5.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Other Requirements",
+          "required_specification": "Product Should be Genuine and Manufacturer Authorization letter is required",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Sample\nRequired\nMandatory\nOther Requirements\nProduct Should be Genuine and\nManufacturer Authorization letter is\nrequired\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Department of Education, Central Province"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchasing of Stationery 2026 - Stage 03"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "CP/EDU/F21/10"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 10:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-24 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-24 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Annexure -01"
+  ],
+  "documents": [
+    {
+      "filename": "20260909109025.pdf",
+      "role": "main",
+      "page_count": 20,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Annexure -01 (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

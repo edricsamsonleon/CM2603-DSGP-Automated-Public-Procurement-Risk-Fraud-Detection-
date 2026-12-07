@@ -1,0 +1,1234 @@
+{
+  "ocid": "ocds-promise-lk-20260911109474",
+  "id": "20260911109474-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000494"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-208582",
+      "name": "SM Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 208582"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-75965",
+      "name": "Itura Motors",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 75965"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-67072",
+      "name": "Chinali Motor Traders",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "w/ඒ67072"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-P-V-1897",
+      "name": "willys Trading company pvt ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P.V.1897"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000494",
+    "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+  },
+  "tender": {
+    "id": "20260911109474",
+    "title": "Purchase of Spare Parts for Land Rover Difender TDI 300 Jeep - UHA 18040 (ENG NO: 16L5342B/CHASSIS NO: SALLDHMF76F061362)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-11T16:00:00+05:30",
+      "endDate": "2026-09-21T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "INJECTOR PUMP REPAIR KIT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bosch",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bosch",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "INJECTOR NOZZLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bosch",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bosch",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "CHAMBER WASHER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "D VALVE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Denso",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Denso",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "REGULATOR VALVE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "CAM PLATE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bosch",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bosch",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "VENCE PUMP",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Denso/Zexel",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Denso/Zexel",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "ROLLER SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Denso",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Denso",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "DRIVE SHAFT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Denso",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Denso",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "DRIVE SHAFT BUSH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "ADVANCE PISTON",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "PLUNGER WASHER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "AC PUMP WITH OLIVE NUT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "TAPPET COVER PACKING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "OIL FILLER CAP",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "BREATHER UNIT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "TURBO PRESSURE HOSE SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "18",
+        "description": "TURBO CHARGER ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Garret",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Garret",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "19",
+        "description": "TURBO OIL PRESSURE LINE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "20",
+        "description": "TURBO OIL RETURN LINE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "21",
+        "description": "INLET MANIFOLD PACKING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "22",
+        "description": "EXHAUST MANIFOLD PACKING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "23",
+        "description": "AIR CLEANER RUBBER MOUNT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "24",
+        "description": "CLUTCH MASTER PUMP ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "25",
+        "description": "DRIVE MEMBER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "26",
+        "description": "PROPELLER SHAFT UNIVERSAL JOINT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "27",
+        "description": "FAN BELT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "28",
+        "description": "FAN BELT ADJUSTER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Britpart/County",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Britpart/County",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "29",
+        "description": "LAND ROVER 300TDI STEERING WHEEL WITH BADGE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14932-01-bids",
+        "measure": "bids",
+        "value": 8
+      },
+      {
+        "id": "AW14932-02-bids",
+        "measure": "bids",
+        "value": 8
+      },
+      {
+        "id": "AW14932-03-bids",
+        "measure": "bids",
+        "value": 8
+      },
+      {
+        "id": "AW14932-04-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14932-01",
+      "status": "active",
+      "date": "2026-10-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-208582",
+          "name": "SM Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 289000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14932",
+        "contract_file_no": "2026 CBO 297",
+        "lot_no": "10 L/I",
+        "original_currency": "LKR",
+        "original_value": 289000.0,
+        "lkr_column_value": 289000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14932-02",
+      "status": "active",
+      "date": "2026-10-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-75965",
+          "name": "Itura Motors"
+        }
+      ],
+      "value": {
+        "amount": 132045.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14932",
+        "contract_file_no": "2026 CBO 297",
+        "lot_no": "13 L/I",
+        "original_currency": "LKR",
+        "original_value": 132045.0,
+        "lkr_column_value": 132045.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14932-03",
+      "status": "active",
+      "date": "2026-10-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-67072",
+          "name": "Chinali Motor Traders"
+        }
+      ],
+      "value": {
+        "amount": 79600.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14932",
+        "contract_file_no": "2026 CBO 297",
+        "lot_no": "01 L/I",
+        "original_currency": "LKR",
+        "original_value": 79600.0,
+        "lkr_column_value": 79600.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14932-04",
+      "status": "active",
+      "date": "2026-10-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-P-V-1897",
+          "name": "willys Trading company pvt ltd"
+        }
+      ],
+      "value": {
+        "amount": 63720.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14932",
+        "contract_file_no": "2026 CBO 297",
+        "lot_no": "05 L/I",
+        "original_currency": "LKR",
+        "original_value": 63720.0,
+        "lkr_column_value": 63720.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "2026 CBO 297",
+    "funding": "Local",
+    "opening_date": "2026-09-21T11:00:00+05:30",
+    "invitation_time": "2026-09-11T15:48:40+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-12-20",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-20",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-21 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 29,
+    "award_count": 4,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 9.792,
+    "total_award_value_lkr": 564365.0
+  }
+}

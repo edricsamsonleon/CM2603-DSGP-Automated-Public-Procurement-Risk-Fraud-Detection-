@@ -1,0 +1,271 @@
+{
+  "ocid": "ocds-promise-lk-20260819105301",
+  "id": "20260819105301-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000651"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WC-20229",
+      "name": "EVOLVE ENTERPRISES",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WC 20229"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000651",
+    "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+  },
+  "tender": {
+    "id": "20260819105301",
+    "title": "PURCHASING SPARES FOR TVS APACHI 200CC BIKE UHA- 12188 EN-BRIEK2800082 CH-MD637BRT5K2E00039 401/MCT/26/266",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-19T15:00:00+05:30",
+      "endDate": "2026-08-27T08:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "STATOR MOTOR ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "STATOR MOTOR ASSY",
+              "required_specification": "6 MONTHS WARRENTY.",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "GENUINE",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "STARTING RELAY (ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "STARTING RELAY (ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "SPARK PLUG (ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "SPARK PLUG (ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "HANDLE CUP SET (ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "HANDLE CUP SET (ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4,
+    "lots": [
+      {
+        "id": "lot-4",
+        "title": "Lot 4"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14576-01-bids",
+        "measure": "bids",
+        "value": 4,
+        "relatedLot": "lot-4"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14576-01",
+      "status": "active",
+      "date": "2026-10-16T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WC-20229",
+          "name": "EVOLVE ENTERPRISES"
+        }
+      ],
+      "value": {
+        "amount": 30050.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14576",
+        "contract_file_no": "401/MCT/26/266",
+        "lot_no": "04",
+        "original_currency": "LKR",
+        "original_value": 30050.0,
+        "lkr_column_value": 30050.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004313 - EVOLVE ENTERPRISES",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-4"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "401/MCT/26/266",
+    "funding": "Local",
+    "opening_date": "2026-08-27T08:00:00+05:30",
+    "invitation_time": "2026-08-19T12:36:46+05:30",
+    "validity_days": 58,
+    "validity_until": "2026-10-24",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 58 days from the date of e-Quotation Closing, till 2026-10-24",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-27 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 4,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.708,
+    "total_award_value_lkr": 30050.0
+  }
+}

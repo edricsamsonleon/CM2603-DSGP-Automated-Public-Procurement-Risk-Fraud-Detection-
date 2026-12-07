@@ -1,0 +1,157 @@
+{
+  "ref_no": "20260805102403",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Chief Mechanical Engineer's Sub Department - Sri Lanka Railways",
+    "title": "3000 mtrs - Blue-Brown Twisted Twin TT Cable 16/0.20mm Cu/PVC/PVC (Brand Kelani or ACL) - CME/TEL- 0681/40/2026(eGP)",
+    "quotation_no": "CME/TEL-0681/40/2026(eGP)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-06T09:30:00+05:30",
+    "opening_date": "2026-08-24T09:30:00+05:30",
+    "closing_date": "2026-08-24T09:30:00+05:30",
+    "invitation_time": "2026-08-06T06:48:02+05:30",
+    "ref_no": "20260805102403",
+    "dates_original": {
+      "submission_start": "2026-08-06 09:30:00",
+      "opening_date": "2026-08-24 09:30:00",
+      "closing_date": "2026-08-24 09:30:00",
+      "invitation_time": "2026-08-06 06:48:02"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-22",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-24 at 09:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Chief Mechanical Engineer's Sub Department - Sri Lanka Railways",
+    "validity_days": 90,
+    "validity_until": "2026-11-22",
+    "submission_deadline": "2026-08-24T09:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:24:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "BLUE-BROWN TWISTED TWIN TT CABLE 16/0.20MM CU/PVC/PVC",
+      "cpv_code": "31300000-9",
+      "quantity": 3000.0,
+      "unit": "Meter",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 60,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": "Kelani or ACL",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item Name",
+          "required_specification": "Blue-Brown Twisted Twin TT Cable CU/PVC/PVC",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "16/0.20mm",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Kelani or ACL",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "To be specified",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "“Sample should be supplied on or before bid closing date with confirmation letter. Otherwise will be rejected”. If the bidder is cable manufacture, only data sheet is sufficient.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item Name\nBlue-Brown Twisted Twin TT Cable\nCU/PVC/PVC\nMandatory\nSize\n16/0.20mm\nMandatory\nBrand\nKelani or ACL\nMandatory\nCountry of\nManufacture\nTo be specified\nMandatory\nSample\n“Sample should be supplied on or before bid\nclosing date with confirmation letter. Otherwise\nwill be rejected”. If the bidder is cable\nmanufacture, only data sheet is sufficient.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Chief Mechanical Engineer's Sub Department - Sri Lanka Railways"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "3000 mtrs - Blue-Brown Twisted Twin TT Cable 16/0.20mm Cu/PVC/PVC (Brand Kelani or ACL) - CME/TEL-0681/40/2026(eGP)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "CME/TEL-0681/40/2026(eGP)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-06 09:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 09:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 09:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31300000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Sample Confirmation Letter"
+  ],
+  "documents": [
+    {
+      "filename": "20260805102403.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Sample Confirmation Letter (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

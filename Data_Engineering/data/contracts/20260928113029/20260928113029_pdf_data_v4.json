@@ -1,0 +1,255 @@
+{
+  "ref_no": "20260928113029",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force - Computer Division",
+    "title": "01 No of POS Printer",
+    "quotation_no": "STF/COMP/DP/68/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-28T21:15:00+05:30",
+    "opening_date": "2026-10-05T10:00:00+05:30",
+    "closing_date": "2026-10-05T10:00:00+05:30",
+    "invitation_time": "2026-09-28T21:05:34+05:30",
+    "ref_no": "20260928113029",
+    "dates_original": {
+      "submission_start": "2026-09-28 21:15:00",
+      "opening_date": "2026-10-05 10:00:00",
+      "closing_date": "2026-10-05 10:00:00",
+      "invitation_time": "2026-09-28 21:05:34"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-04",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-05 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force - Computer Division",
+    "validity_days": 60,
+    "validity_until": "2026-12-04",
+    "submission_deadline": "2026-10-05T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:09:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "POS PRINTER",
+      "cpv_code": "30200000-1",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "yes",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "Minimum 01 Years comprehensive",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be stated by the bidder",
+          "mandatory": false
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be stated by the bidder",
+          "mandatory": false
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Should be stated by the bidder",
+          "mandatory": false
+        },
+        {
+          "component": "Print Font:",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "Characters Per Inch:",
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "22.6cpi / 16.9cpi, Hanji Font: 7.8cpi, Thai Font: 22.6cpi / 16.9cpi",
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "Character Size (W x H):",
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "0.88 x 2.13 mm / 1.25 x 3 mm, Hanji font: 3 x 3 mm, Thai font: 0.88 x 3 mm / 1.25 x 3 mm",
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "Character Set:",
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "95 Alphanumeric, 18 set International, 128 x 43 pages (including user-defined page) Hanzi: Simplified Chinese: GB18030-2000: 28,553",
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "Bar code: UPC-A, UPC-E, JAN13(EAN13), JAN8(EAN), CODE39, ITF, CODABAR(NW-7), CODE93, CODE128, GS1-128, GS1 DataBar",
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "Two-dimensional code: PDF417, QRCode, MaxiCode, 2D GS1 DataBar, Composite Symbology",
+          "mandatory": false
+        },
+        {
+          "component": "Overall Dimensions (D x W x H):",
+          "required_specification": "140 x 199 x 146 mm approximately",
+          "mandatory": false
+        },
+        {
+          "component": "Printing Method: Thermal Line Printing",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": "Data Buffer:",
+          "required_specification": "4KB or 45bytes",
+          "mandatory": false
+        },
+        {
+          "component": "Dot Density:",
+          "required_specification": "203 x 203 dpi",
+          "mandatory": false
+        },
+        {
+          "component": "Paper:",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": "EMI Standards:",
+          "required_specification": "Oceania EMI AS/NZS CSPR22 Class A",
+          "mandatory": false
+        },
+        {
+          "component": "Mass:",
+          "required_specification": "Approx. 1.7kg",
+          "mandatory": false
+        },
+        {
+          "component": "Reliability:",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": "Factory Options:",
+          "required_specification": "Roll paper x 1 roll (for checking the initial movement of the printer), CD-ROM (Drivers, Utility Software, Manuals), Setup guide, Power button cover, Waterproof power button cover, Wall hanging bracket, Screws for wall hanging bracket, Rubber feet for vertical installation, Control panel sheet for vertical installation, 58-mm width paper guide, External power supply (Model: PS-180)",
+          "mandatory": false
+        },
+        {
+          "component": "Year of manufacture",
+          "required_specification": "2026 or current",
+          "mandatory": false
+        },
+        {
+          "component": "Manufacture Authorization",
+          "required_specification": "Bidder should be provided",
+          "mandatory": false
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 01 Years comprehensive",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be stated by the bidder\nNon Mandatory\nCountry of\nOrigin\nShould be stated by the bidder\nNon Mandatory\nCountry of\nManufacture\nShould be stated by the bidder\nNon Mandatory\nPrint Font:\nNon Mandatory\nCharacters Per Inch:\nNon Mandatory\n22.6cpi / 16.9cpi, Hanji Font: 7.8cpi, Thai Font:\n22.6cpi / 16.9cpi\nNon Mandatory\nCharacter Size (W x H):\nNon Mandatory\n0.88 x 2.13 mm / 1.25 x 3 mm, Hanji font: 3 x 3 mm,\nThai font: 0.88 x 3 mm / 1.25 x 3 mm\nNon Mandatory\nCharacter Set:\nNon Mandatory\n95 Alphanumeric, 18 set International, 128 x 43 pages\n(including user-defined page) Hanzi: Simplified\nChinese: GB18030-2000: 28,553\nNon Mandatory\nBar code: UPC-A, UPC-E, JAN13(EAN13),\nJAN8(EAN), CODE39, ITF, CODABAR(NW-7),\nCODE93, CODE128, GS1-128, GS1 DataBar\nNon Mandatory\nTwo-dimensional code: PDF417, QRCode, MaxiCode,\n2D GS1 DataBar, Composite Symbology\nNon Mandatory\nOverall\nDimensions (D\nx W x H):\n140 x 199 x 146 mm approximately\nNon Mandatory\nPrinting Method: Thermal Line Printing\nNon Mandatory\nData Buffer:\n4KB or 45bytes\nNon Mandatory\nDot Density:\n203 x 203 dpi\nNon Mandatory\nPaper:\nNon Mandatory\nEMI Standards:\nOceania EMI AS/NZS CSPR22 Class A\nNon Mandatory\nMass:\nApprox. 1.7kg\nNon Mandatory\nReliability:\nNon Mandatory\nNon Mandatory\nFactory Options:\nRoll paper x 1 roll (for checking the initial movement\nof the printer), CD-ROM (Drivers, Utility Software,\nManuals), Setup guide, Power button cover,\nWaterproof power button cover, Wall hanging bracket,\nScrews for wall hanging bracket, Rubber feet for\nvertical installation, Control panel sheet for vertical\ninstallation, 58-mm width paper guide, External power\nsupply (Model: PS-180)\nNon Mandatory\nYear of\nmanufacture\n2026 or current\nNon Mandatory\n\nManufacture\nAuthorization\nBidder should be provided\nNon Mandatory\nWarranty\nMinimum 01 Years comprehensive\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force - Computer Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "01 No of POS Printer"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/COMP/DP/68/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-28 21:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-05 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-05 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30200000-1"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260928113029.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Item 1: 1 empty specification row(s) in the PDF (flag only, no text)"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,586 @@
+{
+  "ocid": "ocds-promise-lk-2026071598964",
+  "id": "2026071598964-compiled",
+  "date": "2026-11-09T11:35:25+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA80313",
+      "name": "TESCO INTERNATIONAL",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA80313"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "2026071598964",
+    "title": "Purchas of Hardware Item",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-15T15:45:00+05:30",
+      "endDate": "2026-07-23T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "31 feet-6inch x 0.47mm Amano Sheet (1feet-6inch End Curves)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 27.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Should be State by the bidder",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "31'-6\" x 0.47mm",
+              "mandatory": true
+            },
+            {
+              "component": "Type",
+              "required_specification": "1'-6\" End Curves",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "14 1/2 inch Cutting Wheel Pe+",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "14 1/2\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "4 inch Cutting Wheel Pe+",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 15.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "4\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "No.12 Welding Rod (2.5kg pkt)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "2.5kg pkt",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "Black Anticorrosive Paint",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 8.0,
+        "unit": {
+          "name": "liter"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Premium Quality (SLS/ISO)",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "Thinner",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 8.0,
+        "unit": {
+          "name": "liter"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Premium Quality (SLS/ISO)",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "2 inch Paint Brush",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "2\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "8 x 2 inch Self- Drilling Amano Screw Nail with waasher",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 180.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "8 x 2\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "No 8 Self - Drilling Roofing Nail Box Socket",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 11
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14990-01-bids",
+        "measure": "bids",
+        "value": 11
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14990-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA80313",
+          "name": "TESCO INTERNATIONAL"
+        }
+      ],
+      "value": {
+        "amount": 35525.78,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14990",
+        "contract_file_no": "STF/LOG/P/246/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 460255.0,
+        "lkr_column_value": 35525.78,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/246/2026",
+    "funding": "Local",
+    "opening_date": "2026-07-23T10:30:00+05:30",
+    "invitation_time": "2026-07-15T15:35:07+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-09-21",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-09-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-23 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 9,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.781,
+    "total_award_value_lkr": 35525.78
+  }
+}

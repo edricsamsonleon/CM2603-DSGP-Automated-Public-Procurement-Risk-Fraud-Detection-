@@ -1,0 +1,481 @@
+{
+  "ocid": "ocds-promise-lk-2026021371234",
+  "id": "2026021371234-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000494"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA43386",
+      "name": "Sudasinghe Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA43386"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-25792",
+      "name": "TATA MOTORS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 25792"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-5983",
+      "name": "Manujaya Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "w.ඩීග 5983"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-69001",
+      "name": "Naveen Enterprises and Service",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 69001"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000494",
+    "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+  },
+  "tender": {
+    "id": "2026021371234",
+    "title": "Purchase of Spare Parts for Mahendra Bolero ZLX 4x2 Jeep - UHA 17165 (ENG NO: GPE4559670 /CHASSIS NO: MALXXZGPKE2J50044)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-02-17T09:00:00+05:30",
+      "endDate": "2026-02-24T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "HEAD LIGHT ASSY WITH BULB (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "REAR SIGNAL LIGHT ASSY WITH BULB (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "STARTER MOTOR ASSY (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "FRONT RIGHT DOOR WINDER ASSY WITH MOTOR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "REAR LEFT & RIGHT DOOR WINDER ASSY WITH MOTOR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "ACCELERATOR PADDLE ASSY WITH SENSOR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "AC CONTROL SWITCH ASSY (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14302-01-bids",
+        "measure": "bids",
+        "value": 4
+      },
+      {
+        "id": "AW14302-02-bids",
+        "measure": "bids",
+        "value": 4
+      },
+      {
+        "id": "AW14302-03-bids",
+        "measure": "bids",
+        "value": 4
+      },
+      {
+        "id": "AW14302-04-bids",
+        "measure": "bids",
+        "value": 4
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14302-01",
+      "status": "active",
+      "date": "2026-10-08T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA43386",
+          "name": "Sudasinghe Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 42300.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14302",
+        "contract_file_no": "2026 CBO 050",
+        "lot_no": "03 L/I",
+        "original_currency": "LKR",
+        "original_value": 42300.0,
+        "lkr_column_value": 42300.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14302-02",
+      "status": "active",
+      "date": "2026-10-08T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-25792",
+          "name": "TATA MOTORS"
+        }
+      ],
+      "value": {
+        "amount": 60415.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14302",
+        "contract_file_no": "2026 CBO 050",
+        "lot_no": "02 L/I",
+        "original_currency": "LKR",
+        "original_value": 60415.0,
+        "lkr_column_value": 60415.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14302-03",
+      "status": "active",
+      "date": "2026-10-08T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-5983",
+          "name": "Manujaya Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 33150.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14302",
+        "contract_file_no": "2026 CBO 050",
+        "lot_no": "01 L/I",
+        "original_currency": "LKR",
+        "original_value": 33150.0,
+        "lkr_column_value": 33150.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14302-04",
+      "status": "active",
+      "date": "2026-10-08T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-69001",
+          "name": "Naveen Enterprises and Service"
+        }
+      ],
+      "value": {
+        "amount": 8850.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14302",
+        "contract_file_no": "2026 CBO 050",
+        "lot_no": "01 L/I",
+        "original_currency": "LKR",
+        "original_value": 8850.0,
+        "lkr_column_value": 8850.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "2026 CBO 050",
+    "funding": "Local",
+    "opening_date": "2026-02-24T11:00:00+05:30",
+    "invitation_time": "2026-02-17T08:38:49+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-05-25",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-05-25",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-02-24 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 7,
+    "award_count": 4,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 7.083,
+    "total_award_value_lkr": 144715.0
+  }
+}

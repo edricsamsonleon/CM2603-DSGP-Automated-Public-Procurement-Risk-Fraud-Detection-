@@ -1,0 +1,179 @@
+{
+  "ocid": "ocds-promise-lk-20260904108058",
+  "id": "20260904108058-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000402",
+      "name": "National Water Supply & Derange Board- Manager (Gampaha) Office",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000402"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00360403",
+      "name": "DRS Tradeway(PVT)LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00360403"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000402",
+    "name": "National Water Supply & Derange Board- Manager (Gampaha) Office"
+  },
+  "tender": {
+    "id": "20260904108058",
+    "title": "Supply & Delivery of Hammer Drill for Ranpokunugama WSS",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000402",
+      "name": "National Water Supply & Derange Board- Manager (Gampaha) Office"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-07T15:15:00+05:30",
+      "endDate": "2026-09-14T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "HAMMER DRILL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "43000000-3",
+          "description": "Machinery for mining, quarrying, construction equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Required",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Gampaha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make / Type",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 9
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14331-01-bids",
+        "measure": "bids",
+        "value": 9
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14331-01",
+      "status": "active",
+      "date": "2026-10-07T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00360403",
+          "name": "DRS Tradeway(PVT)LTD"
+        }
+      ],
+      "value": {
+        "amount": 57005.8,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14331",
+        "contract_file_no": "MG(G)/SUP(Q)/TOL/ATH/O&M/2026/310",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 57005.8,
+        "lkr_column_value": 57005.8,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 57005.8,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "MG(G)/SUP(Q)/TOL/ATH/O&M/2026/310",
+    "funding": "Local",
+    "opening_date": "2026-09-14T10:00:00+05:30",
+    "invitation_time": "2026-09-07T14:58:47+05:30",
+    "validity_days": 91,
+    "validity_until": "2026-12-14",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 91 days from the date of e-Quotation Closing, till 2026-12-14",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-14 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 57005.8,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 6.781,
+    "total_award_value_lkr": 57005.8
+  }
+}

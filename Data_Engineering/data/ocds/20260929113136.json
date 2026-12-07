@@ -1,0 +1,195 @@
+{
+  "ocid": "ocds-promise-lk-20260929113136",
+  "id": "20260929113136-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001142",
+      "name": "Defence Headquarters Complex Project - Group I",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001142"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WP-COL-DP-2025-01304",
+      "name": "CANCEY MARINE HARDWARE CENTRE",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WP/COL/DP/2025/01304"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001142",
+    "name": "Defence Headquarters Complex Project - Group I"
+  },
+  "tender": {
+    "id": "20260929113136",
+    "title": "Pop Revert Requirement for Block 01 & 02 MVAC Section",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001142",
+      "name": "Defence Headquarters Complex Project - Group I"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-30T10:00:00+05:30",
+      "endDate": "2026-10-07T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "5/32 x 3/4 Aluminuium Pop Rivert",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 5000.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "7",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Aluminuium Pop Rivert",
+              "required_specification": "5/32 x 3/4",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7,
+    "lots": [
+      {
+        "id": "lot-1",
+        "title": "Lot 1"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW15037-01-bids",
+        "measure": "bids",
+        "value": 7,
+        "relatedLot": "lot-1"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW15037-01",
+      "status": "active",
+      "date": "2026-11-02T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WP-COL-DP-2025-01304",
+          "name": "CANCEY MARINE HARDWARE CENTRE"
+        }
+      ],
+      "value": {
+        "amount": 10000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW15037",
+        "contract_file_no": "DHQC/PROC/2026/H75",
+        "lot_no": "1",
+        "original_currency": "LKR",
+        "original_value": 10000.0,
+        "lkr_column_value": 9999.98,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "hardware Item",
+        "beneficial_owners": null,
+        "unit_price": 2.0,
+        "unit_price_basis": "single_item_single_award"
+      },
+      "relatedLots": [
+        "lot-1"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "DHQC/PROC/2026/H/75",
+    "funding": "Local",
+    "opening_date": "2026-10-07T10:00:00+05:30",
+    "invitation_time": "2026-09-30T09:38:05+05:30",
+    "validity_days": 90,
+    "validity_until": "2027-01-05",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Registration",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Business Registration",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Bid Security Declaration",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2027-01-05",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-07 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 2.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.0,
+    "total_award_value_lkr": 10000.0
+  }
+}

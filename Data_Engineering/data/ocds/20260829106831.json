@@ -1,0 +1,195 @@
+{
+  "ocid": "ocds-promise-lk-20260829106831",
+  "id": "20260829106831-compiled",
+  "date": "2026-11-09T11:35:30+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000390",
+      "name": "National Water Supply and Drainage Board -Regional manager Office - Matara",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00331770",
+      "name": "Entire Care Pvt Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00331770"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000390",
+    "name": "National Water Supply and Drainage Board -Regional manager Office - Matara"
+  },
+  "tender": {
+    "id": "20260829106831",
+    "title": "Supply & Delivery Of Salt Item For Akurassa WTP",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000390",
+      "name": "National Water Supply and Drainage Board -Regional manager Office - Matara"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-29T16:15:00+05:30",
+      "endDate": "2026-09-11T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "DOUBLE WASHED & SIGLE CRUSHED NON IODIZED SALT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "14000000-1",
+          "description": "Mining, basic metals and related products"
+        },
+        "quantity": 2000.0,
+        "unit": {
+          "name": "KG"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Matara",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Salt",
+              "required_specification": "Double Washed & Single crushed non Iodized",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14728-01-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14728-01",
+      "status": "active",
+      "date": "2026-10-13T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00331770",
+          "name": "Entire Care Pvt Ltd"
+        }
+      ],
+      "value": {
+        "amount": 442000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14728",
+        "contract_file_no": "M(O&M)/M/Q/2026/894",
+        "lot_no": "Supply & Delivery Of Salt",
+        "original_currency": "LKR",
+        "original_value": 442000.0,
+        "lkr_column_value": 442000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 221.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "M(O&M)/M/Q/2026/894",
+    "funding": "Local",
+    "opening_date": "2026-09-11T10:00:00+05:30",
+    "invitation_time": "2026-08-29T16:12:48+05:30",
+    "validity_days": 119,
+    "validity_until": "2027-01-08",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "A Bid Bond to the value of Rs. 4,200/=, valid for a period of 119 days from the closing date of the quotation, shall be submitted.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Delivery delays exceeding 30 days from the date of award will incur liquidated damages of LKR 2,800.00 per day, subject to a maximum cap of 10% of the total contract value.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Please note that offers will be rejected if the attached questionnaire is not duly completed and forwarded.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Alternative quotes for the requested items will not be accepted.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Bidders who add VAT to the final bid value must attach a copy of the VAT Registration Certificate issued by the Department of Inland Revenue along with their invoice. Yes 6 Details of the Bid Bond must be uploaded under 'Other Related Documents. Bidders shall submit price quotations only for items that fully conform to the technical specifications provided.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 119 days from the date of e-Quotation Closing, till 2027-01-08",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-11 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 221.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 12.74,
+    "total_award_value_lkr": 442000.0
+  }
+}

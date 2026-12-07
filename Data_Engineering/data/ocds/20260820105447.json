@@ -1,0 +1,445 @@
+{
+  "ocid": "ocds-promise-lk-20260820105447",
+  "id": "20260820105447-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000426"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-P-203390",
+      "name": "Siemen Trading Company",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/P 203390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA80313",
+      "name": "TESCO INTERNATIONAL",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA80313"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000426",
+    "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+  },
+  "tender": {
+    "id": "20260820105447",
+    "title": "SUPPLY OF ZINC ALUMINIUM ROOFING SHEET & ITEMS(306)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-24T15:00:00+05:30",
+      "endDate": "2026-09-02T10:10:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "0.47mm Thk. 450mm wide Zn/Al Ridge Cap - white colour (Country - korean) See Annex 'A' Picture No.01",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 75.0,
+        "unit": {
+          "name": "Mtr"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "573mm girth 0.47mm thk. Zn/Al colour bond gutter (white colour) - (Country - korean) See Annex 'A' Picture No.02",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 200.0,
+        "unit": {
+          "name": "Lft"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "150MM LONG 25MM WIDTH 2MM THICK INTERNAL TYPE ALUMINIUM GUTTER BRACKET SEE ANNEX 'A' PICTURE NO.03",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 36.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 08",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "100MM X 100MM SIZE 0.47MM THK. ZN/AL COLOUR BOND SQUARE TYPE NOZZLE (WHITE COLOUR) - (COUNTRY - KOREAN) SEE ANNEX 'A' PICTURE NO.04",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 08",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "100MM X 100MM SIZE 0.47MM THK. ZN/AL COLOUR BOND SQUARE TYPE OFFSET (WHITE COLOUR) - (COUNTRY - KOREAN) SEE ANNEX 'A' PICTURE NO.05",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 08",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "100MM X 100MM SIZE 0.47MM THK. ZN/AL COLOUR BOND SQUARE TYPE SHOE (WHITE COLOUR) - (COUNTRY - KOREAN) SEE ANNEX 'A' PICTURE NO.06",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 08",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "100MM X 100MM SIZE 0.47MM THK. ZN/AL COLOUR BOND SQUARE TYPE DOWN PIPE (WHITE COLOUR) - (COUNTRY - KOREAN) SEE ANNEX 'A' PICTURE NO.07",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 80.0,
+        "unit": {
+          "name": "Lft"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 08",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14218-01-bids",
+        "measure": "bids",
+        "value": 7
+      },
+      {
+        "id": "AW14218-02-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14218-01",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-P-203390",
+          "name": "Siemen Trading Company"
+        }
+      ],
+      "value": {
+        "amount": 162950.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14218",
+        "contract_file_no": "DES/04/2026/100 ( 306 )",
+        "lot_no": "1-7",
+        "original_currency": "LKR",
+        "original_value": 162950.0,
+        "lkr_column_value": 162950.02,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of item 7, (1,2,3,4,6,7) were awarded.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14218-02",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA80313",
+          "name": "TESCO INTERNATIONAL"
+        }
+      ],
+      "value": {
+        "amount": 2900.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14218",
+        "contract_file_no": "DES/04/2026/100 ( 306 )",
+        "lot_no": "1-7",
+        "original_currency": "LKR",
+        "original_value": 2900.0,
+        "lkr_column_value": 2900.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of item 7, (5) was awarded.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "DES/04/2026/100 ( 306 )",
+    "funding": "Local",
+    "opening_date": "2026-09-02T10:10:00+05:30",
+    "invitation_time": "2026-08-24T14:56:06+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-10-21",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-02 at 10:10",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 7,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 8.799,
+    "total_award_value_lkr": 165850.0
+  }
+}

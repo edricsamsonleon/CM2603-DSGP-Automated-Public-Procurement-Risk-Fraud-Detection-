@@ -1,0 +1,570 @@
+{
+  "ref_no": "2026042182743",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "title": "MT SPARES",
+    "quotation_no": "WNA/APO/FO/MT/2026/1479",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-04-22T23:00:00+05:30",
+    "opening_date": "2026-04-30T14:00:00+05:30",
+    "closing_date": "2026-04-30T14:00:00+05:30",
+    "invitation_time": "2026-04-22T15:58:40+05:30",
+    "ref_no": "2026042182743",
+    "dates_original": {
+      "submission_start": "2026-04-22 23:00:00",
+      "opening_date": "2026-04-30 14:00:00",
+      "closing_date": "2026-04-30 14:00:00",
+      "invitation_time": "2026-04-22 15:58:40"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-06-14",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-04-30 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "validity_days": 45,
+    "validity_until": "2026-06-14",
+    "submission_deadline": "2026-04-30T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT REGISTRATION NO",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "WARRANTY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "VALIDITY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "DELIVERY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "COUNTRY OF ORIGIN",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "PAYMENT TERMS AS CREDIT",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:58:00+05:30",
+  "item_count": 12,
+  "technical_item_count": 12,
+  "annexure_item_count": 12,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "GASKET MARKER (SILASTIC TUBE)",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "BRAKE PAD FRONT LH/RH",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "SET",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "ALTERNATOR BELT",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "ENGINE TAPPET COVER PACKING",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "HOSE TAPPET COVER BREATHER",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "TAPPET COVER MOUNTING BOLT WITH RUBBER WASHER",
+      "cpv_code": "50100000-6",
+      "quantity": 6.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "FUEL FEED PUMP COMPLETE ASSY",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "TIE ROD END BALL JOINT LH/RH",
+      "cpv_code": "50100000-6",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "STEERING RACK END WITH BALL JOINT (LH/RH)",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "SET",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "POWER STEERING BELT",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "STEERING RACK END WITH BALL JOINT LH/RH",
+      "cpv_code": "50100000-6",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "SHOCK ABSORBER COMPLETE ASSY FRONT LH/RH",
+      "cpv_code": "50100000-6",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata Winger Van",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "483 DLTC 55 AYY 700470",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "MAT 460072 BUR 00140",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata Winger Van\nMandatory\nEngine No\n483 DLTC 55 AYY 700470\nMandatory\nChassis no\nMAT 460072 BUR 00140\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "MT SPARES"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "WNA/APO/FO/MT/2026/1479"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-04-22 23:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-04-30 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-04-30 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "50100000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026042182743.pdf",
+      "role": "main",
+      "page_count": 13,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

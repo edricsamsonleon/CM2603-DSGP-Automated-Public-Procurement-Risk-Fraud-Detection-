@@ -1,0 +1,185 @@
+{
+  "ocid": "ocds-promise-lk-2026071699116",
+  "id": "2026071699116-compiled",
+  "date": "2026-11-09T11:35:25+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000350"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-UNKNOWN",
+      "name": "Dinapala Super Center",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "-"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000350",
+    "name": "National Water Supply & Drainage Board"
+  },
+  "tender": {
+    "id": "2026071699116",
+    "title": "SUPPLY & DELIVERY OF WATER BOILER - 10 LITER- HS/Q/2026/296",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-16T17:45:00+05:30",
+      "endDate": "2026-07-24T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "SUPPLY & DELIVERY OF WATER BOILER - 10 LITER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44621210-4",
+          "description": "Water boilers"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Should be completely fill of Specifications uploaded with our quotation in other related document",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "please submit catalogue with your offer",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW13977-01-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW13977-01",
+      "status": "active",
+      "date": "2026-09-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-UNKNOWN",
+          "name": "Dinapala Super Center"
+        }
+      ],
+      "value": {
+        "amount": 22838.98,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13977",
+        "contract_file_no": "HS/Q/2026/296",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 22838.98,
+        "lkr_column_value": 22838.98,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 22838.98,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "HS/Q/2026/296",
+    "funding": "Local",
+    "opening_date": "2026-07-24T14:00:00+05:30",
+    "invitation_time": "2026-07-16T17:43:23+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-10-22",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Should be completely fill of Specifications uploaded with our quotation in other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-22",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-24 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 22838.98,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.844,
+    "total_award_value_lkr": 22838.98
+  }
+}

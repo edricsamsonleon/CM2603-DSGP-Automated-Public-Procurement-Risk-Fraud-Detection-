@@ -1,0 +1,319 @@
+{
+  "ocid": "ocds-promise-lk-20260921111651",
+  "id": "20260921111651-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000586",
+      "name": "Central Engineering Consultancy Bureau",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000586"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-93154",
+      "name": "UNIVERSAL TRADING COMPANY",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/93154"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000586",
+    "name": "Central Engineering Consultancy Bureau"
+  },
+  "tender": {
+    "id": "20260921111651",
+    "title": "Supply of USB Mouse and USB Keyboard",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000586",
+      "name": "Central Engineering Consultancy Bureau"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-21T15:00:00+05:30",
+      "endDate": "2026-09-28T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "USB Mouse",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 15.0,
+        "unit": {
+          "name": "No."
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 1 year",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Head Office",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Type",
+              "required_specification": "Wired Optical Mouse",
+              "mandatory": true
+            },
+            {
+              "component": "Make & Country",
+              "required_specification": "Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Sensor",
+              "required_specification": "Optical",
+              "mandatory": true
+            },
+            {
+              "component": "Buttons",
+              "required_specification": "Minimum 3 buttons (Left, Right, Scroll Wheel)",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "Windows 10/11 and higher",
+              "mandatory": true
+            },
+            {
+              "component": "Plug & Play",
+              "required_specification": "Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 1 year",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "30 Days",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "45 Days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "CECB, Head Office, Colombo 07",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "Within 05 Days",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "USB Keyboard",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 15.0,
+        "unit": {
+          "name": "No."
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 1 year",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Head Office",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Type",
+              "required_specification": "Wired USB Keyboard",
+              "mandatory": true
+            },
+            {
+              "component": "Make & Country",
+              "required_specification": "Specify",
+              "mandatory": false
+            },
+            {
+              "component": "Connection",
+              "required_specification": "USB Type-A",
+              "mandatory": true
+            },
+            {
+              "component": "Keys",
+              "required_specification": "Minimum 104 keys",
+              "mandatory": true
+            },
+            {
+              "component": "Key Type",
+              "required_specification": "Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Cable Length",
+              "required_specification": "Minimum 1.2 m or above",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "Windows 10/11 and higher",
+              "mandatory": true
+            },
+            {
+              "component": "Plug & Play",
+              "required_specification": "Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 1 year",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "30 Days",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "45 Days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "CECB, Head Office, Colombo 07",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 11
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14622-01-bids",
+        "measure": "bids",
+        "value": 11
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14622-01",
+      "status": "active",
+      "date": "2026-10-19T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-93154",
+          "name": "UNIVERSAL TRADING COMPANY"
+        }
+      ],
+      "value": {
+        "amount": 27750.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14622",
+        "contract_file_no": "CB/PO/SUP/712/2026-835",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 27750.0,
+        "lkr_column_value": 27750.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "CB/PO/SUP/712/2026-835",
+    "funding": "Local",
+    "opening_date": "2026-09-28T14:00:00+05:30",
+    "invitation_time": "2026-09-21T14:32:35+05:30",
+    "validity_days": 45,
+    "validity_until": "2026-11-12",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bidder shall submit a valid copy of Business Registration",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Registration Document (submit valid VAT active document issued by the Inland Revenue Department)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Full fill of the Compliance sheet (Technical Specification Data)",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-11-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-28 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.958,
+    "total_award_value_lkr": 27750.0
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "ref_no": "2025071547106",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Procurement Sub Department Sri Lanka Railways",
+    "title": "10Nos. S11-Class LOCO Starter Motor Field Coil Assembly(Field winding coil set",
+    "quotation_no": "SRS(B) RJUS 1618/25",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2025-11-13T13:15:00+05:30",
+    "opening_date": "2025-12-02T10:00:00+05:30",
+    "closing_date": "2025-12-02T10:00:00+05:30",
+    "invitation_time": "2025-11-13T13:06:50+05:30",
+    "ref_no": "2025071547106",
+    "dates_original": {
+      "submission_start": "2025-11-13 13:15:00",
+      "opening_date": "2025-12-02 10:00:00",
+      "closing_date": "2025-12-02 10:00:00",
+      "invitation_time": "2025-11-13 13:06:50"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Procurement Sub Department Sri Lanka Railways",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-03-02",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 18 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2025-12-02 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2025- 12-02 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10% of the Contract value and should be valid 28 days beyond the warranty period."
+    },
+    "purchaser": "Procurement Sub Department Sri Lanka Railways",
+    "validity_days": 90,
+    "validity_until": "2026-03-02",
+    "submission_deadline": "2025-12-02T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "01 Year Warranty",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:56:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 0,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "S11-Class LOCO Starter Motor Field Coil Assembly(Field winding coil set",
+      "cpv_code": "31612200-1",
+      "quantity": 10.0,
+      "unit": "Nos.",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 60,
+      "final_destination": null,
+      "transportation_services": "Yes",
+      "delivery_location": "Yes",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "S11-Class LOCO Starter Motor Field Coil Assembly(Field winding coil set ( Part No:1945853)",
+          "required_specification": "Warranty - 01 Year",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "S11-Class LOCO Starter Motor Field Coil\nAssembly(Field winding coil set ( Part\nNo:1945853)\nWarranty - 01 Year\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement Sub Department Sri Lanka Railways"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "10Nos. S11-Class LOCO Starter Motor Field Coil Assembly(Field winding coil set"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "SRS(B) RJUS 1618/25"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2025-11-13 13:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2025-12-02 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2025-12-02 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31612200-1"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2025071547106.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Annexure-ps1 not found; price-schedule cross-check skipped"
+  ],
+  "needs_review": false
+}

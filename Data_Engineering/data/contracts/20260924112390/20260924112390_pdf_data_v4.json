@@ -1,0 +1,193 @@
+{
+  "ref_no": "20260924112390",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Canyon P.S.",
+    "title": "Procurement of a Water Dispenser for Canyon Power Station",
+    "quotation_no": "LC/CAN/PROC/EGP/2026-009",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-29T14:00:00+05:30",
+    "opening_date": "2026-10-13T14:00:00+05:30",
+    "closing_date": "2026-10-13T14:00:00+05:30",
+    "invitation_time": "2026-09-28T16:17:51+05:30",
+    "ref_no": "20260924112390",
+    "dates_original": {
+      "submission_start": "2026-09-29 14:00:00",
+      "opening_date": "2026-10-13 14:00:00",
+      "closing_date": "2026-10-13 14:00:00",
+      "invitation_time": "2026-09-28 16:17:51"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-11-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-13 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Canyon P.S.",
+    "validity_days": 30,
+    "validity_until": "2026-11-12",
+    "submission_deadline": "2026-10-13T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Technical Specification",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Warranty Declaration(1 Years)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "VAT Registration certificate( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Business Registration Certificate",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:21:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "WATER DISPENSER",
+      "cpv_code": "39000000-2",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Maskeliya",
+      "transportation_services": "Transportation Required",
+      "delivery_location": "Maskeliya",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Heat Tank Capacity",
+          "required_specification": "1 Liter",
+          "mandatory": true
+        },
+        {
+          "component": "Cold Tank Capacity (Optional)",
+          "required_specification": "2 Liters",
+          "mandatory": false
+        },
+        {
+          "component": "Number of Taps",
+          "required_specification": "2 Or 3 Taps",
+          "mandatory": true
+        },
+        {
+          "component": "Hot Water Temperature",
+          "required_specification": "5L / Hr ( 85°c + 5°c )",
+          "mandatory": true
+        },
+        {
+          "component": "Storage Compartment",
+          "required_specification": "Yes(Without Refrigirator)",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "400W-750W",
+          "mandatory": true
+        },
+        {
+          "component": "Input Voltage / Frequency",
+          "required_specification": "220 - 240 V AC 50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Safety / Protection",
+          "required_specification": "Safety Protection For Low Water",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Heat Tank Capacity\n1 Liter\nMandatory\nCold Tank Capacity\n(Optional)\n2 Liters\nNon Mandatory\nNumber of Taps\n2 Or 3 Taps\nMandatory\nHot Water Temperature\n5L / Hr ( 85°c + 5°c )\nMandatory\nStorage Compartment\nYes(Without Refrigirator)\nMandatory\nPower\n400W-750W\nMandatory\nInput Voltage / Frequency\n220 - 240 V AC 50Hz\nMandatory\nSafety / Protection\nSafety Protection For Low\nWater\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Canyon P.S."
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of a Water Dispenser for Canyon Power Station"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LC/CAN/PROC/EGP/2026-009"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-29 14:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-13 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-13 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39000000-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Conditions"
+  ],
+  "documents": [
+    {
+      "filename": "20260924112390.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Conditions (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,185 @@
+{
+  "ocid": "ocds-promise-lk-20261020117186",
+  "id": "20261020117186-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000614",
+      "name": "National Hospital - Kandy",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000614"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV98692",
+      "name": "Tabrane Healthcare (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV98692"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000614",
+    "name": "National Hospital - Kandy"
+  },
+  "tender": {
+    "id": "20261020117186",
+    "title": "00801604 Rifaximin Tablet 550mg",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000614",
+      "name": "National Hospital - Kandy"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-10-20T16:30:00+05:30",
+      "endDate": "2026-10-27T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "00801604 RIFAXIMIN TABLET 550MG",
+        "classification": {
+          "scheme": "CPV",
+          "id": "33300000-0",
+          "description": "Pharmaceuticals-1"
+        },
+        "quantity": 4000.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "00801604 Rifaximin Tablet 550mg",
+              "required_specification": "nmra",
+              "mandatory": true
+            },
+            {
+              "component": "00801604 Rifaximin Tablet 550mg",
+              "required_specification": "Rifaximin Tablet 550mg Each tablet to contain 550mg of Rifaximin. Note: The shelf life of the product should be minimum of 24 months.",
+              "mandatory": true
+            },
+            {
+              "component": "00801604 Rifaximin Tablet 550mg",
+              "required_specification": "Only suppliers registered with the Medical Supplies Division (MSD) Swastha System are eligible to submit quotations for this tender. Please note that registration with the MSD Swastha System is a mandatory requirement for participation in this tender",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14950-01-bids",
+        "measure": "bids",
+        "value": 3
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14950-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV98692",
+          "name": "Tabrane Healthcare (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 372000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14950",
+        "contract_file_no": "LP-LKY0001008-1191-2026",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 93.0,
+        "lkr_column_value": 372000.0,
+        "value_flag": "unit_price_in_value_column",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 93.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "LP-LKY0001008-1191-2026",
+    "funding": "Local",
+    "opening_date": "2026-10-27T10:30:00+05:30",
+    "invitation_time": "2026-10-20T16:20:14+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-12-26",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Hospital - Kandy",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-26",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 0 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-10-27 at 10:30",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 10-27 at 10:30",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 93.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 1,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.75,
+    "total_award_value_lkr": 372000.0
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "ref_no": "20260921111610",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchase of a Multi Functional Home Gym Machine",
+    "quotation_no": "STF/LOG/P/378/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-21T13:00:00+05:30",
+    "opening_date": "2026-09-29T10:30:00+05:30",
+    "closing_date": "2026-09-29T10:30:00+05:30",
+    "invitation_time": "2026-09-21T12:48:28+05:30",
+    "ref_no": "20260921111610",
+    "dates_original": {
+      "submission_start": "2026-09-21 13:00:00",
+      "opening_date": "2026-09-29 10:30:00",
+      "closing_date": "2026-09-29 10:30:00",
+      "invitation_time": "2026-09-21 12:48:28"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-28",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-29 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-28",
+    "submission_deadline": "2026-09-29T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer Authorization",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:10:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Multi Functional Home Gym Machine",
+      "cpv_code": "37000000-8",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "YES - KADAWATHA",
+      "delivery_location": "YES - KADAWATHA",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum 2-Years for Frame (Coating excluded) and 1-Year for Labour/Service.",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Eser Marketing MULTI GYM - H83 or Equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be Stated By The Bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be Stated By The Bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Frame Material & Finish",
+          "required_specification": "Heavy-duty steel tubing with powder-coated finish.",
+          "mandatory": true
+        },
+        {
+          "component": "Safety Features",
+          "required_specification": "Full weight stack shrouds / protective safety cover must be fitted.",
+          "mandatory": true
+        },
+        {
+          "component": "User Capacity",
+          "required_specification": "1 Person",
+          "mandatory": true
+        },
+        {
+          "component": "Dimensions / Size",
+          "required_specification": "Length: 2350mm | Width: 2280mm | Height: 2080mm",
+          "mandatory": true
+        },
+        {
+          "component": "Weight Stack",
+          "required_specification": "1 Stack",
+          "mandatory": true
+        },
+        {
+          "component": "Available Exercises",
+          "required_specification": "Must support: Bench Press, Lat Pull down, Leg Extension, Standing Leg Curl, Rowing, Pec Fly, Leg Raises, Sit-ups, and Punching.",
+          "mandatory": true
+        },
+        {
+          "component": "Accessories Included",
+          "required_specification": "Lat Bar, Low Row Bar, Punching Bag, Sit-up Bench",
+          "mandatory": true
+        },
+        {
+          "component": "Supply, Installation & Transport",
+          "required_specification": "Must include Standard Tool kit, 2T & 80T BladesThe supplier must Supply, Deliver and Install the equipment to the STF Camp, Parayanalankulam., Nylon Spool, Safety Goggles, and Shoulder Strap.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 2-Years for Frame (Coating excluded) and 1-Year for Labour/Service.",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacturer’s Authorization",
+          "required_specification": "The bidder must provide a valid Manufacturer's Authorization Letter (MAL) from the original equipment manufacturer (OEM) along with the bid.",
+          "mandatory": true
+        },
+        {
+          "component": "Product Photograph A clear photograph of the exact model offered",
+          "required_specification": "must be submitted along with the bid.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nEser Marketing MULTI GYM - H83 or\nEquivalent\nMandatory\nCountry Of Origin\nShould be Stated By The Bidder\nMandatory\nCountry Of\nManufacture\nShould be Stated By The Bidder\nMandatory\nFrame Material &\nFinish\nHeavy-duty steel tubing with powder-coated\nfinish.\nMandatory\nSafety Features\nFull weight stack shrouds / protective safety\ncover must be fitted.\nMandatory\nUser Capacity\n1 Person\nMandatory\nDimensions / Size\nLength: 2350mm | Width: 2280mm | Height:\n2080mm\nMandatory\nWeight Stack\n1 Stack\nMandatory\nAvailable Exercises\nMust support: Bench Press, Lat Pull down, Leg\nExtension, Standing Leg Curl, Rowing, Pec Fly,\nLeg Raises, Sit-ups, and Punching.\nMandatory\nAccessories\nIncluded\nLat Bar, Low Row Bar, Punching Bag, Sit-up\nBench\nMandatory\nSupply, Installation\n& Transport\nMust include Standard Tool kit, 2T & 80T\nBladesThe supplier must Supply, Deliver and\nInstall the equipment to the STF Camp,\nParayanalankulam., Nylon Spool, Safety\nGoggles, and Shoulder Strap.\nMandatory\nWarranty\nMinimum 2-Years for Frame (Coating excluded)\nand 1-Year for Labour/Service.\nMandatory\nManufacturer’s\nAuthorization\nThe bidder must provide a valid Manufacturer's\nAuthorization Letter (MAL) from the original\nequipment manufacturer (OEM) along with the\nbid.\nMandatory\nProduct Photograph A clear photograph of the exact model offered\nmust be submitted along with the bid.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of a Multi Functional Home Gym Machine"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/378/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-21 13:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-29 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-29 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "37000000-8"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260921111610.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

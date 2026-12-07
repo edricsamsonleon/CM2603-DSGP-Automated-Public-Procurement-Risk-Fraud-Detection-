@@ -1,0 +1,829 @@
+{
+  "ref_no": "2026010767252",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "title": "Purchase of Spare Parts for TATA SUMO Jeep - UHA 17121 (ENG NO: 949000/CHASSIS NO: MAT385030B9R09005)",
+    "quotation_no": "2026 KTB 001",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-01-08T08:30:00+05:30",
+    "opening_date": "2026-01-16T11:00:00+05:30",
+    "closing_date": "2026-01-16T11:00:00+05:30",
+    "invitation_time": "2026-01-08T08:20:40+05:30",
+    "ref_no": "2026010767252",
+    "dates_original": {
+      "submission_start": "2026-01-08 08:30:00",
+      "opening_date": "2026-01-16 11:00:00",
+      "closing_date": "2026-01-16 11:00:00",
+      "invitation_time": "2026-01-08 08:20:40"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-04-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-01-16 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "validity_days": 90,
+    "validity_until": "2026-04-16",
+    "submission_deadline": "2026-01-16T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-10-28T10:35:00+05:30",
+  "item_count": 26,
+  "technical_item_count": 26,
+  "annexure_item_count": 26,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "INJECTOR BODY CUP",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand New or Recondition",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand New or Recondition",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand New or Recondition\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "FRONT BRAKE CALIPER PISTON LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "FRONT INNER GUARD LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand New or Recondition",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand New or Recondition",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand New or Recondition\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "REAR BUFFER END LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand New or Recondition",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand New or Recondition",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand New or Recondition\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "FRONT BUFFER END R/H",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Brand New or Recondition",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Brand New or Recondition",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBrand New or Recondition\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "BONNET CATCH",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "BODY PRESS BEADING FRONT / MIDDLE / REAR",
+      "cpv_code": "34000000-7",
+      "quantity": 26.0,
+      "unit": "Meter",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "FIX GLASS BEADING MIDDLE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Genuine",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Genuine",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGenuine\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "FRONT HEAD LIGHT ASSY WITH BULB",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Lumax",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Lumax",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLumax\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "17 C COMPRESSOR MOTOR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Denso",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Denso",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nDenso\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "3/8 RECEIVER FILTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "HIGH PRESSURE CUT OUT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "THERMOSTAT SWITCH",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "FRONT/ REAR EXPANSION VALVE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "3/8 SOLENOID VALVE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "4 PIN RELAY WITH SOCKET",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C Japan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C Japan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C Japan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "A/C BELT (55)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "A/C BELT ADJUSTER RAZOR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "A/C LOUVERS (ISUZU)",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "3/8, 1/2, 5/8 UNION (4 FROM EACH)",
+      "cpv_code": "34000000-7",
+      "quantity": 12.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "3/8, 1/2, 5/8 FERULE (4 FROM EACH)",
+      "cpv_code": "34000000-7",
+      "quantity": 12.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "1/2 A/C HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "5/8 A/C HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 12.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "90° NINETY 1/2, 5/8 (4 FROM EACH)",
+      "cpv_code": "34000000-7",
+      "quantity": 8.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "1/2, 5/8, 3/8 STRAIGHT (4 FROM EACH)",
+      "cpv_code": "34000000-7",
+      "quantity": 12.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "3/8, 1/2, 5/8 O' RING (7 FROM EACH)",
+      "cpv_code": "34000000-7",
+      "quantity": 21.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Spare Parts for TATA SUMO Jeep - UHA 17121 (ENG NO: 949000/CHASSIS NO: MAT385030B9R09005)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "2026 KTB 001"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-01-08 08:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-01-16 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-01-16 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Spare Parts Supply Terms",
+    "Payment Term",
+    "VAT Confirmation Letter"
+  ],
+  "documents": [
+    {
+      "filename": "2026010767252.pdf",
+      "role": "main",
+      "page_count": 19,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Spare Parts Supply Terms, Payment Term, VAT Confirmation Letter (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

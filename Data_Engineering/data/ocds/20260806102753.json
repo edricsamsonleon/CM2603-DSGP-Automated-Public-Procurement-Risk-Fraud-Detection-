@@ -1,0 +1,537 @@
+{
+  "ocid": "ocds-promise-lk-20260806102753",
+  "id": "20260806102753-compiled",
+  "date": "2026-11-09T11:35:27+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-11919",
+      "name": "Asean industrial Tradeways",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/11919"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA96619",
+      "name": "LIGHT GREEN TECHNOLOGY",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA96619"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-102821",
+      "name": "SPS TRADING AND SUPPLY",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA 102821"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "20260806102753",
+    "title": "SILICON SEALANT",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-10T23:55:00+05:30",
+      "endDate": "2026-08-18T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "SILICON SEALANT 300G RED H/T",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44316400-2",
+          "description": "Hardware"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Delivery Period-07 Days.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms as Credit.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "SILICON SEALENT FAST CURE MARINE ADHESIVE (SICAFLEX - 291) 310 ml - BLACK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44316400-2",
+          "description": "Hardware"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Delivery Period-07 Days.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms as Credit.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "SILICON SEALENT FAST CURE MARINE ADHESIVE (SICAFLEX - 291) 310 ml - WHITE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44316400-2",
+          "description": "Hardware"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Delivery Period-07 Days.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms as Credit.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "SILICON GUM (300G TUBE) GENERAL PURPOSE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44316400-2",
+          "description": "Hardware"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Delivery Period-07 Days.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms as Credit.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "SILICONE SEALANT 310ML UNDERWATER SIKAFLEX 291",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44316400-2",
+          "description": "Hardware"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Delivery Period-07 Days.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms as Credit.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "DEVCON(UNDER WATER 454G",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44316400-2",
+          "description": "Hardware"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Delivery Period-07 Days.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms as Credit.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 6
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14511-01-bids",
+        "measure": "bids",
+        "value": 6
+      },
+      {
+        "id": "AW14511-02-bids",
+        "measure": "bids",
+        "value": 6
+      },
+      {
+        "id": "AW14511-03-bids",
+        "measure": "bids",
+        "value": 6
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14511-01",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-11919",
+          "name": "Asean industrial Tradeways"
+        }
+      ],
+      "value": {
+        "amount": 2750.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14511",
+        "contract_file_no": "WNA/APO/FO/GEN/2026/2946",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 2750.0,
+        "lkr_column_value": 2750.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/3056 dated 14.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14511-02",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA96619",
+          "name": "LIGHT GREEN TECHNOLOGY"
+        }
+      ],
+      "value": {
+        "amount": 19500.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14511",
+        "contract_file_no": "WNA/APO/FO/GEN/2026/2946",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 19500.0,
+        "lkr_column_value": 19500.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/3054 dated 14.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14511-03",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-102821",
+          "name": "SPS TRADING AND SUPPLY"
+        }
+      ],
+      "value": {
+        "amount": 35150.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14511",
+        "contract_file_no": "WNA/APO/FO/GEN/2026/2946",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 35150.0,
+        "lkr_column_value": 35150.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/3055 dated 14.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/GEN/2026/2946",
+    "funding": "Local",
+    "opening_date": "2026-08-18T14:00:00+05:30",
+    "invitation_time": "2026-08-10T23:48:30+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-10-17",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Registration Letter",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-18 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 6,
+    "award_count": 3,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.587,
+    "total_award_value_lkr": 57400.0
+  }
+}

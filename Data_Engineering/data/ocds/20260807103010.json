@@ -1,0 +1,352 @@
+{
+  "ocid": "ocds-promise-lk-20260807103010",
+  "id": "20260807103010-compiled",
+  "date": "2026-11-09T11:35:27+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000426"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-48605",
+      "name": "Power steels",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/ 48605"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA80313",
+      "name": "TESCO INTERNATIONAL",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA80313"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000426",
+    "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+  },
+  "tender": {
+    "id": "20260807103010",
+    "title": "SUPPLY OF STEEL (303)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-02T12:15:00+05:30",
+      "endDate": "2026-09-10T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "50mmx100mm x 2.9mm thk. GI Box Bar (5.5m long) Lanwa or substantially equivalent",
+        "classification": {
+          "scheme": "CPV",
+          "id": "14000000-1",
+          "description": "Mining, basic metals and related products"
+        },
+        "quantity": 176.0,
+        "unit": {
+          "name": "length"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "25mm x 25mm x 2.9mm thk GI Box Bar (5.5m long) Lanwa or substantially equivalent",
+        "classification": {
+          "scheme": "CPV",
+          "id": "14000000-1",
+          "description": "Mining, basic metals and related products"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "length"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "8mm thick Mild Steel (MS) plates, sheet size 1200mm x 2400mm Lanwa or substantially equivalent",
+        "classification": {
+          "scheme": "CPV",
+          "id": "14000000-1",
+          "description": "Mining, basic metals and related products"
+        },
+        "quantity": 13.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 9,
+    "lots": [
+      {
+        "id": "lot-123",
+        "title": "Lot 123"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14520-01-bids",
+        "measure": "bids",
+        "value": 9,
+        "relatedLot": "lot-123"
+      },
+      {
+        "id": "AW14520-02-bids",
+        "measure": "bids",
+        "value": 9,
+        "relatedLot": "lot-123"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14520-01",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-48605",
+          "name": "Power steels"
+        }
+      ],
+      "value": {
+        "amount": 645710.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14520",
+        "contract_file_no": "DES/04/2026/100 (303 )",
+        "lot_no": "1,2,3",
+        "original_currency": "LKR",
+        "original_value": 645710.0,
+        "lkr_column_value": 645710.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 3, (2,3) were awarded.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-123"
+      ]
+    },
+    {
+      "id": "AW14520-02",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA80313",
+          "name": "TESCO INTERNATIONAL"
+        }
+      ],
+      "value": {
+        "amount": 1935982.4,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14520",
+        "contract_file_no": "DES/04/2026/100 (303 )",
+        "lot_no": "1,2,3",
+        "original_currency": "LKR",
+        "original_value": 1935982.4,
+        "lkr_column_value": 1935982.4,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 3, (1) was awarded.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-123"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "DES/04/2026/100 (303 )",
+    "funding": "Local",
+    "opening_date": "2026-09-10T10:00:00+05:30",
+    "invitation_time": "2026-09-02T12:12:03+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-10-29",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Bid bond should be submitted of Rs.24,150.00 (See Annex under the other related documents)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "The validity period of the bid security should be 77 days from the tender opening date (Bid security address See under the other related document",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 11,
+        "requirement": "Mentioning the make Warranty Period.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages shall be 10% of Contract Price.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-29",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-10 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-10 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.906,
+    "total_award_value_lkr": 2581692.4
+  }
+}

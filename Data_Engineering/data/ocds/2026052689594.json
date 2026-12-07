@@ -1,0 +1,304 @@
+{
+  "ocid": "ocds-promise-lk-2026052689594",
+  "id": "2026052689594-compiled",
+  "date": "2026-11-09T11:35:24+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-96571",
+      "name": "MARUTHI ENTERPRISES",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/96571"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA3352",
+      "name": "Machine Mart International",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA3352"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "2026052689594",
+    "title": "HAPS AND STSPLER",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-05-27T23:00:00+05:30",
+      "endDate": "2026-06-04T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "HAPS AND STAPLER S/S 4\"",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50850000-8",
+          "description": "Repair and maintenance services of furniture"
+        },
+        "quantity": 40.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes-Post Tender, SLNS Mahasen, Welisara, Ragama-Delivery Period 7 Days",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "HAPS AND STAPLER S/S 4\"",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS CREDIT",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "MAKE AND MODEL",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "GAS WELDING ROD MILD STEEL 1/16''",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50850000-8",
+          "description": "Repair and maintenance services of furniture"
+        },
+        "quantity": 15.0,
+        "unit": {
+          "name": "Kg"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes-Post Tender, SLNS Mahasen, Welisara, Ragama-Delivery Period 7 Days",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "GAS WELDING ROD MILD STEEL 1/16''",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS CREDIT",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "MAKE AND MODEL",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14796-01-bids",
+        "measure": "bids",
+        "value": 7
+      },
+      {
+        "id": "AW14796-02-bids",
+        "measure": "bids",
+        "value": 9
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14796-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-96571",
+          "name": "MARUTHI ENTERPRISES"
+        }
+      ],
+      "value": {
+        "amount": 4950.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14796",
+        "contract_file_no": "WNA/APO/FO/ENG/2026/2067",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 4950.0,
+        "lkr_column_value": 4950.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/3203 dated 26.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14796-02",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA3352",
+          "name": "Machine Mart International"
+        }
+      ],
+      "value": {
+        "amount": 8400.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14796",
+        "contract_file_no": "WNA/APO/FO/ENG/2026/2067",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 8400.0,
+        "lkr_column_value": 8400.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/3202 dated 26.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/ENG/2026/2067",
+    "funding": "Local",
+    "opening_date": "2026-06-04T14:00:00+05:30",
+    "invitation_time": "2026-05-27T15:45:32+05:30",
+    "validity_days": 45,
+    "validity_until": "2026-07-19",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT REGISTRATION LETTER",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "BUSINESS REGISTRATION LETTER",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-07-19",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-06-04 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": true,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.625,
+    "total_award_value_lkr": 13350.0
+  }
+}

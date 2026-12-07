@@ -1,0 +1,3033 @@
+{
+  "ref_no": "2026021170970",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "title": "Purchase of Spare Parts for TATA 609/38 BUS - UHA 4309 (ENG NO: 497022GTQ776730/CHASSIS NO: MAT379035TTR40782)",
+    "quotation_no": "2026 AEF 002",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-02-12T16:30:00+05:30",
+    "opening_date": "2026-02-20T11:00:00+05:30",
+    "closing_date": "2026-02-20T11:00:00+05:30",
+    "invitation_time": "2026-02-12T16:21:22+05:30",
+    "ref_no": "2026021170970",
+    "dates_original": {
+      "submission_start": "2026-02-12 16:30:00",
+      "opening_date": "2026-02-20 11:00:00",
+      "closing_date": "2026-02-20 11:00:00",
+      "invitation_time": "2026-02-12 16:21:22"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-05-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-02-20 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "validity_days": 90,
+    "validity_until": "2026-05-21",
+    "submission_deadline": "2026-02-20T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:14:00+05:30",
+  "item_count": 100,
+  "technical_item_count": 100,
+  "annexure_item_count": 100,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "RADIATOR HOSE SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "WATER FAN RAZOR ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "RADIATOR PRESSURE CAP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "WATER PUMP BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bando",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bando",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBando\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "FAN BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bando",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bando",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBando\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "12 V FRONT HEAD LIGHT L/R ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "FRONT SIGNAL LIGHT ASSY L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "WIPER LINK ARM SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Clear Vision",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Clear Vision",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nClear Vision\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "WIPER BONE SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Clear Vision",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Clear Vision",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nClear Vision\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "WIPER ARM WITH BLADE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Clear Vision",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Clear Vision",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nClear Vision\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "12 V REAR TAIL LIGHT ASSY L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "BK auto Lamp",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "BK auto Lamp",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBK auto Lamp\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "INNER HOOD LIGHT (ROUND)",
+      "cpv_code": "34000000-7",
+      "quantity": 7.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Roof Lamp",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Roof Lamp",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nRoof Lamp\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "STARTER MOTOR RELAY 12 V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Super",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Super",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSuper\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "FOOT BOARD LIGHT ASSY (ROUND)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "NUMBER PLATE LIGHTS ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "ALTERNATOR IC REGULATOR 12V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TVS/LUCAS",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TVS/LUCAS",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTVS/LUCAS\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "ALTERNATOR DIODE PLATE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TVS/LUCAS",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TVS/LUCAS",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTVS/LUCAS\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "709 METER BOARD ASSY WITH METER INDICATOR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA Genuine",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA Genuine",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA Genuine\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "SPEED METER CABLE WITH OUTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "ONE GANG PIANO SWITCH",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Veethree",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Veethree",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nVeethree\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "OIL PRESSURE SENSOR 12V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Veethree",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Veethree",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nVeethree\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "TEMPERATURE SENSORS 12 V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Veethree",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Veethree",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nVeethree\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "SIGNAL FLASHER 12 V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Roots",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Roots",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nRoots\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "REVERSE LIGHT SWITCH 12 V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "GS Ascort",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "GS Ascort",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGS Ascort\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "REVERSE HORN SET 12 V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Roots",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Roots",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nRoots\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "12 V RELAY 5 PIN 80 A",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "GS Ascort",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "GS Ascort",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGS Ascort\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "12 V WIPER TIMER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Clear Vision",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Clear Vision",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nClear Vision\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "12 V WASHING KIT ASSY WITH HOSE NIPPLE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Mitsuba",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Mitsuba",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nMitsuba\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 29,
+      "item_name": "12 V AIR HORN SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Roots",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Roots",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nRoots\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 30,
+      "item_name": "COMBINATION SWITCH AND WIPER SWITCH",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA Genuine",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA Genuine",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA Genuine\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 31,
+      "item_name": "DIESEL FLOATER 12V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Veethree",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Veethree",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nVeethree\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 32,
+      "item_name": "BARREL FUSE 20A",
+      "cpv_code": "34000000-7",
+      "quantity": 22.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Campa",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Campa",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nCampa\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 33,
+      "item_name": "12 V 100W/90W HEAD LIGHT BULBS",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle Eye",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle Eye",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle Eye\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 34,
+      "item_name": "HEAD LIGHT CERAMIC HOLDER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 35,
+      "item_name": "12 V 21 W SIGNAL FILAMENT BULB",
+      "cpv_code": "34000000-7",
+      "quantity": 10.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle Eye",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle Eye",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle Eye\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 36,
+      "item_name": "12 V 10 W SIGNAL FILAMENT BULB",
+      "cpv_code": "34000000-7",
+      "quantity": 10.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle Eye",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle Eye",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle Eye\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 37,
+      "item_name": "12 V 3 W PARKING BULBS",
+      "cpv_code": "34000000-7",
+      "quantity": 5.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle Eye",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle Eye",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle Eye\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 38,
+      "item_name": "12 V STARTER MOTOR ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TVS",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TVS",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTVS\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 39,
+      "item_name": "12 V DRIVER COOLING FAN",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Kamei",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Kamei",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nKamei\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 40,
+      "item_name": "POWER STEERING BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bando",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bando",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBando\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 41,
+      "item_name": "DRAGLINK ARM BALL JOINT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 42,
+      "item_name": "TAI ROD BALL JOINT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 43,
+      "item_name": "CLUTCH PLATE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 44,
+      "item_name": "PRESSURE PLATE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 45,
+      "item_name": "RELEASE BEARING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 46,
+      "item_name": "CLUTCH MASTER PUMP ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 47,
+      "item_name": "CLUTCH SLAVE PUMP ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 48,
+      "item_name": "PROPELLER SHAFT NUT & BOLT",
+      "cpv_code": "34000000-7",
+      "quantity": 8.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 49,
+      "item_name": "FRONT WHEEL STUDS WITH NUT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 50,
+      "item_name": "REAR AXLE STUDS WITH NUT L/R (ACCORDING SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 16.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 51,
+      "item_name": "AXLE PACKING L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 52,
+      "item_name": "GEAR BOX MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 53,
+      "item_name": "HAND BRAKE CABLE WITH OUTER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 54,
+      "item_name": "HAND BRAKE LEVER ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Wabco",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Wabco",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nWabco\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 55,
+      "item_name": "REAR WHEEL CYLINDER ASSY L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 56,
+      "item_name": "FRONT BRAKE FLEXIBLE HOSE L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 57,
+      "item_name": "FRONT BRAKE LINING SET L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 58,
+      "item_name": "REAR BRAKE LINING SET L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 59,
+      "item_name": "DIESEL FILTER (SMALL)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 60,
+      "item_name": "FEED PUMP ASSY WITH HAND PRIMING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bosch",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bosch",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBosch\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 61,
+      "item_name": "19 MM BANJO BOLT",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 62,
+      "item_name": "19 MM BANJO WASHER",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 63,
+      "item_name": "PRESSURE RELEASE VALVE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 64,
+      "item_name": "ACCELERATOR CONTROL BALL JOINT",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "TATA",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTATA\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 65,
+      "item_name": "WINDSCREEN BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 66,
+      "item_name": "FRONT SIDE MIRROR L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 67,
+      "item_name": "FRONT BONNET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 68,
+      "item_name": "FRONT COWLING PLASTIC COVER",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 69,
+      "item_name": "FRONT BONNET PLASTIC COVER",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 70,
+      "item_name": "FRONT BONNET LOCK LEFT/RIGHT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 71,
+      "item_name": "FRONT BONNET CABLE WITH HANDLE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 72,
+      "item_name": "FRONT SHELL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 73,
+      "item_name": "HEAD LIGHT PLASTIC COWLING L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 74,
+      "item_name": "FRONT SHELL NICKEL LOGO BADGE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 75,
+      "item_name": "FRONT BUMPER END CAP L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 76,
+      "item_name": "DRIVER DOOR LOCK WITH INNER/OUTER HANDEL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 77,
+      "item_name": "DRIVER DOOR BODY PRESS BEADING FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 12.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 78,
+      "item_name": "DRIVER DOOR PRESS BEADING FEET (ACCORDING SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 12.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 79,
+      "item_name": "DRIVER MIRROR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 80,
+      "item_name": "CABBY HALL LOCK",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 81,
+      "item_name": "L/R SUN VISOR WITH CLIP AND HANDLE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 82,
+      "item_name": "DOOR COLLAR BEADING 4\" FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 7.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 83,
+      "item_name": "DOOR PRESS U BEADING FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 7.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 84,
+      "item_name": "DOOR PRESS M BEADING FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 7.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 85,
+      "item_name": "DOOR LOCK 10\"",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 86,
+      "item_name": "DOOR RAIN COVER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 87,
+      "item_name": "FRONT AND REAR MUD CARPET L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 88,
+      "item_name": "EMERGENCE DOOR LOCK WITH OUTER HANDLE (ACCORDING SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 89,
+      "item_name": "BODY BEADING FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 42.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 90,
+      "item_name": "P BEADING BLACK FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 61.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 91,
+      "item_name": "P BEADING WHITE FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 120.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 92,
+      "item_name": "SIDE WINDOW GLASS WITH LOCK CATCH",
+      "cpv_code": "34000000-7",
+      "quantity": 20.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 93,
+      "item_name": "SIDE WINDOW GLASS PRESS BEADING FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 150.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 94,
+      "item_name": "REAR WINDSCREEN BEADING FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 16.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 95,
+      "item_name": "EMERGENCE DOOR BODY PRESS BEADING FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 16.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 96,
+      "item_name": "MUDGUARD EDGE BEADING FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 16.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 97,
+      "item_name": "PASSENGER DOOR COLLAR BEADING 2\" FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 7.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 98,
+      "item_name": "EMERGENCY DOOR GLASS BEADING WITH LOCK BEADING FEET",
+      "cpv_code": "34000000-7",
+      "quantity": 16.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 99,
+      "item_name": "BODY REFLECTOR (ORANGE)",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 100,
+      "item_name": "OIL FILTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Spare Parts for TATA 609/38 BUS - UHA 4309 (ENG NO: 497022GTQ776730/CHASSIS NO: MAT379035TTR40782)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "2026 AEF 002"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-02-12 16:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-02-20 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-02-20 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Spare Parts Supply Terms",
+    "Payment Term",
+    "VAT Confirmation Letter"
+  ],
+  "documents": [
+    {
+      "filename": "2026021170970.pdf",
+      "role": "main",
+      "page_count": 63,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Spare Parts Supply Terms, Payment Term, VAT Confirmation Letter (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

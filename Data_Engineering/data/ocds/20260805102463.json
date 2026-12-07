@@ -1,0 +1,620 @@
+{
+  "ocid": "ocds-promise-lk-20260805102463",
+  "id": "20260805102463-compiled",
+  "date": "2026-11-09T11:35:27+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000426"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV109505",
+      "name": "Krypton International (Pvt.) Ltd.",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV109505"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-P-203390",
+      "name": "Siemen Trading Company",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/P 203390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA80313",
+      "name": "TESCO INTERNATIONAL",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA80313"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-00356404",
+      "name": "NR AGRO PUMPS PVT LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 00356404"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00213766",
+      "name": "CEYLON WISDOM MARKETING (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00213766"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000426",
+    "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+  },
+  "tender": {
+    "id": "20260805102463",
+    "title": "SUPPLY OF POWER TOOLS (253)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-12T16:40:00+05:30",
+      "endDate": "2026-08-20T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "4'' Angle Grinder Machine - Annex ''A''",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 18.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "7'' Angle Grinder Machine - Annex ''B''",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "Electric Power saw machine (24'' chain saw) - Annex ''C''",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "Demolitioning machine (1700W) - Annex ''D''",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "Electrical Rotary Hammer drill machine (1100W) - Annex ''E''",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "Electrical Rotary Drill Machine (650W) - Annex ''F''",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 18.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "Jigsaw machine - Annex ''G''",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "Circular Saw 7\" (1300W) - Annex ''H''",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 12.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 9
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14327-01-bids",
+        "measure": "bids",
+        "value": 9
+      },
+      {
+        "id": "AW14327-02-bids",
+        "measure": "bids",
+        "value": 9
+      },
+      {
+        "id": "AW14327-03-bids",
+        "measure": "bids",
+        "value": 9
+      },
+      {
+        "id": "AW14327-04-bids",
+        "measure": "bids",
+        "value": 9
+      },
+      {
+        "id": "AW14327-05-bids",
+        "measure": "bids",
+        "value": 9
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14327-01",
+      "status": "active",
+      "date": "2026-10-03T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV109505",
+          "name": "Krypton International (Pvt.) Ltd."
+        }
+      ],
+      "value": {
+        "amount": 222600.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14327",
+        "contract_file_no": "DES/04/2026/100 (253)",
+        "lot_no": "1-8",
+        "original_currency": "LKR",
+        "original_value": 222600.0,
+        "lkr_column_value": 222600.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of item 8, Item (8) was awarded. Item (3,6,7) were recalled.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14327-02",
+      "status": "active",
+      "date": "2026-10-03T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-P-203390",
+          "name": "Siemen Trading Company"
+        }
+      ],
+      "value": {
+        "amount": 135000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14327",
+        "contract_file_no": "DES/04/2026/100 (253)",
+        "lot_no": "1-8",
+        "original_currency": "LKR",
+        "original_value": 135000.0,
+        "lkr_column_value": 135000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of item 8, Item (2) was awarded. Item (3,6,7) were recalled.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14327-03",
+      "status": "active",
+      "date": "2026-10-03T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA80313",
+          "name": "TESCO INTERNATIONAL"
+        }
+      ],
+      "value": {
+        "amount": 125999.82,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14327",
+        "contract_file_no": "DES/04/2026/100 (253)",
+        "lot_no": "1-8",
+        "original_currency": "LKR",
+        "original_value": 125999.82,
+        "lkr_column_value": 125999.82,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of item 8, Item (1) was awarded. Item (3,6,7) were recalled.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14327-04",
+      "status": "active",
+      "date": "2026-10-03T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-00356404",
+          "name": "NR AGRO PUMPS PVT LTD"
+        }
+      ],
+      "value": {
+        "amount": 191400.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14327",
+        "contract_file_no": "DES/04/2026/100 (253)",
+        "lot_no": "1-8",
+        "original_currency": "LKR",
+        "original_value": 191400.0,
+        "lkr_column_value": 191400.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of item 8, Item (5) was awarded. Item (3,6,7) were recalled.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14327-05",
+      "status": "active",
+      "date": "2026-10-03T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00213766",
+          "name": "CEYLON WISDOM MARKETING (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 328080.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14327",
+        "contract_file_no": "DES/04/2026/100 (253)",
+        "lot_no": "1-8",
+        "original_currency": "LKR",
+        "original_value": 328080.0,
+        "lkr_column_value": 328080.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of item 8, Item (4) was awarded. Item (3,6,7) were recalled.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "DES/04/2026/100 (253)",
+    "funding": "Local",
+    "opening_date": "2026-08-20T10:00:00+05:30",
+    "invitation_time": "2026-08-12T16:38:21+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-10-08",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period.",
+        "mandatory": true
+      },
+      {
+        "no": 11,
+        "requirement": "The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-08",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-20 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-20 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 8,
+    "award_count": 5,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.722,
+    "total_award_value_lkr": 1003079.82
+  }
+}

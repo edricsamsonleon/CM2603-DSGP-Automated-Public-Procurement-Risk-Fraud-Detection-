@@ -1,0 +1,479 @@
+{
+  "ocid": "ocds-promise-lk-20260819105303",
+  "id": "20260819105303-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000651"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WC-20229",
+      "name": "EVOLVE ENTERPRISES",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WC 20229"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000651",
+    "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+  },
+  "tender": {
+    "id": "20260819105303",
+    "title": "PURCHASING SPARES FOR TVS APACHI 200CC BIKE UHA- 12299 EN-BRIEK2100173 CH-MD637BR14K2E00162 401/MCT/26/265",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-19T15:00:00+05:30",
+      "endDate": "2026-08-27T08:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "NEUTRAL SENSOR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "NEUTRAL SENSOR",
+              "required_specification": "6 MONTHS WARRENTY.",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "GENUINE",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "CLUTCH SWITCH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "CLUTCH SWITCH",
+              "required_specification": "6 MONTHS WARRENTY.",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "GENUINE",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "OIL DRAIN HOUSING (ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "OIL DRAIN HOUSING (ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "OIL SEAL SET (ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "OIL SEAL SET (ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "AIR CLEANER FILTER (ACCORDING TOTHE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "AIR CLEANER FILTER (ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "HED LIGHT BULB(ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "HED LIGHT BULB(ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "SPARK PLUG(ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "SPARK PLUG(ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "CLUTCH CABLE ASSY (ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "CLUTCH CABLE ASSY (ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "ACCELERATOR CABLE ASSY (ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ACCELERATOR CABLE ASSY (ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "REAR BRAKE PAD SET (ACCELERATOR CABLE ASSY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "REAR BRAKE PAD SET (ACCELERATOR CABLE ASSY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "CARBURETOR SLIDE WITH DIAPHRAGM (ACCORDING TO THE SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "CARBURETOR SLIDE WITH DIAPHRAGM (ACCORDING TO THE SAMPLE)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 11,
+    "lots": [
+      {
+        "id": "lot-11",
+        "title": "Lot 11"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14573-01-bids",
+        "measure": "bids",
+        "value": 11,
+        "relatedLot": "lot-11"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14573-01",
+      "status": "active",
+      "date": "2026-10-16T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WC-20229",
+          "name": "EVOLVE ENTERPRISES"
+        }
+      ],
+      "value": {
+        "amount": 24705.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14573",
+        "contract_file_no": "401/MCT/26/265",
+        "lot_no": "11",
+        "original_currency": "LKR",
+        "original_value": 24705.0,
+        "lkr_column_value": 24705.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004313 - EVOLVE ENTERPRISES",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-11"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "401/MCT/26/265",
+    "funding": "Local",
+    "opening_date": "2026-08-27T08:00:00+05:30",
+    "invitation_time": "2026-08-19T12:43:56+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-10-26",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-26",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-27 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 11,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.708,
+    "total_award_value_lkr": 24705.0
+  }
+}

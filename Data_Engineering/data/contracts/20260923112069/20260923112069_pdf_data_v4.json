@@ -1,0 +1,101 @@
+{
+  "ref_no": "20260923112069",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Hospital - Kandy",
+    "title": "14530105 Negative Pressure Wound Therapy Canister kit and foam dressing kit medium FOR KCI MACHINE",
+    "quotation_no": "LP-LKY0001008-1068-2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-23T18:30:00+05:30",
+    "opening_date": "2026-09-29T10:30:00+05:30",
+    "closing_date": "2026-09-29T10:30:00+05:30",
+    "invitation_time": "2026-09-23T18:21:52+05:30",
+    "ref_no": "20260923112069",
+    "dates_original": {
+      "submission_start": "2026-09-23 18:30:00",
+      "opening_date": "2026-09-29 10:30:00",
+      "closing_date": "2026-09-29 10:30:00",
+      "invitation_time": "2026-09-23 18:21:52"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-28",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-29 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "National Hospital - Kandy",
+    "validity_days": 60,
+    "validity_until": "2026-11-28",
+    "submission_deadline": "2026-09-29T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-10-19T11:46:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "14530105 NEGATIVE PRESSURE WOUND THERAPY CANISTER KIT AND FOAM DRESSING KIT MEDIUM FOR KCI MACHINE",
+      "cpv_code": "33500000-0",
+      "quantity": 10.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Kandy",
+      "transportation_services": "YES",
+      "delivery_location": "Kandy",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "14530105 Negative Pressure Wound Therapy Canister kit and foam dressing kit medium FOR KCI MACHINE",
+          "required_specification": "NMRA",
+          "mandatory": true
+        },
+        {
+          "component": "14530105 Negative Pressure Wound Therapy Canister kit and foam dressing kit medium FOR KCI MACHINE",
+          "required_specification": "Negative Pressure Wound Therapy Canister kit and foam dressing kit medium. Supplier should provide the Pump for Negative Pressure Wound Therapy as needed free of charge to Institutions where required. Note: Shelf life of the product should be minimum of 24 months.",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "14530105 Negative\nPressure Wound\nTherapy Canister kit and\nfoam dressing kit\nmedium FOR KCI\nMACHINE\nNMRA\nMandatory\n14530105 Negative\nPressure Wound\nTherapy Canister kit and\nfoam dressing kit\nmedium FOR KCI\nMACHINE\nNegative Pressure Wound Therapy Canister\nkit and foam dressing kit medium. Supplier\nshould provide the Pump for Negative\nPressure Wound Therapy as needed free of\ncharge to Institutions where required. Note:\nShelf life of the product should be\nminimum of 24 months.\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {},
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260923112069.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    },
+    {
+      "filename": "v1_uploads_proc_other_documents_6ab346a14ddfa1790133921-LP-LKY0001008-1068-2026.pdf",
+      "role": "attachment",
+      "page_count": 1,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

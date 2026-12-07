@@ -1,0 +1,939 @@
+{
+  "ref_no": "20260805102468",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "title": "SUPPLY OF TOOLS & EQUIPMENT (346)",
+    "quotation_no": "DES/04/2026/100 (346)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-12T16:50:00+05:30",
+    "opening_date": "2026-08-20T10:15:00+05:30",
+    "closing_date": "2026-08-20T10:15:00+05:30",
+    "invitation_time": "2026-08-12T16:50:39+05:30",
+    "ref_no": "20260805102468",
+    "dates_original": {
+      "submission_start": "2026-08-12 16:50:00",
+      "opening_date": "2026-08-20 10:15:00",
+      "closing_date": "2026-08-20 10:15:00",
+      "invitation_time": "2026-08-12 16:50:39"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-08",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-20 at 10:15",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "validity_days": 49,
+    "validity_until": "2026-10-08",
+    "submission_deadline": "2026-08-20T10:15:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T15:01:00+05:30",
+  "item_count": 27,
+  "technical_item_count": 27,
+  "annexure_item_count": 27,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Wheel barrow (Heavy duty)",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Material",
+          "required_specification": "Heavy-gauge cold-steel",
+          "mandatory": true
+        },
+        {
+          "component": "Weight capacity ranging",
+          "required_specification": "150kg",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Material\nHeavy-gauge cold-steel\nMandatory\nWeight\ncapacity\nranging\n150kg\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "6'' Mason Trowel",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Grip",
+          "required_specification": "Hard wood or heavy-duty plastic",
+          "mandatory": true
+        },
+        {
+          "component": "Blade",
+          "required_specification": "High-carbon steel, manganese steel, or stainless steel",
+          "mandatory": true
+        },
+        {
+          "component": "Approx",
+          "required_specification": "0.15kg to 0.20 kg",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Grip\nHard wood or heavy-duty plastic\nMandatory\nBlade\nHigh-carbon steel, manganese steel, or stainless steel\nMandatory\nApprox\n0.15kg to 0.20 kg\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "8'' Mason Trowel",
+      "cpv_code": "44000000-0",
+      "quantity": 30.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Grip",
+          "required_specification": "Hard wood or heavy-duty plastic",
+          "mandatory": true
+        },
+        {
+          "component": "Blade",
+          "required_specification": "High-carbon steel, manganese steel, or stainless steel",
+          "mandatory": true
+        },
+        {
+          "component": "Approx",
+          "required_specification": "0.15kg to 0.20 kg",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Grip\nHard wood or heavy-duty plastic\nMandatory\nBlade\nHigh-carbon steel, manganese steel, or stainless steel\nMandatory\nApprox\n0.15kg to 0.20 kg\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Claw Hammer 2lb",
+      "cpv_code": "44000000-0",
+      "quantity": 18.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Handle",
+          "required_specification": "Fiberglass or Wood",
+          "mandatory": true
+        },
+        {
+          "component": "Head",
+          "required_specification": "heat-treated high carbon alloy steel",
+          "mandatory": true
+        },
+        {
+          "component": "Face Type",
+          "required_specification": "Smooth",
+          "mandatory": true
+        },
+        {
+          "component": "Claw Type",
+          "required_specification": "Curved",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Handle\nFiberglass or Wood\nMandatory\nHead\nheat-treated high carbon alloy steel\nMandatory\nFace Type\nSmooth\nMandatory\nClaw Type\nCurved\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Crowbar 5' long",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Weight",
+          "required_specification": "6.3kg to 8.2kg",
+          "mandatory": true
+        },
+        {
+          "component": "Specification",
+          "required_specification": "Pinch Point / Chisel End",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Weight\n6.3kg to 8.2kg\nMandatory\nSpecification\nPinch Point / Chisel End\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "Tester",
+      "cpv_code": "44000000-0",
+      "quantity": 30.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Test range AC100V-500V Blade: Flat 3.5mm Blade head thickness 0.6mm",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nTest range AC100V-500V Blade: Flat 3.5mm Blade\nhead thickness 0.6mm\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "Flat screw driver",
+      "cpv_code": "44000000-0",
+      "quantity": 30.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Length",
+          "required_specification": "250mm",
+          "mandatory": true
+        },
+        {
+          "component": "Tip",
+          "required_specification": "Slotted 6.5mm",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Cr-V (Chrome Vanadium Steel),",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Length\n250mm\nMandatory\n\nTip\nSlotted 6.5mm\nMandatory\nMaterial\nCr-V (Chrome Vanadium Steel),\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "Phillips screw driver",
+      "cpv_code": "44000000-0",
+      "quantity": 24.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "handle",
+          "required_specification": "Rubber or Plastic",
+          "mandatory": true
+        },
+        {
+          "component": "Length",
+          "required_specification": "250 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Cr-V (Chrome Vanadium Steel),",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "handle\nRubber or Plastic\nMandatory\nLength\n250 mm\nMandatory\nMaterial\nCr-V (Chrome Vanadium Steel),\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "Plumb bob",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Cord Material",
+          "required_specification": "Braided nylon string, twisted cotton,",
+          "mandatory": true
+        },
+        {
+          "component": "cotton, Body Finish",
+          "required_specification": "Polished lacquer coat (on brass) or nickel- plating/powder coating (on steel),",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Cord Material\nBraided nylon string, twisted cotton,\nMandatory\ncotton, Body\nFinish\nPolished lacquer coat (on brass) or nickel-\nplating/powder coating (on steel),\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "1/2'' level pipe 30m",
+      "cpv_code": "44000000-0",
+      "quantity": 6.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Material",
+          "required_specification": "Flexible, Virgin-grade Polyvinyl Chloride (PVC)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Material\nFlexible, Virgin-grade Polyvinyl Chloride (PVC)\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "Tile Cutter 2'",
+      "cpv_code": "44000000-0",
+      "quantity": 6.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "(Base Plate: Heavy-duty reinforced steel or aluminium alloy base (approx. 800mm length) equipped with anti- skid rubber pads Maximum Cutting Length: 24 inches / 600 mm Cutting Thickness Range: 4 mm to 14 mm Weight: Around 6.5 kg to 7.5 kg, Sliding Rail Bars: Dual chrome-plated solid steel or alloy bars)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\n(Base Plate: Heavy-duty reinforced steel or aluminium\nalloy base (approx. 800mm length) equipped with anti-\nskid rubber pads Maximum Cutting Length: 24 inches /\n600 mm Cutting Thickness Range: 4 mm to 14 mm\nWeight: Around 6.5 kg to 7.5 kg, Sliding Rail Bars:\nDual chrome-plated solid steel or alloy bars)\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "Glass Cutter",
+      "cpv_code": "44000000-0",
+      "quantity": 24.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Handle Materials: hardwood or aluminium or textured plastic Blade Material: Tungsten Carbide, Polycrystalline Diamond (PCD), or hardened steel",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nHandle Materials: hardwood or aluminium or textured\nplastic Blade Material: Tungsten Carbide,\nPolycrystalline Diamond (PCD), or hardened steel\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "Hacksaw frame",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Adjustable frames heavy-duty structural steel, carbon steel piping, or lightweight die-cast aluminium, Blade Lengths - 200 mm or 300 mm",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nAdjustable frames heavy-duty structural steel, carbon\nsteel piping, or lightweight die-cast aluminium, Blade\nLengths - 200 mm or 300 mm\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "Hand Shield",
+      "cpv_code": "44000000-0",
+      "quantity": 6.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Colours: Predominantly matte black or metallic silver and Colour Matt Black finish inside Lens Configurations Double clear plain glass (impact protection) combined with one dark filter lens Shell ThicknessTypically ranges from 1.5 mm to 1.8 mm,",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nColours: Predominantly matte black or metallic silver\nand Colour Matt Black finish inside Lens\nConfigurations Double clear plain glass (impact\nprotection) combined with one dark filter lens Shell\nThicknessTypically ranges from 1.5 mm to 1.8 mm,\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "10m steel tape",
+      "cpv_code": "44000000-0",
+      "quantity": 18.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Blade Width: 19mm to 25mm Case Material: High- impact, drop-resistant ABS plastic, an anti-slip rubber or TPR (thermoplastic rubber Locking System: Thumb- operated slide lock or a multi-button brake",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nBlade Width: 19mm to 25mm Case Material: High-\nimpact, drop-resistant ABS plastic, an anti-slip rubber\nor TPR (thermoplastic rubber Locking System: Thumb-\noperated slide lock or a multi-button brake\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "5m steel tape",
+      "cpv_code": "44000000-0",
+      "quantity": 18.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Blade Width: 19mm to 25mm Case Material: High- impact, drop-resistant ABS plastic, an anti-slip rubber or TPR (thermoplastic rubber Locking System: Thumb- operated slide lock or a multi-button brake",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nBlade Width: 19mm to 25mm Case Material: High-\nimpact, drop-resistant ABS plastic, an anti-slip rubber\nor TPR (thermoplastic rubber Locking System: Thumb-\noperated slide lock or a multi-button brake\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "Oil Stone",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Length",
+          "required_specification": "100 mm, Width: 50 mm, Thickness: 16 mm thick",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Length\n100 mm, Width: 50 mm, Thickness: 16 mm thick\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "Ball hammer 1.5lb",
+      "cpv_code": "44000000-0",
+      "quantity": 6.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Overall Length:325mm to 356mm Material: Drop- forged high-carbon steel or alloy steel, Materials: Fiberglass or wood",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nOverall Length:325mm to 356mm Material: Drop-\nforged high-carbon steel or alloy steel, Materials:\nFiberglass or wood\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "Claw Hammer 1lb",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Overall Length: 300mm to 330mm Material: Drop- forged high-carbon steel Materials: Fiberglass or Tubular or Solid Steel or wood",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nOverall Length: 300mm to 330mm Material: Drop-\nforged high-carbon steel Materials: Fiberglass or\nTubular or Solid Steel or wood\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "Welding holder for Electric Plant",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Capacity: 200A Body:Forged copper or high-grade brass alloy, Insulation Material: Heavy-duty, high-heat and impact-resistant materials, Clamping self-gripping)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nCapacity: 200A Body:Forged copper or high-grade\nbrass alloy, Insulation Material: Heavy-duty, high-heat\nand impact-resistant materials, Clamping self-gripping)\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "10'' cross cut chisel",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Fine machine point Tool Steel chisels with Chrome- Vanadium Steel shafts. Complete with Rubber Non- slip Handles) high-quality steel,",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nFine machine point Tool Steel chisels with Chrome-\nVanadium Steel shafts. Complete with Rubber Non-\nslip Handles) high-quality steel,\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "10'' flat cut chisel",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "high-quality steel Sharp cutting edge Rubber Non-slip Handles",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nhigh-quality steel Sharp cutting edge Rubber Non-slip\nHandles\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "Hand pop rivert gun",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Body: lightweight die-cast aluminium alloy or high- strength carbon steel, Length: 265 mm Bottom handle safety-lock buckle,",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nBody: lightweight die-cast aluminium alloy or high-\nstrength carbon steel, Length: 265 mm Bottom handle\nsafety-lock buckle,\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "Hand Saw (16-Inch Handsaw with Non- Slip Comfortable Handle)",
+      "cpv_code": "44000000-0",
+      "quantity": 6.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "(16-Inch Handsaw with Non-Slip Comfortable Handle)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\n(16-Inch Handsaw with Non-Slip Comfortable Handle)\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "Cutter Plier 8''",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Dual-material sleeves or double-dipped non-slip vinyl handles Jaw Length: 0.78 inches Jaw Width: 1.25 inches Jaw Thickness: 0.47 inches",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nDual-material sleeves or double-dipped non-slip vinyl\nhandles Jaw Length: 0.78 inches Jaw Width: 1.25\ninches Jaw Thickness: 0.47 inches\nMandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "Measuring tape 100m",
+      "cpv_code": "44000000-0",
+      "quantity": 6.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Housing Material: shatterproof ABS plastic or reinforced PVC Width: 12.5mm, Tape Thickness: 0.42mm to 0.5mm,",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nHousing Material: shatterproof ABS plastic or\nreinforced PVC Width: 12.5mm, Tape Thickness:\n0.42mm to 0.5mm,\nMandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "9'' x 9'' mammoty heavy-duty high-carbon steel",
+      "cpv_code": "44000000-0",
+      "quantity": 18.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "-",
+          "required_specification": "-",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "-\n-\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY OF TOOLS & EQUIPMENT (346)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DES/04/2026/100 (346)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-12 16:50:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-20 10:15:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-20 10:15:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Note"
+  ],
+  "documents": [
+    {
+      "filename": "20260805102468.pdf",
+      "role": "main",
+      "page_count": 22,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Note (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,220 @@
+{
+  "ocid": "ocds-promise-lk-2026071598858",
+  "id": "2026071598858-compiled",
+  "date": "2026-11-09T11:35:25+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-93154",
+      "name": "UNIVERSAL TRADING COMPANY",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/93154"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "2026071598858",
+    "title": "TONER CANON",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-15T23:59:00+05:30",
+      "endDate": "2026-07-23T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "TONER CANON NPG 59 2224N - BLACK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "22900000-9",
+          "description": "Miscellaneous printed matter"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "YES- POST TENDER SLNS MAHASEN,WELISARA,RAGAMA",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period-07 Days.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms as Credit.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VAT Registration letter.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VAT Active Letter.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Specifications in Other Related Documents.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Technical specifications(Should be in english)",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 15
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14154-01-bids",
+        "measure": "bids",
+        "value": 15
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14154-01",
+      "status": "active",
+      "date": "2026-10-05T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-93154",
+          "name": "UNIVERSAL TRADING COMPANY"
+        }
+      ],
+      "value": {
+        "amount": 37500.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14154",
+        "contract_file_no": "WNA/APO/FO/STA/2026/2596",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 37500.0,
+        "lkr_column_value": 37500.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/2959 dated 05.10.2026",
+        "beneficial_owners": null,
+        "unit_price": 7500.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/STA/2026/2596",
+    "funding": "Local",
+    "opening_date": "2026-07-23T14:00:00+05:30",
+    "invitation_time": "2026-07-15T23:41:17+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-09-21",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "BR CERTIFICATE",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT REGISTRATION LETTERS",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-09-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-23 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 7500.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 7.584,
+    "total_award_value_lkr": 37500.0
+  }
+}

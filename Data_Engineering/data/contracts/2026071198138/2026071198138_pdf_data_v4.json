@@ -1,0 +1,509 @@
+{
+  "ref_no": "2026071198138",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "title": "MT SPARES-MT/2026/2504",
+    "quotation_no": "WNA/APO/FO/MT/2026/2504",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-13T23:30:00+05:30",
+    "opening_date": "2026-07-21T14:00:00+05:30",
+    "closing_date": "2026-07-21T14:00:00+05:30",
+    "invitation_time": "2026-07-13T19:37:07+05:30",
+    "ref_no": "2026071198138",
+    "dates_original": {
+      "submission_start": "2026-07-13 23:30:00",
+      "opening_date": "2026-07-21 14:00:00",
+      "closing_date": "2026-07-21 14:00:00",
+      "invitation_time": "2026-07-13 19:37:07"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-09-04",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-21 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "validity_days": 45,
+    "validity_until": "2026-09-04",
+    "submission_deadline": "2026-07-21T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT REGISTRE NO",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:59:00+05:30",
+  "item_count": 6,
+  "technical_item_count": 6,
+  "annexure_item_count": 6,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "BLOWER MOTOR COMPLETE ASSY 12V",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "Vehical Type CAR Model & Type: SX4 ZXI Make: SUZUKI Country of Origin: Capacity:",
+          "mandatory": true
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "M 16 AN 2042526",
+          "mandatory": true
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "MA 3 EFJC I S00 195349",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD 7 DAYS",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nVehical Type CAR Model & Type: SX4\nZXI Make: SUZUKI Country of Origin:\nCapacity:\nMandatory\n\nENGINE NO\nM 16 AN 2042526\nMandatory\nCHASSIS NO\nMA 3 EFJC I S00 195349\nMandatory\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\nDELIVERY PERIOD 7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "WIPER ARM SET",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "SET",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "Vehical Type CAR Model & Type: SX4 ZXI Make: SUZUKI Country of Origin: Capacity:",
+          "mandatory": true
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "M 16 AN 2042526",
+          "mandatory": true
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "MA 3 EFJC I S00 195349",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD 7 DAYS",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nVehical Type CAR Model & Type: SX4\nZXI Make: SUZUKI Country of Origin:\nCapacity:\nMandatory\nENGINE NO\nM 16 AN 2042526\nMandatory\nCHASSIS NO\nMA 3 EFJC I S00 195349\nMandatory\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\nDELIVERY PERIOD 7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "WIPER MORVING LINK COMPLETE ASSY",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "SET",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "Vehical Type CAR Model & Type: SX4 ZXI Make: SUZUKI Country of Origin: Capacity:",
+          "mandatory": true
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "M 16 AN 2042526",
+          "mandatory": true
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "MA 3 EFJC I S00 195349",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD 7 DAYS",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nVehical Type CAR Model & Type: SX4\nZXI Make: SUZUKI Country of Origin:\nCapacity:\nMandatory\nENGINE NO\nM 16 AN 2042526\nMandatory\nCHASSIS NO\nMA 3 EFJC I S00 195349\nMandatory\n\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\nDELIVERY PERIOD 7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "WIPER BLADE SET",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "SET",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "Vehical Type CAR Model & Type: SX4 ZXI Make: SUZUKI Country of Origin: Capacity:",
+          "mandatory": true
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "M 16 AN 2042526",
+          "mandatory": true
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "MA 3 EFJC I S00 195349",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD 7 DAYS",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nVehical Type CAR Model & Type: SX4\nZXI Make: SUZUKI Country of Origin:\nCapacity:\nMandatory\nENGINE NO\nM 16 AN 2042526\nMandatory\nCHASSIS NO\nMA 3 EFJC I S00 195349\nMandatory\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\nDELIVERY PERIOD 7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "WIPER MOTOR COMPLETE ASSY 12V",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "Vehical Type CAR Model & Type: SX4 ZXI Make: SUZUKI Country of Origin: Capacity:",
+          "mandatory": true
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "M 16 AN 2042526",
+          "mandatory": true
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "MA 3 EFJC I S00 195349",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD 7 DAYS",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nVehical Type CAR Model & Type: SX4\nZXI Make: SUZUKI Country of Origin:\nCapacity:\nMandatory\nENGINE NO\nM 16 AN 2042526\nMandatory\nCHASSIS NO\nMA 3 EFJC I S00 195349\nMandatory\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\n\nDELIVERY PERIOD 7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "WIPER WASHER TANK MOTOR 12V",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "POST TENDER, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "Vehical Type CAR Model & Type: SX4 ZXI Make: SUZUKI Country of Origin: Capacity:",
+          "mandatory": true
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "M 16 AN 2042526",
+          "mandatory": true
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "MA 3 EFJC I S00 195349",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD 7 DAYS",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nVehical Type CAR Model & Type: SX4\nZXI Make: SUZUKI Country of Origin:\nCapacity:\nMandatory\nENGINE NO\nM 16 AN 2042526\nMandatory\nCHASSIS NO\nMA 3 EFJC I S00 195349\nMandatory\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\nDELIVERY PERIOD 7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "MT SPARES-MT/2026/2504"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "WNA/APO/FO/MT/2026/2504"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-13 23:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-21 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-21 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "50100000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026071198138.pdf",
+      "role": "main",
+      "page_count": 11,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

@@ -1,0 +1,290 @@
+{
+  "ocid": "ocds-promise-lk-20260731101669",
+  "id": "20260731101669-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000715",
+      "name": "Anti Filariasis Campaign",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000715"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PB-303-PV",
+      "name": "George Steuart Health (pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PB 303 PV"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000715",
+    "name": "Anti Filariasis Campaign"
+  },
+  "tender": {
+    "id": "20260731101669",
+    "title": "Procurement of 150 nos.test kits of Qualitative detection kit for Wuchereria bancrofti antigen",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000715",
+      "name": "Anti Filariasis Campaign"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-31T01:00:00+05:30",
+      "endDate": "2026-08-14T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PROCUREMENT OF 150 NOS.TEST KITS OF QUALITATIVE DETECTION KIT FOR WUCHERERIA BANCROFTI ANTIGEN",
+        "classification": {
+          "scheme": "CPV",
+          "id": "38000000-5",
+          "description": "Laboratory, optical and precision equipments (excl. glasses)"
+        },
+        "quantity": 150.0,
+        "unit": {
+          "name": "Kit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 60,
+          "delivery_location": "Colombo 05",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item Name",
+              "required_specification": "Qualitative detection kit for Wuchereria bancrofti antigen",
+              "mandatory": true
+            },
+            {
+              "component": "Quantity",
+              "required_specification": "150 test kits",
+              "mandatory": true
+            },
+            {
+              "component": "Final Destination",
+              "required_specification": "Anti Filariasis Campaign office, Colombo 05",
+              "mandatory": true
+            },
+            {
+              "component": "Specimen type",
+              "required_specification": "Whole blood / Serum / Plasma",
+              "mandatory": true
+            },
+            {
+              "component": "Specimen volume",
+              "required_specification": "20?l (Whole blood), 10?l (Serum / Plasma)",
+              "mandatory": true
+            },
+            {
+              "component": "Testing time",
+              "required_specification": "10 - 20 mins",
+              "mandatory": true
+            },
+            {
+              "component": "Sensitivity",
+              "required_specification": "100% (99/99) [95% CI, 96.3- 100%]",
+              "mandatory": true
+            },
+            {
+              "component": "Specificity",
+              "required_specification": "95.3% (181/190) [95% CI, 91.2-97.8%]",
+              "mandatory": true
+            },
+            {
+              "component": "Storage condition",
+              "required_specification": "2 – 40°C / 36 –104°F",
+              "mandatory": true
+            },
+            {
+              "component": "Expiry date",
+              "required_specification": "Minimum 1 Year",
+              "mandatory": false
+            },
+            {
+              "component": "Overall Accuracy",
+              "required_specification": "97",
+              "mandatory": true
+            },
+            {
+              "component": "Storage condition",
+              "required_specification": "Business Registration",
+              "mandatory": true
+            },
+            {
+              "component": "Pack size",
+              "required_specification": "VAT Registration",
+              "mandatory": true
+            },
+            {
+              "component": "Expiry date",
+              "required_specification": "NMRA approval letter (for the product mentioned here)",
+              "mandatory": true
+            },
+            {
+              "component": "Other requirment",
+              "required_specification": "5 year working experiences",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Manufactures authorization Letter",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "NMRA approval letter (for the product mentioned here)",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "5 year working experiences",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3,
+    "lots": [
+      {
+        "id": "lot-1",
+        "title": "Lot 1"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14191-01-bids",
+        "measure": "bids",
+        "value": 3,
+        "relatedLot": "lot-1"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14191-01",
+      "status": "active",
+      "date": "2026-10-07T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PB-303-PV",
+          "name": "George Steuart Health (pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 215595.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14191",
+        "contract_file_no": "65/2026",
+        "lot_no": "1",
+        "original_currency": "LKR",
+        "original_value": 215595.0,
+        "lkr_column_value": 215595.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V000005 - George Steuart Health (pvt) Ltd",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 1437.3,
+        "unit_price_basis": "single_item_single_award"
+      },
+      "relatedLots": [
+        "lot-1"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "65/2026",
+    "funding": "Local",
+    "opening_date": "2026-08-14T10:00:00+05:30",
+    "invitation_time": "2026-07-31T00:47:43+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-12",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Free transportation needed",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Product warranty needed",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Product image needed",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Original product description needed",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-14 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 1437.3,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 14.375,
+    "total_award_value_lkr": 215595.0
+  }
+}

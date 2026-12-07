@@ -1,0 +1,244 @@
+{
+  "ocid": "ocds-promise-lk-20260831106988",
+  "id": "20260831106988-compiled",
+  "date": "2026-11-09T11:35:30+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001079",
+      "name": "Postgraduate Institute of Agriculture - University Of Peradeniya",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001079"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WP-COL-DP-2024-00107",
+      "name": "Wintech Metal",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WP/COL/DP/2024/00107"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001079",
+    "name": "Postgraduate Institute of Agriculture - University Of Peradeniya"
+  },
+  "tender": {
+    "id": "20260831106988",
+    "title": "Supply, Delivery of 1 Nos. of Vacuum Cleaner",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001079",
+      "name": "Postgraduate Institute of Agriculture - University Of Peradeniya"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-31T14:30:00+05:30",
+      "endDate": "2026-09-14T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Vacuum Cleaner",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39713430-6",
+          "description": "Vacuum cleaners"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 1 year warranty",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Device Type",
+              "required_specification": "Vacuum Cleaner",
+              "mandatory": true
+            },
+            {
+              "component": "Make",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Type",
+              "required_specification": "Wet & Dry",
+              "mandatory": true
+            },
+            {
+              "component": "Motor / Power / Wattage",
+              "required_specification": "1400W",
+              "mandatory": true
+            },
+            {
+              "component": "Dust Container Type",
+              "required_specification": "Large Container",
+              "mandatory": true
+            },
+            {
+              "component": "Capacity",
+              "required_specification": "21L",
+              "mandatory": true
+            },
+            {
+              "component": "Blower Function",
+              "required_specification": "Yes",
+              "mandatory": true
+            },
+            {
+              "component": "Body / Surface Material",
+              "required_specification": "Easy To Fit Metal Telescope Tube",
+              "mandatory": true
+            },
+            {
+              "component": "Filter",
+              "required_specification": "Multi Filtration System",
+              "mandatory": true
+            },
+            {
+              "component": "Design",
+              "required_specification": "Convinient Carrying Handle",
+              "mandatory": true
+            },
+            {
+              "component": "Swivel Cord",
+              "required_specification": "5m Cable length",
+              "mandatory": true
+            },
+            {
+              "component": "Telescopic Pole",
+              "required_specification": "Yes, Metal",
+              "mandatory": true
+            },
+            {
+              "component": "Colors",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Other Information",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 1 year warranty",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 15
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14827-01-bids",
+        "measure": "bids",
+        "value": 15
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14827-01",
+      "status": "active",
+      "date": "2026-10-27T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WP-COL-DP-2024-00107",
+          "name": "Wintech Metal"
+        }
+      ],
+      "value": {
+        "amount": 23100.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14827",
+        "contract_file_no": "PGIA/2026/89",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 23100.0,
+        "lkr_column_value": 23100.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 23100.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "PGIA/2026/EQ/15",
+    "funding": "Local",
+    "opening_date": "2026-09-14T14:00:00+05:30",
+    "invitation_time": "2026-08-31T14:00:36+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-13",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-13",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-14 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 23100.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 13.812,
+    "total_award_value_lkr": 23100.0
+  }
+}

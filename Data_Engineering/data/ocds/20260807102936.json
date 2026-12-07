@@ -1,0 +1,807 @@
+{
+  "ocid": "ocds-promise-lk-20260807102936",
+  "id": "20260807102936-compiled",
+  "date": "2026-11-09T11:35:27+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000426"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-P-203390",
+      "name": "Siemen Trading Company",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/P 203390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-11919",
+      "name": "Asean industrial Tradeways",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/11919"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00213766",
+      "name": "CEYLON WISDOM MARKETING (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00213766"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000426",
+    "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+  },
+  "tender": {
+    "id": "20260807102936",
+    "title": "TOOLS & MECHANEICAL ENGINIERING & ACCESSORIES (156)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-17T13:25:00+05:30",
+      "endDate": "2026-08-25T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Metal Cutting Scissors Left & Right",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Stanly or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Stanly or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "10 inch",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "High Carbon Steel",
+              "mandatory": true
+            },
+            {
+              "component": "Blade Material",
+              "required_specification": "High Carbon Steel",
+              "mandatory": true
+            },
+            {
+              "component": "Style",
+              "required_specification": "Heavy Duty",
+              "mandatory": true
+            },
+            {
+              "component": "Blade Hardness",
+              "required_specification": "Minimum Hardness(58-62 HRC)",
+              "mandatory": true
+            },
+            {
+              "component": "Blade Edge",
+              "required_specification": "Straight",
+              "mandatory": true
+            },
+            {
+              "component": "See Annex 'A'",
+              "required_specification": "Picture No: 01",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "4 1/2\" Diamond Disc",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "PE + or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "PE + or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Outer diameter",
+              "required_specification": "115 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Inner hole size",
+              "required_specification": "22 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Thickness",
+              "required_specification": "1.8 mm",
+              "mandatory": true
+            },
+            {
+              "component": "max. speed",
+              "required_specification": "13,300 rpm",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "4 1/2\" Cutting Disc",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 21.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "PE + or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "PE + or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Outer diameter",
+              "required_specification": "115 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Inner hole size",
+              "required_specification": "22 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Thickness",
+              "required_specification": "2.5 mm",
+              "mandatory": true
+            },
+            {
+              "component": "max. speed",
+              "required_specification": "13,300 rpm",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "Rotary Hammer Drill bit - 6mm",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "PE + or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "PE + or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Working length",
+              "required_specification": "57 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Total length",
+              "required_specification": "93 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Max Speed (Rpm)",
+              "required_specification": "1500 - 2500",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "Rivet Gun",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 8.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Stanly or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Stanly or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "Chromium Molybdenum Steel",
+              "mandatory": true
+            },
+            {
+              "component": "Length",
+              "required_specification": "208 - 320 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Width",
+              "required_specification": "145 - 165 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Handle material",
+              "required_specification": "Rubber",
+              "mandatory": true
+            },
+            {
+              "component": "Item weight",
+              "required_specification": "500g or eq",
+              "mandatory": true
+            },
+            {
+              "component": "See Annex 'A'",
+              "required_specification": "Picture No: 02",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "5/32\" mm HSS Drill Bit",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 14.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "PE + or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "PE + or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Working length",
+              "required_specification": "43 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "HSS (High Speed Steel)",
+              "mandatory": true
+            },
+            {
+              "component": "Total length",
+              "required_specification": "75 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Max Speed (Rpm)",
+              "required_specification": "2500 - 3500",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "65mm long x 6mm dia. Titanium Coated Magnetic Screw Bit (2ph , Heavy duty)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 20.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Makita or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Makita or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "See Annex 'A'",
+              "required_specification": "Picture No: 03",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "5m long x 25mm width Steel Measuring Tape",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Stanly or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Specification",
+              "required_specification": "Nylon coated blade double sided printing includes metric and inch markings",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Stanly or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "See Annex 'A'",
+              "required_specification": "Picture No: 04",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "7.5m long x 25mm width Steel Measuring Tape",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Stanly or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Specification",
+              "required_specification": "Nylon coated blade double sided printing includes metric and inch markings",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Stanly or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "See Annex 'A'",
+              "required_specification": "Picture No: 05",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "Screw Drive Point - 8\"",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Stanly or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Stanly or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Tip width",
+              "required_specification": "1/8\"",
+              "mandatory": true
+            },
+            {
+              "component": "Shaft length",
+              "required_specification": "4\"",
+              "mandatory": true
+            },
+            {
+              "component": "Handle length",
+              "required_specification": "4\"",
+              "mandatory": true
+            },
+            {
+              "component": "Shaft diameter",
+              "required_specification": "1/4\"",
+              "mandatory": true
+            },
+            {
+              "component": "See Annex 'A'",
+              "required_specification": "Picture No: 06",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "Screw Drive Flat - 8\"",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Stanly or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Stanly or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Tip width",
+              "required_specification": "1/4\"",
+              "mandatory": true
+            },
+            {
+              "component": "Shaft length",
+              "required_specification": "4\"",
+              "mandatory": true
+            },
+            {
+              "component": "Handle length",
+              "required_specification": "4\"",
+              "mandatory": true
+            },
+            {
+              "component": "Shaft diameter",
+              "required_specification": "1/4\"",
+              "mandatory": true
+            },
+            {
+              "component": "See Annex 'A'",
+              "required_specification": "Picture No: 07",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 9
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14215-01-bids",
+        "measure": "bids",
+        "value": 9
+      },
+      {
+        "id": "AW14215-02-bids",
+        "measure": "bids",
+        "value": 9
+      },
+      {
+        "id": "AW14215-03-bids",
+        "measure": "bids",
+        "value": 9
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14215-01",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-P-203390",
+          "name": "Siemen Trading Company"
+        }
+      ],
+      "value": {
+        "amount": 14825.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14215",
+        "contract_file_no": "DES/04/2026/100 (156)",
+        "lot_no": "1-11",
+        "original_currency": "LKR",
+        "original_value": 14825.0,
+        "lkr_column_value": 14825.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 11, (2,3,5,7,8) were awarded.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14215-02",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-11919",
+          "name": "Asean industrial Tradeways"
+        }
+      ],
+      "value": {
+        "amount": 3998.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14215",
+        "contract_file_no": "DES/04/2026/100 (156)",
+        "lot_no": "1-11",
+        "original_currency": "LKR",
+        "original_value": 3998.0,
+        "lkr_column_value": 3998.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 11, (6,9) were awarded.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14215-03",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00213766",
+          "name": "CEYLON WISDOM MARKETING (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 15960.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14215",
+        "contract_file_no": "DES/04/2026/100 (156)",
+        "lot_no": "1-11",
+        "original_currency": "LKR",
+        "original_value": 15960.0,
+        "lkr_column_value": 15960.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 11, (1,4,10,11) were awarded.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "DES/04/2026/100 (156)",
+    "funding": "Local",
+    "opening_date": "2026-08-25T10:00:00+05:30",
+    "invitation_time": "2026-08-17T13:24:47+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-10-13",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 28 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make, country & trade name/ brand name/delivery period & warranty period.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price. Yes 9 If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-13",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-25 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 11,
+    "award_count": 3,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.858,
+    "total_award_value_lkr": 34783.0
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "ocid": "ocds-promise-lk-20260928112984",
+  "id": "20260928112984-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001163",
+      "name": "Malima Enterprises (Pvt) Ltd",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001163"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-CC-15692",
+      "name": "L.K MOTORS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/CC/15692"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001163",
+    "name": "Malima Enterprises (Pvt) Ltd"
+  },
+  "tender": {
+    "id": "20260928112984",
+    "title": "Spare Parts for Mitsubishi L 200 Double Cab - NAHA 8402",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001163",
+      "name": "Malima Enterprises (Pvt) Ltd"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-29T15:00:00+05:30",
+      "endDate": "2026-10-09T09:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Fuel floater 12 v complete assy",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34320000-6",
+          "description": "Mechanical spare parts except engines and engine parts"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Fuel floater 12 v complete assy",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Propeller shaft universal cross joint",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34320000-6",
+          "description": "Mechanical spare parts except engines and engine parts"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Propeller shaft universal cross joint",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "Propeller shaft center bearing",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34320000-6",
+          "description": "Mechanical spare parts except engines and engine parts"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Propeller shaft center bearing",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "Rear shock absorber complete assy LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34320000-6",
+          "description": "Mechanical spare parts except engines and engine parts"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Rear shock absorber complete assy LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14673-01-bids",
+        "measure": "bids",
+        "value": 3
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14673-01",
+      "status": "active",
+      "date": "2026-10-19T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-CC-15692",
+          "name": "L.K MOTORS"
+        }
+      ],
+      "value": {
+        "amount": 27735.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14673",
+        "contract_file_no": "MEPL/274/8402/2026",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 27735.0,
+        "lkr_column_value": 27735.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V003095 - UNITED MOTORS LANKA PLC",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "26",
+    "funding": "Local",
+    "opening_date": "2026-10-09T09:00:00+05:30",
+    "invitation_time": "2026-09-29T14:37:38+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-11-08",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Warranty Period",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Transport Charges",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Item Specification (OEM/Genuine/Recondition)",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "VAT Register Letter",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-11-08",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-09 at 09:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 4,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 9.75,
+    "total_award_value_lkr": 27735.0
+  }
+}

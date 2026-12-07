@@ -1,0 +1,255 @@
+{
+  "ref_no": "20260810103351",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board",
+    "title": "QUOTATION FOR SUPPLY & DELIVERY OF SAFETY ITEM REQUIREMENTS FOR CENTRAL LABORATORY- HS/Q/2026/338",
+    "quotation_no": "HS/Q/2026/338",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-11T18:30:00+05:30",
+    "opening_date": "2026-08-21T14:00:00+05:30",
+    "closing_date": "2026-08-21T14:00:00+05:30",
+    "invitation_time": "2026-08-11T18:18:02+05:30",
+    "ref_no": "20260810103351",
+    "dates_original": {
+      "submission_start": "2026-08-11 18:30:00",
+      "opening_date": "2026-08-21 14:00:00",
+      "closing_date": "2026-08-21 14:00:00",
+      "invitation_time": "2026-08-11 18:18:02"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-19",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-21 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-21 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board",
+    "validity_days": 90,
+    "validity_until": "2026-11-19",
+    "submission_deadline": "2026-08-21T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Security amount of Rs. 3,000.00 valid of 91 days or Uploaded duly filled declaration forms as per uploaded other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs. 2,000 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Please find BOQ and General Conditions other related document",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "A pair of gloves (Item No 01 and Item No 02) and single tissue paper shall be submitted as sample",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Further information please contact AGM (L/S) Tel – 011- 2611133",
+        "mandatory": false
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:56:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY & DELIVERY OF DISPOSABLE NITRILE GLOVES – 100 PCS PER PACK",
+      "cpv_code": "18424300-0",
+      "quantity": 50.0,
+      "unit": "pkt",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SHOULD BE GOOD QUALITY",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Item no 01 shall be Powder free, medium size and chemical resistant",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "All the items shall be originally packed and supplied immediately",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Expired date shall be included and can be used two years after delivery date, without expiring",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "A pair of gloves (Item No 01 and Item No 02) and single tissue paper shall be submitted as sample",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Please submit sample if not submitted offers will be rejected",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "• Please mention the Brand Name also.",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "SHOULD BE GOOD QUALITY\nMandatory\nItem no 01 shall be Powder free,\nmedium size and chemical resistant\nMandatory\nAll the items shall be originally packed\nand supplied immediately\nMandatory\nExpired date shall be included and can\nbe used two years after delivery date,\nwithout expiring\nMandatory\nA pair of gloves (Item No 01 and Item\nNo 02) and single tissue paper shall be\nsubmitted as sample\nMandatory\nPlease submit sample if not submitted\noffers will be rejected\nMandatory\n• Please mention the Brand Name also.\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "SUPPLY & DELIVERY OF WHITE COLOUR TISSUES 10 ROLLS PACK",
+      "cpv_code": "33700000-7",
+      "quantity": 10.0,
+      "unit": "PKT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SHOULD BE GOOD QUALITY",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "All the items shall be originally packed and supplied immediately",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Expired date shall be included and can be used two years after delivery date, without expiring",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "A pair of gloves (Item No 01 and Item No 02) and single tissue paper shall be submitted as sample",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Please submit sample if not submitted offers will be rejected",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "• Please mention the Brand Name also.",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "SHOULD BE GOOD QUALITY\nMandatory\nAll the items shall be originally packed\nand supplied immediately\nMandatory\nExpired date shall be included and can\nbe used two years after delivery date,\nwithout expiring\nMandatory\nA pair of gloves (Item No 01 and Item\nNo 02) and single tissue paper shall be\nsubmitted as sample\nMandatory\nPlease submit sample if not submitted\noffers will be rejected\nMandatory\n• Please mention the Brand Name also.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "QUOTATION FOR SUPPLY & DELIVERY OF SAFETY ITEM REQUIREMENTS FOR CENTRAL LABORATORY- HS/Q/2026/338"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "HS/Q/2026/338"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-11 18:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-21 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-21 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "18424300-0",
+        "33700000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "QUOTATION FOR SUPPLY & DELIVERY OF SAFETY ITEM REQUIREMENTS FOR CENTRAL LABORATORY"
+  ],
+  "documents": [
+    {
+      "filename": "20260810103351.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: QUOTATION FOR SUPPLY & DELIVERY OF SAFETY ITEM REQUIREMENTS FOR CENTRAL LABORATORY (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

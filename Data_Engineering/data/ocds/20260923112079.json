@@ -1,0 +1,183 @@
+{
+  "ocid": "ocds-promise-lk-20260923112079",
+  "id": "20260923112079-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000614",
+      "name": "National Hospital - Kandy",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000614"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-6688",
+      "name": "Apcot Marketing Pvt Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 6688"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000614",
+    "name": "National Hospital - Kandy"
+  },
+  "tender": {
+    "id": "20260923112079",
+    "title": "14530106 Negative Pressure Wound Therapy Canister kit and foam dressing kit large",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000614",
+      "name": "National Hospital - Kandy"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-23T18:30:00+05:30",
+      "endDate": "2026-09-29T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "14530106 NEGATIVE PRESSURE WOUND THERAPY CANISTER KIT AND FOAM DRESSING KIT LARGE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "33500000-0"
+        },
+        "quantity": 12.0,
+        "unit": {
+          "name": "nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "14530106 Negative Pressure Wound Therapy Canister kit and foam dressing kit large",
+              "required_specification": "Only suppliers registered with the Medical Supplies Division (MSD) Swastha System are eligible to submit quotations for this tender. Please note that registration with the MSD Swastha System is a mandatory requirement for participation in this tender",
+              "mandatory": true
+            },
+            {
+              "component": "14530106 Negative Pressure Wound Therapy Canister kit and foam dressing kit large",
+              "required_specification": "Valid NMRA Registration Certificate",
+              "mandatory": true
+            },
+            {
+              "component": "14530106 Negative Pressure Wound Therapy Canister kit and foam dressing kit large",
+              "required_specification": "Please be informed that, as per the tender conditions, product samples must be submitted prior to the tender opening date for technical evaluation. Kindly note that if the required samples are not received before the specified deadline, sometimes it will be a reason for the disqualification from the evaluation process. Deadline for Sample Submission: 2026.09.28 – 5.30 pm Send your Sample to : G M B Rathnayake LP Unit National Hospital Kandy 0769053701 0758860926",
+              "mandatory": false
+            },
+            {
+              "component": "14530106 Negative Pressure Wound Therapy Canister kit and foam dressing kit large",
+              "required_specification": "Negative Pressure Wound Therapy Canister kit and foam dressing kit large Supplier should provide the Pump for Negative Pressure Wound Therapy as needed free of charge to Institutions where required. Note: Shelf life of the product should be minimum of 24 months.",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14369-01-bids",
+        "measure": "bids",
+        "value": 4
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14369-01",
+      "status": "active",
+      "date": "2026-10-10T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-6688",
+          "name": "Apcot Marketing Pvt Ltd"
+        }
+      ],
+      "value": {
+        "amount": 720000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14369",
+        "contract_file_no": "LP-LKY0001008-1071-2026",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 60000.0,
+        "lkr_column_value": 720000.0,
+        "value_flag": "unit_price_in_value_column",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 60000.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "LP-LKY0001008-1071-2026",
+    "funding": "Local",
+    "opening_date": "2026-09-29T10:30:00+05:30",
+    "invitation_time": "2026-09-23T18:23:45+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-28",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-28",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-29 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "award_style",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 60000.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 1,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 5.667,
+    "total_award_value_lkr": 720000.0
+  }
+}

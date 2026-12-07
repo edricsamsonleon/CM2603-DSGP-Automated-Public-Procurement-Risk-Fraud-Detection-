@@ -1,0 +1,975 @@
+{
+  "ref_no": "20260903107692",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "title": "PURCHASING SPARES FOR SUZUKI MARUTI SX4 CAR UHA-16142 EN-M16AN2042397 CH-MA3EFJC1500200432 401/EN/26/200",
+    "quotation_no": "401/EN/26/200",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-03T15:00:00+05:30",
+    "opening_date": "2026-09-11T08:00:00+05:30",
+    "closing_date": "2026-09-11T08:00:00+05:30",
+    "invitation_time": "2026-09-03T10:48:55+05:30",
+    "ref_no": "20260903107692",
+    "dates_original": {
+      "submission_start": "2026-09-03 15:00:00",
+      "opening_date": "2026-09-11 08:00:00",
+      "closing_date": "2026-09-11 08:00:00",
+      "invitation_time": "2026-09-03 10:48:55"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-10",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-11 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "validity_days": 60,
+    "validity_until": "2026-11-10",
+    "submission_deadline": "2026-09-11T08:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:23:00+05:30",
+  "item_count": 28,
+  "technical_item_count": 28,
+  "annexure_item_count": 28,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "INLET MANIFOLD PACKING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Inlet Manifold Packing",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Inlet Manifold Packing\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "BREATHER HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Breather Hose",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Breather Hose\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "AIR FILTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Air Filter",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Sakura",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Air Filter\n6 MONTHS WARRENTY\nMandatory\nSakura\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "PCV VALVE RUBBER HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PCV Valve Rubber Hose",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "PCV Valve Rubber Hose\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "PCV VALVE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PCV Valve",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "PCV Valve\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "PCV VALVE RUBBER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PCV Valve Rubber",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "PCV Valve Rubber\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "OIL FILTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Oil Filter",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "VIC",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Oil Filter\n6 MONTHS WARRENTY\nMandatory\nVIC\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "OIL PUMP O RING",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Oil Pump O Ring",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Oil Pump O Ring\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "OIL PRESSURE LINE O RING",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Oil Pressure Line O Ring",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Oil Pressure Line O Ring\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "THERMOSTAT HOUSING",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Thermostat Housing",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Thermostat Housing\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "WATER PUMP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Water Pump",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Genuine",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Water Pump\n6 MONTHS WARRENTY\nMandatory\nGenuine\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "RADIATOR ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Radiator Assy",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Radiator Assy\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "RADIATOR PRESSURE CAP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Radiator Pressure Cap",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Radiator Pressure Cap\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "RADIATOR BOTTOM STEEL LINE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Radiator Bottom Steel Line",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Radiator Bottom Steel Line\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "RADIATOR BEND HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Radiator Bend Hose",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Radiator Bend Hose\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "RADIATOR HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Radiator Hose",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Radiator Hose\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "WATER BYPASS HOSE SMALL",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Water Bypass Hose Small",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Water Bypass Hose Small\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "WATER BYPASS HOSE BIG",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Water Bypass Hose Big",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Water Bypass Hose Big\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "WATER STEEL LINE O RING",
+      "cpv_code": "34000000-7",
+      "quantity": 5.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Water Steel Line O Ring",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Water Steel Line O Ring\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "THERMOSTAT CONNECTING STEEL LINE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Thermostat Connecting Steel Line",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Thermostat Connecting Steel\nLine\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "RUBBER END CAP",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rubber End Cap",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Rubber End Cap\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "WATER OUTLET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Water Outlet",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Water Outlet\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "BLOWER STEEL T LINE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Blower Steel T Line",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Blower Steel T Line\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "CAM SENSOR SOCKET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Cam Sensor Socket",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Recondition",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Cam Sensor Socket\n6 MONTHS WARRENTY\nMandatory\nRecondition\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "WATER TEMPORATURE SENSOR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Water Temporature Sensor",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Water Temporature Sensor\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "INJECTOR SHEET RUBBER",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Injector Sheet Rubber",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Injector Sheet Rubber\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "INJECTOR O RING",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Injector O Ring",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Injector O Ring\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "INJECTOR INSULATOR",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Injector Insulator",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Injector Insulator\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PURCHASING SPARES FOR SUZUKI MARUTI SX4 CAR UHA-16142 EN-M16AN2042397 CH-MA3EFJC1500200432 401/EN/26/200"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "401/EN/26/200"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-03 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 08:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 08:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260903107692.pdf",
+      "role": "main",
+      "page_count": 21,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

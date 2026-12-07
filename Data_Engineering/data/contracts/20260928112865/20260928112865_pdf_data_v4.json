@@ -1,0 +1,723 @@
+{
+  "ref_no": "20260928112865",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Central Engineering Consultancy Bureau",
+    "title": "Supply of Electric Item and Electronic items",
+    "quotation_no": "CB/PO/SUP/447/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-10-07T12:45:00+05:30",
+    "opening_date": "2026-10-09T14:00:00+05:30",
+    "closing_date": "2026-10-09T14:00:00+05:30",
+    "invitation_time": "2026-10-07T12:35:22+05:30",
+    "ref_no": "20260928112865",
+    "dates_original": {
+      "submission_start": "2026-10-07 12:45:00",
+      "opening_date": "2026-10-09 14:00:00",
+      "closing_date": "2026-10-09 14:00:00",
+      "invitation_time": "2026-10-07 12:35:22"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-08",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-09 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Central Engineering Consultancy Bureau",
+    "validity_days": 60,
+    "validity_until": "2026-12-08",
+    "submission_deadline": "2026-10-09T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Activation Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Please attach catalogue information for each items",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:21:00+05:30",
+  "item_count": 9,
+  "technical_item_count": 9,
+  "annexure_item_count": 9,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Electronic Ballast 1 ? 36W",
+      "cpv_code": "31000000-6",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": null,
+      "transportation_services": "Head office",
+      "delivery_location": "Head office",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Please mention",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture Please Specify (Kindly mention in",
+          "required_specification": "the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Lamp Type / Compatibilty",
+          "required_specification": "1*36W T8 Fluorescent Tube (04 Feet)",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Please mention",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period",
+          "required_specification": "07 days",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Location",
+          "required_specification": "Head office",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "45 days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nModel\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nCountry of Manufacture Please Specify (Kindly mention in\nthe remarks column )\nMandatory\nLamp Type /\nCompatibilty\n1*36W T8 Fluorescent Tube (04\nFeet)\nMandatory\nWarranty\nPlease mention\nMandatory\nDelivery Period\n07 days\nMandatory\nDelivery Location\nHead office\nMandatory\nCredit Period\n45 days\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "ELECTRICAL CHOKE 18W",
+      "cpv_code": "31000000-6",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": "Colombo 07",
+      "transportation_services": "Head office",
+      "delivery_location": "Colombo 07",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "Please mention",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture Please Specify (Kindly mention in",
+          "required_specification": "the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Lamp Wattage",
+          "required_specification": "18 W",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Please mention",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period",
+          "required_specification": "07 days",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Location",
+          "required_specification": "Head office",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "45 days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nModel\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nCountry of Manufacture Please Specify (Kindly mention in\nthe remarks column )\nMandatory\nRated Lamp Wattage\n18 W\nMandatory\nWarranty\nPlease mention\nMandatory\nDelivery Period\n07 days\nMandatory\nDelivery Location\nHead office\nMandatory\nCredit Period\n45 days\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "BULB LED 9W - SCREW TYPE",
+      "cpv_code": "31000000-6",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": "Colombo 07",
+      "transportation_services": "Head office",
+      "delivery_location": "Colombo 07",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "Please mention",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture Please Specify (Kindly mention in",
+          "required_specification": "the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Type",
+          "required_specification": "Screw",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Day light",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Please mention",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period",
+          "required_specification": "07 days",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Location",
+          "required_specification": "Head office",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "45 days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nModel\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nCountry of Manufacture Please Specify (Kindly mention in\nthe remarks column )\nMandatory\nType\nScrew\nMandatory\nColour\nDay light\nMandatory\nWarranty\nPlease mention\nMandatory\nDelivery Period\n07 days\nMandatory\nDelivery Location\nHead office\nMandatory\nCredit Period\n45 days\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Electrical Choke 36W",
+      "cpv_code": "31000000-6",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": null,
+      "transportation_services": "Head office",
+      "delivery_location": "Head office",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Please mention",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture Please Specify (Kindly mention in",
+          "required_specification": "the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Lamp Wattage",
+          "required_specification": "36W",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Please mention",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period",
+          "required_specification": "07 days",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Location",
+          "required_specification": "Head office",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "45 days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nModel\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\n\nCountry of Manufacture Please Specify (Kindly mention in\nthe remarks column )\nMandatory\nRated Lamp Wattage\n36W\nMandatory\nWarranty\nPlease mention\nMandatory\nDelivery Period\n07 days\nMandatory\nDelivery Location\nHead office\nMandatory\nCredit Period\n45 days\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Socket Outlet 13A Surface",
+      "cpv_code": "31000000-6",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": null,
+      "transportation_services": "Head office",
+      "delivery_location": "Head office",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Please mention",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture Please Specify (Kindly mention in",
+          "required_specification": "the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Please mention",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period",
+          "required_specification": "07 days",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Location",
+          "required_specification": "Head office",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "45 days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nModel\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nCountry of Manufacture Please Specify (Kindly mention in\nthe remarks column )\nMandatory\nWarranty\nPlease mention\nMandatory\nDelivery Period\n07 days\nMandatory\nDelivery Location\nHead office\nMandatory\nCredit Period\n45 days\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "Electronic Ballast 14W",
+      "cpv_code": "31000000-6",
+      "quantity": 15.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": null,
+      "transportation_services": "Head office",
+      "delivery_location": "Head office",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Please mention",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture Please Specify (Kindly mention in",
+          "required_specification": "the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Lamp Wattage /Type",
+          "required_specification": "14W",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Please mention",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period",
+          "required_specification": "07 days",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Location",
+          "required_specification": "Head office",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "45 days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nModel\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nCountry of Manufacture Please Specify (Kindly mention in\nthe remarks column )\nMandatory\nLamp Wattage /Type\n14W\nMandatory\nWarranty\nPlease mention\nMandatory\nDelivery Period\n07 days\nMandatory\nDelivery Location\nHead office\nMandatory\n\nCredit Period\n45 days\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "Bulb Fluorescent 600m T5",
+      "cpv_code": "31000000-6",
+      "quantity": 50.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": null,
+      "transportation_services": "Head office",
+      "delivery_location": "Head office",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Please mention",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture Please Specify (Kindly mention in",
+          "required_specification": "the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Lamp type",
+          "required_specification": "Fluorescent Tube – T5",
+          "mandatory": true
+        },
+        {
+          "component": "Length",
+          "required_specification": "600mm",
+          "mandatory": true
+        },
+        {
+          "component": "Color",
+          "required_specification": "Cool white",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "14 W",
+          "mandatory": true
+        },
+        {
+          "component": "Color Temperature",
+          "required_specification": "4500k",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Please mention",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period",
+          "required_specification": "07 days",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Location",
+          "required_specification": "Head office",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "45 days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nModel\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nCountry of Manufacture Please Specify (Kindly mention in\nthe remarks column )\nMandatory\nLamp type\nFluorescent Tube – T5\nMandatory\nLength\n600mm\nMandatory\nColor\nCool white\nMandatory\nPower\n14 W\nMandatory\nColor Temperature\n4500k\nMandatory\nSample\nRequired\nMandatory\nWarranty\nPlease mention\nMandatory\nDelivery Period\n07 days\nMandatory\nDelivery Location\nHead office\nMandatory\nCredit Period\n45 days\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "Bulb Fluorescent 600m",
+      "cpv_code": "31000000-6",
+      "quantity": 200.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": null,
+      "transportation_services": "Head office",
+      "delivery_location": "Head office",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Please mention",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture Please Specify (Kindly mention in",
+          "required_specification": "the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Lamp type",
+          "required_specification": "Fluorescent Tube – T8",
+          "mandatory": true
+        },
+        {
+          "component": "Length",
+          "required_specification": "600mm",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "18 W",
+          "mandatory": true
+        },
+        {
+          "component": "Color",
+          "required_specification": "Day light",
+          "mandatory": true
+        },
+        {
+          "component": "Color Temperature",
+          "required_specification": "6500k",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Location",
+          "required_specification": "Head office",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period",
+          "required_specification": "07 days",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Please mention",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "45 days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nModel\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nCountry of Manufacture Please Specify (Kindly mention in\nthe remarks column )\nMandatory\nLamp type\nFluorescent Tube – T8\nMandatory\nLength\n600mm\nMandatory\nPower\n18 W\nMandatory\nColor\nDay light\nMandatory\n\nColor Temperature\n6500k\nMandatory\nDelivery Location\nHead office\nMandatory\nDelivery Period\n07 days\nMandatory\nWarranty\nPlease mention\nMandatory\nSample\nRequired\nMandatory\nCredit Period\n45 days\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "Electronic Ballast 1 ? 18W",
+      "cpv_code": "31000000-6",
+      "quantity": 20.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": null,
+      "transportation_services": "Head office",
+      "delivery_location": "Head office",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Please mention",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify (Kindly mention in the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture Please Specify (Kindly mention in",
+          "required_specification": "the remarks column )",
+          "mandatory": true
+        },
+        {
+          "component": "Lamp Type / Compatibilty",
+          "required_specification": "1*18W T8 Fluorescent Tube (02 Feet)",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Please mention",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period",
+          "required_specification": "07 days",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Location",
+          "required_specification": "Head office",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "45 days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nModel\nPlease Specify (Kindly mention in\nthe remarks column )\nMandatory\nCountry of Manufacture Please Specify (Kindly mention in\nthe remarks column )\nMandatory\nLamp Type /\nCompatibilty\n1*18W T8 Fluorescent Tube (02\nFeet)\nMandatory\nWarranty\nPlease mention\nMandatory\nDelivery Period\n07 days\nMandatory\nDelivery Location\nHead office\nMandatory\nCredit Period\n45 days\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Central Engineering Consultancy Bureau"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supply of Electric Item and Electronic items"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "CB/PO/SUP/447/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-07 12:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-09 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-09 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Bid Document",
+    "Electronic Ballast 14W",
+    "Electronic Ballast 1 Χ 36W"
+  ],
+  "documents": [
+    {
+      "filename": "20260928112865.pdf",
+      "role": "main",
+      "page_count": 13,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Bid Document, Electronic Ballast 14W, Electronic Ballast 1 Χ 36W (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

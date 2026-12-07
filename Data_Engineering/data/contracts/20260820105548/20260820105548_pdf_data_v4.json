@@ -1,0 +1,263 @@
+{
+  "ref_no": "20260820105548",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board",
+    "title": "SUPPLY & DELIVERY OF TYRE,TUBE & FLAPS - HS/Q/2026/358",
+    "quotation_no": "HS/Q/2026/358",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-21T19:00:00+05:30",
+    "opening_date": "2026-09-02T14:00:00+05:30",
+    "closing_date": "2026-09-02T14:00:00+05:30",
+    "invitation_time": "2026-08-21T16:14:01+05:30",
+    "ref_no": "20260820105548",
+    "dates_original": {
+      "submission_start": "2026-08-21 19:00:00",
+      "opening_date": "2026-09-02 14:00:00",
+      "closing_date": "2026-09-02 14:00:00",
+      "invitation_time": "2026-08-21 16:14:01"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-01",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-02 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-02 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board",
+    "validity_days": 90,
+    "validity_until": "2026-12-01",
+    "submission_deadline": "2026-09-02T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Offers without above details will be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "The quotation should be valid for at least 90 days from the date of closing of bids & Preference will be given NWSDB 30Km Proximity to Rathmalana",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:05:00+05:30",
+  "item_count": 3,
+  "technical_item_count": 3,
+  "annexure_item_count": 3,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY & DELIVERY OF TYRE - HS/Q/2026/358",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Size",
+          "required_specification": "825 x R20 x 14PR",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of manufacture Year",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Offers without above details will be rejected.",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "The quotation should be valid for at least 90 days from the date of closing of bids & Preference will be given NWSDB 30Km Proximity to Rathmalana.",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Size\n825 x R20 x 14PR\nMandatory\nBrand Name\nPlease Specify\nMandatory\nCountry of manufacture Year\nPlease Specify\nMandatory\nOffers without above details will be rejected.\nPlease Specify\nMandatory\nThe quotation should be valid for at least 90\ndays from the date of closing of bids &\nPreference will be given NWSDB 30Km\nProximity to Rathmalana.\nPlease Specify\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "SUPPLY & DELIVERY OF TUBE - HS/Q/2026/358",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Size",
+          "required_specification": "825 x 20",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of manufacture & Year",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Offers without above details will be rejected.",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "The quotation should be valid for at least 90 days from the date of closing of bids & Preference will be given NWSDB 30Km Proximity to Rathmalana.",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Size\n825 x 20\nMandatory\nBrand Name\nPlease Specify\nMandatory\nCountry of manufacture & Year\nPlease Specify\nMandatory\nOffers without above details will be rejected.\nPlease Specify\nMandatory\nThe quotation should be valid for at least 90\ndays from the date of closing of bids &\nPreference will be given NWSDB 30Km\nProximity to Rathmalana.\nPlease Specify\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "SUPPLY & DELIVERY OF FLAPS - HS/Q/2026/358",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Size",
+          "required_specification": "825 x 20",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of manufacture & Year",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Offers without above details will be rejected.",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "The quotation should be valid for at least 90 days from the date of closing of bids & Preference will be given NWSDB 30Km Proximity to Rathmalana.",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Size\n825 x 20\nMandatory\nBrand Name\nPlease Specify\nMandatory\nCountry of manufacture & Year\nPlease Specify\nMandatory\nOffers without above details will be rejected.\nPlease Specify\nMandatory\nThe quotation should be valid for at least 90\ndays from the date of closing of bids &\nPreference will be given NWSDB 30Km\nProximity to Rathmalana.\nPlease Specify\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY & DELIVERY OF TYRE,TUBE & FLAPS - HS/Q/2026/358"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "HS/Q/2026/358"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-21 19:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-02 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-02 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "SUPPLY & DELIVERY OF TYRE,TUBE & FLAPS - HS/Q/2026/358"
+  ],
+  "documents": [
+    {
+      "filename": "20260820105548.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: SUPPLY & DELIVERY OF TYRE,TUBE & FLAPS - HS/Q/2026/358 (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

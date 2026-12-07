@@ -1,0 +1,232 @@
+{
+  "ocid": "ocds-promise-lk-2026042383202",
+  "id": "2026042383202-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000494"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV66182",
+      "name": "THILHARA REF & ELECTRICALS (PRIVATE ) LIMITED",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV66182"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000494",
+    "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+  },
+  "tender": {
+    "id": "2026042383202",
+    "title": "Purchase of Spare Parts for SINGER 36000 BTU AIR CONDITION - SER: IN-30027 / OUT- 30010",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-04-24T08:30:00+05:30",
+      "endDate": "2026-05-04T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "3HP 3PH COMPRESSOR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "42512000-8",
+          "description": "Air-conditioning installations"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "LG/Panasonic-R 22",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "LG/Panasonic-R 22",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "4 POL CONTRACTOR (40 A )",
+        "classification": {
+          "scheme": "CPV",
+          "id": "42512000-8",
+          "description": "Air-conditioning installations"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "HEATING CONDENSER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "42512000-8",
+          "description": "Air-conditioning installations"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14862-01-bids",
+        "measure": "bids",
+        "value": 4
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14862-01",
+      "status": "active",
+      "date": "2026-10-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV66182",
+          "name": "THILHARA REF & ELECTRICALS (PRIVATE ) LIMITED"
+        }
+      ],
+      "value": {
+        "amount": 226442.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14862",
+        "contract_file_no": "2026 CBO 130",
+        "lot_no": "03 L/I",
+        "original_currency": "LKR",
+        "original_value": 226442.0,
+        "lkr_column_value": 226442.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "2026 CBO 130",
+    "funding": "Local",
+    "opening_date": "2026-05-04T11:00:00+05:30",
+    "invitation_time": "2026-04-24T07:59:35+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-08-02",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-08-02",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-05-04 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 10.104,
+    "total_award_value_lkr": 226442.0
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "ocid": "ocds-promise-lk-20260812103777",
+  "id": "20260812103777-compiled",
+  "date": "2026-11-09T11:35:28+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000350"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-UNKNOWN",
+      "name": "Abans PLC",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "-"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000350",
+    "name": "National Water Supply & Drainage Board"
+  },
+  "tender": {
+    "id": "20260812103777",
+    "title": "SUPPLY & DELIVERY OF STAND FAN - 02 NOS- HS/Q/2026/340",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-12T17:30:00+05:30",
+      "endDate": "2026-08-21T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "SUPPLY & DELIVERY OF STAND FAN - 02 NOS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39000000-2",
+          "description": "Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "01 year or more",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Type",
+              "required_specification": "Stand Fan",
+              "mandatory": true
+            },
+            {
+              "component": "Power/Wattage",
+              "required_specification": "60W",
+              "mandatory": true
+            },
+            {
+              "component": "Motor",
+              "required_specification": "60W Motor",
+              "mandatory": true
+            },
+            {
+              "component": "Timer",
+              "required_specification": "7.5 Hours",
+              "mandatory": true
+            },
+            {
+              "component": "Rated Speed",
+              "required_specification": "3 Speed Settings",
+              "mandatory": true
+            },
+            {
+              "component": "Number of Blades",
+              "required_specification": "05 Blades",
+              "mandatory": true
+            },
+            {
+              "component": "Blade Size",
+              "required_specification": "16 Inch Fan Diameter",
+              "mandatory": true
+            },
+            {
+              "component": "Diameter",
+              "required_specification": "16 Inches",
+              "mandatory": true
+            },
+            {
+              "component": "Oscillation (Swing Option)",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Speed",
+              "required_specification": "3 Speed Settings",
+              "mandatory": true
+            },
+            {
+              "component": "Noise Level",
+              "required_specification": "2E + 1 dB",
+              "mandatory": true
+            },
+            {
+              "component": "Special Features",
+              "required_specification": "90 Degree Wide Oscillation, Height Adjustment",
+              "mandatory": true
+            },
+            {
+              "component": "Safety / Protection",
+              "required_specification": "60 watts and Sturdy Base for Safety / Safety Grill",
+              "mandatory": true
+            },
+            {
+              "component": "Remote",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Voltage",
+              "required_specification": "230 VAC",
+              "mandatory": true
+            },
+            {
+              "component": "Colors",
+              "required_specification": "Black (Preferred)",
+              "mandatory": true
+            },
+            {
+              "component": "Make & Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "01 year or more",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW13976-01-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW13976-01",
+      "status": "active",
+      "date": "2026-09-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-UNKNOWN",
+          "name": "Abans PLC"
+        }
+      ],
+      "value": {
+        "amount": 22300.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13976",
+        "contract_file_no": "HS/Q/2026/340",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 22300.0,
+        "lkr_column_value": 22300.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 11150.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "HS/Q/2026/340",
+    "funding": "Local",
+    "opening_date": "2026-08-21T14:00:00+05:30",
+    "invitation_time": "2026-08-12T17:16:21+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-19",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please find BOQ and General Conditions other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Should be completely fill of Specifications uploaded with our quotation in other related document",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-19",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-21 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 11150.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 8.854,
+    "total_award_value_lkr": 22300.0
+  }
+}

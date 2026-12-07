@@ -1,0 +1,1106 @@
+{
+  "ocid": "ocds-promise-lk-20260910109229",
+  "id": "20260910109229-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000848"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-PP-9545",
+      "name": "Prasad Motors",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/PP/9545"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000848",
+    "name": "Special Task Force- Transport Division"
+  },
+  "tender": {
+    "id": "20260910109229",
+    "title": "130-6000 HONDA-CD-200-PROCUREMENT OF SPARE PARTS",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-10T12:30:00+05:30",
+      "endDate": "2026-09-21T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "GASKET SET FULL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "VALVE OIL SEAL [GENUINE]",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "OIL SEAL SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "CLUTCH PLATE SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "SPROCKET SHAFT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "GEAR SHAFT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "GEAR PADDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "HEAD LIGHT BRAKET L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "FROCK COVER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "FROCK LEG COVER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "SIDE CUP BAGE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "REAR BRAKE SHOW SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "SPARK PLUG",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "HUB CUTION SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Compatibility",
+              "required_specification": "The offered spare part shall be fully compatible with the specified vehicle. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            },
+            {
+              "component": "make & model",
+              "required_specification": "HONDA CD 200 MOTORCYCLE-1992",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "2131143",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "2077187",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 1
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14083-01-bids",
+        "measure": "bids",
+        "value": 1
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14083-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-PP-9545",
+          "name": "Prasad Motors"
+        }
+      ],
+      "value": {
+        "amount": 54950.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14083",
+        "contract_file_no": "STF/TPT/DP/324/26",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 54950.0,
+        "lkr_column_value": 54950.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004937 - Prasad Motors",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/TPT/DP/1226/26",
+    "funding": "Local",
+    "opening_date": "2026-09-21T11:00:00+05:30",
+    "invitation_time": "2026-09-10T12:24:11+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-20",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-20",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-21 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 14,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 10.938,
+    "total_award_value_lkr": 54950.0
+  }
+}

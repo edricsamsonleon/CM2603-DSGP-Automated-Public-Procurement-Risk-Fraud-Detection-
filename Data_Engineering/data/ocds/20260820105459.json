@@ -1,0 +1,817 @@
+{
+  "ocid": "ocds-promise-lk-20260820105459",
+  "id": "20260820105459-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000426"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00213766",
+      "name": "CEYLON WISDOM MARKETING (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00213766"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA80313",
+      "name": "TESCO INTERNATIONAL",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA80313"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000426",
+    "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+  },
+  "tender": {
+    "id": "20260820105459",
+    "title": "SUPPLY OF TOOLS & EQUIPMENT(308)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-24T15:15:00+05:30",
+      "endDate": "2026-09-02T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "14\" Cutting Disc",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 12.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "PE+ or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "PE+ or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Outer diameter",
+              "required_specification": "355 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Inner hole size",
+              "required_specification": "22 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Thickness",
+              "required_specification": "3 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Max. speed",
+              "required_specification": "3,300 rpm",
+              "mandatory": true
+            },
+            {
+              "component": "Application Materials",
+              "required_specification": "Cutting Mild Steel",
+              "mandatory": true
+            },
+            {
+              "component": "Reinforcement",
+              "required_specification": "Double fiber glass Rainforced",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "1/8\" mm HSS Drill bit",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Presto or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Presto or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Working length",
+              "required_specification": "30 - 35 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "HSS (High Speed Steel)",
+              "mandatory": true
+            },
+            {
+              "component": "Total length",
+              "required_specification": "60 - 65 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Max Speed",
+              "required_specification": "(Rpm) - 2500 - 3500",
+              "mandatory": true
+            },
+            {
+              "component": "Application Material",
+              "required_specification": "Drilling Steel",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "5/32\" mm HSS Drill Bit",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Presto or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Presto or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Working length",
+              "required_specification": "43 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "HSS (High Speed Steel)",
+              "mandatory": true
+            },
+            {
+              "component": "Total length",
+              "required_specification": "75 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Max Speed",
+              "required_specification": "(Rpm) - 2500 - 3500",
+              "mandatory": true
+            },
+            {
+              "component": "Application Material",
+              "required_specification": "Drilling Steel",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "10 mm HSS Drill bit",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Presto or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Presto or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Working length",
+              "required_specification": "101 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "HSS (High Speed Steel)",
+              "mandatory": true
+            },
+            {
+              "component": "Total length",
+              "required_specification": "151 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Max Speed",
+              "required_specification": "(Rpm) - 1000 - 1500",
+              "mandatory": true
+            },
+            {
+              "component": "Application Material",
+              "required_specification": "Drilling Steel",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "14 mm HSS Drill bit",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Presto or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Presto or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Working length",
+              "required_specification": "108 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "HSS (High Speed Steel)",
+              "mandatory": true
+            },
+            {
+              "component": "Total length",
+              "required_specification": "160 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Max Speed",
+              "required_specification": "(Rpm) - 600 - 950",
+              "mandatory": true
+            },
+            {
+              "component": "Application Material",
+              "required_specification": "Drilling Steel",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "18 mm Hammer Drill bit",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Hilti or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Hilti or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Working length",
+              "required_specification": "200 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Total length",
+              "required_specification": "320 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Conection end",
+              "required_specification": "SDS max",
+              "mandatory": true
+            },
+            {
+              "component": "Working mode",
+              "required_specification": "Hammer Drilling",
+              "mandatory": true
+            },
+            {
+              "component": "Base material",
+              "required_specification": "Reinforced Concrete",
+              "mandatory": true
+            },
+            {
+              "component": "Number of cutting edges 04",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Product material",
+              "required_specification": "Chrome vanadium Steel (Body) Tungsten Carbride Tip (TCT)",
+              "mandatory": true
+            },
+            {
+              "component": "Cutting Tip",
+              "required_specification": "Carbride (Tungsten Carbride )",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "24 mm Hammer Drill bit",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Hilti or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Hilti or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Working length",
+              "required_specification": "200 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Total length",
+              "required_specification": "320 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Conection end",
+              "required_specification": "SDS max",
+              "mandatory": true
+            },
+            {
+              "component": "Working mode",
+              "required_specification": "Hammer Drilling",
+              "mandatory": true
+            },
+            {
+              "component": "Base material",
+              "required_specification": "Reinforced Concrete",
+              "mandatory": true
+            },
+            {
+              "component": "Number of cutting edges 04",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Product material",
+              "required_specification": "Chrome vanadium Steel (Body) Tungsten Carbride Tip (TCT)",
+              "mandatory": true
+            },
+            {
+              "component": "Cutting Tip",
+              "required_specification": "Carbride (Tungsten Carbride )",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "M12 Magnetic Socket Nut 12mm",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Material",
+              "required_specification": "Chrome Vanadium Steel Or S2 Alloy Steel",
+              "mandatory": true
+            },
+            {
+              "component": "Drive Type",
+              "required_specification": "Hex Shank Drill / Impact Drill",
+              "mandatory": true
+            },
+            {
+              "component": "Use",
+              "required_specification": "Hex nuts,Self Drilling Screws ,Roofing Screws , Sheet Metal etc.",
+              "mandatory": true
+            },
+            {
+              "component": "See",
+              "required_specification": "Annex 'A' Picture No.01",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "3\" Twisted Knot Cub Brush",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Presto or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Presto or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Wire Type",
+              "required_specification": "Swisted Steel Wire",
+              "mandatory": true
+            },
+            {
+              "component": "Application Speed",
+              "required_specification": "Approx. 8000 - 12500 RPM",
+              "mandatory": true
+            },
+            {
+              "component": "Wire Diameter",
+              "required_specification": "Commonly 0.30mm - 0.50mm",
+              "mandatory": true
+            },
+            {
+              "component": "Body Material",
+              "required_specification": "Carbon Steel Wires",
+              "mandatory": true
+            },
+            {
+              "component": "See",
+              "required_specification": "Annex 'A' Picture No.02",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "Rivet Gun",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Stanly or substantially equivalent",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Stanly or substantially equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "Chromium Molybdenum Steel",
+              "mandatory": true
+            },
+            {
+              "component": "Length",
+              "required_specification": "280 - 320 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Width",
+              "required_specification": "145 - 165 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Handle material",
+              "required_specification": "Rubber",
+              "mandatory": true
+            },
+            {
+              "component": "Item weight",
+              "required_specification": "500g or eq",
+              "mandatory": true
+            },
+            {
+              "component": "Application Material",
+              "required_specification": "Steel Metal for Roof Work",
+              "mandatory": true
+            },
+            {
+              "component": "See",
+              "required_specification": "Annex 'A' Picture No.03",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14254-01-bids",
+        "measure": "bids",
+        "value": 7
+      },
+      {
+        "id": "AW14254-02-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14254-01",
+      "status": "active",
+      "date": "2026-10-03T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00213766",
+          "name": "CEYLON WISDOM MARKETING (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 35720.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14254",
+        "contract_file_no": "DES/04/2026/100 ( 308 )",
+        "lot_no": "1-10",
+        "original_currency": "LKR",
+        "original_value": 35720.0,
+        "lkr_column_value": 35720.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 10, (1,6,7,10) were awarded. (9) was recalled.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14254-02",
+      "status": "active",
+      "date": "2026-10-03T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA80313",
+          "name": "TESCO INTERNATIONAL"
+        }
+      ],
+      "value": {
+        "amount": 25049.95,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14254",
+        "contract_file_no": "DES/04/2026/100 ( 308 )",
+        "lot_no": "1-10",
+        "original_currency": "LKR",
+        "original_value": 25049.95,
+        "lkr_column_value": 25049.95,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 10, (2,3,4,5,8) were awarded. (9) was recalled.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "DES/04/2026/100 ( 308 )",
+    "funding": "Local",
+    "opening_date": "2026-09-02T10:30:00+05:30",
+    "invitation_time": "2026-08-24T15:11:45+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-10-21",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-02 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 10,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 8.802,
+    "total_award_value_lkr": 60769.95
+  }
+}

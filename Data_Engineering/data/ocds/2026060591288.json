@@ -1,0 +1,812 @@
+{
+  "ocid": "ocds-promise-lk-2026060591288",
+  "id": "2026060591288-compiled",
+  "date": "2026-11-09T11:35:24+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-68136",
+      "name": "K & S Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 68136"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "2026060591288",
+    "title": "MT SPARES",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-06-06T23:00:00+05:30",
+      "endDate": "2026-06-18T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "BRAKE CAM BUSH FRONT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "post tender , SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MAKE/ MODLE",
+              "required_specification": "Type BUS Model & Type: VIKIN Make: LANKA ASHOK LAYLAND Country of Origin",
+              "mandatory": false
+            },
+            {
+              "component": "VEHICAL NO",
+              "required_specification": "NAHA6540 Civil No WP GL-7759",
+              "mandatory": false
+            },
+            {
+              "component": "ENGINE NO",
+              "required_specification": "LBE 340774",
+              "mandatory": false
+            },
+            {
+              "component": "CHASSIS NO",
+              "required_specification": "BLE 462986",
+              "mandatory": false
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": "ONE YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "DELIVERY PERIOD 7 DAYS",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            },
+            {
+              "component": "VAT REGISTER NO",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "BRAKE CHAMBER COMPLETE ASSY REAR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "post tender , SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MAKE/ MODLE",
+              "required_specification": "Type BUS Model & Type: VIKIN Make: LANKA ASHOK LAYLAND Country of Origin",
+              "mandatory": false
+            },
+            {
+              "component": "VEHICAL NO",
+              "required_specification": "NAHA6540 Civil No WP GL-7759",
+              "mandatory": false
+            },
+            {
+              "component": "ENGINE NO",
+              "required_specification": "LBE 340774",
+              "mandatory": false
+            },
+            {
+              "component": "CHASSIS NO",
+              "required_specification": "BLE 462986",
+              "mandatory": false
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": "ONE YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "DELIVERY PERIOD 7 DAYS",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            },
+            {
+              "component": "VAT REGISTER NO",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "HAND BRAKE CONTROL VALVE COMPLETE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "post tender , SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MAKE/ MODLE",
+              "required_specification": "Type BUS Model & Type: VIKIN Make: LANKA ASHOK LAYLAND Country of Origin",
+              "mandatory": false
+            },
+            {
+              "component": "VEHICAL NO",
+              "required_specification": "NAHA6540 Civil No WP GL-7759",
+              "mandatory": false
+            },
+            {
+              "component": "ENGINE NO",
+              "required_specification": "LBE 340774",
+              "mandatory": false
+            },
+            {
+              "component": "CHASSIS NO",
+              "required_specification": "BLE 462986",
+              "mandatory": false
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": "ONE YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "DELIVERY PERIOD 7 DAYS",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            },
+            {
+              "component": "VAT REGISTER NO",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "BRAKE CHAMBER DIAPHRAGM FRONT (LH/RH)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "post tender , SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MAKE/ MODLE",
+              "required_specification": "Type BUS Model & Type: VIKIN Make: LANKA ASHOK LAYLAND Country of Origin",
+              "mandatory": false
+            },
+            {
+              "component": "VEHICAL NO",
+              "required_specification": "NAHA6540 Civil No WP GL-7759",
+              "mandatory": false
+            },
+            {
+              "component": "ENGINE NO",
+              "required_specification": "LBE 340774",
+              "mandatory": false
+            },
+            {
+              "component": "CHASSIS NO",
+              "required_specification": "BLE 462986",
+              "mandatory": false
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": "ONE YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "DELIVERY PERIOD 7 DAYS",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            },
+            {
+              "component": "VAT REGISTER NO",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "BRAKE FLEXIBLE HOSE ( BRAKE CHAMBER FRONT)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "post tender , SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MAKE/ MODLE",
+              "required_specification": "Type BUS Model & Type: VIKIN Make: LANKA ASHOK LAYLAND Country of Origin",
+              "mandatory": false
+            },
+            {
+              "component": "VEHICAL NO",
+              "required_specification": "NAHA6540 Civil No WP GL-7759",
+              "mandatory": false
+            },
+            {
+              "component": "ENGINE NO",
+              "required_specification": "LBE 340774",
+              "mandatory": false
+            },
+            {
+              "component": "CHASSIS NO",
+              "required_specification": "BLE 462986",
+              "mandatory": false
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": "ONE YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "DELIVERY PERIOD 7 DAYS",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            },
+            {
+              "component": "VAT REGISTER NO",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "BRAKE RATCHET COMPLETE ASSY FRONT LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "post tender , SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MAKE/ MODLE",
+              "required_specification": "Type BUS Model & Type: VIKIN Make: LANKA ASHOK LAYLAND Country of Origin",
+              "mandatory": false
+            },
+            {
+              "component": "VEHICAL NO",
+              "required_specification": "NAHA6540 Civil No WP GL-7759",
+              "mandatory": false
+            },
+            {
+              "component": "ENGINE NO",
+              "required_specification": "LBE 340774",
+              "mandatory": false
+            },
+            {
+              "component": "CHASSIS NO",
+              "required_specification": "BLE 462986",
+              "mandatory": false
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": "ONE YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "DELIVERY PERIOD 7 DAYS",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            },
+            {
+              "component": "VAT REGISTER NO",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "TIE ROD END BALL JOINT LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "SET"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "post tender , SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MAKE/ MODLE",
+              "required_specification": "Type BUS Model & Type: VIKIN Make: LANKA ASHOK LAYLAND Country of Origin",
+              "mandatory": false
+            },
+            {
+              "component": "VEHICAL NO",
+              "required_specification": "NAHA6540 Civil No WP GL-7759",
+              "mandatory": false
+            },
+            {
+              "component": "ENGINE NO",
+              "required_specification": "LBE 340774",
+              "mandatory": false
+            },
+            {
+              "component": "CHASSIS NO",
+              "required_specification": "BLE 462986",
+              "mandatory": false
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": "ONE YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "DELIVERY PERIOD 7 DAYS",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            },
+            {
+              "component": "VAT REGISTER NO",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "POWER STEERING PUMP COMPLETE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "post tender , SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MAKE/ MODLE",
+              "required_specification": "Type BUS Model & Type: VIKIN Make: LANKA ASHOK LAYLAND Country of Origin",
+              "mandatory": false
+            },
+            {
+              "component": "VEHICAL NO",
+              "required_specification": "NAHA6540 Civil No WP GL-7759",
+              "mandatory": false
+            },
+            {
+              "component": "ENGINE NO",
+              "required_specification": "LBE 340774",
+              "mandatory": false
+            },
+            {
+              "component": "CHASSIS NO",
+              "required_specification": "BLE 462986",
+              "mandatory": false
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": "ONE YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "DELIVERY PERIOD 7 DAYS",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            },
+            {
+              "component": "VAT REGISTER NO",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "POWER STEERING PRESSURE HOSE ( STEERING PUMP TO STEERING BOX )",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "post tender , SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MAKE/ MODLE",
+              "required_specification": "Type BUS Model & Type: VIKIN Make: LANKA ASHOK LAYLAND Country of Origin",
+              "mandatory": false
+            },
+            {
+              "component": "VEHICAL NO",
+              "required_specification": "NAHA6540 Civil No WP GL-7759",
+              "mandatory": false
+            },
+            {
+              "component": "ENGINE NO",
+              "required_specification": "LBE 340774",
+              "mandatory": false
+            },
+            {
+              "component": "CHASSIS NO",
+              "required_specification": "BLE 462986",
+              "mandatory": false
+            },
+            {
+              "component": "WARRANTY PERIOD",
+              "required_specification": "ONE YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "DELIVERY PERIOD 7 DAYS",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "VALIDITY PERIOD",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "COUNTRY OF ORIGIN",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "PAYMENT TERMS",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            },
+            {
+              "component": "VAT REGISTER NO",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14876-01-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14876-01",
+      "status": "active",
+      "date": "2026-10-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-68136",
+          "name": "K & S Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 170450.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14876",
+        "contract_file_no": "WNA/APO/FO/MT/2026/2017",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 170450.0,
+        "lkr_column_value": 170450.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/3284 dated 29.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/MT/2026/2017",
+    "funding": "Local",
+    "opening_date": "2026-06-18T14:00:00+05:30",
+    "invitation_time": "2026-06-06T09:44:07+05:30",
+    "validity_days": 45,
+    "validity_until": "2026-08-02",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "vat registre no",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-08-02",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-06-18 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 9,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 11.625,
+    "total_award_value_lkr": 170450.0
+  }
+}

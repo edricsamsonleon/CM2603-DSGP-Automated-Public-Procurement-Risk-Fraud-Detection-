@@ -1,0 +1,522 @@
+{
+  "ocid": "ocds-promise-lk-20260810103276",
+  "id": "20260810103276-compiled",
+  "date": "2026-11-09T11:35:28+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000426"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-99131",
+      "name": "Ningbo Marketing",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/99131"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00213766",
+      "name": "CEYLON WISDOM MARKETING (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00213766"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000426",
+    "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+  },
+  "tender": {
+    "id": "20260810103276",
+    "title": "Supply of Power Tools (20-B)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-01T14:50:00+05:30",
+      "endDate": "2026-09-09T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Electric Planner",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Input power",
+              "required_specification": "1050W",
+              "mandatory": true
+            },
+            {
+              "component": "No-load speed",
+              "required_specification": "16000 rpm",
+              "mandatory": true
+            },
+            {
+              "component": "Planing width & depth",
+              "required_specification": "82x3mm",
+              "mandatory": true
+            },
+            {
+              "component": "Specification",
+              "required_specification": "Heavy-duty Aluminium base / Aluminium sidecover Self-cooling belt system / With 2pcs planingblades With 1pc belt / With 1set parallel guide With1pc depth guide",
+              "mandatory": true
+            },
+            {
+              "component": "Specifications",
+              "required_specification": "See annex \"A\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Sander Machine",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "2 Year",
+          "warranty_months": 24,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Size Of Cushion",
+              "required_specification": "114x234 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Rated Voltage",
+              "required_specification": "110/220v",
+              "mandatory": true
+            },
+            {
+              "component": "Rated Frequency 50/60Hz",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Rated Input Power",
+              "required_specification": "300w",
+              "mandatory": true
+            },
+            {
+              "component": "No-load Speed",
+              "required_specification": "10000rpm",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "2 Year",
+              "mandatory": true
+            },
+            {
+              "component": "Specifications",
+              "required_specification": "See annex \"B\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "4 1/2\" Grinder Machine",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Specifications",
+              "required_specification": "See annex \"C\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "Air compressor",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "2 Year repair warranty & after sales services",
+          "warranty_months": 24,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Specification",
+              "required_specification": "Brand new 12 bar (2 stage) air compressor 150 Liter with 4Hp 100# copper wire motor. – 150 Liters – 4 Horsepower (3kW) single phase motor 2800 RPM (Copper wire) 3 Pistons head with 2 suction pistons (with air cleaner) and the 3rd piston recompressingto reach 12.5 bar pressure.",
+              "mandatory": true
+            },
+            {
+              "component": "Pressure",
+              "required_specification": "12.5 bar",
+              "mandatory": true
+            },
+            {
+              "component": "Air delivery rate",
+              "required_specification": "V0.36/8 (0.36m3/min)",
+              "mandatory": true
+            },
+            {
+              "component": "Head RPM",
+              "required_specification": "1140 RPM",
+              "mandatory": true
+            },
+            {
+              "component": "Require power",
+              "required_specification": "15 Amp 230V AC Tank made out of thick sheet metal. Can be used to pump truck tyres upto 170 lb/in²(psi)",
+              "mandatory": true
+            },
+            {
+              "component": "Specifications",
+              "required_specification": "See annex \"D\"",
+              "mandatory": true
+            },
+            {
+              "component": "warranty",
+              "required_specification": "2 Year repair warranty & after sales services",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "Mixture Machine",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Fintec or Substantially Equivalent (with warranty)",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 28,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Specification",
+              "required_specification": "Electric Adhesive Mixture Machine complete set- high quality 1600W Electric Mixture",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "FMX 16001",
+              "mandatory": true
+            },
+            {
+              "component": "Voltage",
+              "required_specification": "220-240v",
+              "mandatory": true
+            },
+            {
+              "component": "Frequency 20",
+              "required_specification": "60HZ",
+              "mandatory": true
+            },
+            {
+              "component": "Power",
+              "required_specification": "1600w",
+              "mandatory": true
+            },
+            {
+              "component": "Speed l",
+              "required_specification": "180-460",
+              "mandatory": true
+            },
+            {
+              "component": "Speed ll",
+              "required_specification": "300 -750 rpm",
+              "mandatory": true
+            },
+            {
+              "component": "Diameter",
+              "required_specification": "160mm",
+              "mandatory": true
+            },
+            {
+              "component": "Rod Length",
+              "required_specification": "60cm",
+              "mandatory": true
+            },
+            {
+              "component": "Mixing volume",
+              "required_specification": "85Litres",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Fintec or Substantially Equivalent (with warranty)",
+              "mandatory": true
+            },
+            {
+              "component": "Specifications",
+              "required_specification": "See annex \"E\"",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 9
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14523-01-bids",
+        "measure": "bids",
+        "value": 9
+      },
+      {
+        "id": "AW14523-02-bids",
+        "measure": "bids",
+        "value": 9
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14523-01",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-99131",
+          "name": "Ningbo Marketing"
+        }
+      ],
+      "value": {
+        "amount": 73600.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14523",
+        "contract_file_no": "DES/04/2026/100(20-B)",
+        "lot_no": "1-5",
+        "original_currency": "LKR",
+        "original_value": 73600.0,
+        "lkr_column_value": 73600.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 5, (1,3,5) was awarded.item no 4 was recall.",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14523-02",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00213766",
+          "name": "CEYLON WISDOM MARKETING (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 26400.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14523",
+        "contract_file_no": "DES/04/2026/100(20-B)",
+        "lot_no": "1-5",
+        "original_currency": "LKR",
+        "original_value": 26400.0,
+        "lkr_column_value": 26400.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 5, (2) was awarded",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "DES/04/2026/100(20-B)",
+    "funding": "Local",
+    "opening_date": "2026-09-09T10:00:00+05:30",
+    "invitation_time": "2026-09-01T14:46:48+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-10-28",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "esponsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 28 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-28",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-09 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 5,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.799,
+    "total_award_value_lkr": 100000.0
+  }
+}

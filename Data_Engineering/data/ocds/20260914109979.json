@@ -1,0 +1,198 @@
+{
+  "ocid": "ocds-promise-lk-20260914109979",
+  "id": "20260914109979-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000402",
+      "name": "National Water Supply & Derange Board- Manager (Gampaha) Office",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000402"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-11919",
+      "name": "Asean industrial Tradeways",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/11919"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000402",
+    "name": "National Water Supply & Derange Board- Manager (Gampaha) Office"
+  },
+  "tender": {
+    "id": "20260914109979",
+    "title": "Supply & Delivery of Hammers for Katana WSS",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000402",
+      "name": "National Water Supply & Derange Board- Manager (Gampaha) Office"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-15T10:00:00+05:30",
+      "endDate": "2026-09-21T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "BALL HAMMER - 2LB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44510000-8",
+          "description": "Tools"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Katana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand Name",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "CLAW HAMMERS - FIBER GLASS HANDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44510000-8",
+          "description": "Tools"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Katana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand Name",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14332-01-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14332-01",
+      "status": "active",
+      "date": "2026-10-07T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-11919",
+          "name": "Asean industrial Tradeways"
+        }
+      ],
+      "value": {
+        "amount": 13688.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14332",
+        "contract_file_no": "MG(G)/SUP(Q)/TOL/KAT/O&M/2026/315",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 13688.0,
+        "lkr_column_value": 13688.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "MG(G)/SUP(Q)/TOL/KAT/O&M/2026/315",
+    "funding": "Local",
+    "opening_date": "2026-09-21T10:00:00+05:30",
+    "invitation_time": "2026-09-15T09:34:41+05:30",
+    "validity_days": 91,
+    "validity_until": "2026-12-21",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 91 days from the date of e-Quotation Closing, till 2026-12-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-21 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 6.0,
+    "total_award_value_lkr": 13688.0
+  }
+}

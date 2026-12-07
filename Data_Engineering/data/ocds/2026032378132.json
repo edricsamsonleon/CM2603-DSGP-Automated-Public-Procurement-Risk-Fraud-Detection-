@@ -1,0 +1,245 @@
+{
+  "ocid": "ocds-promise-lk-2026032378132",
+  "id": "2026032378132-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000527",
+      "name": "Procurement Sub Department Sri Lanka Railways",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000527"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PQ-128",
+      "name": "Lankem Ceylon PLC",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PQ 128"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000527",
+    "name": "Procurement Sub Department Sri Lanka Railways"
+  },
+  "tender": {
+    "id": "2026032378132",
+    "title": "1. 381 Buckets - Brilliant White Weather Shield Paint (10 Ltr Bucket) 2. 368 Buckets - Weather Shield Bamboo Paint (4 Ltr) 3. 306 Buckets - Marble Gray Weather Shield Paint (10 Ltr Bucket)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000527",
+      "name": "Procurement Sub Department Sri Lanka Railways"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-06-12T09:00:00+05:30",
+      "endDate": "2026-06-25T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "BRILLIANT WHITE WEATHER SHIELD PAINT (10 LTR BUCKET)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44830000-7",
+          "description": "Mastics, fillers, putty and solvents"
+        },
+        "quantity": 381.0,
+        "unit": {
+          "name": "Bucket"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 60,
+          "delivery_location": "Colombo 10",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brilliant White Weather Shield Paint (10 Ltr Bucket)",
+              "required_specification": "1. As per Specification in Other related Ducument 2. 1 Ltr sample should be provided on or before openning date",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "WEATHER SHIELD BAMBOO PAINT (4 LTR)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44830000-7",
+          "description": "Mastics, fillers, putty and solvents"
+        },
+        "quantity": 368.0,
+        "unit": {
+          "name": "Bucket"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 60,
+          "delivery_location": "Colombo 10",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Weather Shield Bamboo Paint (4 Ltr)",
+              "required_specification": "1. As per Specification in Other related Ducument 2. 1 Ltr sample should be provided on or before openning date",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "MARBLE GRAY WEATHER SHIELD PAINT (10 LTR BUCKET)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44830000-7",
+          "description": "Mastics, fillers, putty and solvents"
+        },
+        "quantity": 306.0,
+        "unit": {
+          "name": "Bucket"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 60,
+          "delivery_location": "Colombo 10",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Marble Gray Weather Shield Paint (10 Ltr Bucket)",
+              "required_specification": "1. As per Specification in Other related Ducument 2. 1 Ltr sample should be provided on or before openning date",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 21
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW13900-01-bids",
+        "measure": "bids",
+        "value": 21
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW13900-01",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PQ-128",
+          "name": "Lankem Ceylon PLC"
+        }
+      ],
+      "value": {
+        "amount": 5151947.46,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13900",
+        "contract_file_no": "SRS(B)/MB 1833/25",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 5151947.46,
+        "lkr_column_value": 5151947.46,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Manufacturer",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "SRS(B)/MB 1833/25",
+    "funding": "Local",
+    "opening_date": "2026-06-25T10:00:00+05:30",
+    "invitation_time": "2026-06-10T15:30:51+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-09-23",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Specification",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Sample Confirmation Letter",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:Procurement Sub Department Sri Lanka Railways",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-09-23",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 18 months starting from the date set forclosing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-06-25 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 06-25 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10% of the Contract value and should be valid 28 days beyond the warranty period."
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 13.042,
+    "total_award_value_lkr": 5151947.46
+  }
+}

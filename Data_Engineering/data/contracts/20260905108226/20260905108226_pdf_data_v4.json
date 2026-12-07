@@ -1,0 +1,203 @@
+{
+  "ref_no": "20260905108226",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Institute of Infectious Diseases(IDH)",
+    "title": "Procurement of L Shape Office Table",
+    "quotation_no": "NIID/FA9/Furni./2025",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-05T16:00:00+05:30",
+    "opening_date": "2026-09-18T10:00:00+05:30",
+    "closing_date": "2026-09-18T10:00:00+05:30",
+    "invitation_time": "2026-09-05T15:25:32+05:30",
+    "ref_no": "20260905108226",
+    "dates_original": {
+      "submission_start": "2026-09-05 16:00:00",
+      "opening_date": "2026-09-18 10:00:00",
+      "closing_date": "2026-09-18 10:00:00",
+      "invitation_time": "2026-09-05 15:25:32"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-18 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "National Institute of Infectious Diseases(IDH)",
+    "validity_days": 60,
+    "validity_until": "2026-11-17",
+    "submission_deadline": "2026-09-18T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Vat Registration",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Company Registration",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "other details",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:21:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "L SHAPE OFFICE TABLE",
+      "cpv_code": "39000000-2",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Mulleriyawa New Town",
+      "transportation_services": "Free",
+      "delivery_location": "Mulleriyawa New Town",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "3 Years",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": "Length",
+          "required_specification": "160cm Minimum",
+          "mandatory": true
+        },
+        {
+          "component": "Weight",
+          "required_specification": "90cm Minimum",
+          "mandatory": true
+        },
+        {
+          "component": "Height",
+          "required_specification": "76 cm",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Melamine",
+          "mandatory": false
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "3 Years",
+          "mandatory": true
+        },
+        {
+          "component": "Delivery",
+          "required_specification": "Free Of Charge",
+          "mandatory": true
+        },
+        {
+          "component": "Drawers",
+          "required_specification": "Minimum 2 Drawers",
+          "mandatory": false
+        },
+        {
+          "component": "Color",
+          "required_specification": "Opptional",
+          "mandatory": false
+        },
+        {
+          "component": "Style",
+          "required_specification": "Modern",
+          "mandatory": false
+        },
+        {
+          "component": "Products Charactor",
+          "required_specification": "Anti-Scratch,Anti-Dirty, Anti- Water",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNon Mandatory\nLength\n160cm Minimum\nMandatory\nWeight\n90cm Minimum\nMandatory\nHeight\n76 cm\nMandatory\nMaterial\nMelamine\nNon Mandatory\nWarranty\n3 Years\nMandatory\nDelivery\nFree Of Charge\nMandatory\nDrawers\nMinimum 2 Drawers\nNon Mandatory\nColor\nOpptional\nNon Mandatory\nStyle\nModern\nNon Mandatory\nProducts Charactor\nAnti-Scratch,Anti-Dirty, Anti-\nWater\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Institute of Infectious Diseases(IDH)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of L Shape Office Table"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "NIID/FA9/Furni./2025"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-05 16:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-18 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-18 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39000000-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "L Shape Office Table"
+  ],
+  "documents": [
+    {
+      "filename": "20260905108226.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: L Shape Office Table (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

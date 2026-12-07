@@ -1,0 +1,196 @@
+{
+  "ref_no": "20260916110621",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Programme For Tuberculosis Control And Chest Diseases",
+    "title": "Quotation calling for printing and supply office identity cards",
+    "quotation_no": "NPTCCD/CCC/2026/01",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-16T16:20:00+05:30",
+    "opening_date": "2026-09-23T16:00:00+05:30",
+    "closing_date": "2026-09-23T16:00:00+05:30",
+    "invitation_time": "2026-09-16T16:14:46+05:30",
+    "ref_no": "20260916110621",
+    "dates_original": {
+      "submission_start": "2026-09-16 16:20:00",
+      "opening_date": "2026-09-23 16:00:00",
+      "closing_date": "2026-09-23 16:00:00",
+      "invitation_time": "2026-09-16 16:14:46"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Programme For Tuberculosis Control And Chest Diseases",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-22",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-23 at 16:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-23 at 16:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Programme For Tuberculosis Control And Chest Diseases",
+    "validity_days": 90,
+    "validity_until": "2026-12-22",
+    "submission_deadline": "2026-09-23T16:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Business registration",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:18:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PVE CARD BOTH SIDE PRINT",
+      "cpv_code": "22000000-0",
+      "quantity": 32.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 05",
+      "transportation_services": "transportation need",
+      "delivery_location": "Colombo 05",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front",
+          "required_specification": "4 color",
+          "mandatory": true
+        },
+        {
+          "component": "Back",
+          "required_specification": "1 color Black",
+          "mandatory": true
+        },
+        {
+          "component": "Printing",
+          "required_specification": "Digital printing",
+          "mandatory": true
+        },
+        {
+          "component": "Layout",
+          "required_specification": "Vertical or horizontal printing",
+          "mandatory": true
+        },
+        {
+          "component": "card size",
+          "required_specification": "R80",
+          "mandatory": true
+        },
+        {
+          "component": "Height",
+          "required_specification": "85.6mm",
+          "mandatory": true
+        },
+        {
+          "component": "Width",
+          "required_specification": "54mm",
+          "mandatory": true
+        },
+        {
+          "component": "Thickness",
+          "required_specification": "0.76mm",
+          "mandatory": true
+        },
+        {
+          "component": "Clips",
+          "required_specification": "should be available",
+          "mandatory": true
+        },
+        {
+          "component": "Lanyard without printng",
+          "required_specification": "red color should be available",
+          "mandatory": true
+        },
+        {
+          "component": "Sample ID Card",
+          "required_specification": "should be available",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Front\n4 color\nMandatory\nBack\n1 color Black\nMandatory\nPrinting\nDigital printing\nMandatory\nLayout\nVertical or horizontal printing\nMandatory\ncard size\nR80\nMandatory\nHeight\n85.6mm\nMandatory\nWidth\n54mm\nMandatory\nThickness\n0.76mm\nMandatory\nClips\nshould be available\nMandatory\n\nLanyard without printng\nred color should be available\nMandatory\nSample ID Card\nshould be available\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Programme For Tuberculosis Control And Chest Diseases"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Quotation calling for printing and supply office identity cards"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "NPTCCD/CCC/2026/01"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-16 16:20:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-23 16:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-23 16:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "22000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "quotation request letter"
+  ],
+  "documents": [
+    {
+      "filename": "20260916110621.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: quotation request letter (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

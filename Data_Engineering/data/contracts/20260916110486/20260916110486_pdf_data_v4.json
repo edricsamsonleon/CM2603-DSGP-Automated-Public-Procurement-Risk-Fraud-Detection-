@@ -1,0 +1,288 @@
+{
+  "ref_no": "20260916110486",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S.",
+    "title": "Supplying of Consumable Items for matenance for Samanala Power Station",
+    "quotation_no": "EGL/LC/SPS/NCB/2026-169",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-16T14:45:00+05:30",
+    "opening_date": "2026-09-23T10:00:00+05:30",
+    "closing_date": "2026-09-23T10:00:00+05:30",
+    "invitation_time": "2026-09-16T14:42:33+05:30",
+    "ref_no": "20260916110486",
+    "dates_original": {
+      "submission_start": "2026-09-16 14:45:00",
+      "opening_date": "2026-09-23 10:00:00",
+      "closing_date": "2026-09-23 10:00:00",
+      "invitation_time": "2026-09-16 14:42:33"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-23",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-23 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S.",
+    "validity_days": 30,
+    "validity_until": "2026-10-23",
+    "submission_deadline": "2026-09-23T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Authorized delership certificate from manufacthre or sole agent",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT certificate",
+        "mandatory": false
+      },
+      {
+        "no": 3,
+        "requirement": "Bisness registration certificate",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:09:00+05:30",
+  "item_count": 3,
+  "technical_item_count": 3,
+  "annexure_item_count": 3,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "J B WELD METEL 10Z",
+      "cpv_code": "24963000-2",
+      "quantity": 5.0,
+      "unit": "SET",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ginigathena",
+      "transportation_services": "note",
+      "delivery_location": "Ginigathena",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item",
+          "required_specification": "J B WELD METEL 10Z",
+          "mandatory": true
+        },
+        {
+          "component": "Tensile strength",
+          "required_specification": "6220 Psi",
+          "mandatory": true
+        },
+        {
+          "component": "Set time",
+          "required_specification": "4 hours",
+          "mandatory": true
+        },
+        {
+          "component": "cure time",
+          "required_specification": "15 hours",
+          "mandatory": true
+        },
+        {
+          "component": "Cure colour",
+          "required_specification": "Dark greay",
+          "mandatory": true
+        },
+        {
+          "component": "maximum temperathre",
+          "required_specification": "287 C",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Item\nJ B WELD METEL 10Z\nMandatory\nTensile strength\n6220 Psi\nMandatory\nSet time\n4 hours\nMandatory\ncure time\n15 hours\nMandatory\nCure colour\nDark greay\nMandatory\n\nmaximum temperathre\n287 C\nMandatory\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "J B WELD KWIK 10Z",
+      "cpv_code": "24963000-2",
+      "quantity": 5.0,
+      "unit": "SET",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item",
+          "required_specification": "J B WELD Kwik 10Z Set",
+          "mandatory": true
+        },
+        {
+          "component": "Tensile strength",
+          "required_specification": "3127 Psi",
+          "mandatory": true
+        },
+        {
+          "component": "Set time",
+          "required_specification": "6 minut",
+          "mandatory": true
+        },
+        {
+          "component": "cure time",
+          "required_specification": "4 hours",
+          "mandatory": true
+        },
+        {
+          "component": "Cure colour",
+          "required_specification": "Dark greay",
+          "mandatory": true
+        },
+        {
+          "component": "maximum temperathre",
+          "required_specification": "149 C",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Item\nJ B WELD Kwik 10Z Set\nMandatory\nTensile strength\n3127 Psi\nMandatory\nSet time\n6 minut\nMandatory\ncure time\n4 hours\nMandatory\nCure colour\nDark greay\nMandatory\nmaximum temperathre\n149 C\nMandatory\nNon Mandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "LOCKTITE METEL SETA!",
+      "cpv_code": "24963000-2",
+      "quantity": 2.0,
+      "unit": "SET",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item",
+          "required_specification": "Locktite 3475 metel Set A1",
+          "mandatory": true
+        },
+        {
+          "component": "Chemical type",
+          "required_specification": "Epoxy",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Gray",
+          "mandatory": true
+        },
+        {
+          "component": "Mixing ratio",
+          "required_specification": "1 : 1",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Item\nLocktite 3475 metel Set A1\nMandatory\nChemical type\nEpoxy\nMandatory\nColour\nGray\nMandatory\nMixing ratio\n1 : 1\nMandatory\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S."
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supplying of Consumable Items for matenance for Samanala Power Station"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "EGL/LC/SPS/NCB/2026-169"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-16 14:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-23 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-23 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "24963000-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "EGL. LC. Samanala Power Station Procurement Guildelines (2)"
+  ],
+  "documents": [
+    {
+      "filename": "20260916110486.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Item 1: 1 empty specification row(s) in the PDF (flag only, no text)",
+    "Item 2: 1 empty specification row(s) in the PDF (flag only, no text)",
+    "Item 3: 1 empty specification row(s) in the PDF (flag only, no text)",
+    "Portal lists downloadable documents that are not in the folder: EGL. LC. Samanala Power Station Procurement Guildelines (2) (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

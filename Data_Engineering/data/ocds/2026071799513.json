@@ -1,0 +1,250 @@
+{
+  "ocid": "ocds-promise-lk-2026071799513",
+  "id": "2026071799513-compiled",
+  "date": "2026-11-09T11:35:25+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000715",
+      "name": "Anti Filariasis Campaign",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000715"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00360569",
+      "name": "ZeyGene Biotech Solutions (PVT) Ltd.",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00360569"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000715",
+    "name": "Anti Filariasis Campaign"
+  },
+  "tender": {
+    "id": "2026071799513",
+    "title": "Procurement of 12 nos of Petri dish",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000715",
+      "name": "Anti Filariasis Campaign"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-17T16:00:00+05:30",
+      "endDate": "2026-07-28T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PROCUREMENT OF 12 NOS OF PETRI DISH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "38000000-5",
+          "description": "Laboratory, optical and precision equipments (excl. glasses)"
+        },
+        "quantity": 12.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 45,
+          "delivery_location": "Colombo 05",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item Name",
+              "required_specification": "Petri dish",
+              "mandatory": true
+            },
+            {
+              "component": "Quantity",
+              "required_specification": "12",
+              "mandatory": true
+            },
+            {
+              "component": "Design",
+              "required_specification": "See image and other related documents",
+              "mandatory": true
+            },
+            {
+              "component": "Height",
+              "required_specification": "Approximately 17mm",
+              "mandatory": true
+            },
+            {
+              "component": "Diameter",
+              "required_specification": "Approximately 80mm",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "3.3 Borosilicate clear glass",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "Transparent",
+              "mandatory": true
+            },
+            {
+              "component": "Features",
+              "required_specification": "Uniform wall thickness, flat and with a lid",
+              "mandatory": true
+            },
+            {
+              "component": "Other Requirements",
+              "required_specification": "Upload relevant product image",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Quotation submitted by vendors that do not provide the image of the relevant item will be rejected",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4,
+    "lots": [
+      {
+        "id": "lot-1",
+        "title": "Lot 1"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14203-01-bids",
+        "measure": "bids",
+        "value": 4,
+        "relatedLot": "lot-1"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14203-01",
+      "status": "active",
+      "date": "2026-10-07T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00360569",
+          "name": "ZeyGene Biotech Solutions (PVT) Ltd."
+        }
+      ],
+      "value": {
+        "amount": 3600.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14203",
+        "contract_file_no": "54/2026",
+        "lot_no": "1",
+        "original_currency": "LKR",
+        "original_value": 3600.0,
+        "lkr_column_value": 3600.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V009707 - ZeyGene Biotech Solutions (PVT) Ltd.",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 300.0,
+        "unit_price_basis": "single_item_single_award"
+      },
+      "relatedLots": [
+        "lot-1"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "54/2026",
+    "funding": "Local",
+    "opening_date": "2026-07-28T10:00:00+05:30",
+    "invitation_time": "2026-07-17T16:00:54+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-10-26",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "free transportation needed",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "item should supply after three months from purchase order",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "the final decision regarding the tender rests with BEC & RPC",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "need to upload the image of the relevant item to the system under other related documents",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Quotation submitted by the vendors that do not provide the image of the relevant item will be rejected",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-26",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-28 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 300.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 10.75,
+    "total_award_value_lkr": 3600.0
+  }
+}

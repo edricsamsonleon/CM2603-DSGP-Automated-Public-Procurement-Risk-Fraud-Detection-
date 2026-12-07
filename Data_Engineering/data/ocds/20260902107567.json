@@ -1,0 +1,229 @@
+{
+  "ocid": "ocds-promise-lk-20260902107567",
+  "id": "20260902107567-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000847",
+      "name": "Special Task Force - Computer Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000847"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00360403",
+      "name": "DRS Tradeway(PVT)LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00360403"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000847",
+    "name": "Special Task Force - Computer Division"
+  },
+  "tender": {
+    "id": "20260902107567",
+    "title": "Purchase Nos 75 of USB mouse",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000847",
+      "name": "Special Task Force - Computer Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-02T16:00:00+05:30",
+      "endDate": "2026-09-09T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PURCHASE NOS 75 OF USB MOUSE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30200000-1",
+          "description": "Computer equipment and supplies"
+        },
+        "quantity": 75.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "01. Make & Model",
+              "required_specification": "Should be state by the bidder",
+              "mandatory": false
+            },
+            {
+              "component": "02. Country of Origin",
+              "required_specification": "Should be state by the bidder",
+              "mandatory": false
+            },
+            {
+              "component": "03. Country of Manufacture Should be state by the bidder",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "04. Year of Manufacture",
+              "required_specification": "2025 or current",
+              "mandatory": false
+            },
+            {
+              "component": "05. Tracking Technology",
+              "required_specification": "Optical",
+              "mandatory": false
+            },
+            {
+              "component": "06. Interface",
+              "required_specification": "USB",
+              "mandatory": false
+            },
+            {
+              "component": "07. Sensor Resolution",
+              "required_specification": "800 or above",
+              "mandatory": false
+            },
+            {
+              "component": "08. Number of Buttons",
+              "required_specification": "02 or above",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "Yes",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "Microsoft Windows, Mac OS, Linux",
+              "mandatory": false
+            },
+            {
+              "component": "System",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "11. Manufacture Authorization",
+              "required_specification": "Bidder should provide",
+              "mandatory": false
+            },
+            {
+              "component": "12. Warranty",
+              "required_specification": "Minimum 01 year",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 26
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14404-01-bids",
+        "measure": "bids",
+        "value": 26
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14404-01",
+      "status": "active",
+      "date": "2026-10-12T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00360403",
+          "name": "DRS Tradeway(PVT)LTD"
+        }
+      ],
+      "value": {
+        "amount": 30300.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14404",
+        "contract_file_no": "STF/COMP/DP/63/2026",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 146250.0,
+        "lkr_column_value": 30300.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/COMP/DP/63/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-09T10:00:00+05:30",
+    "invitation_time": "2026-09-02T15:55:25+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-08",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-08",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-09 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.75,
+    "total_award_value_lkr": 30300.0
+  }
+}

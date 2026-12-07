@@ -1,0 +1,377 @@
+{
+  "ref_no": "20260916110530",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "title": "PURCHASING SPARES FOR SUZUKI MARUTI SX4 CAR UHA-16170 EN-M16AN2043 CH-MA3EFJCIS00200768 401/CAR/26/468",
+    "quotation_no": "401/CAR/26/468",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-16T15:00:00+05:30",
+    "opening_date": "2026-09-24T08:00:00+05:30",
+    "closing_date": "2026-09-24T08:00:00+05:30",
+    "invitation_time": "2026-09-16T11:50:52+05:30",
+    "ref_no": "20260916110530",
+    "dates_original": {
+      "submission_start": "2026-09-16 15:00:00",
+      "opening_date": "2026-09-24 08:00:00",
+      "closing_date": "2026-09-24 08:00:00",
+      "invitation_time": "2026-09-16 11:50:52"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-23",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-24 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "validity_days": 60,
+    "validity_until": "2026-11-23",
+    "submission_deadline": "2026-09-24T08:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T12:21:00+05:30",
+  "item_count": 10,
+  "technical_item_count": 10,
+  "annexure_item_count": 10,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "FRONT LEFT RIGHT SHOCK ABSORBER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "FRONT LEFT RIGHT SHOCK ABSORBER 6 MONTHS",
+          "required_specification": "WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GEBRIAL",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "FRONT LEFT RIGHT SHOCK ABSORBER 6 MONTHS\nWARRENTY\nMandatory\nGEBRIAL\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "SHOCK ABSORBER MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SHOCK ABSORBER MOUNT",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "TENACITY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "SHOCK ABSORBER MOUNT\n6 MONTHS\nWARRENTY\nMandatory\nTENACITY\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "LOWER ARM ASSY (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "LOWER ARM ASSY (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "LOWER ARM ASSY (ACORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "ENGINE TOP MOUNT (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ENGINE TOP MOUNT (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "ENGINE TOP MOUNT (ACORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "SHOCK ABSORBER MOUNT PLATE (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SHOCK ABSORBER MOUNT PLATE (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "SHOCK ABSORBER MOUNT PLATE\n(ACORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "SHOCK ABSORBER THRUST BEARING (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SHOCK ABSORBER THRUST BEARING (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "SHOCK ABSORBER THRUST BEARING\n(ACORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "SHOCK ABSORBER BUMPER MOUNT (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SHOCK ABSORBER BUMPER MOUNT (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "SHOCK ABSORBER BUMPER MOUNT\n(ACORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "GEAR BOX UNDER REAR MOUNT (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "GEAR BOX UNDER REAR MOUNT (ACORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "GEAR BOX UNDER REAR MOUNT\n(ACORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "HEADLIGHT ASSY WITH BULB (6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "HEADLIGHT ASSY WITH BULB (6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "HEADLIGHT ASSY WITH BULB (6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "SX4 TYPE BADGE SET (6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SX4 TYPE BADGE SET (6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "SX4 TYPE BADGE SET (6 MONTH\nWARRANTYS)\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PURCHASING SPARES FOR SUZUKI MARUTI SX4 CAR UHA-16170 EN-M16AN2043 CH-MA3EFJCIS00200768 401/CAR/26/468"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "401/CAR/26/468"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-16 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-24 08:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-24 08:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260916110530.pdf",
+      "role": "main",
+      "page_count": 13,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

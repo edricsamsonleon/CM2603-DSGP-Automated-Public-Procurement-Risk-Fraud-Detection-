@@ -1,0 +1,184 @@
+{
+  "ref_no": "2026062294507",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Faculty of Engineering (Finance Division) - University of Peradeniya",
+    "title": "Purchasing 12V Lead Acid Batteries",
+    "quotation_no": "END/DEEE/2026/02",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-20T12:30:00+05:30",
+    "opening_date": "2026-08-28T14:30:00+05:30",
+    "closing_date": "2026-08-28T14:30:00+05:30",
+    "invitation_time": "2026-08-20T12:04:27+05:30",
+    "ref_no": "2026062294507",
+    "dates_original": {
+      "submission_start": "2026-08-20 12:30:00",
+      "opening_date": "2026-08-28 14:30:00",
+      "closing_date": "2026-08-28 14:30:00",
+      "invitation_time": "2026-08-20 12:04:27"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-26",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-28 at 14:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Faculty of Engineering (Finance Division) - University of Peradeniya",
+    "validity_days": 90,
+    "validity_until": "2026-11-26",
+    "submission_deadline": "2026-08-28T14:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Active Letter (If Applied)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Covering Letter under company letter head",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Battery Detail Specification",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-10-28T10:33:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "12V LEAD ACID BATTERY",
+      "cpv_code": "31000000-6",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Peradeniya",
+      "transportation_services": "Required",
+      "delivery_location": "Peradeniya",
+      "delivery_location_source": "final_destination",
+      "brand": "Please Specify",
+      "warranty_text": "Min 01 Year (Please Specify)",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Type",
+          "required_specification": "Lead Acid",
+          "mandatory": true
+        },
+        {
+          "component": "Voltage",
+          "required_specification": "12V",
+          "mandatory": true
+        },
+        {
+          "component": "Ampere hours",
+          "required_specification": "100",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Min 01 Year (Please Specify)",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "Min 30 Days",
+          "mandatory": true
+        },
+        {
+          "component": "Quotation Validity Period",
+          "required_specification": "Min 90 Days",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nPlease Specify\nMandatory\nType\nLead Acid\nMandatory\nVoltage\n12V\nMandatory\nAmpere hours\n100\nMandatory\nWarranty\nMin 01 Year (Please Specify)\nMandatory\nCredit Period\nMin 30 Days\nMandatory\nQuotation Validity Period\nMin 90 Days\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Faculty of Engineering (Finance Division) - University of Peradeniya"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchasing 12V Lead Acid Batteries"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "END/DEEE/2026/02"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-20 12:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-28 14:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-28 14:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026062294507.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

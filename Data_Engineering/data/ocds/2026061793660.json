@@ -1,0 +1,175 @@
+{
+  "ocid": "ocds-promise-lk-2026061793660",
+  "id": "2026061793660-compiled",
+  "date": "2026-11-09T11:35:24+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000527",
+      "name": "Procurement Sub Department Sri Lanka Railways",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000527"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-3126",
+      "name": "Oacianic Knitters (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 3126"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000527",
+    "name": "Procurement Sub Department Sri Lanka Railways"
+  },
+  "tender": {
+    "id": "2026061793660",
+    "title": "Flooring Carpet for Chief Engineer (Signal & Telecommunication) Sub Department Of Sri Lanka Railways",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000527",
+      "name": "Procurement Sub Department Sri Lanka Railways"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-06-17T12:00:00+05:30",
+      "endDate": "2026-06-25T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PROCUREMENT FOR THE FLOORING CARPET OF CHIEF ENGINEER (SIGNAL AND TELECOMMUNICATION) SUB DEPARTMENT OF SRI LANKA RAILWAYS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39530000-6",
+          "description": "Carpets, mats and rugs"
+        },
+        "quantity": 6230.0,
+        "unit": {
+          "name": "sqft"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 60,
+          "delivery_location": "Colombo 09",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Flooring Carpet",
+              "required_specification": "1. Please see attached sketch and specification and compliance sheet to be completed by the bidder. 2. Bid can be submitted after inspect of location address: Chief Engineer (Signal & Telecommunication) Sub Department, Dematagoda, Colombo 09. 3. This procurement is connected with attached drawing and specification of e- GP ref: No. 2026040780967. 4. Any clarification, Please contact 011 2 433280 (Procurement Division)",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14739-01-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14739-01",
+      "status": "active",
+      "date": "2026-10-07T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-3126",
+          "name": "Oacianic Knitters (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 4061960.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14739",
+        "contract_file_no": "SRS(B)/MD 1054/26",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 4061960.0,
+        "lkr_column_value": 4061960.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "supply & work",
+        "beneficial_owners": null,
+        "unit_price": 652.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "SRS(B)/MD 1054/26",
+    "funding": "Local",
+    "opening_date": "2026-06-25T10:00:00+05:30",
+    "invitation_time": "2026-06-17T11:30:46+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-09-23",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:Procurement Sub Department Sri Lanka Railways",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-09-23",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 18 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-06-25 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 06-25 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10# of the Contract value and should be valid 28 days beyond the warranty period."
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 652.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.917,
+    "total_award_value_lkr": 4061960.0
+  }
+}

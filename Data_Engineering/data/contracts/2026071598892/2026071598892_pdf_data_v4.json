@@ -1,0 +1,1349 @@
+{
+  "ref_no": "2026071598892",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "title": "PURCHASING SPARES FOR BAJAJ FULSAR 200CC BIKE UHA-11218 EN-JCGBRC17261 CH- MD2DHJCZZRCC12799 401/MCT/26/199",
+    "quotation_no": "401/MCT/26/199",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-15T15:00:00+05:30",
+    "opening_date": "2026-07-23T08:00:00+05:30",
+    "closing_date": "2026-07-23T08:00:00+05:30",
+    "invitation_time": "2026-07-15T12:03:19+05:30",
+    "ref_no": "2026071598892",
+    "dates_original": {
+      "submission_start": "2026-07-15 15:00:00",
+      "opening_date": "2026-07-23 08:00:00",
+      "closing_date": "2026-07-23 08:00:00",
+      "invitation_time": "2026-07-15 12:03:19"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-09-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-23 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "validity_days": 60,
+    "validity_until": "2026-09-21",
+    "submission_deadline": "2026-07-23T08:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:52:00+05:30",
+  "item_count": 47,
+  "technical_item_count": 47,
+  "annexure_item_count": 47,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "COIL PACK ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "COIL PACK ASSY",
+          "required_specification": "6 MONTHS WARRENTY.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GENUINE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "COIL PACK ASSY\n6 MONTHS\nWARRENTY.\nMandatory\nGENUINE\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "RECTIFIER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "RECTIFIER",
+          "required_specification": "6 MONTHS WARRENTY.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GENUINE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "RECTIFIER\n6 MONTHS\nWARRENTY.\nMandatory\nGENUINE\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "STATOR MOTOR SOLENOID",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "STATOR MOTOR SOLENOID",
+          "required_specification": "6 MONTHS WARRENTY.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GENUINE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "STATOR MOTOR SOLENOID\n6 MONTHS\nWARRENTY.\nMandatory\nGENUINE\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "STATOR MOTOR ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "STATOR MOTOR ASSY",
+          "required_specification": "6 MONTHS WARRENTY.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GENUINE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "STATOR MOTOR ASSY\n6 MONTHS\nWARRENTY.\nMandatory\nGENUINE\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "OVER HOLE PACKING SET (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "OVER HOLE PACKING SET (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "OVER HOLE PACKING SET\n(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "CAM CAP RUBBER (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CAM CAP RUBBER (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CAM CAP RUBBER (ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "INLET EXHAUST VALVE(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "INLET EXHAUST VALVE(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "INLET EXHAUST VALVE(ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "VALVE OIL SEAL SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "VALVE OIL SEAL SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "VALVE OIL SEAL SET(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "ROCKER ARM(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ROCKER ARM(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "ROCKER ARM(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "TIMING CHAIN(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "TIMING CHAIN(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "TIMING CHAIN(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "TIMING CHAIN ADJESTOR(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "TIMING CHAIN ADJESTOR(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "TIMING CHAIN ADJESTOR(ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "TIMING CHAIN GUIDE(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "TIMING CHAIN GUIDE(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "TIMING CHAIN GUIDE(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "PISTON WITH RING SET (25MM)(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PISTON WITH RING SET (25MM)(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "PISTON WITH RING SET\n(25MM)(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "ENGINE OIL SEAL SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ENGINE OIL SEAL SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "ENGINE OIL SEAL SET(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "CRANKSHAFT CASTLE NUT(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CRANKSHAFT CASTLE NUT(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CRANKSHAFT CASTLE\nNUT(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "MAINE SHAFT CASTLE NUT(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAINE SHAFT CASTLE NUT(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "MAINE SHAFT CASTLE\nNUT(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "CLUTCH PLATE SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CLUTCH PLATE SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CLUTCH PLATE SET(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "PRESSURE PLATE SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PRESSURE PLATE SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "PRESSURE PLATE SET(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "12MM BANJO WASHER(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "12MM BANJO WASHER(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "12MM BANJO WASHER(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "STATOR CLUTCH ASSY(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "STATOR CLUTCH ASSY(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "STATOR CLUTCH ASSY(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "STATOR CLUTCH WHEEL(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "STATOR CLUTCH WHEEL(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "STATOR CLUTCH WHEEL(ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "SPARK PLUG(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SPARK PLUG(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "SPARK PLUG(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "12V HORN(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "12V HORN(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "12V HORN(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "HEADLIGHT BULB(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "HEADLIGHT BULB(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "HEADLIGHT BULB(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "12V SIGNAL BULB (YELLOW COLOR)(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "12V SIGNAL BULB (YELLOW COLOR)(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "12V SIGNAL BULB (YELLOW\nCOLOR)(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "LEFT HANDLE SWITCH UNITS (MANUAL)(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "LEFT HANDLE SWITCH UNITS (MANUAL)(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "LEFT HANDLE SWITCH UNITS\n(MANUAL)(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "RIGHT HANDLE SWITCH UNIT (MANUAL)(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "RIGHT HANDLE SWITCH UNIT (MANUAL)(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "RIGHT HANDLE SWITCH UNIT\n(MANUAL)(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "SIGNAL FLASHER(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SIGNAL FLASHER(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "SIGNAL FLASHER(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 29,
+      "item_name": "CLUTCH CABLE(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CLUTCH CABLE(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CLUTCH CABLE(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 30,
+      "item_name": "CLUTCH LEVER HOLDER(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CLUTCH LEVER HOLDER(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CLUTCH LEVER HOLDER(ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 31,
+      "item_name": "FRONT FOOT REST(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "FRONT FOOT REST(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "FRONT FOOT REST(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 32,
+      "item_name": "CLUTCH LEVER(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CLUTCH LEVER(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CLUTCH LEVER(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 33,
+      "item_name": "GEAR PADDLE SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "GEAR PADDLE SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "GEAR PADDLE SET(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 34,
+      "item_name": "PETROL TANK CAP(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PETROL TANK CAP(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "PETROL TANK CAP(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 35,
+      "item_name": "PETROL HOSE FEET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PETROL HOSE FEET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "PETROL HOSE FEET(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 36,
+      "item_name": "CARBURETOR ASSY(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CARBURETOR ASSY(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CARBURETOR ASSY(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 37,
+      "item_name": "CARBURETOR MANIFOLD RUBBER(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CARBURETOR MANIFOLD RUBBER(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CARBURETOR MANIFOLD\nRUBBER(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 38,
+      "item_name": "CARBURETOR MANIFOLD O RING(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CARBURETOR MANIFOLD O RING(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CARBURETOR MANIFOLD O\nRING(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 39,
+      "item_name": "HANDLE CUP SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "HANDLE CUP SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "HANDLE CUP SET(ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 40,
+      "item_name": "REAR HUB DAMPER SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "REAR HUB DAMPER SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "REAR HUB DAMPER SET(ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 41,
+      "item_name": "CHAIN SPROCKET SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CHAIN SPROCKET SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CHAIN SPROCKET SET(ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 42,
+      "item_name": "FRONT BRAKE PAD SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "FRONT BRAKE PAD SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "FRONT BRAKE PAD SET(ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 43,
+      "item_name": "FRONT BRAKE MASTER PUMP REPAIR KIT(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "FRONT BRAKE MASTER PUMP REPAIR KIT(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "FRONT BRAKE MASTER PUMP REPAIR\nKIT(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 44,
+      "item_name": "REAR BRAKE LINER SET(ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "REAR BRAKE LINER SET(ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "REAR BRAKE LINER SET(ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 45,
+      "item_name": "FORK OIL SEAL (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "FORK OIL SEAL (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "FORK OIL SEAL (ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 46,
+      "item_name": "FORK DUST SEAL (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "FORK DUST SEAL (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "FORK DUST SEAL (ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 47,
+      "item_name": "FRONT FORK TUBE (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "FRONT FORK TUBE (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "FRONT FORK TUBE (ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PURCHASING SPARES FOR BAJAJ FULSAR 200CC BIKE UHA-11218 EN-JCGBRC17261 CH- MD2DHJCZZRCC12799 401/MCT/26/199"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "401/MCT/26/199"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-15 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-23 08:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-23 08:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026071598892.pdf",
+      "role": "main",
+      "page_count": 34,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

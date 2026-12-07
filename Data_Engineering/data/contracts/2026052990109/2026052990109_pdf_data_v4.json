@@ -1,0 +1,159 @@
+{
+  "ref_no": "2026052990109",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board",
+    "title": "Supply, Delivery & Installation of Benchtop Ph Meter",
+    "quotation_no": "HS/Q/2026/214",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-05-29T18:00:00+05:30",
+    "opening_date": "2026-06-10T14:00:00+05:30",
+    "closing_date": "2026-06-10T14:00:00+05:30",
+    "invitation_time": "2026-05-29T15:18:55+05:30",
+    "ref_no": "2026052990109",
+    "dates_original": {
+      "submission_start": "2026-05-29 18:00:00",
+      "opening_date": "2026-06-10 14:00:00",
+      "closing_date": "2026-06-10 14:00:00",
+      "invitation_time": "2026-05-29 15:18:55"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-09-08",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-06-10 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 06-10 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board",
+    "validity_days": 90,
+    "validity_until": "2026-09-08",
+    "submission_deadline": "2026-06-10T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Security amount of Rs. 25,500/- valid of 91 days or Uploaded duly filled declaration forms as per uploaded other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs. 16,949.15 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Should be completely fill of BOQ & Specifications uploaded with our quotation in other related document",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:57:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY, DELIVERY & INSTALALTION OF BENCHTOP PH METER",
+      "cpv_code": "24000000-4",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": null,
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "please refer the BOQ attached (Other Releated document)",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "please refer the BOQ attached\n(Other Releated document)\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supply, Delivery & Installation of Benchtop Ph Meter"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "HS/Q/2026/214"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-05-29 18:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-10 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-10 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "24000000-4"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Benchtop PH Meter"
+  ],
+  "documents": [
+    {
+      "filename": "2026052990109.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Benchtop PH Meter (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

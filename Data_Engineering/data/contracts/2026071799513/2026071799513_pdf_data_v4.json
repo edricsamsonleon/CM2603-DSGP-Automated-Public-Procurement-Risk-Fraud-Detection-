@@ -1,0 +1,208 @@
+{
+  "ref_no": "2026071799513",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Anti Filariasis Campaign",
+    "title": "Procurement of 12 nos of Petri dish",
+    "quotation_no": "54/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-17T16:00:00+05:30",
+    "opening_date": "2026-07-28T10:00:00+05:30",
+    "closing_date": "2026-07-28T10:00:00+05:30",
+    "invitation_time": "2026-07-17T16:00:54+05:30",
+    "ref_no": "2026071799513",
+    "dates_original": {
+      "submission_start": "2026-07-17 16:00:00",
+      "opening_date": "2026-07-28 10:00:00",
+      "closing_date": "2026-07-28 10:00:00",
+      "invitation_time": "2026-07-17 16:00:54"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-26",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-28 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Anti Filariasis Campaign",
+    "validity_days": 90,
+    "validity_until": "2026-10-26",
+    "submission_deadline": "2026-07-28T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "free transportation needed",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "item should supply after three months from purchase order",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "the final decision regarding the tender rests with BEC & RPC",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "need to upload the image of the relevant item to the system under other related documents",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Quotation submitted by the vendors that do not provide the image of the relevant item will be rejected",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-10-28T10:34:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PROCUREMENT OF 12 NOS OF PETRI DISH",
+      "cpv_code": "38000000-5",
+      "quantity": 12.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 45,
+      "final_destination": "Colombo 05",
+      "transportation_services": "Free transpotation needed",
+      "delivery_location": "Colombo 05",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item Name",
+          "required_specification": "Petri dish",
+          "mandatory": true
+        },
+        {
+          "component": "Quantity",
+          "required_specification": "12",
+          "mandatory": true
+        },
+        {
+          "component": "Design",
+          "required_specification": "See image and other related documents",
+          "mandatory": true
+        },
+        {
+          "component": "Height",
+          "required_specification": "Approximately 17mm",
+          "mandatory": true
+        },
+        {
+          "component": "Diameter",
+          "required_specification": "Approximately 80mm",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "3.3 Borosilicate clear glass",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Transparent",
+          "mandatory": true
+        },
+        {
+          "component": "Features",
+          "required_specification": "Uniform wall thickness, flat and with a lid",
+          "mandatory": true
+        },
+        {
+          "component": "Other Requirements",
+          "required_specification": "Upload relevant product image",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Quotation submitted by vendors that do not provide the image of the relevant item will be rejected",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item Name\nPetri dish\nMandatory\nQuantity\n12\nMandatory\nDesign\nSee image and other related documents\nMandatory\nHeight\nApproximately 17mm\nMandatory\nDiameter\nApproximately 80mm\nMandatory\nMaterial\n3.3 Borosilicate clear glass\nMandatory\nColour\nTransparent\nMandatory\nFeatures\nUniform wall thickness, flat and with a lid\nMandatory\nOther Requirements\nUpload relevant product image\nMandatory\nQuotation submitted by vendors that do not\nprovide the image of the relevant item will\nbe rejected\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Anti Filariasis Campaign"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of 12 nos of Petri dish"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "54/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-17 16:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-28 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-28 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "38000000-5"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Procurement of 12 nos of Petri dish"
+  ],
+  "documents": [
+    {
+      "filename": "2026071799513.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Procurement of 12 nos of Petri dish (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,1008 @@
+{
+  "ocid": "ocds-promise-lk-20260909109025",
+  "id": "20260909109025-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000090",
+      "name": "Department of Education, Central Province",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000090"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV603",
+      "name": "Paperline Trading (PVT)Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV603"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00259771",
+      "name": "Epic International (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00259771"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV9290",
+      "name": "L.H.Chandrasekara & Brothers (pvt) ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV9290"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000090",
+    "name": "Department of Education, Central Province"
+  },
+  "tender": {
+    "id": "20260909109025",
+    "title": "Purchasing of Stationery 2026 - Stage 03",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000090",
+      "name": "Department of Education, Central Province"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-11T10:00:00+05:30",
+      "endDate": "2026-09-24T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Stapler Machines",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand Should be Specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Brand Should be Specified",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Stapler Pin – 369(Packets)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1500.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand should be Specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Brand should be Specified",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "Glue Bottle – 35 ml",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 250.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand should be Specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Brand should be Specified",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "Correction Pen –Liquid(Tipex)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 150.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand Should be Specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Brand Should be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "Paper Clips Packet",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1000.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand should be Specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Brand should be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "Signature Pen - Black",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand Should be specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Brand Should be specified",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "Signature Pen - Blue",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand should be Specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Brand should be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "Gel Pen- Blue",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand should be specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Brand should be specified",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "Extension Wire Cord",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 20.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand Should be specified",
+          "warranty_text": "Life Time",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Type",
+              "required_specification": "Extention Wire Cord with multiplug design",
+              "mandatory": true
+            },
+            {
+              "component": "Length",
+              "required_specification": "7 Meters",
+              "mandatory": true
+            },
+            {
+              "component": "Sockets",
+              "required_specification": "4way",
+              "mandatory": true
+            },
+            {
+              "component": "Current Rating",
+              "required_specification": "13 A",
+              "mandatory": true
+            },
+            {
+              "component": "Design",
+              "required_specification": "Bright orange colour for easy identification",
+              "mandatory": true
+            },
+            {
+              "component": "Durability",
+              "required_specification": "Made with high quality materials for long lasting performance",
+              "mandatory": true
+            },
+            {
+              "component": "Usage",
+              "required_specification": "Ideal for officers,Workshop and outdoor activities",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Life Time",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Brand Should be specified",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "Platignum Single Color Pack",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 250.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand Should be specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Brand Should be specified",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "Key Board",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "brand Should be specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "brand Should be specified",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "Soap",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 200.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand Should be specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Brand Should be specified",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "LED Bulb 15 W",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand Should be specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "voltage",
+              "required_specification": "15 W",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Brand Should be specified",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "Pantum TL 410X Toner",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Other Requirements",
+              "required_specification": "Product Should be Genuine and Manufacturer Authorization Letter is required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "10x7 Envelop",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 10000.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "One side carbon paper packet",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "Buldo Clips - Small",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "18",
+        "description": "Buldo Clips - Medium",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "19",
+        "description": "Paper Cutter Blade",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "20",
+        "description": "Samsung ML 1666 Toner",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Other requirements",
+              "required_specification": "Product should be Genuine and Manufacturer Authoraization letter is required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "21",
+        "description": "Hand Wash bottle– 200ml",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Brand Should be specified",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "required",
+              "mandatory": true
+            },
+            {
+              "component": "volume",
+              "required_specification": "200 ml",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Brand Should be specified",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "22",
+        "description": "P 3300 DL 410 Toner",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy,Transportation Charges will not be paid",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Other Requirements",
+              "required_specification": "Product Should be Genuine and Manufacturer Authorization letter is required",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 9
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14949-01-bids",
+        "measure": "bids",
+        "value": 9
+      },
+      {
+        "id": "AW14949-02-bids",
+        "measure": "bids",
+        "value": 9
+      },
+      {
+        "id": "AW14949-03-bids",
+        "measure": "bids",
+        "value": 9
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14949-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV603",
+          "name": "Paperline Trading (PVT)Ltd"
+        }
+      ],
+      "value": {
+        "amount": 471080.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14949",
+        "contract_file_no": "CPC/EDU/F21/Stationery",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 471080.0,
+        "lkr_column_value": 471080.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14949-02",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00259771",
+          "name": "Epic International (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 50710.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14949",
+        "contract_file_no": "CPC/EDU/F21/Stationery",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 50710.0,
+        "lkr_column_value": 50710.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14949-03",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV9290",
+          "name": "L.H.Chandrasekara & Brothers (pvt) ltd"
+        }
+      ],
+      "value": {
+        "amount": 3500.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14949",
+        "contract_file_no": "CPC/EDU/F21/Stationery",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 3500.0,
+        "lkr_column_value": 3500.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "CP/EDU/F21/10",
+    "funding": "Local",
+    "opening_date": "2026-09-24T10:00:00+05:30",
+    "invitation_time": "2026-09-10T14:20:00+05:30",
+    "validity_days": 91,
+    "validity_until": "2026-12-24",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:Department of Education, Central Province",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Other Documents None",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 91 days from the date of e-Quotation Closing, till 2026-12-24",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-24 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-24 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 22,
+    "award_count": 3,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 13.0,
+    "total_award_value_lkr": 525290.0
+  }
+}

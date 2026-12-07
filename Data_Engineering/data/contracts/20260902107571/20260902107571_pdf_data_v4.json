@@ -1,0 +1,273 @@
+{
+  "ref_no": "20260902107571",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force - Computer Division",
+    "title": "Purchase no 01 of 3KVA Online UPS",
+    "quotation_no": "STF/COMP/DP/56/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-02T16:15:00+05:30",
+    "opening_date": "2026-09-09T10:00:00+05:30",
+    "closing_date": "2026-09-09T10:00:00+05:30",
+    "invitation_time": "2026-09-02T16:15:33+05:30",
+    "ref_no": "20260902107571",
+    "dates_original": {
+      "submission_start": "2026-09-02 16:15:00",
+      "opening_date": "2026-09-09 10:00:00",
+      "closing_date": "2026-09-09 10:00:00",
+      "invitation_time": "2026-09-02 16:15:33"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-08",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-09 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force - Computer Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-08",
+    "submission_deadline": "2026-09-09T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:34:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PURCHASE NO 01 OF 3KVA ONLINE UPS",
+      "cpv_code": "30200000-1",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "Minimum 03 years",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be stated by the bidder",
+          "mandatory": false
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be stated by the bidder",
+          "mandatory": false
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Should be stated by the bidder",
+          "mandatory": false
+        },
+        {
+          "component": "Capacity (liner Load)",
+          "required_specification": "3KVA 2700W",
+          "mandatory": false
+        },
+        {
+          "component": "Input Voltage Range",
+          "required_specification": "Half load 115V-295±5VAC",
+          "mandatory": false
+        },
+        {
+          "component": "Input Voltage Range",
+          "required_specification": "Full Load 145V-295±5VAC",
+          "mandatory": false
+        },
+        {
+          "component": "Frequency Range",
+          "required_specification": "45.55Hz±0.5%Hz or 55 -65Hz±0.5%Hz (auto sensing )",
+          "mandatory": false
+        },
+        {
+          "component": "Power Factor",
+          "required_specification": "?0.98",
+          "mandatory": false
+        },
+        {
+          "component": "Bypass voltage range",
+          "required_specification": "Rated output voltage -34V",
+          "mandatory": false
+        },
+        {
+          "component": "Bypass voltage range",
+          "required_specification": "Rated output voltage+32V",
+          "mandatory": false
+        },
+        {
+          "component": "Output Voltage",
+          "required_specification": "220V/230V/240V",
+          "mandatory": false
+        },
+        {
+          "component": "Voltage regulation",
+          "required_specification": "±1%",
+          "mandatory": false
+        },
+        {
+          "component": "Frequency",
+          "required_specification": "Synchronized with utility on AC mode: 50/60Hz±0.2Hz on battery mode",
+          "mandatory": false
+        },
+        {
+          "component": "Waveform",
+          "required_specification": "Pure sine wave",
+          "mandatory": false
+        },
+        {
+          "component": "Other Features",
+          "required_specification": "Overload, short circuit & power line noise protections",
+          "mandatory": false
+        },
+        {
+          "component": "Crest factor",
+          "required_specification": "0.12569444444444",
+          "mandatory": false
+        },
+        {
+          "component": "Harmonic distortion",
+          "required_specification": "?3%(liner load) : ?5%(Non liner load)",
+          "mandatory": false
+        },
+        {
+          "component": "Overload capacity",
+          "required_specification": "105%150%:transfer to bypass after 30s:>150%:transfer to bypass after 300ms",
+          "mandatory": false
+        },
+        {
+          "component": "Battery",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": "DC Voltage",
+          "required_specification": "72V",
+          "mandatory": false
+        },
+        {
+          "component": "Inbuilt battery of SM",
+          "required_specification": "6.9Ah",
+          "mandatory": false
+        },
+        {
+          "component": "Recharging time",
+          "required_specification": "90% capacity after 8Hrs charging",
+          "mandatory": false
+        },
+        {
+          "component": "Backup",
+          "required_specification": "7-10 mints approximately",
+          "mandatory": false
+        },
+        {
+          "component": "Charge current",
+          "required_specification": "Standard model : 1A",
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "Long time model :6A",
+          "mandatory": false
+        },
+        {
+          "component": "Alarm",
+          "required_specification": "Battery low /overload /UPS faults",
+          "mandatory": false
+        },
+        {
+          "component": "Year of Manufacture",
+          "required_specification": "2026 or current",
+          "mandatory": false
+        },
+        {
+          "component": "Manufacture Authorization",
+          "required_specification": "Bidder should provide",
+          "mandatory": false
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 03 years",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be stated by the bidder\nNon Mandatory\nCountry of Origin\nShould be stated by the bidder\nNon Mandatory\nCountry of\nManufacture\nShould be stated by the bidder\nNon Mandatory\nCapacity (liner Load)\n3KVA 2700W\nNon Mandatory\nInput Voltage Range\nHalf load 115V-295±5VAC\nNon Mandatory\nInput Voltage Range\nFull Load 145V-295±5VAC\nNon Mandatory\nFrequency Range\n45.55Hz±0.5%Hz or 55 -65Hz±0.5%Hz\n(auto sensing )\nNon Mandatory\nPower Factor\n?0.98\nNon Mandatory\nBypass voltage range\nRated output voltage -34V\nNon Mandatory\nBypass voltage range\nRated output voltage+32V\nNon Mandatory\nOutput Voltage\n220V/230V/240V\nNon Mandatory\nVoltage regulation\n±1%\nNon Mandatory\nFrequency\nSynchronized with utility on AC mode:\n50/60Hz±0.2Hz on battery mode\nNon Mandatory\nWaveform\nPure sine wave\nNon Mandatory\nOther Features\nOverload, short circuit & power line noise\nprotections\nNon Mandatory\nCrest factor\n0.12569444444444\nNon Mandatory\nHarmonic distortion\n?3%(liner load) : ?5%(Non liner load)\nNon Mandatory\nOverload capacity\n105%150%:transfer to bypass after\n30s:>150%:transfer to bypass after 300ms\nNon Mandatory\nBattery\nNon Mandatory\nDC Voltage\n72V\nNon Mandatory\nInbuilt battery of SM\n6.9Ah\nNon Mandatory\nRecharging time\n90% capacity after 8Hrs charging\nNon Mandatory\nBackup\n7-10 mints approximately\nNon Mandatory\nCharge current\nStandard model : 1A\nNon Mandatory\nLong time model :6A\nNon Mandatory\nAlarm\nBattery low /overload /UPS faults\nNon Mandatory\nYear of Manufacture\n2026 or current\nNon Mandatory\nManufacture\nAuthorization\nBidder should provide\nNon Mandatory\n\nWarranty\nMinimum 03 years\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force - Computer Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase no 01 of 3KVA Online UPS"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/COMP/DP/56/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-02 16:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-09 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-09 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30200000-1"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260902107571.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

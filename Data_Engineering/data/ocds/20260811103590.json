@@ -1,0 +1,235 @@
+{
+  "ocid": "ocds-promise-lk-20260811103590",
+  "id": "20260811103590-compiled",
+  "date": "2026-11-09T11:35:28+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000350"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-81307",
+      "name": "AR ENTERPRISES",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 81307"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000350",
+    "name": "National Water Supply & Drainage Board"
+  },
+  "tender": {
+    "id": "20260811103590",
+    "title": "SUPPLY & DELIVERY OF STAND FAN - 03 NOS- HS/Q/2026/341",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-11T18:30:00+05:30",
+      "endDate": "2026-08-19T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "SUPPLY & DELIVERY OF STAND FAN - 03 NOS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39000000-2",
+          "description": "Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "1200 RPM",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "55 WATTS",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "5 BLADES",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "4 SPEED CONTROL",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "4 WIND TYPE CHOICES",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "1 HOUR TIMER",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "POLY COATED SAFETY GRILL",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "TILTING ANGLE AND HEIGHT ADJUSTABLE",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "BALL BEARING MOTOR",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "COPPER MOTOR WINDING",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "PLEASE MENTION THE WARRANTY PERIOD",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "PLEASE MENTION THE BRAND NAME",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW13978-01-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW13978-01",
+      "status": "active",
+      "date": "2026-09-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-81307",
+          "name": "AR ENTERPRISES"
+        }
+      ],
+      "value": {
+        "amount": 20850.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13978",
+        "contract_file_no": "HS/Q/2026/341",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 20850.0,
+        "lkr_column_value": 20850.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 6950.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "HS/Q/2026/341",
+    "funding": "Local",
+    "opening_date": "2026-08-19T14:00:00+05:30",
+    "invitation_time": "2026-08-11T18:15:40+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-17",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Should be completely fill of BOQ & Specifications uploaded with our quotation in other related document",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-19 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 6950.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.812,
+    "total_award_value_lkr": 20850.0
+  }
+}

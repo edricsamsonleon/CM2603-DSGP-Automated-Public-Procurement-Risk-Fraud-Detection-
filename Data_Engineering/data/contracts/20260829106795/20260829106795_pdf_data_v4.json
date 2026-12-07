@@ -1,0 +1,1087 @@
+{
+  "ref_no": "20260829106795",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchas of Hardware Item",
+    "quotation_no": "STF/LOG/P/308/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-29T11:45:00+05:30",
+    "opening_date": "2026-09-07T10:30:00+05:30",
+    "closing_date": "2026-09-07T10:30:00+05:30",
+    "invitation_time": "2026-08-29T11:51:24+05:30",
+    "ref_no": "20260829106795",
+    "dates_original": {
+      "submission_start": "2026-08-29 11:45:00",
+      "opening_date": "2026-09-07 10:30:00",
+      "closing_date": "2026-09-07 10:30:00",
+      "invitation_time": "2026-08-29 11:51:24"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-06",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-07 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-06",
+    "submission_deadline": "2026-09-07T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:55:00+05:30",
+  "item_count": 25,
+  "technical_item_count": 25,
+  "annexure_item_count": 25,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Epi Fix Gum 1 kg (Resin+Hardener)",
+      "cpv_code": "44000000-0",
+      "quantity": 2.0,
+      "unit": "kilogram",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Should be State by the bidder",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nCountry of Manufacture\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nWarranty\nShould be State by the bidder\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "1 inch Nail Wire",
+      "cpv_code": "44000000-0",
+      "quantity": 3.0,
+      "unit": "kilogram",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nCountry of Manufacture\nShould be State by the bidder\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "2 inch Nail Wire",
+      "cpv_code": "44000000-0",
+      "quantity": 5.0,
+      "unit": "kilogram",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "2 inch Concrete Nail",
+      "cpv_code": "44000000-0",
+      "quantity": 2.0,
+      "unit": "kilogram",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "3 inch Concrete Nail",
+      "cpv_code": "44000000-0",
+      "quantity": 2.0,
+      "unit": "kilogram",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "1 inch Concrete Nail",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "kilogram",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "1 inch Panel Pin Brass",
+      "cpv_code": "44000000-0",
+      "quantity": 2.0,
+      "unit": "kilogram",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "3/4 inch Panel Pin Brass",
+      "cpv_code": "44000000-0",
+      "quantity": 2.0,
+      "unit": "kilogram",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "3/4\"",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Brass",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\n\nCountry of Origin\nShould be State by the bidder\nMandatory\nSize\n3/4\"\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nMaterial\nBrass\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "3/4 inch Brass Screw Nail",
+      "cpv_code": "44000000-0",
+      "quantity": 100.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Brass",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "3/4\"",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nMaterial\nBrass\nMandatory\nSize\n3/4\"\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "1 inch Brass Screw Nail",
+      "cpv_code": "44000000-0",
+      "quantity": 100.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Brass",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "1\"",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nMaterial\nBrass\nMandatory\nSize\n1\"\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "1 1/2 inch Brass Screw Nail",
+      "cpv_code": "44000000-0",
+      "quantity": 100.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Brass",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "1 1/2\"",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\n\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nMaterial\nBrass\nMandatory\nSize\n1 1/2\"\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "3 1/2 inch Self-Drilling Roofing Nail",
+      "cpv_code": "44000000-0",
+      "quantity": 200.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "3 1/2\"",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSize\n3 1/2\"\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "4 inch Self-Drilling Roofing Nail",
+      "cpv_code": "44000000-0",
+      "quantity": 200.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "4\"",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nSize\n4\"\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "4 inch No Leak Tape 10m Roll",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "4\"",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSize\n4\"\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "Multiband Gum",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "liter",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Country of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "Ball Door Lock",
+      "cpv_code": "44000000-0",
+      "quantity": 5.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Should be State by the bidder",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nCountry of Manufacture\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nMandatory\nWarranty\nShould be State by the bidder\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "1/8 Pop Rivet (1000 Box)",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "5/32 Pop Rivet (1000 Box)",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "5/32",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSize\n5/32\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "3/16 Pop Rivet (1000 Box)",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "3/16",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSize\n3/16\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "No 60 Canvas Sand Paper (Raino)",
+      "cpv_code": "44000000-0",
+      "quantity": 25.0,
+      "unit": "feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "No 80 Canvas Sand Paper (Raino)",
+      "cpv_code": "44000000-0",
+      "quantity": 25.0,
+      "unit": "feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "No 100 Canvas Sand Paper (Raino)",
+      "cpv_code": "44000000-0",
+      "quantity": 25.0,
+      "unit": "feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "No 120 Sand Paper (Raino)",
+      "cpv_code": "44000000-0",
+      "quantity": 15.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "No 180 Sand Paper (Raino)",
+      "cpv_code": "44000000-0",
+      "quantity": 15.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "No 320 Sand Paper (Raino)",
+      "cpv_code": "44000000-0",
+      "quantity": 15.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\n\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchas of Hardware Item"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/308/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-29 11:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260829106795.pdf",
+      "role": "main",
+      "page_count": 21,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

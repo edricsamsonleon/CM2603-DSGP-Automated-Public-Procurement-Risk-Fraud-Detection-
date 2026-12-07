@@ -1,0 +1,184 @@
+{
+  "ref_no": "20260914110029",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Regional Director of Health service office Kandy",
+    "title": "Procurement for supply of Carbolic Soap",
+    "quotation_no": "KY/RDHS/EP/2026/43",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-17T11:15:00+05:30",
+    "opening_date": "2026-09-30T10:30:00+05:30",
+    "closing_date": "2026-09-30T10:30:00+05:30",
+    "invitation_time": "2026-09-17T11:09:42+05:30",
+    "ref_no": "20260914110029",
+    "dates_original": {
+      "submission_start": "2026-09-17 11:15:00",
+      "opening_date": "2026-09-30 10:30:00",
+      "closing_date": "2026-09-30 10:30:00",
+      "invitation_time": "2026-09-17 11:09:42"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Regional Director of Health service office Kandy",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-29",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 1 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-30 at 10:30",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-30 at 10:30",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements None Annexure-2 # Factor Proof Document Mandatory 1 TFM Value Yes Yes 2 The TFM Value must be stated on the label Yes Yes"
+    },
+    "purchaser": "Regional Director of Health service office Kandy",
+    "validity_days": 60,
+    "validity_until": "2026-11-29",
+    "submission_deadline": "2026-09-30T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:12:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "CARBOLIC SOAP",
+      "cpv_code": "33700000-7",
+      "quantity": 12000.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Kandy",
+      "transportation_services": "Should be Transported to the Warehouse at Watapuluwa, Kandy",
+      "delivery_location": "Kandy",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "TFM (IT Must be Stated on the Label)",
+          "required_specification": ">53%",
+          "mandatory": true
+        },
+        {
+          "component": "Weight (Net)",
+          "required_specification": "95g or above",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name",
+          "required_specification": "Reputed Brand (Lifeboy or Equal)",
+          "mandatory": true
+        },
+        {
+          "component": "Bio – De gradable",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Safe for hand",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Expiry Date",
+          "required_specification": "Minimum one Year",
+          "mandatory": true
+        },
+        {
+          "component": "Quality Certification",
+          "required_specification": "SLS or Equal",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Transportation",
+          "required_specification": "To Warehouse at Watapuluwa, Kandy",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "Should be Submitted on or Before 2026.10.06",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "TFM (IT Must be Stated on\nthe Label)\n>53%\nMandatory\nWeight (Net)\n95g or above\nMandatory\n\nBrand Name\nReputed Brand (Lifeboy or\nEqual)\nMandatory\nBio – De gradable\nRequired\nMandatory\nSafe for hand\nRequired\nMandatory\nExpiry Date\nMinimum one Year\nMandatory\nQuality Certification\nSLS or Equal\nMandatory\nCountry of Manufacture\nRequired\nMandatory\nTransportation\nTo Warehouse at Watapuluwa,\nKandy\nMandatory\nSample\nShould be Submitted on or\nBefore 2026.10.06\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Regional Director of Health service office Kandy"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement for supply of Carbolic Soap"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "KY/RDHS/EP/2026/43"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-17 11:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-30 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-30 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "33700000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260914110029.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

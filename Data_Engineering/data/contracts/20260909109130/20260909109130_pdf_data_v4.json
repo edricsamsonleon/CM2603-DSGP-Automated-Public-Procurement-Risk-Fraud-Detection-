@@ -1,0 +1,204 @@
+{
+  "ref_no": "20260909109130",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchase of 10 Nos. Complete Ceramic Bathroom Sets",
+    "quotation_no": "STF/LOG/P/360/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-09T17:30:00+05:30",
+    "opening_date": "2026-09-17T10:30:00+05:30",
+    "closing_date": "2026-09-17T10:30:00+05:30",
+    "invitation_time": "2026-09-09T17:12:56+05:30",
+    "ref_no": "20260909109130",
+    "dates_original": {
+      "submission_start": "2026-09-09 17:30:00",
+      "opening_date": "2026-09-17 10:30:00",
+      "closing_date": "2026-09-17 10:30:00",
+      "invitation_time": "2026-09-09 17:12:56"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-17 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-16",
+    "submission_deadline": "2026-09-17T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:11:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "COMPLETE CERAMIC BATHROOM SETS",
+      "cpv_code": "44411000-4",
+      "quantity": 10.0,
+      "unit": "Sets",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum 10 Years Warranty for Ceramic items (Commode & Basin) and Minimum 2-5 Years Warranty for Flushing Mechanisms, Taps, and fittings.",
+      "warranty_months": 120,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "High-Quality Ceramic Complete Bathroom Set (Rocell, Lanka Tiles, American Standard, Toto, or approved equivalent) with Single Commode & Pedestal Basin.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be Stated By The Bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be Stated By The Bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Design",
+          "required_specification": "Modern White Ceramic Design.",
+          "mandatory": true
+        },
+        {
+          "component": "Face Mirror",
+          "required_specification": "10 Numbers of 2 feet x 1 1/2 feet Face Mirrors with Fixing Screws.",
+          "mandatory": true
+        },
+        {
+          "component": "Nickel Shower",
+          "required_specification": "10 Nos. of Reputed Brand Wall-Mounted Fixed Overhead Showers with Fixing Screws & Nickel Finish. (No Hand Showers).",
+          "mandatory": true
+        },
+        {
+          "component": "Material & Construction",
+          "required_specification": "Premium Vitreous China (Ceramic), Heavy-duty Chrome/Nickel-plated brass metallic fittings (Rust- resistant).",
+          "mandatory": true
+        },
+        {
+          "component": "Upholstery Finish",
+          "required_specification": "Smooth Stain-resistant Glossy White Ceramic Finish.",
+          "mandatory": true
+        },
+        {
+          "component": "Components",
+          "required_specification": "Standard commercial sizes for all components. (10 Numbers from each listed item must be supplied to complete 10 full bathroom sets, including: Commode, Cistern, Piston, Magic Bend, Fixing Screws / Bolts, Seat Cover, Flexible Hose, Bidet Shower, Ceramic Sink, Pedestal, Waste Kit, Sink Tap, Towel Bar, and Soap Tray.)",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 10 Years Warranty for Ceramic items (Commode & Basin) and Minimum 2-5 Years Warranty for Flushing Mechanisms, Taps, and fittings.",
+          "mandatory": true
+        },
+        {
+          "component": "Mechanism",
+          "required_specification": "Water-saving Dual Flush / Standard Heavy-duty Flashing Mechanism.",
+          "mandatory": true
+        },
+        {
+          "component": "Base & Mobility",
+          "required_specification": "Floor Mounted & Wall Mounted components with heavy-duty fixing bolts.",
+          "mandatory": true
+        },
+        {
+          "component": "Total Quantity",
+          "required_specification": "10 Complete Sets (Every single item listed above, including 10 mirrors, 10 fixed overhead showers with fixing screws, and all other components must be provided in 10 quantities each).",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nHigh-Quality Ceramic Complete Bathroom Set\n(Rocell, Lanka Tiles, American Standard, Toto, or\napproved equivalent) with Single Commode &\nPedestal Basin.\nMandatory\nCountry Of\nOrigin\nShould be Stated By The Bidder\nMandatory\nCountry Of\nManufacture\nShould be Stated By The Bidder\nMandatory\nDesign\nModern White Ceramic Design.\nMandatory\nFace Mirror\n10 Numbers of 2 feet x 1 1/2 feet Face Mirrors with\nFixing Screws.\nMandatory\nNickel Shower\n10 Nos. of Reputed Brand Wall-Mounted Fixed\nOverhead Showers with Fixing Screws & Nickel\nFinish. (No Hand Showers).\nMandatory\nMaterial &\nConstruction\nPremium Vitreous China (Ceramic), Heavy-duty\nChrome/Nickel-plated brass metallic fittings (Rust-\nresistant).\nMandatory\nUpholstery\nFinish\nSmooth Stain-resistant Glossy White Ceramic Finish.\nMandatory\nComponents\nStandard commercial sizes for all components. (10\nNumbers from each listed item must be supplied to\ncomplete 10 full bathroom sets, including: Commode,\nCistern, Piston, Magic Bend, Fixing Screws / Bolts,\nSeat Cover, Flexible Hose, Bidet Shower, Ceramic\nSink, Pedestal, Waste Kit, Sink Tap, Towel Bar, and\nSoap Tray.)\nMandatory\nWarranty\nMinimum 10 Years Warranty for Ceramic items\n(Commode & Basin) and Minimum 2-5 Years\nWarranty for Flushing Mechanisms, Taps, and fittings.\nMandatory\nMechanism\nWater-saving Dual Flush / Standard Heavy-duty\nFlashing Mechanism.\nMandatory\nBase &\nMobility\nFloor Mounted & Wall Mounted components with\nheavy-duty fixing bolts.\nMandatory\nTotal Quantity\n10 Complete Sets (Every single item listed above,\nincluding 10 mirrors, 10 fixed overhead showers with\nfixing screws, and all other components must be\nprovided in 10 quantities each).\nMandatory\nSample\nTo Be Provided When Requested.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of 10 Nos. Complete Ceramic Bathroom Sets"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/360/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-09 17:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-17 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-17 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44411000-4"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260909109130.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

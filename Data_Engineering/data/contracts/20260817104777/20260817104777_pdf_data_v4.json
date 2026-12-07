@@ -1,0 +1,439 @@
+{
+  "ref_no": "20260817104777",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Institute of Textile & Apparel",
+    "title": "Purchase of Laptops, Desktop, Dongle & Pen Drive for Health & Safety Project",
+    "quotation_no": "SLITA/PRO/ITHS/01/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-21T14:00:00+05:30",
+    "opening_date": "2026-09-04T14:00:00+05:30",
+    "closing_date": "2026-09-04T14:00:00+05:30",
+    "invitation_time": "2026-08-20T15:33:08+05:30",
+    "ref_no": "20260817104777",
+    "dates_original": {
+      "submission_start": "2026-08-21 14:00:00",
+      "opening_date": "2026-09-04 14:00:00",
+      "closing_date": "2026-09-04 14:00:00",
+      "invitation_time": "2026-08-20 15:33:08"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Sri Lanka Institute of Textile & Apparel",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-03",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 0 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-04 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-04 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Institute of Textile & Apparel",
+    "validity_days": 60,
+    "validity_until": "2026-11-03",
+    "submission_deadline": "2026-09-04T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:26:00+05:30",
+  "item_count": 4,
+  "technical_item_count": 4,
+  "annexure_item_count": 4,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Laptop",
+      "cpv_code": "30213000-5",
+      "quantity": 3.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Delivery & Installation",
+      "delivery_location": "Delivery & Installation",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum 3 Years (Onsite support)",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Processor",
+          "required_specification": "Intel Core i5 or higher (13th/14th Gen, Core 5/7 Series 1+, or Core Ultra 5/7 Series 2+). Minimum 10 cores, up to 4.5 GHz Max Turbo P / H series (64-bit).",
+          "mandatory": true
+        },
+        {
+          "component": "Storage",
+          "required_specification": "Minimum 512 GB NVMe SSD or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Installed RAM",
+          "required_specification": "Minimum 16 GB DDR5 (4800 MHz or higher). Must support expansion to at least 24 GB (1 unpopulated slot preferred).",
+          "mandatory": true
+        },
+        {
+          "component": "Operating System",
+          "required_specification": "Genuine Windows 11 Pro 64-bit",
+          "mandatory": true
+        },
+        {
+          "component": "Network Port",
+          "required_specification": "RJ-45 Ethernet port or official adapter",
+          "mandatory": true
+        },
+        {
+          "component": "Network Support",
+          "required_specification": "Wi-Fi 6 (802.11ax) or higher & Bluetooth 5.1 or higher",
+          "mandatory": true
+        },
+        {
+          "component": "USB",
+          "required_specification": "Minimum 2 × USB-A and 1 × USB-C",
+          "mandatory": true
+        },
+        {
+          "component": "Display Port",
+          "required_specification": "HDMI port",
+          "mandatory": true
+        },
+        {
+          "component": "Sounds & Graphic",
+          "required_specification": "Intel Iris Xe or UHD Graphics (13th Gen+), or Dedicated GPU. Built-in stereo speakers suitable for meetings. 3.5 mm combo audiojack.",
+          "mandatory": true
+        },
+        {
+          "component": "Camera & Mic",
+          "required_specification": "Minimum 720p webcam with built-in privacy shutter. Integrated microphone (dual-array preferred).",
+          "mandatory": true
+        },
+        {
+          "component": "Keyboard & Input",
+          "required_specification": "Dedicated numeric keypad. Precision touchpad with multi-gesture support.",
+          "mandatory": true
+        },
+        {
+          "component": "Laptop Build",
+          "required_specification": "Maximum weight: 3.0 kg. Durable, standard business-class or reliable commercial-grade.",
+          "mandatory": true
+        },
+        {
+          "component": "Display Features",
+          "required_specification": "15.6 inches or larger. Full HD (1920 × 1080) or higher resolution. IPS panel (or equivalent) with Anti-glare surface.",
+          "mandatory": true
+        },
+        {
+          "component": "Battery & Power",
+          "required_specification": "Minimum 5–6 hours typical usage. Standard charger.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 3 Years (Onsite support)",
+          "mandatory": true
+        },
+        {
+          "component": "Conditions",
+          "required_specification": "Brand new",
+          "mandatory": true
+        },
+        {
+          "component": "Brand name",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Model Number",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Price",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Processor\nIntel Core i5 or higher (13th/14th Gen, Core\n5/7 Series 1+, or Core Ultra 5/7 Series 2+).\nMinimum 10 cores, up to 4.5 GHz Max Turbo\nP / H series (64-bit).\nMandatory\nStorage\nMinimum 512 GB NVMe SSD or higher\nMandatory\nInstalled RAM\nMinimum 16 GB DDR5 (4800 MHz or higher).\nMust support expansion to at least 24 GB (1\nunpopulated slot preferred).\nMandatory\nOperating System\nGenuine Windows 11 Pro 64-bit\nMandatory\nNetwork Port\nRJ-45 Ethernet port or official adapter\nMandatory\nNetwork Support\nWi-Fi 6 (802.11ax) or higher & Bluetooth 5.1\nor higher\nMandatory\nUSB\nMinimum 2 × USB-A and 1 × USB-C\nMandatory\nDisplay Port\nHDMI port\nMandatory\n\nSounds & Graphic\nIntel Iris Xe or UHD Graphics (13th Gen+), or\nDedicated GPU. Built-in stereo speakers\nsuitable for meetings. 3.5 mm combo audiojack.\nMandatory\nCamera & Mic\nMinimum 720p webcam with built-in privacy\nshutter. Integrated microphone (dual-array\npreferred).\nMandatory\nKeyboard & Input\nDedicated numeric keypad. Precision touchpad\nwith multi-gesture support.\nMandatory\nLaptop Build\nMaximum weight: 3.0 kg. Durable, standard\nbusiness-class or reliable commercial-grade.\nMandatory\nDisplay Features\n15.6 inches or larger. Full HD (1920 × 1080) or\nhigher resolution. IPS panel (or equivalent)\nwith Anti-glare surface.\nMandatory\nBattery & Power\nMinimum 5–6 hours typical usage. Standard\ncharger.\nMandatory\nWarranty\nMinimum 3 Years (Onsite support)\nMandatory\nConditions\nBrand new\nMandatory\nBrand name\nShould be mentioned\nMandatory\nModel Number\nShould be mentioned\nMandatory\nPrice\nShould be mentioned\nMandatory\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Desktop",
+      "cpv_code": "30213000-5",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Delivery & Installation",
+      "delivery_location": "Delivery & Installation",
+      "delivery_location_source": "transportation_services",
+      "brand": "should be mentioned",
+      "warranty_text": "Minimum 3 years",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Processor",
+          "required_specification": "Intel Core i7- 13th gen",
+          "mandatory": true
+        },
+        {
+          "component": "Storage",
+          "required_specification": "512 GB. SSD",
+          "mandatory": true
+        },
+        {
+          "component": "Installed RAM",
+          "required_specification": "DDR 4 - 16 GB or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Operating system",
+          "required_specification": "Windows 11 pro (64 Bit License version)",
+          "mandatory": true
+        },
+        {
+          "component": "Network Port",
+          "required_specification": "RJ 45",
+          "mandatory": true
+        },
+        {
+          "component": "Network Support",
+          "required_specification": "Wifi & Bluetooth",
+          "mandatory": true
+        },
+        {
+          "component": "USB",
+          "required_specification": "6 ports or more (2/3.2 or higher) key board, mouse",
+          "mandatory": true
+        },
+        {
+          "component": "Office Package",
+          "required_specification": "Microsoft office 365 Business Standard (64 Bit License version)",
+          "mandatory": true
+        },
+        {
+          "component": "Display Port",
+          "required_specification": "HDMI & VGA",
+          "mandatory": true
+        },
+        {
+          "component": "HDMI",
+          "required_specification": "1.4 b",
+          "mandatory": true
+        },
+        {
+          "component": "Power Supply",
+          "required_specification": "230V 50HZ",
+          "mandatory": true
+        },
+        {
+          "component": "Sounds & Graphic",
+          "required_specification": "Onboard",
+          "mandatory": true
+        },
+        {
+          "component": "Optical Drive",
+          "required_specification": "DVD ROM",
+          "mandatory": true
+        },
+        {
+          "component": "Desktop Computer Type",
+          "required_specification": "Tower Type Casing",
+          "mandatory": true
+        },
+        {
+          "component": "Monitor Features",
+          "required_specification": "1600x900 p LED Screen 19 Inches VGA port / HDMI",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 3 years",
+          "mandatory": true
+        },
+        {
+          "component": "Conditions",
+          "required_specification": "Should be a brand new one",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Model Number",
+          "required_specification": "should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Country of origin",
+          "required_specification": "should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Price",
+          "required_specification": "should be mentioned",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Processor\nIntel Core i7- 13th gen\nMandatory\nStorage\n512 GB. SSD\nMandatory\nInstalled RAM\nDDR 4 - 16 GB or higher\nMandatory\nOperating system\nWindows 11 pro (64 Bit License version)\nMandatory\nNetwork Port\nRJ 45\nMandatory\nNetwork Support\nWifi & Bluetooth\nMandatory\nUSB    \n6 ports or more (2/3.2 or higher) key board,\nmouse\nMandatory\nOffice Package\nMicrosoft office 365 Business Standard (64 Bit\nLicense version)\nMandatory\nDisplay Port\nHDMI & VGA\nMandatory\nHDMI\n1.4 b\nMandatory\nPower Supply\n230V 50HZ\nMandatory\nSounds & Graphic\nOnboard\nMandatory\n\nOptical Drive\nDVD ROM\nMandatory\nDesktop Computer\nType\nTower Type Casing\nMandatory\nMonitor Features\n1600x900 p LED Screen 19 Inches VGA port /\nHDMI\nMandatory\nWarranty\nMinimum 3 years\nMandatory\nConditions\nShould be a brand new one\nMandatory\nBrand\nshould be mentioned\nMandatory\nModel Number\nshould be mentioned\nMandatory\nCountry of origin\nshould be mentioned\nMandatory\nPrice\nshould be mentioned\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Internet Dongle",
+      "cpv_code": "30213000-5",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Delivery",
+      "delivery_location": "Delivery",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Network Compatibility",
+          "required_specification": "4G/5G LTE",
+          "mandatory": true
+        },
+        {
+          "component": "Data Transmission Speed",
+          "required_specification": "up to 150 Mbps",
+          "mandatory": true
+        },
+        {
+          "component": "Integrated SIM Card Interface",
+          "required_specification": "SIM-supported",
+          "mandatory": true
+        },
+        {
+          "component": "Dual-Mode Connectivity",
+          "required_specification": "USB/Wi-Fi hotspot option",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Network\nCompatibility\n4G/5G LTE\nMandatory\nData Transmission\nSpeed\nup to 150 Mbps\nMandatory\nIntegrated SIM\nCard Interface\nSIM-supported\nMandatory\nDual-Mode\nConnectivity\nUSB/Wi-Fi hotspot option\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Pen Drive",
+      "cpv_code": "30213000-5",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Delivery",
+      "delivery_location": "Delivery",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Storage Capacity",
+          "required_specification": "64 GB",
+          "mandatory": true
+        },
+        {
+          "component": "USB Interface Standard",
+          "required_specification": "USB 3.0",
+          "mandatory": true
+        },
+        {
+          "component": "Data Read Performance",
+          "required_specification": "upto 100 MB/s read speed",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Storage Capacity\n64 GB\nMandatory\nUSB Interface\nStandard\nUSB 3.0\nMandatory\nData Read\nPerformance\nupto 100 MB/s read speed\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Institute of Textile & Apparel"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Laptops, Desktop, Dongle & Pen Drive for Health & Safety Project"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "SLITA/PRO/ITHS/01/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-21 14:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-04 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-04 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30213000-5"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260817104777.pdf",
+      "role": "main",
+      "page_count": 11,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Item 1: 1 empty specification row(s) in the PDF (flag only, no text)"
+  ],
+  "needs_review": false
+}

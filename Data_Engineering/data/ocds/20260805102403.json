@@ -1,0 +1,189 @@
+{
+  "ocid": "ocds-promise-lk-20260805102403",
+  "id": "20260805102403-compiled",
+  "date": "2026-11-09T11:35:27+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000856",
+      "name": "Chief Mechanical Engineer's Sub Department - Sri Lanka Railways",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000856"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PQ-117",
+      "name": "Kelani Cables PLC",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PQ 117"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000856",
+    "name": "Chief Mechanical Engineer's Sub Department - Sri Lanka Railways"
+  },
+  "tender": {
+    "id": "20260805102403",
+    "title": "3000 mtrs - Blue-Brown Twisted Twin TT Cable 16/0.20mm Cu/PVC/PVC (Brand Kelani or ACL) - CME/TEL- 0681/40/2026(eGP)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000856",
+      "name": "Chief Mechanical Engineer's Sub Department - Sri Lanka Railways"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-06T09:30:00+05:30",
+      "endDate": "2026-08-24T09:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "BLUE-BROWN TWISTED TWIN TT CABLE 16/0.20MM CU/PVC/PVC",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31300000-9",
+          "description": "Insulated wire and cable"
+        },
+        "quantity": 3000.0,
+        "unit": {
+          "name": "Meter"
+        },
+        "promise": {
+          "brand": "Kelani or ACL",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 60,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item Name",
+              "required_specification": "Blue-Brown Twisted Twin TT Cable CU/PVC/PVC",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "16/0.20mm",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Kelani or ACL",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "To be specified",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "“Sample should be supplied on or before bid closing date with confirmation letter. Otherwise will be rejected”. If the bidder is cable manufacture, only data sheet is sufficient.",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 14
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14526-01-bids",
+        "measure": "bids",
+        "value": 14
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14526-01",
+      "status": "active",
+      "date": "2026-10-15T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PQ-117",
+          "name": "Kelani Cables PLC"
+        }
+      ],
+      "value": {
+        "amount": 224160.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14526",
+        "contract_file_no": "CME/TEL-0681/40/2026(eGP)",
+        "lot_no": "mtrs",
+        "original_currency": "LKR",
+        "original_value": 224160.0,
+        "lkr_column_value": 224160.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 74.72,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "CME/TEL-0681/40/2026(eGP)",
+    "funding": "Local",
+    "opening_date": "2026-08-24T09:30:00+05:30",
+    "invitation_time": "2026-08-06T06:48:02+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-22",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-22",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-24 at 09:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 74.72,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 18.0,
+    "total_award_value_lkr": 224160.0
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "ref_no": "20260821105679",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "title": "PURCHASING SPARES FOR MITSUBISHI LANCER CS1 CAR UHA-16082 EN-4G13JQ7698 CH-JMYSNCSIA89C05094 401/CAR/26/417",
+    "quotation_no": "401/CAR/26/417",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-21T15:00:00+05:30",
+    "opening_date": "2026-08-29T08:00:00+05:30",
+    "closing_date": "2026-08-29T08:00:00+05:30",
+    "invitation_time": "2026-08-21T12:34:54+05:30",
+    "ref_no": "20260821105679",
+    "dates_original": {
+      "submission_start": "2026-08-21 15:00:00",
+      "opening_date": "2026-08-29 08:00:00",
+      "closing_date": "2026-08-29 08:00:00",
+      "invitation_time": "2026-08-21 12:34:54"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-28",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-29 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "validity_days": 60,
+    "validity_until": "2026-10-28",
+    "submission_deadline": "2026-08-29T08:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:23:00+05:30",
+  "item_count": 11,
+  "technical_item_count": 11,
+  "annexure_item_count": 11,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "CLUTCH PLATE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Clutch Plate",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Asian",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Clutch Plate\n6 MONTHS WARRENTY\nMandatory\nAsian\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "PRESSURE PLATE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Pressure Plate",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Asian",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Pressure Plate\n6 MONTHS WARRENTY\nMandatory\nAsian\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "RELEASE BEARING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Release Bearing",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "NTN",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Release Bearing\n6 MONTHS WARRENTY\nMandatory\nNTN\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "AXLE OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Axle Oil Seal",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "NOK",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Axle Oil Seal\n6 MONTHS WARRENTY\nMandatory\nNOK\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "REAR CRANK OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear Crank Oil Seal",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Genuine",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Rear Crank Oil Seal\n6 MONTHS WARRENTY\nMandatory\nGenuine\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "TOP SHAFT OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Top shaft oil seal",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Top shaft oil seal\n6 MONTHS WARRENTY\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "CLUTCH MASTER PUMP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Clutch Master Pump",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Asian",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Clutch Master Pump\n6 MONTHS WARRENTY\nMandatory\nAsian\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "CLUTCH SAVE PUMP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Clutch Save Pump",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Asian",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Clutch Save Pump\n6 MONTHS WARRENTY\nMandatory\nAsian\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "GEAR BOX UNDER FRONT MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "GEAR BOX UNDER FRONT MOUNT",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "GEAR BOX UNDER FRONT\nMOUNT\n6 MONTHS WARRENTY\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "GEAR BOX UNDER REAR MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "GEAR BOX UNDER REAR MOUNT",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "GEAR BOX UNDER REAR\nMOUNT\n6 MONTHS WARRENTY\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "ENGINE TOP MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Engine Top Mount",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Engine Top Mount\n6 MONTHS WARRENTY\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PURCHASING SPARES FOR MITSUBISHI LANCER CS1 CAR UHA-16082 EN-4G13JQ7698 CH-JMYSNCSIA89C05094 401/CAR/26/417"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "401/CAR/26/417"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-21 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-29 08:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-29 08:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260821105679.pdf",
+      "role": "main",
+      "page_count": 12,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

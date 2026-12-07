@@ -1,0 +1,190 @@
+{
+  "ocid": "ocds-promise-lk-20260903107768",
+  "id": "20260903107768-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000387",
+      "name": "National Water Supply & Drainage Board RSC - Central",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000387"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-UNKNOWN",
+      "name": "METROPOLITAN TECHNOLOGIES (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "-"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000387",
+    "name": "National Water Supply & Drainage Board RSC - Central"
+  },
+  "tender": {
+    "id": "20260903107768",
+    "title": "QUOTATION FOR SUPPLY & DELIVERY OF CANON ORIGINAL TONER FOR RSC-C STORES AT KUNDASALE",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000387",
+      "name": "National Water Supply & Drainage Board RSC - Central"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-09T13:45:00+05:30",
+      "endDate": "2026-09-16T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "TONER CANON 052 IMAGE CLASS LBP 214 DW",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": "PLEASE SPECIFY",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Kundasale",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "MODEL",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "BRAND",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "TONER SHOULD BE ORIGINAL, NOT COMPETIBLE",
+              "required_specification": "ORIGINAL",
+              "mandatory": true
+            },
+            {
+              "component": "PRINT COUNT",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW15032-01-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW15032-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-UNKNOWN",
+          "name": "METROPOLITAN TECHNOLOGIES (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 147150.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW15032",
+        "contract_file_no": "RSC-C/SUP(1)/2026/28(02)",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 147150.0,
+        "lkr_column_value": 147150.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 49050.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "RSC-C/SUP(1)/2026/28 (02)",
+    "funding": "Local",
+    "opening_date": "2026-09-16T14:00:00+05:30",
+    "invitation_time": "2026-09-09T12:20:45+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-12-15",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board RSC - Central",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-15",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 3 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-16 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-16 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements None Annexure-2 # Factor Proof Document Mandatory 1 SHOULD DELIVER TO RSC CENTRAL STORES - KUNDASALE Yes Yes 2 Liquidated damages for any delay will be 1% of the contract per week, not exceeding 10% of the total contract value Yes Yes 3 ORIGINAL TONER Yes Yes"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 49050.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.01,
+    "total_award_value_lkr": 147150.0
+  }
+}

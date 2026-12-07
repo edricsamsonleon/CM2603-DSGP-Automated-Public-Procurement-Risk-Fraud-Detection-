@@ -1,0 +1,179 @@
+{
+  "ocid": "ocds-promise-lk-20260805102437",
+  "id": "20260805102437-compiled",
+  "date": "2026-11-09T11:35:27+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000959",
+      "name": "Department of Sri Lanka Railways - Transportation Sub- department - Colombo",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000959"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-63519",
+      "name": "Dumindu Industries & Printers (Private) Limited",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 63519"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000959",
+    "name": "Department of Sri Lanka Railways - Transportation Sub- department - Colombo"
+  },
+  "tender": {
+    "id": "20260805102437",
+    "title": "Procurement of A4 Paper 250 Pkt GSM 70",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000959",
+      "name": "Department of Sri Lanka Railways - Transportation Sub- department - Colombo"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-25T16:00:00+05:30",
+      "endDate": "2026-09-01T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "A4 PAPER PACKETS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30199000-0",
+          "description": "Paper stationery and other items"
+        },
+        "quantity": 250.0,
+        "unit": {
+          "name": "Packet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 10",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "A4 Printing Paper",
+              "required_specification": "250 Packets (500 Papers per Packet)",
+              "mandatory": true
+            },
+            {
+              "component": "GSM",
+              "required_specification": "70",
+              "mandatory": true
+            },
+            {
+              "component": "colour",
+              "required_specification": "White",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 17
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14022-01-bids",
+        "measure": "bids",
+        "value": 17
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14022-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-63519",
+          "name": "Dumindu Industries & Printers (Private) Limited"
+        }
+      ],
+      "value": {
+        "amount": 179750.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14022",
+        "contract_file_no": "TG 01/Quotation 01/2026",
+        "lot_no": "Lot",
+        "original_currency": "LKR",
+        "original_value": 179750.0,
+        "lkr_column_value": 179750.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V007662 - Dumindu Industries & Printers (Private) Limited",
+        "remarks": "A4 Paper GSM 70 Pkt 250 - Rs. 179,750.00 (Without TAX)",
+        "beneficial_owners": null,
+        "unit_price": 719.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "TG 01/Quotation 01/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-01T10:00:00+05:30",
+    "invitation_time": "2026-08-25T15:34:57+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-10-01",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-01",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-01 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 719.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.75,
+    "total_award_value_lkr": 179750.0
+  }
+}

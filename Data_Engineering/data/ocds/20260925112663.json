@@ -1,0 +1,209 @@
+{
+  "ocid": "ocds-promise-lk-20260925112663",
+  "id": "20260925112663-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001072",
+      "name": "National Programme For Tuberculosis Control And Chest Diseases",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001072"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-126980",
+      "name": "ATECH TECHNOLOGY SOLUTION (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 126980"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001072",
+    "name": "National Programme For Tuberculosis Control And Chest Diseases"
+  },
+  "tender": {
+    "id": "20260925112663",
+    "title": "PROCUREMENT FOR LAPTOP COMPUTERS",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001072",
+      "name": "National Programme For Tuberculosis Control And Chest Diseases"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-25T16:30:00+05:30",
+      "endDate": "2026-10-05T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "LAPTOPS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "no"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "03 years comprehensive",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 05",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Processor",
+              "required_specification": "Intel Core i7 or equivalent/higher-performance processor, with minimum 10 cores and 12 threads, 12 MB cache, and maximum turbo frequency of 5.0 GHz or higher, or equivalent/higher overall performance.",
+              "mandatory": true
+            },
+            {
+              "component": "Memory",
+              "required_specification": "16 GB DDR5 RAM or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Hard Drive",
+              "required_specification": "512 GB SSD or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Network and Communication",
+              "required_specification": "Wi-Fi , Bluetooth",
+              "mandatory": true
+            },
+            {
+              "component": "Operating System",
+              "required_specification": "Windows 11 Professional 64-bit or higher/current equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Ports",
+              "required_specification": "Minimum USB 3.0, USB 2.0, HDMI, and audio input/output",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "03 years comprehensive",
+              "mandatory": true
+            },
+            {
+              "component": "Product Literature",
+              "required_specification": "product literature/ data sheet shall be provided",
+              "mandatory": true
+            },
+            {
+              "component": "Manufacture authorization",
+              "required_specification": "Manufacture authorization shall be provided",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 11
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14666-01-bids",
+        "measure": "bids",
+        "value": 11
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14666-01",
+      "status": "active",
+      "date": "2026-10-20T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-126980",
+          "name": "ATECH TECHNOLOGY SOLUTION (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 1036500.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14666",
+        "contract_file_no": "NPTCCD/IT/2026/10",
+        "lot_no": "Supply of 03 Laptop Computers",
+        "original_currency": "LKR",
+        "original_value": 1036500.0,
+        "lkr_column_value": 1036500.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "ATECH TECHNOLOGY SOLUTION (PVT) LTD was selected for the supply of 03 laptop computers at a contract value of LKR 1,036,500.00 excluding VAT, being the lowest evaluated quotation. The quotation was found technically responsive, and all requirements were verified in accordance with the procurement requirements.",
+        "beneficial_owners": null,
+        "unit_price": 345500.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": null,
+    "funding": "Local",
+    "opening_date": "2026-10-05T14:00:00+05:30",
+    "invitation_time": "2026-09-25T16:02:27+05:30",
+    "validity_days": 90,
+    "validity_until": "2027-01-03",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2027-01-03",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-05 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Annexure-2 Annexure-2 # Factor Proof Document Mandatory 1 Work shop Facilities Yes Yes 2 Technical Staff Yes Yes 3 Manufacture authorization letter Yes No"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 345500.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 9.896,
+    "total_award_value_lkr": 1036500.0
+  }
+}

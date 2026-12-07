@@ -1,0 +1,295 @@
+{
+  "ocid": "ocds-promise-lk-20260818105137",
+  "id": "20260818105137-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000651"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA96619",
+      "name": "LIGHT GREEN TECHNOLOGY",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA96619"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000651",
+    "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+  },
+  "tender": {
+    "id": "20260818105137",
+    "title": "PURCHASING SPARES FOR VOLTAS BTU 12000 AIR CONDITIONER SN-4512578F21CBO1200 401/AC/26/383",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-18T15:15:00+05:30",
+      "endDate": "2026-08-26T08:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "BTU 12000 COMPRESSOR(R32)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "42124300-7",
+          "description": "Parts of air or vacuum pumps, of air or gas compressors"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "BTU 12000 COMPRESSOR(R32)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "35 UF CAPACITOR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "42124300-7",
+          "description": "Parts of air or vacuum pumps, of air or gas compressors"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "35 UF CAPACITOR",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "2.5 UF CAPACITOR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "42124300-7",
+          "description": "Parts of air or vacuum pumps, of air or gas compressors"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "2.5 UF CAPACITOR",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "P.C.B BORD",
+        "classification": {
+          "scheme": "CPV",
+          "id": "42124300-7",
+          "description": "Parts of air or vacuum pumps, of air or gas compressors"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "P.C.B BORD",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "COMPRESSOR WIRE SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "42124300-7",
+          "description": "Parts of air or vacuum pumps, of air or gas compressors"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "COMPRESSOR WIRE SET",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5,
+    "lots": [
+      {
+        "id": "lot-5",
+        "title": "Lot 5"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14028-01-bids",
+        "measure": "bids",
+        "value": 5,
+        "relatedLot": "lot-5"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14028-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA96619",
+          "name": "LIGHT GREEN TECHNOLOGY"
+        }
+      ],
+      "value": {
+        "amount": 40190.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14028",
+        "contract_file_no": "401/AC/26/383",
+        "lot_no": "05",
+        "original_currency": "LKR",
+        "original_value": 40190.0,
+        "lkr_column_value": 47424.2,
+        "value_flag": "vat_added_suspected",
+        "value_formula": null,
+        "local_agent": "V003455 - LIGHT GREEN TECHNOLOGY",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-5"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "401/AC/26/383",
+    "funding": "Local",
+    "opening_date": "2026-08-26T08:00:00+05:30",
+    "invitation_time": "2026-08-18T15:04:55+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-10-25",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-25",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-26 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 5,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 1,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.698,
+    "total_award_value_lkr": 40190.0
+  }
+}

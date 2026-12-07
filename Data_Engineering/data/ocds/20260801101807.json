@@ -1,0 +1,359 @@
+{
+  "ocid": "ocds-promise-lk-20260801101807",
+  "id": "20260801101807-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000350"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-UNKNOWN",
+      "name": "Abans PLC",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "-"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000350",
+    "name": "National Water Supply & Drainage Board"
+  },
+  "tender": {
+    "id": "20260801101807",
+    "title": "SUPPLY & DELIVERY OF 05 NOS AIR COOLER & 03 NOS PEDESTAL FAN-HS/Q/2026/335",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-04T18:30:00+05:30",
+      "endDate": "2026-08-12T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "SUPPLY & DELIVERY OF AIR COOLER - FLOOR STANDING WITH CASTOR WHEELS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "MINIMUM 12 MONTHS WARRANTY FROM THE DATE OF DELIVERY",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "TYPE",
+              "required_specification": "FLOOR STANDING WITH CASTOR WHEELS",
+              "mandatory": true
+            },
+            {
+              "component": "RATED VOLTAGE",
+              "required_specification": "220-240 V",
+              "mandatory": true
+            },
+            {
+              "component": "FREQUENCY",
+              "required_specification": "50 Hz",
+              "mandatory": true
+            },
+            {
+              "component": "POWER CONSUMPTION",
+              "required_specification": "80-150 W",
+              "mandatory": true
+            },
+            {
+              "component": "AIR DELIVERY",
+              "required_specification": "1000-2000 m3/hr",
+              "mandatory": true
+            },
+            {
+              "component": "TANK CAPACITY",
+              "required_specification": "12-25 LITERS",
+              "mandatory": true
+            },
+            {
+              "component": "WATER LEVEL INDICATOR",
+              "required_specification": "REQUIRED",
+              "mandatory": true
+            },
+            {
+              "component": "ICE CHAMBER",
+              "required_specification": "REQUIRED",
+              "mandatory": true
+            },
+            {
+              "component": "REMOTE CONTROL",
+              "required_specification": "REQUIRED",
+              "mandatory": true
+            },
+            {
+              "component": "WARRANTY",
+              "required_specification": "MINIMUM 12 MONTHS WARRANTY FROM THE DATE OF DELIVERY",
+              "mandatory": true
+            },
+            {
+              "component": "BRAND NAME",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "PLEASE SUBMIT CATALOGUE",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "SUPPLY & DELIVERY OF PEDESTAL FAN - FLOOR MOUNTED , HEIGHT ADJUSTABLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "MINIMUM 12 MONTHS WARRANTY FROM THE DATE OF DELIVERY",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "FAN TYPE",
+              "required_specification": "PEDESTAL (FLOOR MOUNTED, HEIGHT ADJUSTABLE)",
+              "mandatory": true
+            },
+            {
+              "component": "RATED VOLTAGE",
+              "required_specification": "220-240 V",
+              "mandatory": true
+            },
+            {
+              "component": "FREQUENCY",
+              "required_specification": "50 Hz",
+              "mandatory": true
+            },
+            {
+              "component": "POWER CONSUMPTION",
+              "required_specification": "50-75 W",
+              "mandatory": true
+            },
+            {
+              "component": "SPEED",
+              "required_specification": "1200-1300 rpm",
+              "mandatory": true
+            },
+            {
+              "component": "AIR DELIVERY",
+              "required_specification": "MINIMUM 60-80 m3/min",
+              "mandatory": true
+            },
+            {
+              "component": "DIAMETER",
+              "required_specification": "16''-18''",
+              "mandatory": true
+            },
+            {
+              "component": "NUMBER OF BLADES",
+              "required_specification": "3",
+              "mandatory": true
+            },
+            {
+              "component": "MOTOR",
+              "required_specification": "COPPER",
+              "mandatory": true
+            },
+            {
+              "component": "BLADE MATERIAL",
+              "required_specification": "ALUMINIUM / ABS PLASTIC",
+              "mandatory": true
+            },
+            {
+              "component": "OSCILLATION",
+              "required_specification": "AUTOMATIC HORIZONTAL OSCILLATION",
+              "mandatory": true
+            },
+            {
+              "component": "SPEED LEVELS",
+              "required_specification": "MINIMUM 3 SPEED LEVELS",
+              "mandatory": true
+            },
+            {
+              "component": "NOISE LEVEL",
+              "required_specification": "? 65 dB IN MAXIMUM SPEED",
+              "mandatory": true
+            },
+            {
+              "component": "WARRANTY",
+              "required_specification": "MINIMUM 12 MONTHS WARRANTY FROM THE DATE OF DELIVERY",
+              "mandatory": true
+            },
+            {
+              "component": "BRAND NAME",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "PLEASE SUBMIT CATALOGUE",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 2
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW13925-01-bids",
+        "measure": "bids",
+        "value": 2
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW13925-01",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-UNKNOWN",
+          "name": "Abans PLC"
+        }
+      ],
+      "value": {
+        "amount": 207900.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13925",
+        "contract_file_no": "HS/Q/2026/335",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 207900.0,
+        "lkr_column_value": 207900.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "HS/Q/2026/335",
+    "funding": "Local",
+    "opening_date": "2026-08-12T14:00:00+05:30",
+    "invitation_time": "2026-08-04T18:20:27+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-10",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Security amount of Rs. 3,082.37 valid of 91 days or Uploaded duly filled declaration forms as per uploaded other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs. 3,082.37 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Please find BOQ, Specification and General Conditions other related document",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "further information please contact AGM (MDTD) - 011- 2108444",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-10",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-12 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-12 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.812,
+    "total_award_value_lkr": 207900.0
+  }
+}

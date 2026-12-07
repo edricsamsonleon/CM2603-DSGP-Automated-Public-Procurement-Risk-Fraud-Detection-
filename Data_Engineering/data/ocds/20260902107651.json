@@ -1,0 +1,1006 @@
+{
+  "ocid": "ocds-promise-lk-20260902107651",
+  "id": "20260902107651-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000426"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-P-203390",
+      "name": "Siemen Trading Company",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/P 203390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-NCP0025",
+      "name": "Mahajana Hardware",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "NCP0025"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-96390",
+      "name": "ASP Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/96390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA80313",
+      "name": "TESCO INTERNATIONAL",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA80313"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00266207",
+      "name": "Pahansana Engineering (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00266207"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000426",
+    "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+  },
+  "tender": {
+    "id": "20260902107651",
+    "title": "SUPPLY OF ELECTRICAL ITEMS (387)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-09T14:00:00+05:30",
+      "endDate": "2026-09-17T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Surface Mount Enclosure Box 12 way (with bus bar) (Polycrome or substantially equivalent)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 9.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "10\" Plastic cable tie (100 pkt)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 9.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "10A/SP/MCB (Orange or substantially equivalent)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 52.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "13 Amp Switched Socket outlet (Orange or substantially equivalent)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 166.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "16A/SP/MCB (Orange or substantially equivalent)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 34.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "2\" 2 1/2\" D Insulator Bobin (complete)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 18.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "25 x 16 mm (1\"x3/4\") PVC Casing (4m length)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 496.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "3 gang sunk switch (Orange or substantially equivalent)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 9.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "3/4\" Dia PVC Flexible Conduit",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 414.0,
+        "unit": {
+          "name": "Mtr"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "3/4\" Insulating tape roll",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 43.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "3'-0\" long Ceiling fan pole",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 66.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "32A/30mA/DP/RCCB (Orange or substantially equivalent)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "32A/DP/MCB (Orange or substantially equivalent)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 9.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "4 gang sunk switch (Orange or substantially equivalent)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 41.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "4\"x4\" Plastic sunk box",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 272.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "40A/30mA/DP/RCCB (Orange or substantially equivalent)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 7.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "5 Amp connector bars (6 pair bar)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "18",
+        "description": "Ceiling rose",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 198.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "19",
+        "description": "Earth electrode complete set 16mm dia. 1500mm long",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 9.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "20",
+        "description": "Plastic round block",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 198.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "-",
+              "required_specification": "-",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 13
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14738-01-bids",
+        "measure": "bids",
+        "value": 13
+      },
+      {
+        "id": "AW14738-02-bids",
+        "measure": "bids",
+        "value": 13
+      },
+      {
+        "id": "AW14738-03-bids",
+        "measure": "bids",
+        "value": 13
+      },
+      {
+        "id": "AW14738-04-bids",
+        "measure": "bids",
+        "value": 13
+      },
+      {
+        "id": "AW14738-05-bids",
+        "measure": "bids",
+        "value": 13
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14738-01",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-P-203390",
+          "name": "Siemen Trading Company"
+        }
+      ],
+      "value": {
+        "amount": 143840.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14738",
+        "contract_file_no": "DES/04/2026/100 (387)",
+        "lot_no": "1-20",
+        "original_currency": "LKR",
+        "original_value": 143840.0,
+        "lkr_column_value": 143840.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 20, (7) was awarded.",
+        "beneficial_owners": [
+          {
+            "name": "Viyapuri Subakaram",
+            "ownership_percent": 100.0
+          }
+        ],
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14738-02",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-NCP0025",
+          "name": "Mahajana Hardware"
+        }
+      ],
+      "value": {
+        "amount": 52140.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14738",
+        "contract_file_no": "DES/04/2026/100 (387)",
+        "lot_no": "1-20",
+        "original_currency": "LKR",
+        "original_value": 52140.0,
+        "lkr_column_value": 52140.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 20, (11) was awarded.",
+        "beneficial_owners": [
+          {
+            "name": "Thaul Hameed Mohomed Nazeer",
+            "ownership_percent": 100.0
+          }
+        ],
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14738-03",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-96390",
+          "name": "ASP Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 171527.26,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14738",
+        "contract_file_no": "DES/04/2026/100 (387)",
+        "lot_no": "1-20",
+        "original_currency": "LKR",
+        "original_value": 171527.26,
+        "lkr_column_value": 171527.26,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 20, (3,4,5,12,13,17,20) were awarded.",
+        "beneficial_owners": [
+          {
+            "name": "Manamperi Gamaathige Yamuna Kumudu Kumari",
+            "ownership_percent": 100.0
+          }
+        ],
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14738-04",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA80313",
+          "name": "TESCO INTERNATIONAL"
+        }
+      ],
+      "value": {
+        "amount": 79578.92,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14738",
+        "contract_file_no": "DES/04/2026/100 (387)",
+        "lot_no": "1-20",
+        "original_currency": "LKR",
+        "original_value": 79578.92,
+        "lkr_column_value": 79578.92,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 20, (2,6,9,10,15,18,19) were awarded.",
+        "beneficial_owners": [
+          {
+            "name": "Rajarathnam Krishna Kumar",
+            "ownership_percent": 100.0
+          }
+        ],
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14738-05",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00266207",
+          "name": "Pahansana Engineering (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 79326.88,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14738",
+        "contract_file_no": "DES/04/2026/100 (387)",
+        "lot_no": "1-20",
+        "original_currency": "LKR",
+        "original_value": 79326.88,
+        "lkr_column_value": 79326.88,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 20, (1,8,14,16) were awarded.",
+        "beneficial_owners": [
+          {
+            "name": "Kanapaddala Gamage Amila Madushanka",
+            "ownership_percent": 100.0
+          }
+        ],
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "DES/04/2026/100 (387)",
+    "funding": "Local",
+    "opening_date": "2026-09-17T10:00:00+05:30",
+    "invitation_time": "2026-09-09T14:00:39+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-11-05",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-11-05",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-17 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [
+      "AW14738: dropped popup sub-row that is not a lot (beneficial owner)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (beneficial owner)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (beneficial owner)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (beneficial owner)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (beneficial owner)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)",
+      "AW14738: dropped popup sub-row that is not a lot (fragment)"
+    ],
+    "notice_json_format": "notice",
+    "item_count": 20,
+    "award_count": 5,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.833,
+    "total_award_value_lkr": 526413.06
+  }
+}

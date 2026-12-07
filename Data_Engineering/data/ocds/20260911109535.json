@@ -1,0 +1,299 @@
+{
+  "ocid": "ocds-promise-lk-20260911109535",
+  "id": "20260911109535-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000090",
+      "name": "Department of Education, Central Province",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000090"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W99232",
+      "name": "E & S PRINT SOLUTIONS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W99232"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV9585",
+      "name": "Napco (Pvt.) Ltd.",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV9585"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000090",
+    "name": "Department of Education, Central Province"
+  },
+  "tender": {
+    "id": "20260911109535",
+    "title": "Printing of Grade 5 English Hand Book and Grade 11 English Practice paper-2026",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000090",
+      "name": "Department of Education, Central Province"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-11T14:45:00+05:30",
+      "endDate": "2026-09-18T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "GRADE 5 ENGLISH HAND BOOK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "22000000-0",
+          "description": "Printed matter and related products"
+        },
+        "quantity": 43000.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Number of Pages",
+              "required_specification": "30 (including front page) refer attached PDF for more details",
+              "mandatory": true
+            },
+            {
+              "component": "Size of the Book",
+              "required_specification": "A4",
+              "mandatory": true
+            },
+            {
+              "component": "Middle pages",
+              "required_specification": "60 gsm (including colour)",
+              "mandatory": true
+            },
+            {
+              "component": "Front Page",
+              "required_specification": "200 gsm (including colour)",
+              "mandatory": true
+            },
+            {
+              "component": "Binding",
+              "required_specification": "Centre Wire",
+              "mandatory": true
+            },
+            {
+              "component": "Number of Pages",
+              "required_specification": "43000",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "GRADE 11 ENGLISH PRACTICE PAPER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "22000000-0",
+          "description": "Printed matter and related products"
+        },
+        "quantity": 44000.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Number of Pages",
+              "required_specification": "3 pages from A3 (bothside printing) Refer Attached PDF for more details",
+              "mandatory": true
+            },
+            {
+              "component": "Quantity",
+              "required_specification": "44000",
+              "mandatory": true
+            },
+            {
+              "component": "Paper",
+              "required_specification": "70 gsm bank paper",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "Black Colour- few Small black and white pictures included",
+              "mandatory": true
+            },
+            {
+              "component": "Package",
+              "required_specification": "Minimum 100 gsm Craft Paper",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5,
+    "lots": [
+      {
+        "id": "lot-2",
+        "title": "Lot 2"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14787-01-bids",
+        "measure": "bids",
+        "value": 5
+      },
+      {
+        "id": "AW15009-01-bids",
+        "measure": "bids",
+        "value": 5,
+        "relatedLot": "lot-2"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14787-01",
+      "status": "active",
+      "date": "2026-10-12T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W99232",
+          "name": "E & S PRINT SOLUTIONS"
+        }
+      ],
+      "value": {
+        "amount": 792000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14787",
+        "contract_file_no": "මප/අධ්‍යා/මු/08/15/ENGLISH/2026",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 792000.0,
+        "lkr_column_value": 792000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW15009-01",
+      "status": "active",
+      "date": "2026-10-12T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV9585",
+          "name": "Napco (Pvt.) Ltd."
+        }
+      ],
+      "value": {
+        "amount": 2290610.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW15009",
+        "contract_file_no": "මප/අධ්‍ය/මු/08/08/15/English/2026",
+        "lot_no": "2",
+        "original_currency": "LKR",
+        "original_value": 2290610.0,
+        "lkr_column_value": 2290610.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-2"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "5/F08/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-18T10:00:00+05:30",
+    "invitation_time": "2026-09-11T14:42:50+05:30",
+    "validity_days": 77,
+    "validity_until": "2026-12-04",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 77 days from the date of e-Quotation Closing, till 2026-12-04",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-18 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.802,
+    "total_award_value_lkr": 3082610.0
+  }
+}

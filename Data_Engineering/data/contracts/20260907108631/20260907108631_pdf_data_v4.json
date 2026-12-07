@@ -1,0 +1,229 @@
+{
+  "ref_no": "20260907108631",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchase of 19 Nos. Heavy - Duty Ceiling Fans",
+    "quotation_no": "STF/LOG/P/359/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-07T21:00:00+05:30",
+    "opening_date": "2026-09-15T10:30:00+05:30",
+    "closing_date": "2026-09-15T10:30:00+05:30",
+    "invitation_time": "2026-09-07T20:48:33+05:30",
+    "ref_no": "20260907108631",
+    "dates_original": {
+      "submission_start": "2026-09-07 21:00:00",
+      "opening_date": "2026-09-15 10:30:00",
+      "closing_date": "2026-09-15 10:30:00",
+      "invitation_time": "2026-09-07 20:48:33"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-14",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-15 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-14",
+    "submission_deadline": "2026-09-15T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:55:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Heavy - Duty Ceiling Fans",
+      "cpv_code": "39000000-2",
+      "quantity": 19.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum of 02 Years Comprehensive Local Agent Warranty against manufacturing defects.",
+      "warranty_months": 24,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "KDK N56RG or Equal.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "To be stated by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "To be stated by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Fan Size / Sweep Size",
+          "required_specification": "56 inches (1400 mm).",
+          "mandatory": false
+        },
+        {
+          "component": "Number of Blades",
+          "required_specification": "03 Blades.",
+          "mandatory": true
+        },
+        {
+          "component": "Blade Material",
+          "required_specification": "High-grade, aerodynamically designed Steel Blades / Rust-proof sheet steel blades for maximum air delivery.",
+          "mandatory": true
+        },
+        {
+          "component": "Motor Type",
+          "required_specification": "Heavy-duty, condenser motor equipped with a permanently lubricated double ball bearing assembly ensuring durable and noiseless operation.",
+          "mandatory": true
+        },
+        {
+          "component": "Color & Finish",
+          "required_specification": "White with standard factory central body markings. Clean, glossy, and scratch-resistant finish.",
+          "mandatory": true
+        },
+        {
+          "component": "Speed Regulator",
+          "required_specification": "Must be supplied complete with a genuine, high- quality, compact wall-mounted 5-Speed Regulator (Condenser / Capacitor controlled type).",
+          "mandatory": true
+        },
+        {
+          "component": "Power Consumption",
+          "required_specification": "Highly energy-efficient: High Speed: Maximum 75W | Low Speed: 15W.",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Speed (RPM)",
+          "required_specification": "High Speed: 275 RPM (±10# standard tolerance) | Low Speed: 109 RPM.",
+          "mandatory": true
+        },
+        {
+          "component": "Air Delivery",
+          "required_specification": "High capacity air delivery of not less than 225 m³/min.",
+          "mandatory": true
+        },
+        {
+          "component": "Net Weight",
+          "required_specification": "Total net weight of the fan assembly must be 5.6 Kg (to ensure authentic heavy-duty copper-wound motor build quality).",
+          "mandatory": true
+        },
+        {
+          "component": "Operating Voltage",
+          "required_specification": "220V - 230V AC, Single Phase, 50Hz.",
+          "mandatory": true
+        },
+        {
+          "component": "Triple Safety Features",
+          "required_specification": "The offered model must strictly incorporate the following factory-fitted safety mechanisms:1. Safety Wire / Cable: High tensile safety wire securing the fan motor to the ceiling hook.2. Cut-off Safety Switch: Automatically cuts off power supply in case of shaft breakage or severe wobbling.3. Thermal Safety Fuse: Protects the motor from overheating and unexpected current surges.",
+          "mandatory": true
+        },
+        {
+          "component": "Product Photograph",
+          "required_specification": "Bidders must submit a clear photograph of the offered model along with the bid.",
+          "mandatory": true
+        },
+        {
+          "component": "warranty",
+          "required_specification": "Minimum of 02 Years Comprehensive Local Agent Warranty against manufacturing defects.",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacturer's Authorization",
+          "required_specification": "A valid Manufacturer's Authorization Letter or an official authorized dealership certificate obtained from the original manufacturer or their principal local agent must be submitted along with the bid.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nKDK N56RG or Equal.\nMandatory\nCountry Of\nOrigin\nTo be stated by the bidder\nMandatory\nCountry Of\nManufacture\nTo be stated by the bidder\nMandatory\nFan Size / Sweep\nSize\n56 inches (1400 mm).\nNon Mandatory\nNumber of\nBlades\n03 Blades.\nMandatory\nBlade Material\nHigh-grade, aerodynamically designed Steel Blades /\nRust-proof sheet steel blades for maximum air\ndelivery.\nMandatory\nMotor Type\nHeavy-duty, condenser motor equipped with a\npermanently lubricated double ball bearing assembly\nensuring durable and noiseless operation.\nMandatory\nColor & Finish\nWhite with standard factory central body markings.\nClean, glossy, and scratch-resistant finish.\nMandatory\nSpeed Regulator\nMust be supplied complete with a genuine, high-\nquality, compact wall-mounted 5-Speed Regulator\n(Condenser / Capacitor controlled type).\nMandatory\nPower\nConsumption\nHighly energy-efficient: High Speed: Maximum 75W\n| Low Speed: 15W.\nMandatory\nRated Speed\n(RPM)\nHigh Speed: 275 RPM (±10# standard tolerance) |\nLow Speed: 109 RPM.\nMandatory\nAir Delivery\nHigh capacity air delivery of not less than 225 m³/min.\nMandatory\nNet Weight\nTotal net weight of the fan assembly must be 5.6 Kg\n(to ensure authentic heavy-duty copper-wound motor\nbuild quality).\nMandatory\nOperating\nVoltage\n220V - 230V AC, Single Phase, 50Hz.\nMandatory\nTriple Safety\nFeatures\nThe offered model must strictly incorporate the\nfollowing factory-fitted safety mechanisms:1. Safety\nWire / Cable: High tensile safety wire securing the\nfan motor to the ceiling hook.2. Cut-off Safety\nSwitch: Automatically cuts off power supply in case\nof shaft breakage or severe wobbling.3. Thermal\nSafety Fuse: Protects the motor from overheating and\nunexpected current surges.\nMandatory\n\nProduct\nPhotograph\nBidders must submit a clear photograph of the offered\nmodel along with the bid.\nMandatory\nwarranty\nMinimum of 02 Years Comprehensive Local Agent\nWarranty against manufacturing defects.\nMandatory\nSample\nTo Be Provided When Requested\nMandatory\nManufacturer's\nAuthorization\nA valid Manufacturer's Authorization Letter or an\nofficial authorized dealership certificate obtained\nfrom the original manufacturer or their principal local\nagent must be submitted along with the bid.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of 19 Nos. Heavy - Duty Ceiling Fans"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/359/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 21:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-15 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-15 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39000000-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260907108631.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

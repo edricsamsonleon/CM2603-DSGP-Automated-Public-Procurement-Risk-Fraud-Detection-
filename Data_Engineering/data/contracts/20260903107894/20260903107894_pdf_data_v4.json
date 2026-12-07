@@ -1,0 +1,410 @@
+{
+  "ref_no": "20260903107894",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "title": "SUPPLY OF TOOLS & MECHANICAL ENGINERING & ACCESSORIES (220-A)",
+    "quotation_no": "DES/04/2026/100(220-A)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-08T15:00:00+05:30",
+    "opening_date": "2026-09-16T10:00:00+05:30",
+    "closing_date": "2026-09-16T10:00:00+05:30",
+    "invitation_time": "2026-09-08T14:58:08+05:30",
+    "ref_no": "20260903107894",
+    "dates_original": {
+      "submission_start": "2026-09-08 15:00:00",
+      "opening_date": "2026-09-16 10:00:00",
+      "closing_date": "2026-09-16 10:00:00",
+      "invitation_time": "2026-09-08 14:58:08"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-11-04",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-16 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "validity_days": 49,
+    "validity_until": "2026-11-04",
+    "submission_deadline": "2026-09-16T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 14 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:41:00+05:30",
+  "item_count": 8,
+  "technical_item_count": 8,
+  "annexure_item_count": 8,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Slotted Screw Bit",
+      "cpv_code": "44000000-0",
+      "quantity": 5.0,
+      "unit": "Set",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "INGCO , Stanley or substantially Equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Drive size",
+          "required_specification": "1/4\" hex shank",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Chrome Vanadium",
+          "mandatory": true
+        },
+        {
+          "component": "Tip design",
+          "required_specification": "Flat blade",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "INGCO , Stanley or substantially Equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Drive size\n1/4\" hex shank\nMandatory\nMaterial\nChrome Vanadium\nMandatory\nTip design\nFlat blade\nMandatory\nBrand\nINGCO , Stanley or\nsubstantially Equivalent\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Pipe Wrench 13\" (325mm)",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "INGCO , Stanley or substantially Equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Material",
+          "required_specification": "Forged carbon steel",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "INGCO , Stanley or substantially Equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Material\nForged carbon steel\nMandatory\nBrand\nINGCO , Stanley or\nsubstantially Equivalent\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Cable Lug Rotating Die Crimping Tool for AWG Wire Copper Lugs, Heavy Duty Crimper for Copper Ring Terminals Battery Cable - HX-50B - 6-70mm2 - INGCO or substantially eql - Size 6mm to 120mm",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "-",
+          "required_specification": "-",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "-\n-\nNon Mandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "SS Drill Bits Set- 19 Pcs- 1-12mm (Steel Box) - Hilty , PE+ or substantially Equivalent",
+      "cpv_code": "44000000-0",
+      "quantity": 4.0,
+      "unit": "Set",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "-",
+          "required_specification": "-",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "-\n-\nNon Mandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Offset Ring Spanner Set (12 Pcs, 6-32mm) Toptul or substantially Equivalent",
+      "cpv_code": "44000000-0",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "-",
+          "required_specification": "-",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "-\n-\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "Socket Set (Socket Sizes: 8 mm to 32 mm/ Material: Chrome vanadium steel) Toptul or substantially Equivalent",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "-",
+          "required_specification": "-",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "-\n-\nNon Mandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "Bearing Puller (Type: Mechanical puller 3-jaw/ SIZE: 8\" / 200MM) - Toptul or substantially Equivalent",
+      "cpv_code": "44000000-0",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "-",
+          "required_specification": "-",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "-\n-\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "Hydrolic Jack",
+      "cpv_code": "44000000-0",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "INGCO or substantially Equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Lifting capacity",
+          "required_specification": "2 ton",
+          "mandatory": true
+        },
+        {
+          "component": "Maximum lifting height",
+          "required_specification": "up to 500 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Operation",
+          "required_specification": "Manual hydraulic pump",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "INGCO or substantially Equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Lifting capacity\n2 ton\nMandatory\nMaximum lifting height\nup to 500 mm\nMandatory\nOperation\nManual hydraulic pump\nMandatory\nBrand\nINGCO or substantially\nEquivalent\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY OF TOOLS & MECHANICAL ENGINERING & ACCESSORIES (220-A)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DES/04/2026/100(220-A)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-08 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-16 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-16 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Note"
+  ],
+  "documents": [
+    {
+      "filename": "20260903107894.pdf",
+      "role": "main",
+      "page_count": 12,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Note (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,200 @@
+{
+  "ocid": "ocds-promise-lk-2026061292754",
+  "id": "2026061292754-compiled",
+  "date": "2026-11-09T11:35:24+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000715",
+      "name": "Anti Filariasis Campaign",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000715"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00257125",
+      "name": "Avanru International (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00257125"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000715",
+    "name": "Anti Filariasis Campaign"
+  },
+  "tender": {
+    "id": "2026061292754",
+    "title": "Procurement of 100 nos of \"Double A\" Photocopy Bundles",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000715",
+      "name": "Anti Filariasis Campaign"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-06-12T17:15:00+05:30",
+      "endDate": "2026-06-17T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PROCUREMENT OF 100 NOS OF \"DOUBLE A\" PHOTOCOPY BUNDLES",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Pack"
+        },
+        "promise": {
+          "brand": "\"Double A\" (Machine specific)",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 05",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Name of Item",
+              "required_specification": "Photocopy Paper Bundle",
+              "mandatory": true
+            },
+            {
+              "component": "Qty",
+              "required_specification": "100 Bundles",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "\"Double A\" (Machine specific)",
+              "mandatory": true
+            },
+            {
+              "component": "GSM",
+              "required_specification": "80 gsm",
+              "mandatory": true
+            },
+            {
+              "component": "Sheet size",
+              "required_specification": "A 4 size (210 mm x 297 mm)",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14648-01-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14648-01",
+      "status": "active",
+      "date": "2026-10-20T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00257125",
+          "name": "Avanru International (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 139650.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14648",
+        "contract_file_no": "41/2026",
+        "lot_no": "Lot 1",
+        "original_currency": "LKR",
+        "original_value": 139650.0,
+        "lkr_column_value": 139650.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004237 - Avanru International (Pvt) Ltd",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 1396.5,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "41/2026",
+    "funding": "Local",
+    "opening_date": "2026-06-17T10:00:00+05:30",
+    "invitation_time": "2026-06-12T17:14:33+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-07-17",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Free Transpotation Needed",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "\"Double A\" Brand only (Machine specific. Any other brand will be rejected",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-07-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-06-17 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 1396.5,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 4.698,
+    "total_award_value_lkr": 139650.0
+  }
+}

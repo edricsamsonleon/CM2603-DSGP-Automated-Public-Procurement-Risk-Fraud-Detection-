@@ -1,0 +1,372 @@
+{
+  "ref_no": "2026063095983",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "title": "SUPPLY OF ELECTRICAL LAMPS(154)",
+    "quotation_no": "DES/04/2026/100 (154)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-31T12:35:00+05:30",
+    "opening_date": "2026-08-07T10:20:00+05:30",
+    "closing_date": "2026-08-07T10:20:00+05:30",
+    "invitation_time": "2026-07-31T12:34:24+05:30",
+    "ref_no": "2026063095983",
+    "dates_original": {
+      "submission_start": "2026-07-31 12:35:00",
+      "opening_date": "2026-08-07 10:20:00",
+      "closing_date": "2026-08-07 10:20:00",
+      "invitation_time": "2026-07-31 12:34:24"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-09-25",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-07 at 10:20",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "validity_days": 49,
+    "validity_until": "2026-09-25",
+    "submission_deadline": "2026-08-07T10:20:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Samples for items which have been marked with an asterik (?) should be submitted at the opening of the tender.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Delivery Periode Should be 28 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make, country & trade name/ brand name/delivery period & warranty period. Yes 9 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T15:00:00+05:30",
+  "item_count": 4,
+  "technical_item_count": 4,
+  "annexure_item_count": 4,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "T8 LED Tube Light with Complete Fitting",
+      "cpv_code": "44000000-0",
+      "quantity": 23.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 28,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "CI",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ELECTRICAL FEATURES",
+          "required_specification": "* Wattage : 20W * Voltage Range : (220 - 240V AC) * Frequency : 50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "LED FEATURES",
+          "required_specification": "* CRI More Than 80 * LED Colour Temperature : Cool White (4000K - 5000K) * Life Span : 25000hrs * Efficacy ? 140 lm/W",
+          "mandatory": true
+        },
+        {
+          "component": "MECHANICAL FEATURES",
+          "required_specification": "* IP Rating : IP20 * Dimension : 4 Feet * Terminal : T8",
+          "mandatory": true
+        },
+        {
+          "component": "PRODUCT INFORMATION",
+          "required_specification": "* Brand : Philips / Green / Orange / Osram / Demo or equivalent * Standards Comliance : SLS 1530 * With minimum 1 year warranty * Sample should be submitted at the opening of the tender or Technical brochure to be supplied with quotation",
+          "mandatory": true
+        },
+        {
+          "component": "Picture",
+          "required_specification": "No: 01",
+          "mandatory": true
+        },
+        {
+          "component": "BRAND",
+          "required_specification": "CI",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "ELECTRICAL\nFEATURES\n* Wattage : 20W * Voltage Range : (220 - 240V\nAC) * Frequency : 50Hz\nMandatory\nLED FEATURES\n* CRI More Than 80 * LED Colour Temperature\n: Cool White (4000K - 5000K) * Life Span :\n25000hrs * Efficacy ? 140 lm/W\nMandatory\nMECHANICAL\nFEATURES\n* IP Rating : IP20 * Dimension : 4 Feet *\nTerminal : T8\nMandatory\nPRODUCT\nINFORMATION\n* Brand : Philips / Green / Orange / Osram /\nDemo or equivalent * Standards Comliance :\nSLS 1530 * With minimum 1 year warranty *\nSample should be submitted at the opening of\nthe tender or Technical brochure to be supplied\nwith quotation\nMandatory\nPicture\nNo: 01\nMandatory\nBRAND\nCI\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "LED Pendant Light",
+      "cpv_code": "44000000-0",
+      "quantity": 115.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 28,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "CI",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ELECTRICAL FEATURES",
+          "required_specification": "* Wattage : 18W * Voltage Range : (220 - 240V AC) * Frequency : 50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "LED FEATURES",
+          "required_specification": "* CRI more than 80 * LED Colour Temperature : Cool White (4000K - 5000K) * Life Span : 25000hrs * Efficacy ? 80 lm/W",
+          "mandatory": true
+        },
+        {
+          "component": "MECHANICAL FEATURES",
+          "required_specification": "* IP Rating : IP20 * Cap Type : B22 * Shape : Classic",
+          "mandatory": true
+        },
+        {
+          "component": "PRODUCT INFORMATION",
+          "required_specification": "* Brand : Philips / Green / Orange / Osram / Demo or equivalent * Standards Comliance : SLS 1530 * With minimum 1 year warranty * Sample should be submitted at the opening of the tender or Technical brochure to be supplied with quotation",
+          "mandatory": true
+        },
+        {
+          "component": "Picture",
+          "required_specification": "No: 02",
+          "mandatory": true
+        },
+        {
+          "component": "BRAND",
+          "required_specification": "CI",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "ELECTRICAL\nFEATURES\n* Wattage : 18W * Voltage Range : (220 - 240V\nAC) * Frequency : 50Hz\nMandatory\nLED FEATURES\n* CRI more than 80 * LED Colour Temperature\n: Cool White (4000K - 5000K) * Life Span :\n25000hrs * Efficacy ? 80 lm/W\nMandatory\nMECHANICAL\nFEATURES\n* IP Rating : IP20 * Cap Type : B22 * Shape :\nClassic\nMandatory\nPRODUCT\nINFORMATION\n* Brand : Philips / Green / Orange / Osram /\nDemo or equivalent * Standards Comliance :\nSLS 1530 * With minimum 1 year warranty *\nSample should be submitted at the opening of\nthe tender or Technical brochure to be supplied\nwith quotation\nMandatory\nPicture\nNo: 02\nMandatory\nBRAND\nCI\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "LED Mirror Light with Inbuilt Motion Sensor",
+      "cpv_code": "44000000-0",
+      "quantity": 35.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 28,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ELECTRICAL FEATURES",
+          "required_specification": "* Wattage : 12W * Voltage Range : (220 - 240V AC) * Frequency : 50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "LED FEATURES",
+          "required_specification": "* CRI #more than 80 * LED Colour Temperature : Cool White (4000K - 5000K) * Life Span : 30000hrs * Efficacy ? 80 lm/W",
+          "mandatory": true
+        },
+        {
+          "component": "MECHANICAL FEATURES",
+          "required_specification": "* IP Rating : minimum IP65 * Dimension : 600*40*56mm * Shape : Linear * Installation : Surface Mounted * Operating System : Motion Sensor * Sensor Type : PRI Motion Sensor",
+          "mandatory": true
+        },
+        {
+          "component": "MATERIALS & FINISHES",
+          "required_specification": "* Material : Anti Corrosive Housing * Housing Colour : Metalic Ash",
+          "mandatory": true
+        },
+        {
+          "component": "PRODUCT INFORMATION",
+          "required_specification": "* Brand : Philips / Green / Orange / Osram / Demo or equivalent * Standards Comliance :SLS 1530, IEC 60598 * With minimum 1 years warranty * Sample should be submitted at the opening of the tender or Technical brochure tobe supplied with quatation",
+          "mandatory": true
+        },
+        {
+          "component": "Picture",
+          "required_specification": "No: 03",
+          "mandatory": true
+        },
+        {
+          "component": "Canvas sandpaper 1m 6\" (P120)",
+          "required_specification": "Canvas sandpaper 1m 6\" (P120)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "ELECTRICAL\nFEATURES\n* Wattage : 12W * Voltage Range : (220 - 240V\nAC) * Frequency : 50Hz\nMandatory\nLED FEATURES\n* CRI #more than 80 * LED Colour\nTemperature : Cool White (4000K - 5000K) *\nLife Span : 30000hrs * Efficacy ? 80 lm/W\nMandatory\nMECHANICAL\nFEATURES\n* IP Rating : minimum IP65 * Dimension :\n600*40*56mm * Shape : Linear * Installation :\nSurface Mounted * Operating System : Motion\nSensor * Sensor Type : PRI Motion Sensor\nMandatory\nMATERIALS &\nFINISHES\n* Material : Anti Corrosive Housing * Housing\nColour : Metalic Ash\nMandatory\n\nPRODUCT\nINFORMATION\n* Brand : Philips / Green / Orange / Osram /\nDemo or equivalent * Standards Comliance :SLS\n1530, IEC 60598 * With minimum 1 years\nwarranty * Sample should be submitted at the\nopening of the tender or Technical brochure tobe\nsupplied with quatation\nMandatory\nPicture\nNo: 03\nMandatory\nCanvas sandpaper\n1m 6\" (P120)\nCanvas sandpaper 1m 6\" (P120)\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "LED Ceiling Recessed Down Light",
+      "cpv_code": "44000000-0",
+      "quantity": 47.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 28,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ELECTRICAL FEATURES",
+          "required_specification": "* Wattage : 12W * Voltage Range : (220 - 240V AC) * Frequency : 50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "LED FEATURES",
+          "required_specification": "* CRI more than 80 * LED Colour Temperature : Cool White (4000K - 5000K) * Life Span : 25000hrs * Efficacy ? 80 lm/W",
+          "mandatory": true
+        },
+        {
+          "component": "MECHANICAL FEATURES",
+          "required_specification": "* IP Rating : minimum IP44 * Dimension : 150mm Diameter * Shape : Circular * Installation : Recessed",
+          "mandatory": true
+        },
+        {
+          "component": "MATERIALS & FINISHES",
+          "required_specification": "* Material : Extruded Aluminium Body with White Powder Coated/ Opal White Diffuser",
+          "mandatory": true
+        },
+        {
+          "component": "PRODUCT INFORMATION",
+          "required_specification": "* Brand : Philips / Green / Orange / Osram / Demo or equivalent * Standards Comliance : SLS 1530, IEC 60598 * With minimum 1 year warranty *Sample should be submitted at the opening of the tender or Technical brochure to be supplied with quotation",
+          "mandatory": true
+        },
+        {
+          "component": "Picture",
+          "required_specification": "No: 04",
+          "mandatory": true
+        },
+        {
+          "component": "Canvas sandpaper 1m 6\" (P80)",
+          "required_specification": "Canvas sandpaper 1m 6\" (P80)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "ELECTRICAL\nFEATURES\n* Wattage : 12W * Voltage Range : (220 - 240V\nAC) * Frequency : 50Hz\nMandatory\nLED FEATURES\n* CRI more than 80 * LED Colour Temperature\n: Cool White (4000K - 5000K) * Life Span :\n25000hrs * Efficacy ? 80 lm/W\nMandatory\nMECHANICAL\nFEATURES\n* IP Rating : minimum IP44 * Dimension :\n150mm Diameter * Shape : Circular *\nInstallation : Recessed\nMandatory\nMATERIALS &\nFINISHES\n* Material : Extruded Aluminium Body with\nWhite Powder Coated/ Opal White Diffuser\nMandatory\nPRODUCT\nINFORMATION\n* Brand : Philips / Green / Orange / Osram /\nDemo or equivalent * Standards Comliance :\nSLS 1530, IEC 60598 * With minimum 1 year\nwarranty *Sample should be submitted at the\nopening of the tender or Technical brochure to\nbe supplied with quotation\nMandatory\nPicture\nNo: 04\nMandatory\nCanvas sandpaper\n1m 6\" (P80)\nCanvas sandpaper 1m 6\" (P80)\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY OF ELECTRICAL LAMPS(154)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DES/04/2026/100 (154)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-31 12:35:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-07 10:20:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-07 10:20:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Note",
+    "Annex 'A'"
+  ],
+  "documents": [
+    {
+      "filename": "2026063095983.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Note, Annex 'A' (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

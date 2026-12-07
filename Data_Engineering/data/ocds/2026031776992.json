@@ -1,0 +1,201 @@
+{
+  "ocid": "ocds-promise-lk-2026031776992",
+  "id": "2026031776992-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000527",
+      "name": "Procurement Sub Department Sri Lanka Railways",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000527"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-9298",
+      "name": "Swedish Trading Company (Pvt)Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 9298"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000527",
+    "name": "Procurement Sub Department Sri Lanka Railways"
+  },
+  "tender": {
+    "id": "2026031776992",
+    "title": "06Nos. M11/ER/Motor Roller Bearing. (Power End) (Store No. M11/ER- 12/01/02) - SRS(B) M11/ER/1547/25",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000527",
+      "name": "Procurement Sub Department Sri Lanka Railways"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-06-11T08:00:00+05:30",
+      "endDate": "2026-06-25T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "M11 TRACTION MOTOR ROLLER BEARING (POWER END) BC-1-7088 BA) (SKF)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Nos."
+        },
+        "promise": {
+          "brand": "SKF",
+          "warranty_text": "Two Years",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 90,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "SKF",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "BC-1-7088 BA",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Europe (Specific country shall be specified)",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Europe (Specific country shall be specified )",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Two Years",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 2
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14969-01-bids",
+        "measure": "bids",
+        "value": 2
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14969-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-9298",
+          "name": "Swedish Trading Company (Pvt)Ltd"
+        }
+      ],
+      "value": {
+        "amount": 15725688.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14969",
+        "contract_file_no": "SRS(B) M11/ER/ 1547/25",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 15725688.0,
+        "lkr_column_value": 15725688.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 2620948.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "SRS(B) M11/ER/1547/25",
+    "funding": "Local",
+    "opening_date": "2026-06-25T10:00:00+05:30",
+    "invitation_time": "2026-06-10T22:29:00+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-09-23",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:Procurement Sub Department Sri Lanka Railways",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-09-23",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 18 months starting from the date set forclosing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-06-25 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 06-25 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements None",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10# of the Contract value and should be valid 28 days beyond the warranty period. Annexure-2 # Factor Proof Document Mandatory 1 Manufacture Authorization- An Authorization letter from the OEM mentioning that the bearing in the specific tender is manufactured by them. Yes Yes 2 Warranty commitment - Warranty commitment letter from the Bearing Manufacturer Yes Yes 3 Guaranteed life span of the specific bearing - Confirmation letter from the supplier Yes Yes 4 Two Years warranty confirmation - Confirmation letter from the supplier Yes Yes"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 2620948.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 14.083,
+    "total_award_value_lkr": 15725688.0
+  }
+}

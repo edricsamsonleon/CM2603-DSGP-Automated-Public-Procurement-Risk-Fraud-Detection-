@@ -1,0 +1,152 @@
+{
+  "ref_no": "20261006114384",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Hospital - Kandy",
+    "title": "14900104 Biopsy punches size 4mm disposable",
+    "quotation_no": "LP-LKY0001008-1107-2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-10-06T11:00:00+05:30",
+    "opening_date": "2026-10-13T10:30:00+05:30",
+    "closing_date": "2026-10-13T10:30:00+05:30",
+    "invitation_time": "2026-10-06T10:57:42+05:30",
+    "ref_no": "20261006114384",
+    "dates_original": {
+      "submission_start": "2026-10-06 11:00:00",
+      "opening_date": "2026-10-13 10:30:00",
+      "closing_date": "2026-10-13 10:30:00",
+      "invitation_time": "2026-10-06 10:57:42"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-13 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "National Hospital - Kandy",
+    "validity_days": 60,
+    "validity_until": "2026-12-12",
+    "submission_deadline": "2026-10-13T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:11:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "14900104 BIOPSY PUNCHES SIZE 4MM DISPOSABLE",
+      "cpv_code": "33500000-0",
+      "quantity": 75.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": "Kandy",
+      "transportation_services": "yes",
+      "delivery_location": "Kandy",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "14900104 Biopsy punches size 4mm disposable",
+          "required_specification": "Only suppliers registered with the Medical Supplies Division (MSD) Swastha System are eligible to submit quotations for this tender. Please note that registration with the MSD Swastha System is a mandatory requirement for participation in this tender.",
+          "mandatory": true
+        },
+        {
+          "component": "14900104 Biopsy punches size 4mm disposable",
+          "required_specification": "Valid NMRA Registration Certificate",
+          "mandatory": true
+        },
+        {
+          "component": "14900104 Biopsy punches size 4mm disposable",
+          "required_specification": "Please be informed that, as per the tender conditions, product samples must be submitted prior to the tender opening date for technical evaluation. Kindly note that if the required samples are not received before the specified deadline, sometimes it will be a reason for the disqualification from the evaluation process. Deadline for Sample Submission: 2026.10.12 – 5.30 pm Send your Sample to : G M B Rathnayake LP Unit National Hospital Kandy 0769053701 0758860926",
+          "mandatory": false
+        },
+        {
+          "component": "14900104 Biopsy punches size 4mm disposable",
+          "required_specification": "Biopsy Punch, size 4mm, disposable, sterile",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "14900104\nBiopsy punches\nsize 4mm\ndisposable\nOnly suppliers registered with the Medical Supplies\nDivision (MSD) Swastha System are eligible to submit\nquotations for this tender. Please note that registration\nwith the MSD Swastha System is a mandatory\nrequirement for participation in this tender.\nMandatory\n14900104\nBiopsy punches\nsize 4mm\ndisposable\nValid NMRA Registration Certificate\nMandatory\n14900104\nBiopsy punches\nsize 4mm\ndisposable\nPlease be informed that, as per the tender conditions,\nproduct samples must be submitted prior to the tender\nopening date for technical evaluation. Kindly note that\nif the required samples are not received before the\nspecified deadline, sometimes it will be a reason for\nthe disqualification from the evaluation process.\nDeadline for Sample Submission: 2026.10.12 – 5.30\npm Send your Sample to : G M B Rathnayake LP Unit\nNational Hospital Kandy 0769053701 0758860926\nNon\nMandatory\n14900104\nBiopsy punches\nsize 4mm\ndisposable\nBiopsy Punch, size 4mm, disposable, sterile\nNon\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Hospital - Kandy"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "14900104 Biopsy punches size 4mm disposable"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LP-LKY0001008-1107-2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-06 11:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-13 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-13 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "33500000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "LP-LKY0001008-1107-2026"
+  ],
+  "documents": [
+    {
+      "filename": "20261006114384.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: LP-LKY0001008-1107-2026 (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

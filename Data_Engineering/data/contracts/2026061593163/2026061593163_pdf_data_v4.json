@@ -1,0 +1,173 @@
+{
+  "ref_no": "2026061593163",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "title": "TONER CARTRIDGE CONON",
+    "quotation_no": "WNA/APO/FO/2026/1980",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-06-22T23:55:00+05:30",
+    "opening_date": "2026-06-25T14:00:00+05:30",
+    "closing_date": "2026-06-25T14:00:00+05:30",
+    "invitation_time": "2026-06-15T23:52:33+05:30",
+    "ref_no": "2026061593163",
+    "dates_original": {
+      "submission_start": "2026-06-22 23:55:00",
+      "opening_date": "2026-06-25 14:00:00",
+      "closing_date": "2026-06-25 14:00:00",
+      "invitation_time": "2026-06-15 23:52:33"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-08-09",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-06-25 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "validity_days": 45,
+    "validity_until": "2026-08-09",
+    "submission_deadline": "2026-06-25T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "BUSINESS REGISTATION LETTER",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT REGISTATION LETTER",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T15:03:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "TONER CARTRIDGE CANON IMAGE RUNNER 2425 BLACK",
+      "cpv_code": "30125100-2",
+      "quantity": 2.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "YES-Transit Stores, SLNS Mahasen, Welisara, Ragama,Dilivery 07 days.",
+      "delivery_location": "YES-Transit Stores, SLNS Mahasen, Welisara, Ragama,Dilivery 07 days.",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "TONER CARTRIDGE CANON IMAGE RUNNER 2425 BLACK",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "MAKE & MODLE",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGEN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "DILIVERY DATE",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "TONER CARTRIDGE CANON\nIMAGE RUNNER 2425 BLACK\nMandatory\nMAKE & MODLE\nMandatory\nCOUNTRY OF ORIGEN\nMandatory\nWARRANTY\nMandatory\nVALIDITY PERIOD\nMandatory\nDILIVERY DATE\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "TONER CARTRIDGE CONON"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "WNA/APO/FO/2026/1980"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-22 23:55:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-25 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-25 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30125100-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "WNA/STA/2026/1980 SPEC"
+  ],
+  "documents": [
+    {
+      "filename": "2026061593163.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: WNA/STA/2026/1980 SPEC (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

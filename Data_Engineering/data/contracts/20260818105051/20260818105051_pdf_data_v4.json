@@ -1,0 +1,442 @@
+{
+  "ref_no": "20260818105051",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Institute of Textile & Apparel",
+    "title": "Purchasing of Desktop & Printer to Director General",
+    "quotation_no": "SLITA/PRO/D&N/DG/01/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-24T14:30:00+05:30",
+    "opening_date": "2026-09-07T14:30:00+05:30",
+    "closing_date": "2026-09-07T14:30:00+05:30",
+    "invitation_time": "2026-08-20T15:33:41+05:30",
+    "ref_no": "20260818105051",
+    "dates_original": {
+      "submission_start": "2026-08-24 14:30:00",
+      "opening_date": "2026-09-07 14:30:00",
+      "closing_date": "2026-09-07 14:30:00",
+      "invitation_time": "2026-08-20 15:33:41"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-06",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-07 at 14:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Institute of Textile & Apparel",
+    "validity_days": 60,
+    "validity_until": "2026-11-06",
+    "submission_deadline": "2026-09-07T14:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:43:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Desktop",
+      "cpv_code": "30213300-8",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Need to Deliver",
+      "delivery_location": "Need to Deliver",
+      "delivery_location_source": "transportation_services",
+      "brand": "Should be mentioned",
+      "warranty_text": "Minimum 3 years",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Processor",
+          "required_specification": "Intel Core i5 – 12th gen",
+          "mandatory": true
+        },
+        {
+          "component": "Storage",
+          "required_specification": "512 GB SSD or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Installed RAM",
+          "required_specification": "DDR4 – 16 GB or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Operating system",
+          "required_specification": "Windows 11 Pro (64 Bit License version)",
+          "mandatory": true
+        },
+        {
+          "component": "Network Port",
+          "required_specification": "RJ45",
+          "mandatory": true
+        },
+        {
+          "component": "Network Support",
+          "required_specification": "Wi-Fi & Bluetooth",
+          "mandatory": true
+        },
+        {
+          "component": "USB",
+          "required_specification": "6 ports or more (2/3.2 or higher), keyboard, mouse",
+          "mandatory": true
+        },
+        {
+          "component": "Office Package",
+          "required_specification": "Microsoft Office 2024",
+          "mandatory": true
+        },
+        {
+          "component": "Display Port",
+          "required_specification": "HDMI & VGA",
+          "mandatory": true
+        },
+        {
+          "component": "HDMI",
+          "required_specification": "1.4b",
+          "mandatory": true
+        },
+        {
+          "component": "Power Supply",
+          "required_specification": "230V 50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Sounds & Graphic",
+          "required_specification": "Onboard",
+          "mandatory": true
+        },
+        {
+          "component": "Optical Drive",
+          "required_specification": "DVD ROM",
+          "mandatory": true
+        },
+        {
+          "component": "Desktop Computer Type",
+          "required_specification": "Tower Type Casing",
+          "mandatory": true
+        },
+        {
+          "component": "Monitor Features",
+          "required_specification": "1600 × 900p LED Screen, 19 Inches, VGA port / HDMI",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 3 years",
+          "mandatory": true
+        },
+        {
+          "component": "Conditions",
+          "required_specification": "Should be a brand new one",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Model Number",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Country of origin",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Price",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Processor\nIntel Core i5 – 12th gen\nMandatory\nStorage\n512 GB SSD or higher\nMandatory\nInstalled RAM\nDDR4 – 16 GB or higher\nMandatory\nOperating system\nWindows 11 Pro (64 Bit License\nversion)\nMandatory\nNetwork Port\nRJ45\nMandatory\nNetwork Support\nWi-Fi & Bluetooth\nMandatory\nUSB\n6 ports or more (2/3.2 or higher),\nkeyboard, mouse\nMandatory\nOffice Package\nMicrosoft Office 2024\nMandatory\nDisplay Port\nHDMI & VGA\nMandatory\nHDMI\n1.4b\nMandatory\nPower Supply\n230V 50Hz\nMandatory\nSounds & Graphic\nOnboard\nMandatory\nOptical Drive\nDVD ROM\nMandatory\nDesktop Computer Type\nTower Type Casing\nMandatory\nMonitor Features\n1600 × 900p LED Screen, 19 Inches,\nVGA port / HDMI\nMandatory\nWarranty\nMinimum 3 years\nMandatory\nConditions\nShould be a brand new one\nMandatory\nBrand\nShould be mentioned\nMandatory\nModel Number\nShould be mentioned\nMandatory\nCountry of origin\nShould be mentioned\nMandatory\nPrice\nShould be mentioned\nMandatory\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Printer",
+      "cpv_code": "30232100-5",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Need to Deliver",
+      "delivery_location": "Need to Deliver",
+      "delivery_location_source": "transportation_services",
+      "brand": "Should be mentioned",
+      "warranty_text": "Minimum 3 Years Manufacturer Warranty",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Model Number",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 3 Years Manufacturer Warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Price",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Functions",
+          "required_specification": "Print, Copy, Scan",
+          "mandatory": true
+        },
+        {
+          "component": "Print Technology",
+          "required_specification": "Monochrome Laser",
+          "mandatory": true
+        },
+        {
+          "component": "Print Speed",
+          "required_specification": "Minimum 38 pages per minute (A4)",
+          "mandatory": true
+        },
+        {
+          "component": "First Print Out Time",
+          "required_specification": "Maximum 5.5 seconds",
+          "mandatory": true
+        },
+        {
+          "component": "Print Resolution",
+          "required_specification": "Up to 1,200 × 1,200 dpi",
+          "mandatory": true
+        },
+        {
+          "component": "Automatic Duplex Printing",
+          "required_specification": "Yes (Built-in Automatic Duplex Printing)",
+          "mandatory": true
+        },
+        {
+          "component": "Processor",
+          "required_specification": "Minimum 800 MHz",
+          "mandatory": true
+        },
+        {
+          "component": "Memory",
+          "required_specification": "Minimum 512 MB",
+          "mandatory": true
+        },
+        {
+          "component": "Display",
+          "required_specification": "LCD Touch Screen or Equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Input Capacity",
+          "required_specification": "Minimum 250-sheet Cassette + 100- sheet Multipurpose Tray",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Output Capacity",
+          "required_specification": "Minimum 150 Sheets",
+          "mandatory": true
+        },
+        {
+          "component": "Automatic Document Feeder (ADF)",
+          "required_specification": "Minimum 50 Sheets",
+          "mandatory": true
+        },
+        {
+          "component": "Scanner Type",
+          "required_specification": "Flatbed with Automatic Document Feeder (ADF)",
+          "mandatory": true
+        },
+        {
+          "component": "Optical Scan Resolution",
+          "required_specification": "Minimum 600 × 600 dpi",
+          "mandatory": true
+        },
+        {
+          "component": "Enhanced Scan Resolution",
+          "required_specification": "Up to 1,200 × 1,200 dpi or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Scan File Formats",
+          "required_specification": "PDF, JPEG, TIFF, PNG",
+          "mandatory": true
+        },
+        {
+          "component": "Copy Speed",
+          "required_specification": "Up to Printer Speed",
+          "mandatory": true
+        },
+        {
+          "component": "Maximum Copies",
+          "required_specification": "Up to 999 Copies",
+          "mandatory": true
+        },
+        {
+          "component": "Reduce / Enlarge",
+          "required_specification": "25% – 400%",
+          "mandatory": true
+        },
+        {
+          "component": "Duplex Copying",
+          "required_specification": "Supported",
+          "mandatory": true
+        },
+        {
+          "component": "Connectivity",
+          "required_specification": "Hi-Speed USB 2.0, Gigabit Ethernet, Wi-Fi (IEEE 802.11 b/g/n or later), Wi- Fi Direct",
+          "mandatory": true
+        },
+        {
+          "component": "Mobile Printing",
+          "required_specification": "Apple AirPrint, Mopria Print Service, Manufacturer's Mobile Print Application",
+          "mandatory": true
+        },
+        {
+          "component": "Network Printing",
+          "required_specification": "Yes",
+          "mandatory": true
+        },
+        {
+          "component": "Print Languages",
+          "required_specification": "UFR II / PCL 5e / PCL 6 / Adobe® PostScript® 3™ or Equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Compatible Operating Systems",
+          "required_specification": "Windows 10/11, Windows Server, macOS, Linux",
+          "mandatory": true
+        },
+        {
+          "component": "Monthly Duty Cycle",
+          "required_specification": "Minimum 80,000 Pages",
+          "mandatory": true
+        },
+        {
+          "component": "Recommended Monthly Print Volume",
+          "required_specification": "750 – 4,000 Pages",
+          "mandatory": true
+        },
+        {
+          "component": "Power Supply",
+          "required_specification": "220–240V AC, 50/60 Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Operating Temperature",
+          "required_specification": "10°C – 30°C",
+          "mandatory": true
+        },
+        {
+          "component": "Operating Humidity",
+          "required_specification": "20% – 80% RH (Non-condensing)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nShould be mentioned\nMandatory\nModel Number\nShould be mentioned\nMandatory\nCountry of Origin\nShould be mentioned\nMandatory\nCondition\nBrand New\nMandatory\nWarranty\nMinimum 3 Years Manufacturer\nWarranty\nMandatory\nPrice\nShould be mentioned\nMandatory\nFunctions\nPrint, Copy, Scan\nMandatory\nPrint Technology\nMonochrome Laser\nMandatory\nPrint Speed\nMinimum 38 pages per minute (A4)\nMandatory\nFirst Print Out Time\nMaximum 5.5 seconds\nMandatory\nPrint Resolution\nUp to 1,200 × 1,200 dpi\nMandatory\nAutomatic Duplex\nPrinting\nYes (Built-in Automatic Duplex\nPrinting)\nMandatory\nProcessor\nMinimum 800 MHz\nMandatory\nMemory\nMinimum 512 MB\nMandatory\nDisplay\nLCD Touch Screen or Equivalent\nMandatory\nPaper Input Capacity\nMinimum 250-sheet Cassette + 100-\nsheet Multipurpose Tray\nMandatory\nPaper Output Capacity\nMinimum 150 Sheets\nMandatory\nAutomatic Document\nFeeder (ADF)\nMinimum 50 Sheets\nMandatory\nScanner Type\nFlatbed with Automatic Document\nFeeder (ADF)\nMandatory\nOptical Scan Resolution\nMinimum 600 × 600 dpi\nMandatory\nEnhanced Scan\nResolution\nUp to 1,200 × 1,200 dpi or higher\nMandatory\nScan File Formats\nPDF, JPEG, TIFF, PNG\nMandatory\nCopy Speed\nUp to Printer Speed\nMandatory\nMaximum Copies\nUp to 999 Copies\nMandatory\nReduce / Enlarge\n25% – 400%\nMandatory\nDuplex Copying\nSupported\nMandatory\n\nConnectivity\nHi-Speed USB 2.0, Gigabit Ethernet,\nWi-Fi (IEEE 802.11 b/g/n or later), Wi-\nFi Direct\nMandatory\nMobile Printing\nApple AirPrint, Mopria Print Service,\nManufacturer's Mobile Print\nApplication\nMandatory\nNetwork Printing\nYes\nMandatory\nPrint Languages\nUFR II / PCL 5e / PCL 6 / Adobe®\nPostScript® 3™ or Equivalent\nMandatory\nCompatible Operating\nSystems\nWindows 10/11, Windows Server,\nmacOS, Linux\nMandatory\nMonthly Duty Cycle\nMinimum 80,000 Pages\nMandatory\nRecommended Monthly\nPrint Volume\n750 – 4,000 Pages\nMandatory\nPower Supply\n220–240V AC, 50/60 Hz\nMandatory\nOperating Temperature\n10°C – 30°C\nMandatory\nOperating Humidity\n20% – 80% RH (Non-condensing)\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Institute of Textile & Apparel"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchasing of Desktop & Printer to Director General"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "SLITA/PRO/D&N/DG/01/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 14:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 14:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 14:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30213300-8",
+        "30232100-5"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260818105051.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Item 1: 1 empty specification row(s) in the PDF (flag only, no text)"
+  ],
+  "needs_review": false
+}

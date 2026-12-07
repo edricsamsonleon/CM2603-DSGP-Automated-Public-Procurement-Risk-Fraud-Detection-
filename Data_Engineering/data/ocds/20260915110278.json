@@ -1,0 +1,308 @@
+{
+  "ocid": "ocds-promise-lk-20260915110278",
+  "id": "20260915110278-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-2499022",
+      "name": "Calton Safety House",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "2499022"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20260915110278",
+    "title": "Purchas of Fire extinguishers",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-15T13:00:00+05:30",
+      "endDate": "2026-09-23T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Carbon dioxide Fire extinguishers (3kg)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "35111000-5",
+          "description": "Firefighting equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Should be State by the bidder",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "03kg",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Foam Fire extinguishers (9L)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "35111000-5",
+          "description": "Firefighting equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Should be State by the bidder",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "9 liter",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "Water Fire extinguishers (9L)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "35111000-5",
+          "description": "Firefighting equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Should be State by the bidder",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "9 liter",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14987-01-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14987-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-2499022",
+          "name": "Calton Safety House"
+        }
+      ],
+      "value": {
+        "amount": 43250.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14987",
+        "contract_file_no": "STF/LOG/P/376/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 48850.0,
+        "lkr_column_value": 43250.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/376/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-23T10:30:00+05:30",
+    "invitation_time": "2026-09-15T12:47:22+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-22",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "manufacture Authorization",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-22",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-23 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.896,
+    "total_award_value_lkr": 43250.0
+  }
+}

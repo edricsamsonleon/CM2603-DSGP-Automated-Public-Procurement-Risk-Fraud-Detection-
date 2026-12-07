@@ -1,0 +1,157 @@
+{
+  "ref_no": "20260804102283",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Police Supplies Division",
+    "title": "Procurement of 6210 Nos. Button Large with Ring (Silver) for sri lanka Police",
+    "quotation_no": "LA/S1/435/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-04T14:15:00+05:30",
+    "opening_date": "2026-08-11T14:00:00+05:30",
+    "closing_date": "2026-08-11T14:00:00+05:30",
+    "invitation_time": "2026-08-04T14:09:15+05:30",
+    "ref_no": "20260804102283",
+    "dates_original": {
+      "submission_start": "2026-08-04 14:15:00",
+      "opening_date": "2026-08-11 14:00:00",
+      "closing_date": "2026-08-11 14:00:00",
+      "invitation_time": "2026-08-04 14:09:15"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Sri Lanka Police Supplies Division",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-09-29",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-11 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-11 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Police Supplies Division",
+    "validity_days": 49,
+    "validity_until": "2026-09-29",
+    "submission_deadline": "2026-08-11T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "01 No Sample Shall be Handed Over to Supplies division, 1st Floor, police headquarters, No 140, Sir Chiththampalam a Garden Mawatha, Colombo 02, On or Before 1300 hrs. Of the bid Opening Day Yes Annexure-2 # Factor Proof Document Mandatory 1 sample items Is not required to submitted before the closing at bid, but it should be submitted on or before 1500 hrs on 30.07.2026 to the Supplies Division, 1st Floor, Police Headquarters, No. 141, Chittampalam A. Gardiner Mawatha, Colombo 02, is mandatory. Bids submitted without the required samples shall not be considered for evaluation Yes",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "sample items Is not required to submitted before the closing at bid, but it should be submitted on or before 1500 hrs on 18.08.2026 to the Supplies Division, 1st Floor, Police Headquarters, No. 141, Chittampalam A. Gardiner Mawatha, Colombo 02, is mandatory. Bids submitted without the required samples shall not be considered for evaluation No",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "sample items Is not required to submitted before the closing at bid, but it should be submitted on or before 1500 hrs on 18.08.2026 to the Supplies Division, 1st Floor, Police Headquarters, No. 141, Chittampalam A. Gardiner Mawatha, Colombo 02, is mandatory. Bids submitted without the required samples shall not be considered for evaluation No",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:18:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "BUTTON (LARGE) WITH RING",
+      "cpv_code": "35000000-4",
+      "quantity": 6210.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 13",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 13",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Button Large With Ring",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Button Large With\nRing\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Police Supplies Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of 6210 Nos. Button Large with Ring (Silver) for sri lanka Police"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LA/S1/435/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-04 14:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-11 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-11 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "35000000-4"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Specification"
+  ],
+  "documents": [
+    {
+      "filename": "20260804102283.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Specification (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

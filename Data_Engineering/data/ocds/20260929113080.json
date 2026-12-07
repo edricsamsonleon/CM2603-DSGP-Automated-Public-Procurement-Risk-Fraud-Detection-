@@ -1,0 +1,195 @@
+{
+  "ocid": "ocds-promise-lk-20260929113080",
+  "id": "20260929113080-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000402",
+      "name": "National Water Supply & Derange Board- Manager (Gampaha) Office",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000402"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00297119",
+      "name": "Y C K Enterprises(PVT)LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00297119"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000402",
+    "name": "National Water Supply & Derange Board- Manager (Gampaha) Office"
+  },
+  "tender": {
+    "id": "20260929113080",
+    "title": "Supply & Delivery of Socket Fusion Welding Machine at Gampaha WSS.",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000402",
+      "name": "National Water Supply & Derange Board- Manager (Gampaha) Office"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-29T11:00:00+05:30",
+      "endDate": "2026-10-06T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "SOCKET FUSION WELDING MACHINE 20MM-63MM",
+        "classification": {
+          "scheme": "CPV",
+          "id": "42000000-6",
+          "description": "Industrial machinery"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "need",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Gampaha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Type",
+              "required_specification": "PE",
+              "mandatory": true
+            },
+            {
+              "component": "Socket Fusion",
+              "required_specification": "yes",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "20mm-63mm",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "need",
+              "mandatory": true
+            },
+            {
+              "component": "Country",
+              "required_specification": "need",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14829-01-bids",
+        "measure": "bids",
+        "value": 4
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14829-01",
+      "status": "active",
+      "date": "2026-10-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00297119",
+          "name": "Y C K Enterprises(PVT)LTD"
+        }
+      ],
+      "value": {
+        "amount": 76000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14829",
+        "contract_file_no": "MG(G)/SUP(Q)/TOL/GAM/O&M/2026/338",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 76000.0,
+        "lkr_column_value": 76000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 38000.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "MG(G)/SUP(Q)/TOL/GAM/O&M/2026/338",
+    "funding": "Local",
+    "opening_date": "2026-10-06T10:00:00+05:30",
+    "invitation_time": "2026-09-29T10:45:52+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-12-05",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Country of Origin Yes Annexure-2 # Factor Proof Document Mandatory 1 Please be kindly upload photo related the item No",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-05",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-06 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Annexure-2"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 38000.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.958,
+    "total_award_value_lkr": 76000.0
+  }
+}

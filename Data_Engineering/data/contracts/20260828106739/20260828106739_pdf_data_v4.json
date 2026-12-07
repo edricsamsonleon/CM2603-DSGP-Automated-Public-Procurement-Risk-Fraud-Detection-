@@ -1,0 +1,846 @@
+{
+  "ref_no": "20260828106739",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Malima Enterprises (Pvt) Ltd",
+    "title": "Body Spare Parts for NAHA 8330",
+    "quotation_no": "11",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-14T13:00:00+05:30",
+    "opening_date": "2026-09-23T14:00:00+05:30",
+    "closing_date": "2026-09-23T14:00:00+05:30",
+    "invitation_time": "2026-09-14T12:48:36+05:30",
+    "ref_no": "20260828106739",
+    "dates_original": {
+      "submission_start": "2026-09-14 13:00:00",
+      "opening_date": "2026-09-23 14:00:00",
+      "closing_date": "2026-09-23 14:00:00",
+      "invitation_time": "2026-09-14 12:48:36"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-23",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-23 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Malima Enterprises (Pvt) Ltd",
+    "validity_days": 30,
+    "validity_until": "2026-10-23",
+    "submission_deadline": "2026-09-23T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Warranty period",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:07:00+05:30",
+  "item_count": 28,
+  "technical_item_count": 28,
+  "annexure_item_count": 28,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Front door panel LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front door panel LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front door panel LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Side mirror with arm LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Side mirror with arm LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Side mirror with arm LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Shell with badge complete assy front",
+      "cpv_code": "34330000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Shell with badge complete assy front",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Shell with badge complete assy\nfront\nNon Mandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Bonnet rubber mount",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Bonnet rubber mount",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Bonnet rubber mount\nNon Mandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Front door fresh beading LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front door fresh beading LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front door fresh beading LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "Front door weather strip inner& outer LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front door weather strip inner& outer LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front door weather strip inner&\nouter LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "Door lock safety knob LH",
+      "cpv_code": "34330000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Door lock safety knob LH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Door lock safety knob LH\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "Side ventilation cover (plastic) LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Side ventilation cover (plastic) LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Side ventilation cover (plastic)\nLH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "Cabby hall lock",
+      "cpv_code": "34330000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Cabby hall lock",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Cabby hall lock\nNon Mandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "Mud flaps front & rear set",
+      "cpv_code": "34330000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Mud flaps front & rear set",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Mud flaps front & rear set\nNon Mandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "Silencer rubber mount",
+      "cpv_code": "34330000-9",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Silencer rubber mount",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Silencer rubber mount\nNon Mandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "Front shell with badg complete assy",
+      "cpv_code": "34330000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front shell with badg complete assy",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front shell with badg complete\nassy\nNon Mandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "Sun visor LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Sun visor LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Sun visor LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "Door winder with handle complete assy LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Door winder with handle complete assy LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Door winder with handle complete\nassy LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "Door lock outer handle LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Door lock outer handle LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Door lock outer handle LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "Door lock inner handle with plastic cover LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Door lock inner handle with plastic cover LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Door lock inner handle with\nplastic cover LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "Door lock complet assy LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Door lock complet assy LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Door lock complet assy LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "Rear widscreen beading",
+      "cpv_code": "34330000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear widscreen beading",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rear widscreen beading\nNon Mandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "Fuel tank key barrel with key",
+      "cpv_code": "34330000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Fuel tank key barrel with key",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Fuel tank key barrel with key\nNon Mandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "Center mirror",
+      "cpv_code": "34330000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Center mirror",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Center mirror\nNon Mandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "Door boddy edge press beading front LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Door boddy edge press beading front LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Door boddy edge press beading\nfront LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "Door glass U channel beading LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Door glass U channel beading LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Door glass U channel beading\nLH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "Door handle inner",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Door handle inner",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Door handle inner\nNon Mandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "Rear cut glass frame complete assy LH/RH",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear cut glass frame complete assy LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rear cut glass frame complete\nassy LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "Front cab mount with nut & boalt",
+      "cpv_code": "34330000-9",
+      "quantity": 6.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front cab mount with nut & boalt",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front cab mount with nut & boalt\nNon Mandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "Cut glass lock",
+      "cpv_code": "34330000-9",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Cut glass lock",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Cut glass lock\nNon Mandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "Front wheel arch plastic cover",
+      "cpv_code": "34330000-9",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front wheel arch plastic cover",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front wheel arch plastic cover\nNon Mandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "Bonnet lock with cable complete assy",
+      "cpv_code": "34330000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Bonnet lock with cable complete assy",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Bonnet lock with cable complete\nassy\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Malima Enterprises (Pvt) Ltd"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Body Spare Parts for NAHA 8330"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "11"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-14 13:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-23 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-23 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34330000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260828106739.pdf",
+      "role": "main",
+      "page_count": 20,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

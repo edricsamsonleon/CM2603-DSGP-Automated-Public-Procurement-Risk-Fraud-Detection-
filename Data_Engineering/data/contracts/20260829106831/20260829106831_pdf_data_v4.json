@@ -1,0 +1,164 @@
+{
+  "ref_no": "20260829106831",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply and Drainage Board -Regional manager Office - Matara",
+    "title": "Supply & Delivery Of Salt Item For Akurassa WTP",
+    "quotation_no": "M(O&M)/M/Q/2026/894",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-29T16:15:00+05:30",
+    "opening_date": "2026-09-11T10:00:00+05:30",
+    "closing_date": "2026-09-11T10:00:00+05:30",
+    "invitation_time": "2026-08-29T16:12:48+05:30",
+    "ref_no": "20260829106831",
+    "dates_original": {
+      "submission_start": "2026-08-29 16:15:00",
+      "opening_date": "2026-09-11 10:00:00",
+      "closing_date": "2026-09-11 10:00:00",
+      "invitation_time": "2026-08-29 16:12:48"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 119 days from the date of e-Quotation Closing, till 2027-01-08",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-11 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "National Water Supply and Drainage Board -Regional manager Office - Matara",
+    "validity_days": 119,
+    "validity_until": "2027-01-08",
+    "submission_deadline": "2026-09-11T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "A Bid Bond to the value of Rs. 4,200/=, valid for a period of 119 days from the closing date of the quotation, shall be submitted.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Delivery delays exceeding 30 days from the date of award will incur liquidated damages of LKR 2,800.00 per day, subject to a maximum cap of 10% of the total contract value.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Please note that offers will be rejected if the attached questionnaire is not duly completed and forwarded.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Alternative quotes for the requested items will not be accepted.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Bidders who add VAT to the final bid value must attach a copy of the VAT Registration Certificate issued by the Department of Inland Revenue along with their invoice. Yes 6 Details of the Bid Bond must be uploaded under 'Other Related Documents. Bidders shall submit price quotations only for items that fully conform to the technical specifications provided.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:34:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "DOUBLE WASHED & SIGLE CRUSHED NON IODIZED SALT",
+      "cpv_code": "14000000-1",
+      "quantity": 2000.0,
+      "unit": "KG",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Matara",
+      "transportation_services": "Yes",
+      "delivery_location": "Matara",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Salt",
+          "required_specification": "Double Washed & Single crushed non Iodized",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Salt\nDouble Washed & Single crushed\nnon Iodized\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply and Drainage Board -Regional manager Office - Matara"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supply & Delivery Of Salt Item For Akurassa WTP"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "M(O&M)/M/Q/2026/894"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-29 16:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "14000000-1"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Bid bond Bank Deatials",
+    "salt spcification"
+  ],
+  "documents": [
+    {
+      "filename": "20260829106831.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Bid bond Bank Deatials, salt spcification (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

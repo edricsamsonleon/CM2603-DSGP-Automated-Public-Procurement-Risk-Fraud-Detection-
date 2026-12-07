@@ -1,0 +1,218 @@
+{
+  "ref_no": "20260805102528",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force - Computer Division",
+    "title": "Purchase of Nos 8 Ink Jet Tank Color Printer",
+    "quotation_no": "STF/COMP/DP/53/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-05T15:30:00+05:30",
+    "opening_date": "2026-08-12T10:00:00+05:30",
+    "closing_date": "2026-08-12T10:00:00+05:30",
+    "invitation_time": "2026-08-05T15:23:18+05:30",
+    "ref_no": "20260805102528",
+    "dates_original": {
+      "submission_start": "2026-08-05 15:30:00",
+      "opening_date": "2026-08-12 10:00:00",
+      "closing_date": "2026-08-12 10:00:00",
+      "invitation_time": "2026-08-05 15:23:18"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-11",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-12 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force - Computer Division",
+    "validity_days": 60,
+    "validity_until": "2026-10-11",
+    "submission_deadline": "2026-08-12T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:29:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PURCHASE OF NOS 8 INK JET TANK COLOR PRINTER",
+      "cpv_code": "30200000-1",
+      "quantity": 8.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "01. Make & Model",
+          "required_specification": "Epson L130 Equal",
+          "mandatory": false
+        },
+        {
+          "component": "02. Country of Origin",
+          "required_specification": "Should be stated by the bidder",
+          "mandatory": false
+        },
+        {
+          "component": "03. Country of Manufacture",
+          "required_specification": "Should be stated by the bidder",
+          "mandatory": false
+        },
+        {
+          "component": "04. Printing Technology Inkjet Tank Type",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": "05. Print Resolution",
+          "required_specification": "5760 x 1440 dpi",
+          "mandatory": false
+        },
+        {
+          "component": "06. Printing method",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "Printing Technology",
+          "mandatory": false
+        },
+        {
+          "component": "07. Paper size",
+          "required_specification": "A4,Letter, executive, 4 x 6 in, 5 x 8 in, 8.5 x 13 in, envelopes and Custom",
+          "mandatory": false
+        },
+        {
+          "component": "08. Ink loading",
+          "required_specification": "Should be separate 04 color tanks",
+          "mandatory": false
+        },
+        {
+          "component": "09. Interface and Connectivity",
+          "required_specification": "USB",
+          "mandatory": false
+        },
+        {
+          "component": "10. Power",
+          "required_specification": "AC 220v-240v",
+          "mandatory": false
+        },
+        {
+          "component": "11. Duty Cycle",
+          "required_specification": "3000-4000 Pages per month minimum",
+          "mandatory": false
+        },
+        {
+          "component": "12. Compatible Operating",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": "Systems",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": "13. Ink Bottles",
+          "required_specification": "One original ink pack should be provided",
+          "mandatory": false
+        },
+        {
+          "component": "14. Manufacture Authorization",
+          "required_specification": "Bidder should be provided",
+          "mandatory": false
+        },
+        {
+          "component": "15. Year of manufacture 2025 or current",
+          "required_specification": null,
+          "mandatory": false
+        },
+        {
+          "component": "16. Warranty",
+          "required_specification": "Minimum 03 Years comprehensive",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "01. Make & Model\nEpson L130 Equal\nNon Mandatory\n02. Country of Origin\nShould be stated by the bidder\nNon Mandatory\n03. Country of\nManufacture\nShould be stated by the bidder\nNon Mandatory\n04. Printing Technology Inkjet Tank Type\nNon Mandatory\n05. Print Resolution\n5760 x 1440 dpi\nNon Mandatory\n06. Printing method\nNon Mandatory\nPrinting Technology\nNon Mandatory\n07. Paper size\nA4,Letter, executive, 4 x 6 in, 5 x 8 in,\n8.5 x 13 in, envelopes and Custom\nNon Mandatory\n08. Ink loading\nShould be separate 04 color tanks\nNon Mandatory\n09. Interface and\nConnectivity\nUSB\nNon Mandatory\n10. Power\nAC 220v-240v\nNon Mandatory\n11. Duty Cycle\n3000-4000 Pages per month minimum\nNon Mandatory\n12. Compatible\nOperating\nNon Mandatory\nSystems\nNon Mandatory\n13. Ink Bottles\nOne original ink pack should be\nprovided\nNon Mandatory\n14. Manufacture\nAuthorization\nBidder should be provided\nNon Mandatory\n15. Year of manufacture 2025 or current\nNon Mandatory\n16. Warranty\nMinimum 03 Years comprehensive\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force - Computer Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Nos 8 Ink Jet Tank Color Printer"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/COMP/DP/53/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-05 15:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-12 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-12 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30200000-1"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260805102528.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

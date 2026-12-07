@@ -1,0 +1,1554 @@
+{
+  "ocid": "ocds-promise-lk-2026052088736",
+  "id": "2026052088736-compiled",
+  "date": "2026-11-09T11:35:24+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-106998",
+      "name": "Sidantha Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/106998"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "2026052088736",
+    "title": "MT SPARES",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-05-21T23:00:00+05:30",
+      "endDate": "2026-06-02T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "BRAKE CABLE COMPLETE ASSY FRONT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "HANDLE CUP SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "BRAKE SHOE FRONT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "SET"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "BRAKE SHOE REAR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "SET"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "CABLE CLUTCH ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "CDI UNIT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "CONTROL SWITCH ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "IGNITION SWITCH 12V",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "SIGNAL LIGHT SET FRONT LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "SIGNAL LIGHT SET REAR LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "ACCELERATOR CABLE COMPLETE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "KICK STARTER LEVER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "CARBURETTOR COMPLETE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "FORK OIL BOTTLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "FORK OIL SEAL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "FORK ASSY FRONT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "CHAIN AND SPROCKET SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "18",
+        "description": "HUB BEARING SET FRONT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "19",
+        "description": "HUB BEARING SET REAR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "20",
+        "description": "SPEEDO METER ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "21",
+        "description": "SPEEDO METER CABLE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "22",
+        "description": "SPEEDO METER GEAR WHEEL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Transit Stores, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Yamaha DT175 Motor Cycle",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "3TS100982",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "DGOIX0020026",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 2
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14874-01-bids",
+        "measure": "bids",
+        "value": 2
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14874-01",
+      "status": "active",
+      "date": "2026-10-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-106998",
+          "name": "Sidantha Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 146850.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14874",
+        "contract_file_no": "WNA/APO/FO/MT/2026/188",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 146850.0,
+        "lkr_column_value": 146850.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/3266 dated 29.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/MT/2026/1888",
+    "funding": "Local",
+    "opening_date": "2026-06-02T14:00:00+05:30",
+    "invitation_time": "2026-05-21T11:50:01+05:30",
+    "validity_days": 45,
+    "validity_until": "2026-07-17",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT REGISTRATION NO",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-07-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-06-02 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 22,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 11.625,
+    "total_award_value_lkr": 146850.0
+  }
+}

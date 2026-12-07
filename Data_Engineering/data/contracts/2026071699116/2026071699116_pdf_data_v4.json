@@ -1,0 +1,153 @@
+{
+  "ref_no": "2026071699116",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board",
+    "title": "SUPPLY & DELIVERY OF WATER BOILER - 10 LITER- HS/Q/2026/296",
+    "quotation_no": "HS/Q/2026/296",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-16T17:45:00+05:30",
+    "opening_date": "2026-07-24T14:00:00+05:30",
+    "closing_date": "2026-07-24T14:00:00+05:30",
+    "invitation_time": "2026-07-16T17:43:23+05:30",
+    "ref_no": "2026071699116",
+    "dates_original": {
+      "submission_start": "2026-07-16 17:45:00",
+      "opening_date": "2026-07-24 14:00:00",
+      "closing_date": "2026-07-24 14:00:00",
+      "invitation_time": "2026-07-16 17:43:23"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-22",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-24 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "National Water Supply & Drainage Board",
+    "validity_days": 90,
+    "validity_until": "2026-10-22",
+    "submission_deadline": "2026-07-24T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Should be completely fill of Specifications uploaded with our quotation in other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:55:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY & DELIVERY OF WATER BOILER - 10 LITER",
+      "cpv_code": "44621210-4",
+      "quantity": 1.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Should be completely fill of Specifications uploaded with our quotation in other related document",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "please submit catalogue with your offer",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Should be completely fill of Specifications\nuploaded with our quotation in other\nrelated document\nMandatory\nplease submit catalogue with your offer\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY & DELIVERY OF WATER BOILER - 10 LITER- HS/Q/2026/296"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "HS/Q/2026/296"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-16 17:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-24 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-24 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44621210-4"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "SUPPLY & DELIVERY OF WATER BOILER - 10 LITER"
+  ],
+  "documents": [
+    {
+      "filename": "2026071699116.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: SUPPLY & DELIVERY OF WATER BOILER - 10 LITER (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,575 @@
+{
+  "ref_no": "20260916110572",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "title": "PURCHASING SPARES FOR ASHOCK LELAND VIKING BUS UHA-26482 EN-WBH690477 CH-MB108EHA1BAVD0299 401/ITS/HV/26/83",
+    "quotation_no": "401/ITS/HV/26/83",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-16T15:00:00+05:30",
+    "opening_date": "2026-09-24T08:00:00+05:30",
+    "closing_date": "2026-09-24T08:00:00+05:30",
+    "invitation_time": "2026-09-16T13:51:55+05:30",
+    "ref_no": "20260916110572",
+    "dates_original": {
+      "submission_start": "2026-09-16 15:00:00",
+      "opening_date": "2026-09-24 08:00:00",
+      "closing_date": "2026-09-24 08:00:00",
+      "invitation_time": "2026-09-16 13:51:55"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-23",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-24 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "validity_days": 60,
+    "validity_until": "2026-11-23",
+    "submission_deadline": "2026-09-24T08:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T12:10:00+05:30",
+  "item_count": 18,
+  "technical_item_count": 18,
+  "annexure_item_count": 18,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "RADIATOR TOP HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "RADIATOR TOP HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "RADIATOR TOP HOSE (ACCORDING\nTO THE SAMPLE AND 6 MONTH\nWARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "RADIATOR BOTTOM HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "RADIATOR BOTTOM HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "RADIATOR BOTTOM HOSE\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "RADIATOR BYPASS HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "RADIATOR BYPASS HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "RADIATOR BYPASS HOSE\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "RADIATOR PRESSURE CAP (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "RADIATOR PRESSURE CAP (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "RADIATOR PRESSURE CAP\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "HOSE CLIPS (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 10.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "HOSE CLIPS (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "HOSE CLIPS (ACCORDING TO THE\nSAMPLE AND 6 MONTH\nWARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "DIESEL CHASSIS FILTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "DIESEL CHASSIS FILTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "DIESEL CHASSIS FILTER\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "17MM X 19MM DIESEL HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "17MM X 19MM DIESEL HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "17MM X 19MM DIESEL HOSE\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "19MM X 19MM DIESEL HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "19MM X 19MM DIESEL HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "19MM X 19MM DIESEL HOSE\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "TAPPET COVER OIL CAP (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "TAPPET COVER OIL CAP (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "TAPPET COVER OIL CAP\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "FAN BELT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "FAN BELT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "FAN BELT (ACCORDING TO THE\nSAMPLE AND 6 MONTH\nWARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "AIR COMPRESSOR RUBBER HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "AIR COMPRESSOR RUBBER HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "AIR COMPRESSOR RUBBER HOSE\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "DRIVER DOOR LOCK OUT SIDE HANDLE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "DRIVER DOOR LOCK OUT SIDE HANDLE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "DRIVER DOOR LOCK OUT SIDE\nHANDLE (ACCORDING TO THE\nSAMPLE AND 6 MONTH\nWARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "HEDLIGHT ASSY (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "HEDLIGHT ASSY (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "HEDLIGHT ASSY (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "24V HEDLIGHT BULB 100/90 (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "24V HEDLIGHT BULB 100/90 (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "24V HEDLIGHT BULB 100/90\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "HEADLIGHT DUAL RELAY (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "HEADLIGHT DUAL RELAY (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "HEADLIGHT DUAL RELAY\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "SIGNAL FLASHER 24V (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SIGNAL FLASHER 24V (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "SIGNAL FLASHER 24V (ACCORDING\nTO THE SAMPLE AND 6 MONTH\nWARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "SIDE MIRROR LEFT RIGHT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SIDE MIRROR LEFT RIGHT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "SIDE MIRROR LEFT RIGHT\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTYS)\nNon Mandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "HAND BRAKE HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "HAND BRAKE HOSE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTYS)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "HAND BRAKE HOSE (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTYS)\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PURCHASING SPARES FOR ASHOCK LELAND VIKING BUS UHA-26482 EN-WBH690477 CH-MB108EHA1BAVD0299 401/ITS/HV/26/83"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "401/ITS/HV/26/83"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-16 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-24 08:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-24 08:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260916110572.pdf",
+      "role": "main",
+      "page_count": 18,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

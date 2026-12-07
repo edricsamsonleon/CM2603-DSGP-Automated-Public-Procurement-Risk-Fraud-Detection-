@@ -1,0 +1,393 @@
+{
+  "ref_no": "20261011115539",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Malima Enterprises (Pvt) Ltd",
+    "title": "NAHA 1111 (Suzuki SX4 Car) Mechanical Spares Parts",
+    "quotation_no": "36",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-10-12T12:00:00+05:30",
+    "opening_date": "2026-10-21T14:00:00+05:30",
+    "closing_date": "2026-10-21T14:00:00+05:30",
+    "invitation_time": "2026-10-12T11:56:01+05:30",
+    "ref_no": "20261011115539",
+    "dates_original": {
+      "submission_start": "2026-10-12 12:00:00",
+      "opening_date": "2026-10-21 14:00:00",
+      "closing_date": "2026-10-21 14:00:00",
+      "invitation_time": "2026-10-12 11:56:01"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-11-20",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-21 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Malima Enterprises (Pvt) Ltd",
+    "validity_days": 30,
+    "validity_until": "2026-11-20",
+    "submission_deadline": "2026-10-21T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Warranty Period",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Transport Charges",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Item Specification (OEM/Genuine/Recondition)",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "VAT Register Letter",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:07:00+05:30",
+  "item_count": 10,
+  "technical_item_count": 10,
+  "annexure_item_count": 10,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Front Brake disk",
+      "cpv_code": "34320000-6",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front Brake disk",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front Brake disk\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Front Brake pad",
+      "cpv_code": "34320000-6",
+      "quantity": 1.0,
+      "unit": "Set",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front Brake pad",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front Brake pad\nNon Mandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Front shock absorber complete LH/RH",
+      "cpv_code": "34320000-6",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front shock absorber complete LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front shock absorber complete\nLH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Front shock absorber damper mount with thruest bearing LH/RH",
+      "cpv_code": "34320000-6",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front shock absorber damper mount with thruest bearing LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front shock absorber damper mount\nwith thruest bearing LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Rear shoch absorber complete LH/RH",
+      "cpv_code": "34320000-6",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear shoch absorber complete LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rear shoch absorber complete LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "Lower arm complete LH/RH",
+      "cpv_code": "34320000-6",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Lower arm complete LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Lower arm complete LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "Rack end LH/RH",
+      "cpv_code": "34320000-6",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rack end LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rack end LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "Rack end ball joint LH/RH",
+      "cpv_code": "34320000-6",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rack end ball joint LH/RH",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rack end ball joint LH/RH\nNon Mandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "Stabilizer bar D bush",
+      "cpv_code": "34320000-6",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Stabilizer bar D bush",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Stabilizer bar D bush\nNon Mandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "Stabilizer bar link kit",
+      "cpv_code": "34320000-6",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Stabilizer bar link kit",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Stabilizer bar link kit\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Malima Enterprises (Pvt) Ltd"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "NAHA 1111 (Suzuki SX4 Car) Mechanical Spares Parts"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "36"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-12 12:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-21 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-21 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34320000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Vehicle Details",
+    "Terms and Conditions for the Bidders"
+  ],
+  "documents": [
+    {
+      "filename": "20261011115539.pdf",
+      "role": "main",
+      "page_count": 11,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Vehicle Details, Terms and Conditions for the Bidders (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

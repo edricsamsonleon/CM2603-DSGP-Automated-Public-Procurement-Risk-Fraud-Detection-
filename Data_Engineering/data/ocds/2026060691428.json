@@ -1,0 +1,195 @@
+{
+  "ocid": "ocds-promise-lk-2026060691428",
+  "id": "2026060691428-compiled",
+  "date": "2026-11-09T11:35:24+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000390",
+      "name": "National Water Supply and Drainage Board -Regional manager Office - Matara",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00243004",
+      "name": "MEDDUP SERVICES LANKA (PVT) LIMITED",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00243004"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000390",
+    "name": "National Water Supply and Drainage Board -Regional manager Office - Matara"
+  },
+  "tender": {
+    "id": "2026060691428",
+    "title": "SUPPLY & DELIVERY OF WASHINE SOAP MATARA REGION",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000390",
+      "name": "National Water Supply and Drainage Board -Regional manager Office - Matara"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-06-27T15:30:00+05:30",
+      "endDate": "2026-07-08T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "WASHINE SOAP G 110",
+        "classification": {
+          "scheme": "CPV",
+          "id": "33000000-0",
+          "description": "Medical equipments, pharmaceuticals and personal care products"
+        },
+        "quantity": 2000.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Matara",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Washing Soap",
+              "required_specification": "110g",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14722-01-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14722-01",
+      "status": "active",
+      "date": "2026-09-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00243004",
+          "name": "MEDDUP SERVICES LANKA (PVT) LIMITED"
+        }
+      ],
+      "value": {
+        "amount": 198000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14722",
+        "contract_file_no": "M(o&m)/M/Q/2026/642",
+        "lot_no": "Washing Soap",
+        "original_currency": "LKR",
+        "original_value": 198000.0,
+        "lkr_column_value": 198000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 99.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "M(O&M)M/Q/2026/642",
+    "funding": "Local",
+    "opening_date": "2026-07-08T10:00:00+05:30",
+    "invitation_time": "2026-06-27T13:42:39+05:30",
+    "validity_days": 91,
+    "validity_until": "2026-10-07",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Bond to the value of Rs. 3650/= valid for a period of 91 days from date of closing the quotation(the bid bond details upload in the other related document)",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs.2432.60 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Bidders those who are adding VAT at the end of their Bids, copy of VAT Registration certificate issued by Commissioner of Inland revenue department shall be forwarded with the Invoice",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "It is mandatory to include the supplier's name, contact telephone number, and email address",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Bids that do not comply with the specifications and the attached questionnaire will be rejected. Alternative items submitted for the requested item will not be accepted",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 91 days from the date of e-Quotation Closing, till 2026-10-07",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-08 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 99.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 10.771,
+    "total_award_value_lkr": 198000.0
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "ref_no": "20260811103680",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchas of Stationary",
+    "quotation_no": "STF/LOG/P/278/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-11T21:45:00+05:30",
+    "opening_date": "2026-08-19T10:30:00+05:30",
+    "closing_date": "2026-08-19T10:30:00+05:30",
+    "invitation_time": "2026-08-11T21:43:27+05:30",
+    "ref_no": "20260811103680",
+    "dates_original": {
+      "submission_start": "2026-08-11 21:45:00",
+      "opening_date": "2026-08-19 10:30:00",
+      "closing_date": "2026-08-19 10:30:00",
+      "invitation_time": "2026-08-11 21:43:27"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-18",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-19 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-10-18",
+    "submission_deadline": "2026-08-19T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:55:00+05:30",
+  "item_count": 9,
+  "technical_item_count": 9,
+  "annexure_item_count": 9,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Sticky note pkt (7.6x7.6cm/100 sheet)",
+      "cpv_code": "30190000-7",
+      "quantity": 500.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes- kadawatha",
+      "delivery_location": "yes- kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": false
+        },
+        {
+          "component": "Size",
+          "required_specification": "7.6 x 7.6cm/100 sheet",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nNon Mandatory\nSize\n7.6 x 7.6cm/100 sheet\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Sticky note pkt (12mm x 44mm/255 sheet)",
+      "cpv_code": "30190000-7",
+      "quantity": 500.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes- kadawatha",
+      "delivery_location": "yes- kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": false
+        },
+        {
+          "component": "Size",
+          "required_specification": "12mm x 44mm/255 sheet",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nNon Mandatory\nSize\n12mm x 44mm/255 sheet\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Sticky note Strip 3x3 inch Cocour 5 color 76mmx76mm",
+      "cpv_code": "30190000-7",
+      "quantity": 500.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes- kadawatha",
+      "delivery_location": "yes- kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": false
+        },
+        {
+          "component": "Size",
+          "required_specification": "76mm x 76mm",
+          "mandatory": true
+        },
+        {
+          "component": "color",
+          "required_specification": "5 color",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nNon Mandatory\nSize\n76mm x 76mm\nMandatory\ncolor\n5 color\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "White board duster",
+      "cpv_code": "30190000-7",
+      "quantity": 100.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes- kadawatha",
+      "delivery_location": "yes- kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": false
+        },
+        {
+          "component": "Size",
+          "required_specification": "7.6 x 7.6cm/100 sheet",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nNon Mandatory\nSize\n7.6 x 7.6cm/100 sheet\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Stapler Remover SR 35",
+      "cpv_code": "30190000-7",
+      "quantity": 100.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes- kadawatha",
+      "delivery_location": "yes- kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "Document bag (A4 Zipper file bag)",
+      "cpv_code": "30190000-7",
+      "quantity": 100.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes- kadawatha",
+      "delivery_location": "yes- kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": false
+        },
+        {
+          "component": "Size",
+          "required_specification": "A4 zipper file bag",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nNon Mandatory\nSize\nA4 zipper file bag\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "Sharpener",
+      "cpv_code": "30190000-7",
+      "quantity": 100.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes- kadawatha",
+      "delivery_location": "yes- kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "Pencil holder 9cmx9.5cm Cylinder type",
+      "cpv_code": "30190000-7",
+      "quantity": 150.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes- kadawatha",
+      "delivery_location": "yes- kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": false
+        },
+        {
+          "component": "Size",
+          "required_specification": "9cmx9.5cm cylinder type",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nNon Mandatory\nSize\n9cmx9.5cm cylinder type\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "Binder Clip 15mm",
+      "cpv_code": "30190000-7",
+      "quantity": 300.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes- kadawatha",
+      "delivery_location": "yes- kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be State by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To be Provided when requested",
+          "mandatory": false
+        },
+        {
+          "component": "Size",
+          "required_specification": "15mm",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be State by the bidder\nMandatory\nCountry of Origin\nShould be State by the bidder\nMandatory\n\nImportant\nGlobally Recognized Brands\nOnly\nMandatory\nSample\nTo be Provided when requested\nNon Mandatory\nSize\n15mm\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchas of Stationary"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/278/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-11 21:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-19 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-19 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30190000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260811103680.pdf",
+      "role": "main",
+      "page_count": 12,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

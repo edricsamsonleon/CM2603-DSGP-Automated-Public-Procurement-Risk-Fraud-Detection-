@@ -1,0 +1,354 @@
+{
+  "ocid": "ocds-promise-lk-20260731101694",
+  "id": "20260731101694-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000387",
+      "name": "National Water Supply & Drainage Board RSC - Central",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000387"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-00216436",
+      "name": "SDS Techware (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 00216436"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000387",
+    "name": "National Water Supply & Drainage Board RSC - Central"
+  },
+  "tender": {
+    "id": "20260731101694",
+    "title": "SUPPLY & DELIVERY OF IT EQUIPMENT FOR BULUWAMUDUNA WSS AT CENTRAL EAST REGION",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000387",
+      "name": "National Water Supply & Drainage Board RSC - Central"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-08T16:27:00+05:30",
+      "endDate": "2026-08-19T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "INTEL CORE I5 - 14400 14TH GENERATION PROCESSOR WITH INTEGRATED GRAPHICS MINIMUM 3 YEAR WARRANTY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": "PLEASE SPECIFY",
+          "warranty_text": "PLEASE SPECIFY",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": null,
+          "delivery_location": "Kundasale",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "BRAND",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "MODEL",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "WARRANTY",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "COMPATIBLE LGA 1700 H610 OR BETTER MOTHERBOARD, DDR4 SUPPORT M.2 SLOT, VGA/DISPLAY OUTPUT, MINIMUM 3 YEAR WARRANTY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": "PLEASE SPECIFY",
+          "warranty_text": "PLEASE SPECIFY",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 45,
+          "delivery_location": "FREE DELIVERY TO IT SECTION AT KUNDASALE",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "BRAND",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "MODEL",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "WARRANTY",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "8 GB DDR4 3200MHz DESKTOP MEMORY, RECOGNIZED BRAND, MINIMUM 3 YEAR WARRANTY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": "PLEASE SPECIFY",
+          "warranty_text": "PLEASE SPECIFY",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 45,
+          "delivery_location": "FREE DELIVERY TO IT SECTION AT KUNDASALE",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "BRAND",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "MODEL",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "WARRANTY",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "512GB SATA III SSD, SATA III, RECOGNIZED BRAND, MINIMUM 3 YEARS WARRANTY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": "PLEASE SPECIFY",
+          "warranty_text": "PLEASE SPECIFY",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 45,
+          "delivery_location": "FREE DELIVERY TO IT SECTION AT KUNDASALE",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "BRAND",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "MODEL",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "WARRANTY",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "650W ATX POWER SUPPLY, 80 PLUS BRONZE CERTIFIED, RECOGNIZED BRAND, MINIMUM 3 YEAR WARRANTY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": "PLEASE SPECIFY",
+          "warranty_text": "PLEASE SPECIFY",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 45,
+          "delivery_location": "FREE DELIVERY TO IT SECTION AT KUNDASALE",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "BRAND",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "MODEL",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            },
+            {
+              "component": "WARRANTY",
+              "required_specification": "PLEASE SPECIFY",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14652-01-bids",
+        "measure": "bids",
+        "value": 3
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14652-01",
+      "status": "active",
+      "date": "2026-10-12T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-00216436",
+          "name": "SDS Techware (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 201500.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14652",
+        "contract_file_no": "RSC-C/MCE/SUP/2026/40",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 201500.0,
+        "lkr_column_value": 201500.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "RSC-C/MCE/SUP/2026/40",
+    "funding": "Local",
+    "opening_date": "2026-08-19T14:00:00+05:30",
+    "invitation_time": "2026-08-08T16:07:22+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-17",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "LIQUIDATED DAMAGES FOR ANY DELAY WILL BE 1% OF THE CONTRACT VALUE PER WEEK, NOT EXCEEDING 10% OF THE TOTAL CONTRACT VALUE",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "YOUR OFFER SHOULD BE VALID FOR 90 DAYS FROM THE DATE OF CLOSING, AND THE SUPPLY SHOULD BE EFFECTED WITHIN 45 DAYS FROM THE RECEIPT OF THE ORDER TO IT SECTION AT KUNDASALE .",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board RSC - Central",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-17",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 3 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-19 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-19 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": true,
+    "pdf_warnings": [
+      "Item 1: missing delivery_days_from_acceptance"
+    ],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 5,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 10.898,
+    "total_award_value_lkr": 201500.0
+  }
+}

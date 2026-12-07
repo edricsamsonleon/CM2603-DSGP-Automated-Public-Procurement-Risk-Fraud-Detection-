@@ -1,0 +1,188 @@
+{
+  "ocid": "ocds-promise-lk-20260826106370",
+  "id": "20260826106370-compiled",
+  "date": "2026-11-09T11:35:30+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000644",
+      "name": "Sri Lanka Army - Sleme Base workshop Katubedda",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000644"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WP-COL-DP-2024-00530",
+      "name": "IRUKA MOTORS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WP/COL/DP/2024/00530"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000644",
+    "name": "Sri Lanka Army - Sleme Base workshop Katubedda"
+  },
+  "tender": {
+    "id": "20260826106370",
+    "title": "Expendable for UHA 21528,21506 M/B L 300 VAN - 2026 EX 09",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000644",
+      "name": "Sri Lanka Army - Sleme Base workshop Katubedda"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-26T10:15:00+05:30",
+      "endDate": "2026-09-01T16:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "DEBEER BOROBASE MM 513C (4LTR)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44800000-8"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Can"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Moratuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with required brand",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "warranty periode should be 12 month",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with sample",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3,
+    "lots": [
+      {
+        "id": "lot-1",
+        "title": "Lot 1"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14370-01-bids",
+        "measure": "bids",
+        "value": 3,
+        "relatedLot": "lot-1"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14370-01",
+      "status": "active",
+      "date": "2026-10-09T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WP-COL-DP-2024-00530",
+          "name": "IRUKA MOTORS"
+        }
+      ],
+      "value": {
+        "amount": 99120.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14370",
+        "contract_file_no": "2026 EX 09",
+        "lot_no": "1",
+        "original_currency": "LKR",
+        "original_value": 99120.0,
+        "lkr_column_value": 99120.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "IRUKA MOTORS",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 99120.0,
+        "unit_price_basis": "single_item_single_award"
+      },
+      "relatedLots": [
+        "lot-1"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "2026 EX 09",
+    "funding": "Local",
+    "opening_date": "2026-09-01T16:00:00+05:30",
+    "invitation_time": "2026-08-26T10:11:21+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-10-01",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-01",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-01 at 16:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "award_style",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 99120.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 6.24,
+    "total_award_value_lkr": 99120.0
+  }
+}

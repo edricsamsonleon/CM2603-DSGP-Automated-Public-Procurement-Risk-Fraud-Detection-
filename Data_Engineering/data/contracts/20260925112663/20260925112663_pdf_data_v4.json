@@ -1,0 +1,169 @@
+{
+  "ref_no": "20260925112663",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Programme For Tuberculosis Control And Chest Diseases",
+    "title": "PROCUREMENT FOR LAPTOP COMPUTERS",
+    "quotation_no": null,
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-25T16:30:00+05:30",
+    "opening_date": "2026-10-05T14:00:00+05:30",
+    "closing_date": "2026-10-05T14:00:00+05:30",
+    "invitation_time": "2026-09-25T16:02:27+05:30",
+    "ref_no": "20260925112663",
+    "dates_original": {
+      "submission_start": "2026-09-25 16:30:00",
+      "opening_date": "2026-10-05 14:00:00",
+      "closing_date": "2026-10-05 14:00:00",
+      "invitation_time": "2026-09-25 16:02:27"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2027-01-03",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-05 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Annexure-2 Annexure-2 # Factor Proof Document Mandatory 1 Work shop Facilities Yes Yes 2 Technical Staff Yes Yes 3 Manufacture authorization letter Yes No"
+    },
+    "purchaser": "National Programme For Tuberculosis Control And Chest Diseases",
+    "validity_days": 90,
+    "validity_until": "2027-01-03",
+    "submission_deadline": "2026-10-05T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:18:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "LAPTOPS",
+      "cpv_code": "30000000-9",
+      "quantity": 3.0,
+      "unit": "no",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 05",
+      "transportation_services": null,
+      "delivery_location": "Colombo 05",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "03 years comprehensive",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Processor",
+          "required_specification": "Intel Core i7 or equivalent/higher-performance processor, with minimum 10 cores and 12 threads, 12 MB cache, and maximum turbo frequency of 5.0 GHz or higher, or equivalent/higher overall performance.",
+          "mandatory": true
+        },
+        {
+          "component": "Memory",
+          "required_specification": "16 GB DDR5 RAM or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Hard Drive",
+          "required_specification": "512 GB SSD or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Network and Communication",
+          "required_specification": "Wi-Fi , Bluetooth",
+          "mandatory": true
+        },
+        {
+          "component": "Operating System",
+          "required_specification": "Windows 11 Professional 64-bit or higher/current equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Ports",
+          "required_specification": "Minimum USB 3.0, USB 2.0, HDMI, and audio input/output",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "03 years comprehensive",
+          "mandatory": true
+        },
+        {
+          "component": "Product Literature",
+          "required_specification": "product literature/ data sheet shall be provided",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacture authorization",
+          "required_specification": "Manufacture authorization shall be provided",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Processor\nIntel Core i7 or equivalent/higher-performance\nprocessor, with minimum 10 cores and 12\nthreads, 12 MB cache, and maximum turbo\nfrequency of 5.0 GHz or higher, or\nequivalent/higher overall performance.\nMandatory\nMemory\n16 GB DDR5 RAM or higher\nMandatory\nHard Drive\n512 GB SSD or higher\nMandatory\nNetwork and\nCommunication\nWi-Fi , Bluetooth\nMandatory\nOperating System\nWindows 11 Professional 64-bit or\nhigher/current equivalent\nMandatory\nPorts\nMinimum USB 3.0, USB 2.0, HDMI, and audio\ninput/output\nMandatory\nWarranty\n03 years comprehensive\nMandatory\nProduct Literature\nproduct literature/ data sheet shall be provided\nMandatory\nManufacture\nauthorization\nManufacture authorization shall be provided\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Programme For Tuberculosis Control And Chest Diseases"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PROCUREMENT FOR LAPTOP COMPUTERS"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-25 16:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-05 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-05 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260925112663.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

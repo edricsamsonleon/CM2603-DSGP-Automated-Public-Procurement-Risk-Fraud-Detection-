@@ -1,0 +1,306 @@
+{
+  "ocid": "ocds-promise-lk-2026041381858",
+  "id": "2026041381858-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA3352",
+      "name": "Machine Mart International",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA3352"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "2026041381858",
+    "title": "LIFE BELTS",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-04-13T23:40:00+05:30",
+      "endDate": "2026-04-23T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "LIFE BELTS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39525700-5",
+          "description": "Life belts"
+        },
+        "quantity": 8.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "LIFE BELTS",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "BUCKET DUSTBIN PLASTIC (RED) 120LTR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34928480-6",
+          "description": "Waste and rubbish containers and bins"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "BUCKET DUSTBIN PLASTIC (RED) 120LTR",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "BUCKET DUSTBIN PLASTIC (BLUE) 120LTR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34928480-6",
+          "description": "Waste and rubbish containers and bins"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "BUCKET DUSTBIN PLASTIC (BLUE) 120LTR",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "BUCKET DUSTBIN PLASTIC (GREEN) 120LTR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34928480-6",
+          "description": "Waste and rubbish containers and bins"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "BUCKET DUSTBIN PLASTIC (GREEN) 120LTR",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "BUCKET DUSTBIN PLASTIC (ORANGE) 120LTR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34928480-6",
+          "description": "Waste and rubbish containers and bins"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "BUCKET DUSTBIN PLASTIC (ORANGE) 120LTR",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 10
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14830-01-bids",
+        "measure": "bids",
+        "value": 10
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14830-01",
+      "status": "active",
+      "date": "2026-10-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA3352",
+          "name": "Machine Mart International"
+        }
+      ],
+      "value": {
+        "amount": 87096.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14830",
+        "contract_file_no": "WNA/APO/FO/GEN/2026/1584",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 87096.0,
+        "lkr_column_value": 87096.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/3217 dated 28.10.26",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/GEN/2026/1584",
+    "funding": "Local",
+    "opening_date": "2026-04-23T14:00:00+05:30",
+    "invitation_time": "2026-04-13T13:48:34+05:30",
+    "validity_days": 45,
+    "validity_until": "2026-06-07",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Payment Terms as Credit",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Suppliers must be with in Colombo Area",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-06-07",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-04-23 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 5,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 9.597,
+    "total_award_value_lkr": 87096.0
+  }
+}

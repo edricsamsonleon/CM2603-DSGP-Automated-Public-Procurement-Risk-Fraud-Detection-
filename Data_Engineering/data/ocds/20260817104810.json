@@ -1,0 +1,305 @@
+{
+  "ocid": "ocds-promise-lk-20260817104810",
+  "id": "20260817104810-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000900",
+      "name": "National Institute of Infectious Diseases(IDH)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000900"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV2347",
+      "name": "Debug Computer Peripherals (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV2347"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000900",
+    "name": "National Institute of Infectious Diseases(IDH)"
+  },
+  "tender": {
+    "id": "20260817104810",
+    "title": "Procurement of Android TV BOX (Digital Display Controller)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000900",
+      "name": "National Institute of Infectious Diseases(IDH)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-17T13:30:00+05:30",
+      "endDate": "2026-08-31T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "ANDROID TV BOX (DIGITAL DISPLAY CONTROLLER)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "32000000-3",
+          "description": "Radio, television, communication, telecommunication and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 2-year manufacturer/supplier warranty, including hardware defects.",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Mulleriyawa New Town",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Processor",
+              "required_specification": "64-bit Quad-Core processor, minimum 2.0 GHz or equivalent modern processor.",
+              "mandatory": true
+            },
+            {
+              "component": "Memory (RAM)",
+              "required_specification": "Minimum 8 GB RAM.",
+              "mandatory": true
+            },
+            {
+              "component": "Storage",
+              "required_specification": "Minimum 128 GB SSD. SSD storage is preferred over eMMC for Windows-based devices.",
+              "mandatory": true
+            },
+            {
+              "component": "Operating System",
+              "required_specification": "Licensed Windows 11 Pro 64-bit OR Google- certified Android 12 or higher. The offered operating system shall support secure browser/kiosk operation.",
+              "mandatory": true
+            },
+            {
+              "component": "Display Output",
+              "required_specification": "Minimum 1 × HDMI output; HDMI 2.0 or higher preferred.",
+              "mandatory": true
+            },
+            {
+              "component": "Display Resolution",
+              "required_specification": "Support for at least Full HD (1920 × 1080). 4K support is desirable but not mandatory.",
+              "mandatory": true
+            },
+            {
+              "component": "Wired Network",
+              "required_specification": "Minimum 1 × RJ45 Gigabit Ethernet (10/100/1000 Mbps).",
+              "mandatory": true
+            },
+            {
+              "component": "Wireless Network Dual-band Wi-Fi, 2.4 GHz and 5 GHz; 802.11ac or",
+              "required_specification": "higher preferred.",
+              "mandatory": true
+            },
+            {
+              "component": "Web Browser",
+              "required_specification": "Support for current Microsoft Edge, Google Chrome or equivalent modern browser, including HTML5, JavaScript, CSS, HTTPS/TLS and WebSocket/equivalent real-time communication.",
+              "mandatory": true
+            },
+            {
+              "component": "Kiosk Mode",
+              "required_specification": "Ability to run the designated HHIMS/display web application in full-screen kiosk mode without exposing the normal desktop or browser controls to users.",
+              "mandatory": true
+            },
+            {
+              "component": "Automatic Start",
+              "required_specification": "Automatic boot/start-up after power restoration and automatic launch of the designated display application/web URL.",
+              "mandatory": true
+            },
+            {
+              "component": "Automatic Recovery",
+              "required_specification": "Ability to automatically restart/recover the display application/browser following application failure or interruption.",
+              "mandatory": true
+            },
+            {
+              "component": "24/7 Operation",
+              "required_specification": "Suitable for continuous operation 24 hours per day, 7 days per week.",
+              "mandatory": true
+            },
+            {
+              "component": "Security",
+              "required_specification": "Administrator password protection; ability to restrict unauthorised access and disable unnecessary applications/services.",
+              "mandatory": true
+            },
+            {
+              "component": "Data Protection",
+              "required_specification": "The device shall not require storage of patient- identifiable information locally for normal operation. Communication with the hospital system should use secure HTTPS/TLS where applicable.",
+              "mandatory": true
+            },
+            {
+              "component": "Remote Administration",
+              "required_specification": "Remote administration/troubleshooting capability is desirable for the hospital IT unit.",
+              "mandatory": true
+            },
+            {
+              "component": "Power",
+              "required_specification": "AC power supply suitable for Sri Lankan electrical supply (230 V AC, 50 Hz), with manufacturer- supplied power adapter.",
+              "mandatory": true
+            },
+            {
+              "component": "Accessories",
+              "required_specification": "Power adapter and suitable HDMI cable shall be supplied. Other accessories required for installation/configuration shall be included.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 2-year manufacturer/supplier warranty, including hardware defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Technical Support",
+              "required_specification": "Supplier shall provide installation, initial configuration and technical support during the warranty period.",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3,
+    "lots": [
+      {
+        "id": "lot-1",
+        "title": "Lot 1"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14379-01-bids",
+        "measure": "bids",
+        "value": 3,
+        "relatedLot": "lot-1"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14379-01",
+      "status": "active",
+      "date": "2026-10-01T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV2347",
+          "name": "Debug Computer Peripherals (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 240000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14379",
+        "contract_file_no": "NIID/FA9/ELE.EQU.2024",
+        "lot_no": "1",
+        "original_currency": "LKR",
+        "original_value": 240000.0,
+        "lkr_column_value": 283200.0,
+        "value_flag": "vat_added_suspected",
+        "value_formula": null,
+        "local_agent": "V000372 - Debug Computer Peripherals (Pvt) Ltd",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 240000.0,
+        "unit_price_basis": "single_item_single_award"
+      },
+      "relatedLots": [
+        "lot-1"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "NIID/FA9/ELE.EQU./2024",
+    "funding": "Local",
+    "opening_date": "2026-08-31T10:00:00+05:30",
+    "invitation_time": "2026-08-17T13:24:07+05:30",
+    "validity_days": 47,
+    "validity_until": "2026-10-17",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Vat Registraion Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Brochure",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Authorization Letter",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Warranty Letter",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Proforma Invoice",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 47 days from the date of e-Quotation Closing, till 2026-10-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-31 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 240000.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 1,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 13.854,
+    "total_award_value_lkr": 240000.0
+  }
+}

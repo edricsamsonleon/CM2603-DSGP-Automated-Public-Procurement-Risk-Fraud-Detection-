@@ -1,0 +1,272 @@
+{
+  "ref_no": "20260915110334",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "title": "SUPPLY OF ELECTRICAL ITEMS (393)",
+    "quotation_no": "DES/04/2026/100 (393)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-21T14:50:00+05:30",
+    "opening_date": "2026-09-28T10:10:00+05:30",
+    "closing_date": "2026-09-28T10:10:00+05:30",
+    "invitation_time": "2026-09-21T14:48:41+05:30",
+    "ref_no": "20260915110334",
+    "dates_original": {
+      "submission_start": "2026-09-21 14:50:00",
+      "opening_date": "2026-09-28 10:10:00",
+      "closing_date": "2026-09-28 10:10:00",
+      "invitation_time": "2026-09-21 14:48:41"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-28 at 10:10",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "validity_days": 49,
+    "validity_until": "2026-11-16",
+    "submission_deadline": "2026-09-28T10:10:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:29:00+05:30",
+  "item_count": 4,
+  "technical_item_count": 4,
+  "annexure_item_count": 4,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "63A 4P RCCB",
+      "cpv_code": "31000000-6",
+      "quantity": 14.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specifications",
+          "required_specification": "Network frequency 50 Hz [Ue] rated operational voltage 230 V AC 50 Hz Rated breaking and making capacity Idm 1500 A Im 1500 A Rated conditional short-circuit current 10 kA [Ui] rated insulation voltage 250 V [Uimp] rated impulse withstand voltage 6 kV Contact position indicator Yes Control type :Toggle Local signalling Trip indicator ON/OFF indication mounting mode Clip-on Mounting support 35 mm DIN rail 9 mm pitches:8 Height 85 mm Width 72 mm Depth 69 mm 1 Year Warranty (Catalogue Shoud be submitted)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specifications\nNetwork frequency 50 Hz [Ue] rated operational voltage\n230 V AC 50 Hz Rated breaking and making capacity\nIdm 1500 A Im 1500 A Rated conditional short-circuit\ncurrent 10 kA [Ui] rated insulation voltage 250 V\n[Uimp] rated impulse withstand voltage 6 kV Contact\nposition indicator Yes Control type :Toggle Local\nsignalling Trip indicator ON/OFF indication mounting\nmode Clip-on Mounting support 35 mm DIN rail 9 mm\npitches:8 Height 85 mm Width 72 mm Depth 69 mm 1\nYear Warranty (Catalogue Shoud be submitted)\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "3 Phase Phase Faluire Relay(PFR) Measuring Parameter Under Voltage",
+      "cpv_code": "31000000-6",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specifications",
+          "required_specification": "Over Voltage, Under Frequency, Over Frequency, Phase Asymmetry, Phase Failure, Phase Sequence Electrical Connection 3Ø-4W Display 3 digits Liquid Crystal Display without backlight Time Ranges Trip Time Delay : 0-99.9 sec, Power ON Delay : 2-99.9 sec, Delay ON Release : 0-99.9sec, Response Time : # 200ms Accuracy Trip Voltage: ±1# of Set Value Output Contact 2 x 1C/O (SPDT) Output Rating NC: 3A@250V AC, NO: 5A@250V AC (Res) Operating Voltage 280 to 520V AC (L-L), 160 to 300V AC (L-N) Size 35mm Mounting Type DIN Rail Mount (1 Year Warranty) (Catalogue Should be Submitted)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specifications\nOver Voltage, Under Frequency, Over Frequency, Phase\nAsymmetry, Phase Failure, Phase Sequence Electrical\nConnection 3Ø-4W Display 3 digits Liquid Crystal\nDisplay without backlight Time Ranges Trip Time Delay\n: 0-99.9 sec, Power ON Delay : 2-99.9 sec, Delay ON\nRelease : 0-99.9sec, Response Time : # 200ms Accuracy\nTrip Voltage: ±1# of Set Value Output Contact 2 x 1C/O\n(SPDT) Output Rating NC: 3A@250V AC, NO:\n5A@250V AC (Res) Operating Voltage 280 to 520V\nAC (L-L), 160 to 300V AC (L-N) Size 35mm Mounting\nType DIN Rail Mount (1 Year Warranty) (Catalogue\nShould be Submitted)\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "40A 2P RCCB",
+      "cpv_code": "31000000-6",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specifications",
+          "required_specification": "30mA Network frequency 50 Hz [Ue] rated operational voltage 230 V AC 50 Hz Rated breaking and making capacity Idm 1500 A Im 1500 A Rated conditional short- circuit current 10 kA [Ui] rated insulation voltage 250 V [Uimp] rated impulse withstand voltage 6 kV Contact position indicator Yes Control type :Toggle Local signalling Trip indicator ON/OFF indication mounting mode Clip-on Mounting support 35 mm DIN rail 9 mm pitches Height 88 mm Width 72 mm Depth73 mm 1 Year Warranty (Catalogue Shoud be submitted)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specifications\n30mA Network frequency 50 Hz [Ue] rated operational\nvoltage 230 V AC 50 Hz Rated breaking and making\ncapacity Idm 1500 A Im 1500 A Rated conditional short-\ncircuit current 10 kA [Ui] rated insulation voltage 250 V\n[Uimp] rated impulse withstand voltage 6 kV Contact\nposition indicator Yes Control type :Toggle Local\nsignalling Trip indicator ON/OFF indication mounting\nmode Clip-on Mounting support 35 mm DIN rail 9 mm\npitches Height 88 mm Width 72 mm Depth73 mm 1\nYear Warranty (Catalogue Shoud be submitted)\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Screw Type ceiling holder (E27)",
+      "cpv_code": "31000000-6",
+      "quantity": 40.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "See",
+          "required_specification": "Annex 'A' Picture No.01",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "See\nAnnex 'A' Picture No.01\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY OF ELECTRICAL ITEMS (393)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DES/04/2026/100 (393)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-21 14:50:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-28 10:10:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-28 10:10:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Note",
+    "Annex 'A'"
+  ],
+  "documents": [
+    {
+      "filename": "20260915110334.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Note, Annex 'A' (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

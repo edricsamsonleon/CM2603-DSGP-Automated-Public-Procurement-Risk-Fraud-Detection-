@@ -1,0 +1,265 @@
+{
+  "ref_no": "20260824106097",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchas Type of ceiling Light",
+    "quotation_no": "STF/LOG/P/289/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-24T15:45:00+05:30",
+    "opening_date": "2026-09-01T15:08:00+05:30",
+    "closing_date": "2026-09-01T15:08:00+05:30",
+    "invitation_time": "2026-08-24T15:36:54+05:30",
+    "ref_no": "20260824106097",
+    "dates_original": {
+      "submission_start": "2026-08-24 15:45:00",
+      "opening_date": "2026-09-01 15:08:00",
+      "closing_date": "2026-09-01 15:08:00",
+      "invitation_time": "2026-08-24 15:36:54"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-31",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-01 at 15:08",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-10-31",
+    "submission_deadline": "2026-09-01T15:08:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacture Authorization",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:54:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "24 watt LED Ceiling Light",
+      "cpv_code": "31500000-1",
+      "quantity": 30.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum of 02 Years Comprehensive Warranty against manufacturing defects.",
+      "warranty_months": 24,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Orange or Equal (Locally/Globally Recognized Brand)",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "To be stated by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "To be stated by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Wattage",
+          "required_specification": "24W",
+          "mandatory": true
+        },
+        {
+          "component": "Shape & Mounting Type",
+          "required_specification": "Square Shape, Recessed Mounted (Flush ceiling type).",
+          "mandatory": true
+        },
+        {
+          "component": "Color Temperature & Finish",
+          "required_specification": "Must provide White Light output (Daylight / Cool White) with a clean White outer frame/body.",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacturer's Authorization",
+          "required_specification": "A valid Manufacturer's Authorization Letter from the original manufacturer must be submitted along with the bid.",
+          "mandatory": true
+        },
+        {
+          "component": "Structure & Hardware",
+          "required_specification": "Robust construction, free from warping or creaking. Must use heavy-duty, rust-proof commercial-grade fittings and joints.",
+          "mandatory": true
+        },
+        {
+          "component": "Product Photograph",
+          "required_specification": "Bidders must submit a clear photograph of the offered model along with the bid.",
+          "mandatory": true
+        },
+        {
+          "component": "warranty",
+          "required_specification": "Minimum of 02 Years Comprehensive Warranty against manufacturing defects.",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nOrange or Equal (Locally/Globally\nRecognized Brand)\nMandatory\nCountry Of Origin\nTo be stated by the bidder\nMandatory\nCountry Of\nManufacture\nTo be stated by the bidder\nMandatory\nWattage\n24W\nMandatory\nShape & Mounting\nType\nSquare Shape, Recessed Mounted (Flush\nceiling type).\nMandatory\nColor Temperature\n& Finish\nMust provide White Light output (Daylight /\nCool White) with a clean White outer\nframe/body.\nMandatory\nManufacturer's\nAuthorization\nA valid Manufacturer's Authorization Letter\nfrom the original manufacturer must be\nsubmitted along with the bid.\nMandatory\nStructure &\nHardware\nRobust construction, free from warping or\ncreaking. Must use heavy-duty, rust-proof\ncommercial-grade fittings and joints.\nMandatory\nProduct Photograph\nBidders must submit a clear photograph of\nthe offered model along with the bid.\nMandatory\nwarranty\nMinimum of 02 Years Comprehensive\nWarranty against manufacturing defects.\nMandatory\nSample\nTo Be Provided When Requested\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "18 watt LED Ceiling Light",
+      "cpv_code": "31500000-1",
+      "quantity": 27.0,
+      "unit": "unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "yes - kadawatha",
+      "delivery_location": "yes - kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum of 02 Years Comprehensive Warranty against manufacturing defects.",
+      "warranty_months": 24,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Orange or Equal (Locally/Globally Recognized Brand)",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "To be stated by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "To be stated by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Wattage",
+          "required_specification": "18W",
+          "mandatory": true
+        },
+        {
+          "component": "Shape & Mounting Type",
+          "required_specification": "Square Shape, Recessed Mounted (Flush ceiling type).",
+          "mandatory": true
+        },
+        {
+          "component": "Color Temperature & Finish",
+          "required_specification": "Must provide White Light output (Daylight / Cool White) with a clean White outer frame/body.",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacturer's Authorization",
+          "required_specification": "A valid Manufacturer's Authorization Letter from the original manufacturer must be submitted along with the bid.",
+          "mandatory": true
+        },
+        {
+          "component": "Structure & Hardware",
+          "required_specification": "Robust construction, free from warping or creaking. Must use heavy-duty, rust-proof commercial-grade fittings and joints.",
+          "mandatory": true
+        },
+        {
+          "component": "Product Photograph",
+          "required_specification": "Bidders must submit a clear photograph of the offered model along with the bid.",
+          "mandatory": true
+        },
+        {
+          "component": "warranty",
+          "required_specification": "Minimum of 02 Years Comprehensive Warranty against manufacturing defects.",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nOrange or Equal (Locally/Globally\nRecognized Brand)\nMandatory\nCountry Of Origin\nTo be stated by the bidder\nMandatory\nCountry Of\nManufacture\nTo be stated by the bidder\nMandatory\nWattage\n18W\nMandatory\nShape & Mounting\nType\nSquare Shape, Recessed Mounted (Flush\nceiling type).\nMandatory\nColor Temperature\n& Finish\nMust provide White Light output (Daylight /\nCool White) with a clean White outer\nframe/body.\nMandatory\nManufacturer's\nAuthorization\nA valid Manufacturer's Authorization Letter\nfrom the original manufacturer must be\nsubmitted along with the bid.\nMandatory\nStructure &\nHardware\nRobust construction, free from warping or\ncreaking. Must use heavy-duty, rust-proof\ncommercial-grade fittings and joints.\nMandatory\nProduct Photograph\nBidders must submit a clear photograph of\nthe offered model along with the bid.\nMandatory\nwarranty\nMinimum of 02 Years Comprehensive\nWarranty against manufacturing defects.\nMandatory\nSample\nTo Be Provided When Requested\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchas Type of ceiling Light"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/289/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 15:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-01 15:08:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-01 15:08:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31500000-1"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260824106097.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

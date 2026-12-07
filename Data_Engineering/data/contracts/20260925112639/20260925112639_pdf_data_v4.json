@@ -1,0 +1,381 @@
+{
+  "ref_no": "20260925112639",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchas Of Stationery Items",
+    "quotation_no": "STF/LOG/P/333/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-25T15:00:00+05:30",
+    "opening_date": "2026-10-03T10:30:00+05:30",
+    "closing_date": "2026-10-03T10:30:00+05:30",
+    "invitation_time": "2026-09-25T14:56:47+05:30",
+    "ref_no": "20260925112639",
+    "dates_original": {
+      "submission_start": "2026-09-25 15:00:00",
+      "opening_date": "2026-10-03 10:30:00",
+      "closing_date": "2026-10-03 10:30:00",
+      "invitation_time": "2026-09-25 14:56:47"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-02",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-03 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-12-02",
+    "submission_deadline": "2026-10-03T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:11:00+05:30",
+  "item_count": 4,
+  "technical_item_count": 4,
+  "annexure_item_count": 4,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Eraser",
+      "cpv_code": "30190000-7",
+      "quantity": 500.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Yes - Kadawatha",
+      "delivery_location": "Yes - Kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "Large Size",
+          "mandatory": true
+        },
+        {
+          "component": "Item Description",
+          "required_specification": "High-quality, premium-grade erasers specifically designed for graphite/lead pencil marks.",
+          "mandatory": true
+        },
+        {
+          "component": "Erasing Performance",
+          "required_specification": "Clean, smudge-free erasing performance without tearing or damaging paper surfaces.",
+          "mandatory": true
+        },
+        {
+          "component": "Material Type",
+          "required_specification": "Non-toxic, eco-friendly, latex-free synthetic rubber or polymer compound.",
+          "mandatory": true
+        },
+        {
+          "component": "Dust Performance",
+          "required_specification": "Dust-free / Non-dust formulation (erasing residue rolls together for easy cleanup).",
+          "mandatory": true
+        },
+        {
+          "component": "Packaging & Protection",
+          "required_specification": "Each individual unit must be encased in a protective cardboard slide sleeve and sealed in transparent cellophane wrap.",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be stated by the bidder.\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\nSize\nLarge Size\nMandatory\n\nItem Description\nHigh-quality, premium-grade erasers\nspecifically designed for graphite/lead pencil\nmarks.\nMandatory\nErasing\nPerformance\nClean, smudge-free erasing performance\nwithout tearing or damaging paper surfaces.\nMandatory\nMaterial Type\nNon-toxic, eco-friendly, latex-free synthetic\nrubber or polymer compound.\nMandatory\nDust Performance\nDust-free / Non-dust formulation (erasing\nresidue rolls together for easy cleanup).\nMandatory\nPackaging &\nProtection\nEach individual unit must be encased in a\nprotective cardboard slide sleeve and sealed in\ntransparent cellophane wrap.\nMandatory\nImportant\nGlobally Recognized Brands Only\nMandatory\nSample\nTo Be Provided When Requested\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Ink Pad",
+      "cpv_code": "30190000-7",
+      "quantity": 500.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Yes - Kadawatha",
+      "delivery_location": "Yes - Kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Item Description",
+          "required_specification": "High-quality plastic stamp pad designed for clean and smudge-free office/official stamping.",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "7.0 cm x 11.6 cm",
+          "mandatory": true
+        },
+        {
+          "component": "Casing Material",
+          "required_specification": "Durable, high-impact Plastic body with a secure lock lid to prevent ink evaporation.",
+          "mandatory": true
+        },
+        {
+          "component": "Stamping Performance",
+          "required_specification": "Formulated for clear stamping, uniform ink distribution, and long-lasting impression.",
+          "mandatory": true
+        },
+        {
+          "component": "Ink Color Availability",
+          "required_specification": "Standard colors must be available as required (Blue / Black / Red).",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be stated by the bidder.\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\nItem Description\nHigh-quality plastic stamp pad designed for\nclean and smudge-free office/official stamping.\nMandatory\nSize\n7.0 cm x 11.6 cm\nMandatory\nCasing Material\nDurable, high-impact Plastic body with a\nsecure lock lid to prevent ink evaporation.\nMandatory\nStamping\nPerformance\nFormulated for clear stamping, uniform ink\ndistribution, and long-lasting impression.\nMandatory\nInk Color\nAvailability\nStandard colors must be available as required\n(Blue / Black / Red).\nMandatory\nImportant\nGlobally Recognized Brands Only\nMandatory\nSample\nTo Be Provided When Requested\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Paper Clip Packet",
+      "cpv_code": "30190000-7",
+      "quantity": 1500.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Yes - Kadawatha",
+      "delivery_location": "Yes - Kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Unit Packaging",
+          "required_specification": "100 Pieces per small commercial box.",
+          "mandatory": true
+        },
+        {
+          "component": "Material & Coating",
+          "required_specification": "High-tensile spring steel wire with nickel/chrome plating for rust resistance and durability.",
+          "mandatory": true
+        },
+        {
+          "component": "Clip Size / Length",
+          "required_specification": "Standard 25 mm length.",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be stated by the bidder.\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\nUnit Packaging\n100 Pieces per small commercial box.\nMandatory\nMaterial & Coating\nHigh-tensile spring steel wire with\nnickel/chrome plating for rust resistance and\ndurability.\nMandatory\nClip Size / Length\nStandard 25 mm length.\nMandatory\nImportant\nGlobally Recognized Brands Only\nMandatory\nSample\nTo Be Provided When Requested\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Plastic Ruler",
+      "cpv_code": "30190000-7",
+      "quantity": 500.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Yes - Kadawatha",
+      "delivery_location": "Yes - Kadawatha",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Size / Length",
+          "required_specification": "12 Inches (30 cm) standard length.",
+          "mandatory": true
+        },
+        {
+          "component": "Material Type",
+          "required_specification": "Made of premium quality, crystal-clear, durable, and shatter-resistant / flexible plastic.",
+          "mandatory": true
+        },
+        {
+          "component": "Graduations / Markings",
+          "required_specification": "Dual side markings: Inches on one edge and Metric (cm/mm) on the other edge. Markings must be clear, precise, and wear-resistant.",
+          "mandatory": true
+        },
+        {
+          "component": "Individual Packaging",
+          "required_specification": "Each ruler must be individually packed in a clear protective cellophane sleeve to prevent scratches.",
+          "mandatory": true
+        },
+        {
+          "component": "Important",
+          "required_specification": "Globally Recognized Brands Only",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nShould be stated by the bidder.\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\nSize / Length\n12 Inches (30 cm) standard length.\nMandatory\nMaterial Type\nMade of premium quality, crystal-clear,\ndurable, and shatter-resistant / flexible plastic.\nMandatory\nGraduations /\nMarkings\nDual side markings: Inches on one edge and\nMetric (cm/mm) on the other edge. Markings\nmust be clear, precise, and wear-resistant.\nMandatory\nIndividual\nPackaging\nEach ruler must be individually packed in a\nclear protective cellophane sleeve to prevent\nscratches.\nMandatory\nImportant\nGlobally Recognized Brands Only\nMandatory\nSample\nTo Be Provided When Requested\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchas Of Stationery Items"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/333/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-25 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-03 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-03 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30190000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260925112639.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

@@ -1,0 +1,59 @@
+﻿ref_no,anomaly_type,field,original_value,new_value
+2026062595417,price_inflation,awards[0].value.amount,168000.0,801360.0
+2026062595417,price_inflation,quality.unit_price_lkr,28000.0,133560.0
+2026062595417,price_inflation,factor,1,4.77
+2026042383140,price_inflation,awards[0].value.amount,48000.0,148800.0
+2026042383140,price_inflation,quality.unit_price_lkr,24000.0,74400.0
+2026042383140,price_inflation,factor,1,3.1
+20260818105116,price_inflation,awards[0].value.amount,78900.0,258792.0
+20260818105116,price_inflation,quality.unit_price_lkr,78900.0,258792.0
+20260818105116,price_inflation,factor,1,3.28
+20260811103562,price_inflation,awards[0].value.amount,658020.0,2434674.0
+20260811103562,price_inflation,quality.unit_price_lkr,54835.0,202889.5
+20260811103562,price_inflation,factor,1,3.7
+20260806102687,price_inflation,awards[0].value.amount,32690.0,157238.9
+20260806102687,price_inflation,quality.unit_price_lkr,32690.0,157238.9
+20260806102687,price_inflation,factor,1,4.81
+2026070596827,price_inflation,awards[0].value.amount,15200.0,71136.0
+2026070596827,price_inflation,quality.unit_price_lkr,7600.0,35568.0
+2026070596827,price_inflation,factor,1,4.68
+2026062294600,price_inflation,awards[0].value.amount,467900.0,2409685.0
+2026062294600,price_inflation,quality.unit_price_lkr,46790.0,240968.5
+2026062294600,price_inflation,factor,1,5.15
+2026061593051,price_inflation,awards[0].value.amount,280800.0,1432080.0
+2026061593051,price_inflation,quality.unit_price_lkr,46800.0,238680.0
+2026061593051,price_inflation,factor,1,5.1
+20260903107768,short_window,tender.tenderPeriod.endDate,2026-09-16T14:00:00+05:30,2026-09-10T01:45:00+05:30
+20260805102510,short_window,tender.tenderPeriod.endDate,2026-08-13T11:00:00+05:30,2026-08-06T17:15:00+05:30
+20260909109091,short_window,tender.tenderPeriod.endDate,2026-09-17T08:00:00+05:30,2026-09-10T01:30:00+05:30
+20260813104013,short_window,tender.tenderPeriod.endDate,2026-10-02T10:30:00+05:30,2026-08-14T07:45:00+05:30
+2025102259100,short_window,tender.tenderPeriod.endDate,2025-11-07T11:00:00+05:30,2025-10-30T19:15:00+05:30
+20260722100241,short_window,tender.tenderPeriod.endDate,2026-08-05T10:00:00+05:30,2026-07-22T21:30:00+05:30
+20260903107784,short_window,tender.tenderPeriod.endDate,2026-09-14T11:00:00+05:30,2026-09-04T07:15:00+05:30
+20260821105712,short_window,tender.tenderPeriod.endDate,2026-08-29T08:00:00+05:30,2026-08-21T22:00:00+05:30
+20260826106370,single_bidder,bids.statistics[AW14370-01-bids],3,1
+20260826106370,single_bidder,tender.numberOfTenderers,3,1
+20260824106070,single_bidder,bids.statistics[AW14290-01-bids],3,1
+20260824106070,single_bidder,tender.numberOfTenderers,3,1
+20260811103597,single_bidder,bids.statistics[AW14010-01-bids],13,1
+20260811103597,single_bidder,tender.numberOfTenderers,13,1
+2026052088736,single_bidder,bids.statistics[AW14874-01-bids],2,1
+2026052088736,single_bidder,tender.numberOfTenderers,2,1
+20260911109570,single_bidder,bids.statistics[AW14208-01-bids],3,1
+20260911109570,single_bidder,tender.numberOfTenderers,3,1
+2026071098041,single_bidder,bids.statistics[AW14184-01-bids],6,1
+2026071098041,single_bidder,bids.statistics[AW14184-02-bids],6,1
+2026071098041,single_bidder,bids.statistics[AW14184-03-bids],6,1
+2026071098041,single_bidder,tender.numberOfTenderers,6,1
+20260829106811,single_bidder,bids.statistics[AW14995-01-bids],13,1
+20260829106811,single_bidder,tender.numberOfTenderers,13,1
+2026061593127,single_bidder,bids.statistics[AW14873-01-bids],3,1
+2026061593127,single_bidder,tender.numberOfTenderers,3,1
+20260818105092,brand_lockout,tender.items[1].brand,,"Bosch only, no equivalents accepted"
+20260724100835,brand_lockout,tender.items[1].brand,,"Dell only, no equivalents accepted"
+20260910109318,brand_lockout,tender.items[13].brand,,"TATA Genuine only, no equivalents accepted"
+20260824106050,brand_lockout,tender.items[1].brand,,"Denso only, no equivalents accepted"
+20260821105758,brand_lockout,tender.items[1].brand,,"Makita only, no equivalents accepted"
+20260915110258,brand_lockout,tender.items[3].brand,,"KYB only, no equivalents accepted"
+20260913109880,brand_lockout,tender.items[1].brand,,"Denso only, no equivalents accepted"
+20260804102230,brand_lockout,tender.items[2].brand,,"TATA Genuine only, no equivalents accepted"

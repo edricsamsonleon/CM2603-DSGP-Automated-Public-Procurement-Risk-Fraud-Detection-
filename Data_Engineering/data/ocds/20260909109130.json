@@ -1,0 +1,240 @@
+{
+  "ocid": "ocds-promise-lk-20260909109130",
+  "id": "20260909109130-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-48605",
+      "name": "Power steels",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/ 48605"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20260909109130",
+    "title": "Purchase of 10 Nos. Complete Ceramic Bathroom Sets",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-09T17:30:00+05:30",
+      "endDate": "2026-09-17T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "COMPLETE CERAMIC BATHROOM SETS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44411000-4",
+          "description": "Sanitary ware"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Sets"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 10 Years Warranty for Ceramic items (Commode & Basin) and Minimum 2-5 Years Warranty for Flushing Mechanisms, Taps, and fittings.",
+          "warranty_months": 120,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "High-Quality Ceramic Complete Bathroom Set (Rocell, Lanka Tiles, American Standard, Toto, or approved equivalent) with Single Commode & Pedestal Basin.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": "Should be Stated By The Bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Manufacture",
+              "required_specification": "Should be Stated By The Bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Design",
+              "required_specification": "Modern White Ceramic Design.",
+              "mandatory": true
+            },
+            {
+              "component": "Face Mirror",
+              "required_specification": "10 Numbers of 2 feet x 1 1/2 feet Face Mirrors with Fixing Screws.",
+              "mandatory": true
+            },
+            {
+              "component": "Nickel Shower",
+              "required_specification": "10 Nos. of Reputed Brand Wall-Mounted Fixed Overhead Showers with Fixing Screws & Nickel Finish. (No Hand Showers).",
+              "mandatory": true
+            },
+            {
+              "component": "Material & Construction",
+              "required_specification": "Premium Vitreous China (Ceramic), Heavy-duty Chrome/Nickel-plated brass metallic fittings (Rust- resistant).",
+              "mandatory": true
+            },
+            {
+              "component": "Upholstery Finish",
+              "required_specification": "Smooth Stain-resistant Glossy White Ceramic Finish.",
+              "mandatory": true
+            },
+            {
+              "component": "Components",
+              "required_specification": "Standard commercial sizes for all components. (10 Numbers from each listed item must be supplied to complete 10 full bathroom sets, including: Commode, Cistern, Piston, Magic Bend, Fixing Screws / Bolts, Seat Cover, Flexible Hose, Bidet Shower, Ceramic Sink, Pedestal, Waste Kit, Sink Tap, Towel Bar, and Soap Tray.)",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 10 Years Warranty for Ceramic items (Commode & Basin) and Minimum 2-5 Years Warranty for Flushing Mechanisms, Taps, and fittings.",
+              "mandatory": true
+            },
+            {
+              "component": "Mechanism",
+              "required_specification": "Water-saving Dual Flush / Standard Heavy-duty Flashing Mechanism.",
+              "mandatory": true
+            },
+            {
+              "component": "Base & Mobility",
+              "required_specification": "Floor Mounted & Wall Mounted components with heavy-duty fixing bolts.",
+              "mandatory": true
+            },
+            {
+              "component": "Total Quantity",
+              "required_specification": "10 Complete Sets (Every single item listed above, including 10 mirrors, 10 fixed overhead showers with fixing screws, and all other components must be provided in 10 quantities each).",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To Be Provided When Requested.",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 10
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14731-01-bids",
+        "measure": "bids",
+        "value": 10
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14731-01",
+      "status": "active",
+      "date": "2026-10-23T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-48605",
+          "name": "Power steels"
+        }
+      ],
+      "value": {
+        "amount": 328000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14731",
+        "contract_file_no": "STF/LOG/P/360/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 498990.0,
+        "lkr_column_value": 328000.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/360/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-17T10:30:00+05:30",
+    "invitation_time": "2026-09-09T17:12:56+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-16",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-17 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.708,
+    "total_award_value_lkr": 328000.0
+  }
+}

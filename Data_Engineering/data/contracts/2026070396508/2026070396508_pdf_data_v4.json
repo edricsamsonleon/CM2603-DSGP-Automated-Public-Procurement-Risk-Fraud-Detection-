@@ -1,0 +1,158 @@
+{
+  "ref_no": "2026070396508",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply and Drainage Board -Regional manager Office - Matara",
+    "title": "Supply & Delivery of A4 Photocopy Paper for Matara Region",
+    "quotation_no": "M(O&M)M/Q/2026/735",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-22T15:15:00+05:30",
+    "opening_date": "2026-08-28T10:00:00+05:30",
+    "closing_date": "2026-08-28T10:00:00+05:30",
+    "invitation_time": "2026-08-22T15:06:31+05:30",
+    "ref_no": "2026070396508",
+    "dates_original": {
+      "submission_start": "2026-08-22 15:15:00",
+      "opening_date": "2026-08-28 10:00:00",
+      "closing_date": "2026-08-28 10:00:00",
+      "invitation_time": "2026-08-22 15:06:31"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 119 days from the date of e-Quotation Closing, till 2026-12-25",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-28 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "National Water Supply and Drainage Board -Regional manager Office - Matara",
+    "validity_days": 119,
+    "validity_until": "2026-12-25",
+    "submission_deadline": "2026-08-28T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bidders those who are adding VAT at the end of their Bids, copy of VAT Registration certificate issued by Commissioner of Inland revenue department shall be forwarded with the Invoice",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "It is mandatory to include the supplier's name, contact telephone number, and email address.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Bid Bond to the value of Rs. 3,100/= valid for a period of 119 days from date of closing the quotation(the bid bond details upload in the other related document)",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Liquidated damages at the rate of Rs.2,064.46 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:55:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PHOTOCAPY PAPER A4 (500 SHEETS)",
+      "cpv_code": "30000000-9",
+      "quantity": 200.0,
+      "unit": "PKT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Matara",
+      "transportation_services": "Yes",
+      "delivery_location": "Matara",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "A4 Photo Copy Paper",
+          "required_specification": "80 GSM 500 Sheet Per Pack",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "A4 Photo Copy Paper\n80 GSM 500 Sheet Per Pack\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply and Drainage Board -Regional manager Office - Matara"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supply & Delivery of A4 Photocopy Paper for Matara Region"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "M(O&M)M/Q/2026/735"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-22 15:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-28 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-28 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Bank Details for Bid Bond"
+  ],
+  "documents": [
+    {
+      "filename": "2026070396508.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Bank Details for Bid Bond (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

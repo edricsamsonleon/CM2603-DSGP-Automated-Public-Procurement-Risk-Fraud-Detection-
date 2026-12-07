@@ -1,0 +1,209 @@
+{
+  "ocid": "ocds-promise-lk-20260903107691",
+  "id": "20260903107691-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000848"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WK13903",
+      "name": "D. N. N. ENTERPRISES",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WK13903"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000848",
+    "name": "Special Task Force- Transport Division"
+  },
+  "tender": {
+    "id": "20260903107691",
+    "title": "RUBBER LOCK CARPET 36 X 36 -PROCUREMENT",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-03T10:45:00+05:30",
+      "endDate": "2026-09-14T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "RUBBER LOCK CARPET 36X36",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Incomplete Specifications",
+              "required_specification": "Incomplete mandatory technical information shall not be considered for technical evaluation.",
+              "mandatory": true
+            },
+            {
+              "component": "Brand / Manufacturer / Model",
+              "required_specification": "Actual Brand Name, Manufacturer and Model/Part Number shall be clearly stated.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Description",
+              "required_specification": "Heavy-Duty Interlocking Rubber Floor Mat suitable for workshop/floor protection applications.",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "36\" × 36\"",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "Durable, heavy-duty rubber material suitable for repeated use.",
+              "mandatory": true
+            },
+            {
+              "component": "Design",
+              "required_specification": "Interlocking edges for secure connection between mats.",
+              "mandatory": true
+            },
+            {
+              "component": "Surface",
+              "required_specification": "Non-slip surface suitable for workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14089-01-bids",
+        "measure": "bids",
+        "value": 4
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14089-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WK13903",
+          "name": "D. N. N. ENTERPRISES"
+        }
+      ],
+      "value": {
+        "amount": 8934.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14089",
+        "contract_file_no": "D/TPT/DP/312/26",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 8934.0,
+        "lkr_column_value": 8934.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004011 - D. N. N. ENTERPRISES",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 2978.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/TPT/DP/1087/26",
+    "funding": "Local",
+    "opening_date": "2026-09-14T11:00:00+05:30",
+    "invitation_time": "2026-09-03T10:42:09+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-13",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-13",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-14 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 2978.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 11.01,
+    "total_award_value_lkr": 8934.0
+  }
+}
