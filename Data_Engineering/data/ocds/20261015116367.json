@@ -1,0 +1,195 @@
+{
+  "ocid": "ocds-promise-lk-20261015116367",
+  "id": "20261015116367-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000614",
+      "name": "National Hospital - Kandy",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000614"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV17984",
+      "name": "Emar Phamra Pvt Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV17984"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000614",
+    "name": "National Hospital - Kandy"
+  },
+  "tender": {
+    "id": "20261015116367",
+    "title": "14501304 Absorbable Gelatine Sponge BP/USP, Size 7 cm x 5 cm x 10 mm.",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000614",
+      "name": "National Hospital - Kandy"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-10-15T15:30:00+05:30",
+      "endDate": "2026-10-23T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "14501304 ABSORBABLE GELATINE SPONGE BP/USP, SIZE 7 CM X 5 CM X 10 MM.",
+        "classification": {
+          "scheme": "CPV",
+          "id": "33500000-0",
+          "description": "Surgical Items"
+        },
+        "quantity": 650.0,
+        "unit": {
+          "name": "NOS"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "14501304 Absorbable Gelatine Sponge BP/USP, Size 7 cm x 5 cm x 10 mm.",
+              "required_specification": "Please be informed that, as per the tender conditions, product samples must be submitted prior to the tender opening date for technical evaluation. Kindly note that if the required samples are not received before the specified deadline, sometimes it will be a reason for the disqualification from the evaluation process. Deadline for Sample Submission: 2026.10.22 – 5.30 pm Send your Sample to : G M B Rathnayake LPUnit National Hospital Kandy 07690537010758860926",
+              "mandatory": false
+            },
+            {
+              "component": "14501304 Absorbable Gelatine Sponge BP/USP, Size 7 cm x 5 cm x 10 mm.",
+              "required_specification": "Valid NMRA Registration Certificate",
+              "mandatory": true
+            },
+            {
+              "component": "14501304 Absorbable Gelatine Sponge BP/USP, Size 7 cm x 5 cm x 10 mm.",
+              "required_specification": "Only suppliers registered with the Medical Supplies Division (MSD) Swastha System are eligible to submit quotations for this tender. Please note that registration with the MSD Swastha System is a mandatory requirement for participation in this tender",
+              "mandatory": true
+            },
+            {
+              "component": "14501304 Absorbable Gelatine Sponge BP/USP, Size 7 cm x 5 cm x 10 mm.",
+              "required_specification": "Only suppliers registered with the Medical Supplies Division (MSD) Swastha System are eligible to submit quotations for this tender. Please note that registration with the MSD Swastha System is a mandatory requirement for participation in this tender",
+              "mandatory": true
+            },
+            {
+              "component": "14501304 Absorbable Gelatine Sponge BP/USP, Size 7 cm x 5 cm x 10 mm.",
+              "required_specification": "Absorbable Gelatine Sponge BP/USP Size 7cm x 5cm x 10mm Note: Shelf life of the product should be minimum of 24 months. Packing: Individualy Packed and sterile Marks & Nos: 1.Name of manufacturer, Item Description, Batch No., SR No., State Mark, Details of manufacture and Date of expiry (Year to be marked in four digits) should be stated on individual/inner/outer pack. 2.MSD Order No. and SPC indent No. should be stated on inner/outer pack",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14983-01-bids",
+        "measure": "bids",
+        "value": 3
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14983-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV17984",
+          "name": "Emar Phamra Pvt Ltd"
+        }
+      ],
+      "value": {
+        "amount": 723937.5,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14983",
+        "contract_file_no": "LP-LKY0001008-1153-2026",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 1113.75,
+        "lkr_column_value": 723937.5,
+        "value_flag": "unit_price_in_value_column",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 1113.75,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "LP-LKY0001008-1153-2026",
+    "funding": "Local",
+    "opening_date": "2026-10-23T10:30:00+05:30",
+    "invitation_time": "2026-10-15T15:28:12+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-12-22",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Hospital - Kandy",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-22",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 0 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-10-23 at 10:30",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 10-23 at 10:30",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 1113.75,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 1,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.792,
+    "total_award_value_lkr": 723937.5
+  }
+}

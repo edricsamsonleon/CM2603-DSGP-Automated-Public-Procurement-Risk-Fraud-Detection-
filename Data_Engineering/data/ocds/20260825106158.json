@@ -1,0 +1,527 @@
+{
+  "ocid": "ocds-promise-lk-20260825106158",
+  "id": "20260825106158-compiled",
+  "date": "2026-11-09T11:35:30+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000644",
+      "name": "Sri Lanka Army - Sleme Base workshop Katubedda",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000644"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA201967",
+      "name": "NGRDMOTORS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA201967"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-N-5630",
+      "name": "K & K Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W N 5630"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WS13242",
+      "name": "Chanidu Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WS13242"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000644",
+    "name": "Sri Lanka Army - Sleme Base workshop Katubedda"
+  },
+  "tender": {
+    "id": "20260825106158",
+    "title": "Purchasing Spare parts for UHA 2075 MB L 200 D/CAB EN No 4D 56 GL 2012 CH No DJNC340 SD000361- 2026 M 130",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000644",
+      "name": "Sri Lanka Army - Sleme Base workshop Katubedda"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-25T10:00:00+05:30",
+      "endDate": "2026-08-31T16:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "CLUTCH PLATE (EXEDY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34100000-8",
+          "description": "Motor vehicles"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Moratuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with required brand",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "warranty periode should be 12 month",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with sample",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "PRESSURE PLATE (EXEDY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34100000-8",
+          "description": "Motor vehicles"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Moratuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with required brand",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "warranty periode should be 12 month",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with sample",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "CLUTCH FORCK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34100000-8",
+          "description": "Motor vehicles"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Moratuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with required brand",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "warranty periode should be 12 month",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with sample",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "CLUTCH FLEXIBLE HOSE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34100000-8",
+          "description": "Motor vehicles"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Moratuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with required brand",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "warranty periode should be 12 month",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with sample",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "CLUTCH MASTER PUMP ASSY (IRB)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34100000-8",
+          "description": "Motor vehicles"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Moratuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with required brand",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "warranty periode should be 12 month",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with sample",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "CLUTCH SLAVE PUMP ASSY (IRB)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34100000-8",
+          "description": "Motor vehicles"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Moratuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with required brand",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "warranty periode should be 12 month",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with sample",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "RELEASE BEARING (NTN OR NSK)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34100000-8",
+          "description": "Motor vehicles"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Moratuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with required brand",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "warranty periode should be 12 month",
+              "mandatory": true
+            },
+            {
+              "component": "All items",
+              "required_specification": "Should be compatibale with sample",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 6,
+    "lots": [
+      {
+        "id": "lot-1",
+        "title": "Lot 1"
+      },
+      {
+        "id": "lot-5",
+        "title": "Lot 5"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14373-01-bids",
+        "measure": "bids",
+        "value": 6,
+        "relatedLot": "lot-5"
+      },
+      {
+        "id": "AW14374-01-bids",
+        "measure": "bids",
+        "value": 6,
+        "relatedLot": "lot-1"
+      },
+      {
+        "id": "AW14375-01-bids",
+        "measure": "bids",
+        "value": 6,
+        "relatedLot": "lot-1"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14373-01",
+      "status": "active",
+      "date": "2026-10-09T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA201967",
+          "name": "NGRDMOTORS"
+        }
+      ],
+      "value": {
+        "amount": 39600.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14373",
+        "contract_file_no": "2026 M 130",
+        "lot_no": "5",
+        "original_currency": "LKR",
+        "original_value": 39600.0,
+        "lkr_column_value": 39600.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004837 - NGRDMOTORS",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-5"
+      ]
+    },
+    {
+      "id": "AW14374-01",
+      "status": "active",
+      "date": "2026-10-09T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-N-5630",
+          "name": "K & K Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 2600.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14374",
+        "contract_file_no": "2026 M 130",
+        "lot_no": "1",
+        "original_currency": "LKR",
+        "original_value": 2600.0,
+        "lkr_column_value": 2600.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004330 - K & K Enterprises",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-1"
+      ]
+    },
+    {
+      "id": "AW14375-01",
+      "status": "active",
+      "date": "2026-10-09T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WS13242",
+          "name": "Chanidu Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 6480.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14375",
+        "contract_file_no": "2026 M 130",
+        "lot_no": "1",
+        "original_currency": "LKR",
+        "original_value": 6480.0,
+        "lkr_column_value": 6480.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004440 - Chanidu Enterprises",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-1"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "2026 M 130",
+    "funding": "Local",
+    "opening_date": "2026-08-31T16:00:00+05:30",
+    "invitation_time": "2026-08-25T09:47:25+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-09-30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-09-30",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-31 at 16:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 7,
+    "award_count": 3,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 6.25,
+    "total_award_value_lkr": 48680.0
+  }
+}

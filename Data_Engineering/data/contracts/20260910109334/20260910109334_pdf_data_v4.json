@@ -1,0 +1,156 @@
+{
+  "ref_no": "20260910109334",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Defence Headquarters Complex Project - Group I",
+    "title": "Turfing requirement for landscaping work of Zone 13",
+    "quotation_no": "DHQC/PROC/2026/H/64",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-11T11:00:00+05:30",
+    "opening_date": "2026-09-18T10:00:00+05:30",
+    "closing_date": "2026-09-18T10:00:00+05:30",
+    "invitation_time": "2026-09-11T10:51:56+05:30",
+    "ref_no": "20260910109334",
+    "dates_original": {
+      "submission_start": "2026-09-11 11:00:00",
+      "opening_date": "2026-09-18 10:00:00",
+      "closing_date": "2026-09-18 10:00:00",
+      "invitation_time": "2026-09-11 10:51:56"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-18 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Defence Headquarters Complex Project - Group I",
+    "validity_days": 90,
+    "validity_until": "2026-12-17",
+    "submission_deadline": "2026-09-18T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Registration",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Business Registration",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Bid Security Declaration",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Sample Required",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:17:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 0,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY & DELIVERY OF AUSTRALIAN GRASS (ZOYSIA MATRELLA OR ZOYSIA JAPONIKA",
+      "cpv_code": "03441000-3",
+      "quantity": 4304.0,
+      "unit": "ft2",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Battaramulla",
+      "transportation_services": "14",
+      "delivery_location": "Battaramulla",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "supply & Delivery of Australin Grass",
+          "required_specification": "(Zoysia matrella or Zoysia japonika",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "supply & Delivery of\nAustralin Grass\n(Zoysia matrella or Zoysia\njaponika\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Defence Headquarters Complex Project - Group I"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Turfing requirement for landscaping work of Zone 13"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DHQC/PROC/2026/H/64"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 11:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-18 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-18 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "03441000-3"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260910109334.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Annexure-ps1 not found; price-schedule cross-check skipped"
+  ],
+  "needs_review": false
+}

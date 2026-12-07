@@ -1,0 +1,275 @@
+{
+  "ref_no": "20260829106797",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchase of Electrical Equipment",
+    "quotation_no": "STF/LOG/P/339/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-29T11:15:00+05:30",
+    "opening_date": "2026-09-07T10:30:00+05:30",
+    "closing_date": "2026-09-07T10:30:00+05:30",
+    "invitation_time": "2026-08-29T11:08:54+05:30",
+    "ref_no": "20260829106797",
+    "dates_original": {
+      "submission_start": "2026-08-29 11:15:00",
+      "opening_date": "2026-09-07 10:30:00",
+      "closing_date": "2026-09-07 10:30:00",
+      "invitation_time": "2026-08-29 11:08:54"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-06",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-07 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-06",
+    "submission_deadline": "2026-09-07T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer Authorization Letter",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:55:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Main Switch 63A 4 Pole",
+      "cpv_code": "31000000-6",
+      "quantity": 30.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "YES - KADAWATHA",
+      "delivery_location": "YES - KADAWATHA",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Lifetime Warranty",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Orange - Sigma Series or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Operational Current",
+          "required_specification": "63A",
+          "mandatory": true
+        },
+        {
+          "component": "Number of Poles",
+          "required_specification": "4 Pole",
+          "mandatory": true
+        },
+        {
+          "component": "Utilization Category",
+          "required_specification": "AC22A",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Operational Voltage",
+          "required_specification": "400V AC",
+          "mandatory": true
+        },
+        {
+          "component": "Installation / Mounting",
+          "required_specification": "Mounting on 35mm DIN rail",
+          "mandatory": true
+        },
+        {
+          "component": "Type of Terminals",
+          "required_specification": "Screw type terminals",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacturer's Authorization",
+          "required_specification": "A valid Manufacturer's Authorization Letter (MAL) from the brand owner or local agent must be submitted with the tender.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Lifetime Warranty",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nOrange - Sigma Series or equivalent\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\nRated Operational\nCurrent\n63A\nMandatory\nNumber of Poles\n4 Pole\nMandatory\nUtilization Category\nAC22A\nMandatory\nRated Operational\nVoltage\n400V AC\nMandatory\nInstallation /\nMounting\nMounting on 35mm DIN rail\nMandatory\nType of Terminals\nScrew type terminals\nMandatory\nSample\nTo Be Provided When Requested\nMandatory\nManufacturer's\nAuthorization\nA valid Manufacturer's Authorization Letter\n(MAL) from the brand owner or local agent\nmust be submitted with the tender.\nMandatory\nWarranty\nLifetime Warranty\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Main Switch 40A 4 Pole",
+      "cpv_code": "31000000-6",
+      "quantity": 30.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "YES-KADAWATHA",
+      "delivery_location": "YES-KADAWATHA",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Lifetime Warranty",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Orange - Sigma Series or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Operational Current",
+          "required_specification": "40A",
+          "mandatory": true
+        },
+        {
+          "component": "Number of Poles",
+          "required_specification": "4 Pole",
+          "mandatory": true
+        },
+        {
+          "component": "Utilization Category",
+          "required_specification": "AC22A",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Operational Voltage",
+          "required_specification": "400V AC",
+          "mandatory": true
+        },
+        {
+          "component": "Installation / Mounting",
+          "required_specification": "Mounting on 35mm DIN rail",
+          "mandatory": true
+        },
+        {
+          "component": "Type of Terminals",
+          "required_specification": "Screw type terminals",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacturer's Authorization",
+          "required_specification": "A valid Manufacturer's Authorization Letter (MAL) from the brand owner or local agent must be submitted with the tender.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Lifetime Warranty",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nOrange - Sigma Series or equivalent\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\nRated Operational\nCurrent\n40A\nMandatory\nNumber of Poles\n4 Pole\nMandatory\nUtilization Category\nAC22A\nMandatory\nRated Operational\nVoltage\n400V AC\nMandatory\nInstallation /\nMounting\nMounting on 35mm DIN rail\nMandatory\nType of Terminals\nScrew type terminals\nMandatory\nSample\nTo Be Provided When Requested\nMandatory\nManufacturer's\nAuthorization\nA valid Manufacturer's Authorization Letter\n(MAL) from the brand owner or local agent\nmust be submitted with the tender.\nMandatory\nWarranty\nLifetime Warranty\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Electrical Equipment"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/339/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-29 11:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260829106797.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

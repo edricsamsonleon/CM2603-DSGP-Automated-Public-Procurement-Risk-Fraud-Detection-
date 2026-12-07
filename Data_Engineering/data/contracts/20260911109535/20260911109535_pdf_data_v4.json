@@ -1,0 +1,208 @@
+{
+  "ref_no": "20260911109535",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Department of Education, Central Province",
+    "title": "Printing of Grade 5 English Hand Book and Grade 11 English Practice paper-2026",
+    "quotation_no": "5/F08/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-11T14:45:00+05:30",
+    "opening_date": "2026-09-18T10:00:00+05:30",
+    "closing_date": "2026-09-18T10:00:00+05:30",
+    "invitation_time": "2026-09-11T14:42:50+05:30",
+    "ref_no": "20260911109535",
+    "dates_original": {
+      "submission_start": "2026-09-11 14:45:00",
+      "opening_date": "2026-09-18 10:00:00",
+      "closing_date": "2026-09-18 10:00:00",
+      "invitation_time": "2026-09-11 14:42:50"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 77 days from the date of e-Quotation Closing, till 2026-12-04",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-18 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Department of Education, Central Province",
+    "validity_days": 77,
+    "validity_until": "2026-12-04",
+    "submission_deadline": "2026-09-18T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:35:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "GRADE 5 ENGLISH HAND BOOK",
+      "cpv_code": "22000000-0",
+      "quantity": 43000.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kandy",
+      "transportation_services": "Need to be transported to the Zonal Education offices as per the schedule",
+      "delivery_location": "Kandy",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Number of Pages",
+          "required_specification": "30 (including front page) refer attached PDF for more details",
+          "mandatory": true
+        },
+        {
+          "component": "Size of the Book",
+          "required_specification": "A4",
+          "mandatory": true
+        },
+        {
+          "component": "Middle pages",
+          "required_specification": "60 gsm (including colour)",
+          "mandatory": true
+        },
+        {
+          "component": "Front Page",
+          "required_specification": "200 gsm (including colour)",
+          "mandatory": true
+        },
+        {
+          "component": "Binding",
+          "required_specification": "Centre Wire",
+          "mandatory": true
+        },
+        {
+          "component": "Number of Pages",
+          "required_specification": "43000",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Number of Pages\n30 (including front page) refer attached\nPDF for more details\nMandatory\nSize of the Book\nA4\nMandatory\nMiddle pages\n60 gsm (including colour)\nMandatory\nFront Page\n200 gsm (including colour)\nMandatory\nBinding\nCentre Wire\nMandatory\nNumber of Pages\n43000\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "GRADE 11 ENGLISH PRACTICE PAPER",
+      "cpv_code": "22000000-0",
+      "quantity": 44000.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 5,
+      "final_destination": "Kandy",
+      "transportation_services": "Need to be transported to the zonal education offices as per the attached list",
+      "delivery_location": "Kandy",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Number of Pages",
+          "required_specification": "3 pages from A3 (bothside printing) Refer Attached PDF for more details",
+          "mandatory": true
+        },
+        {
+          "component": "Quantity",
+          "required_specification": "44000",
+          "mandatory": true
+        },
+        {
+          "component": "Paper",
+          "required_specification": "70 gsm bank paper",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Black Colour- few Small black and white pictures included",
+          "mandatory": true
+        },
+        {
+          "component": "Package",
+          "required_specification": "Minimum 100 gsm Craft Paper",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Number of Pages\n3 pages from A3 (bothside printing)\nRefer Attached PDF for more details\nMandatory\nQuantity\n44000\nMandatory\nPaper\n70 gsm bank paper\nMandatory\nColour\nBlack Colour- few Small black and\nwhite pictures included\nMandatory\nPackage\nMinimum 100 gsm Craft Paper\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Department of Education, Central Province"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Printing of Grade 5 English Hand Book and Grade 11 English Practice paper-2026"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "5/F08/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 14:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-18 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-18 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "22000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Bid Document and Specifications"
+  ],
+  "documents": [
+    {
+      "filename": "20260911109535.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Bid Document and Specifications (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

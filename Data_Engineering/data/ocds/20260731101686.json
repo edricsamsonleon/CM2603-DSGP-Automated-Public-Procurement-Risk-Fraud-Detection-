@@ -1,0 +1,829 @@
+{
+  "ocid": "ocds-promise-lk-20260731101686",
+  "id": "20260731101686-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000090",
+      "name": "Department of Education, Central Province",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000090"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV603",
+      "name": "Paperline Trading (PVT)Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV603"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV9290",
+      "name": "L.H.Chandrasekara & Brothers (pvt) ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV9290"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-63519",
+      "name": "Dumindu Industries & Printers (Private) Limited",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 63519"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV4968",
+      "name": "Richard Trading Co (Pvt)ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV4968"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000090",
+    "name": "Department of Education, Central Province"
+  },
+  "tender": {
+    "id": "20260731101686",
+    "title": "Purchasing Stationery For Cp Education Department 2026 - Stage 02",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000090",
+      "name": "Department of Education, Central Province"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-31T14:15:00+05:30",
+      "endDate": "2026-08-14T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Box File 1” Two Ring file",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "File Size and Type",
+              "required_specification": "one Inch width and Two Ring file",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "A3 Bank Paper rim – 70 GSM",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Paper Size",
+              "required_specification": "A3",
+              "mandatory": true
+            },
+            {
+              "component": "Guage",
+              "required_specification": "70 GSM",
+              "mandatory": true
+            },
+            {
+              "component": "sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "CR Book-40 Pages",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "should Be Mentioned",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "should Be Mentioned",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "CR Book-80 Pages",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Should Be Mentioned",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Should Be Mentioned",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "CR Book-120 Pages",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Should Be Mentioned",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Should Be Mentioned",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "CR Book-160 Pages",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Should Be Mentioned",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Should Be Mentioned",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "Envelope 6” x 4”/3.5”",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1500.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "Envelope 9” X 4”",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 10000.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "Envelope 10” x 7”",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 10000.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "Envelope 12” x 10”",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 10000.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Guage of the Paper",
+              "required_specification": "Shoude Be Mentioned",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "Eraser",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "File Tag",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 10000.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "Ink Pad(Medium)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 20.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Should be Mentioned",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Should be Mentioned",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "Ink Pad(Large)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "should be Mentioned",
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "should be Mentioned",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "Note Book –A6 Size",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "A6",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "Pencil",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 250.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "Polythene Thread Ball",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Need To Be Transported To C/P Education Department,Kandy",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 11
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14132-01-bids",
+        "measure": "bids",
+        "value": 11
+      },
+      {
+        "id": "AW14132-02-bids",
+        "measure": "bids",
+        "value": 11
+      },
+      {
+        "id": "AW14132-03-bids",
+        "measure": "bids",
+        "value": 11
+      },
+      {
+        "id": "AW14132-04-bids",
+        "measure": "bids",
+        "value": 11
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14132-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV603",
+          "name": "Paperline Trading (PVT)Ltd"
+        }
+      ],
+      "value": {
+        "amount": 52650.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14132",
+        "contract_file_no": "CP/EDU/F/21/07",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 52650.0,
+        "lkr_column_value": 52650.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14132-02",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV9290",
+          "name": "L.H.Chandrasekara & Brothers (pvt) ltd"
+        }
+      ],
+      "value": {
+        "amount": 64940.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14132",
+        "contract_file_no": "CP/EDU/F/21/07",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 64940.0,
+        "lkr_column_value": 64940.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14132-03",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-63519",
+          "name": "Dumindu Industries & Printers (Private) Limited"
+        }
+      ],
+      "value": {
+        "amount": 150750.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14132",
+        "contract_file_no": "CP/EDU/F/21/07",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 150750.0,
+        "lkr_column_value": 150750.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14132-04",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV4968",
+          "name": "Richard Trading Co (Pvt)ltd"
+        }
+      ],
+      "value": {
+        "amount": 99300.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14132",
+        "contract_file_no": "CP/EDU/F/21/07",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 99300.0,
+        "lkr_column_value": 99300.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "CP/EDU/F/21/07",
+    "funding": "Local",
+    "opening_date": "2026-08-14T10:00:00+05:30",
+    "invitation_time": "2026-07-31T14:08:46+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-12",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:Department of Education, Central Province",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Other Documents None",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-12",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-14 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-14 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 17,
+    "award_count": 4,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 13.823,
+    "total_award_value_lkr": 367640.0
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "ocid": "ocds-promise-lk-2026041081641",
+  "id": "2026041081641-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA209817",
+      "name": "PUSPHA MOTORS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA209817"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "2026041081641",
+    "title": "MT SPARES",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-04-12T16:15:00+05:30",
+      "endDate": "2026-04-28T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "LUB OIL FILTER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Mitsubishi L200",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "4D 56JX0478",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "JMYJNK 340 WP 014366",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14098-01-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14098-01",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA209817",
+          "name": "PUSPHA MOTORS"
+        }
+      ],
+      "value": {
+        "amount": 155000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14098",
+        "contract_file_no": "WNA/APO/FO/MT/2026/1237",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 155000.0,
+        "lkr_column_value": 155000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/2882 dated 28.09.2026",
+        "beneficial_owners": null,
+        "unit_price": 3100.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/MT/2026/1237",
+    "funding": "Local",
+    "opening_date": "2026-04-28T14:00:00+05:30",
+    "invitation_time": "2026-04-12T09:37:30+05:30",
+    "validity_days": 45,
+    "validity_until": "2026-06-12",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT REGISTRATION NO",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "WARRANTY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "VALIDITY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "COUNTRY OF ORIGIN",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "DELIVERY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "PAYMENT TERMS AS CREDIT",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-06-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-04-28 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 3100.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 15.906,
+    "total_award_value_lkr": 155000.0
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "ref_no": "20260925112666",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Programme For Tuberculosis Control And Chest Diseases",
+    "title": "PROCUREMENT OF DOT MATRIX PRINTERS",
+    "quotation_no": "NPTCCD/IT/2026/05/03",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-25T17:00:00+05:30",
+    "opening_date": "2026-10-05T14:00:00+05:30",
+    "closing_date": "2026-10-05T14:00:00+05:30",
+    "invitation_time": "2026-09-25T16:47:36+05:30",
+    "ref_no": "20260925112666",
+    "dates_original": {
+      "submission_start": "2026-09-25 17:00:00",
+      "opening_date": "2026-10-05 14:00:00",
+      "closing_date": "2026-10-05 14:00:00",
+      "invitation_time": "2026-09-25 16:47:36"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2027-01-03",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-05 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements Annexure-2 Annexure-2 WORK SHOP FACILITIES Other factors that will be considered for evaluation are # Factor Proof Document Mandatory 1 WORK SHOP FACILITIES Yes Yes TECHNICAL STAFF Other factors that will be considered for evaluation are # Factor Proof Document Mandatory 1 TECHNICAL STAFF No Yes"
+    },
+    "purchaser": "National Programme For Tuberculosis Control And Chest Diseases",
+    "validity_days": 90,
+    "validity_until": "2027-01-03",
+    "submission_deadline": "2026-10-05T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:18:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "DOT MATRIX PRINTERS- 136 COLUMN",
+      "cpv_code": "30000000-9",
+      "quantity": 1.0,
+      "unit": "NO",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 05",
+      "transportation_services": null,
+      "delivery_location": "Colombo 05",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "Minimum 3 years comprehensive warranty",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Printing Technology",
+          "required_specification": "24-pin Impact Dot Matrix",
+          "mandatory": true
+        },
+        {
+          "component": "Printable Columns",
+          "required_specification": "136 columns",
+          "mandatory": true
+        },
+        {
+          "component": "Print Speed",
+          "required_specification": "480 cps or higher at 10 cpi",
+          "mandatory": true
+        },
+        {
+          "component": "Multi-copy Printing",
+          "required_specification": "1 original + 5 copies",
+          "mandatory": true
+        },
+        {
+          "component": "Connectivity",
+          "required_specification": "USB and Parallel",
+          "mandatory": true
+        },
+        {
+          "component": "Print Head Life",
+          "required_specification": "400 million strokes/wire or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Reliability / MTBF",
+          "required_specification": "20,000 POH or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Operating Voltage",
+          "required_specification": "220–240 V AC, 50 Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 3 years comprehensive warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Equivalent Models",
+          "required_specification": "Equivalent or higher-performance models acceptable",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Printing Technology\n24-pin Impact Dot Matrix\nMandatory\nPrintable Columns\n136 columns\nMandatory\nPrint Speed\n480 cps or higher at 10 cpi\nMandatory\nMulti-copy Printing\n1 original + 5 copies\nMandatory\nConnectivity\nUSB and Parallel\nMandatory\nPrint Head Life\n400 million strokes/wire or higher\nMandatory\nReliability / MTBF\n20,000 POH or higher\nMandatory\nOperating Voltage\n220–240 V AC, 50 Hz\nMandatory\nWarranty\nMinimum 3 years comprehensive\nwarranty\nMandatory\n\nEquivalent Models\nEquivalent or higher-performance\nmodels acceptable\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "DOT MATRIX PRINTERS - 80 COLUMN",
+      "cpv_code": "30000000-9",
+      "quantity": 3.0,
+      "unit": "NO",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 05",
+      "transportation_services": null,
+      "delivery_location": "Colombo 05",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "Minimum 3 years on-site comprehensive warranty",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Printing Technology",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Printable Columns",
+          "required_specification": "80 columns or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Print Speed",
+          "required_specification": "347 cps or higher at 10 cpi (High- Speed Draft)",
+          "mandatory": true
+        },
+        {
+          "component": "Multi-copy Printing",
+          "required_specification": "1 original + 3 copies",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Handling",
+          "required_specification": "Continuous stationery and multi-part forms with tractor feed",
+          "mandatory": true
+        },
+        {
+          "component": "Connectivity",
+          "required_specification": "USB, Parallel and Serial",
+          "mandatory": true
+        },
+        {
+          "component": "MTBF / Reliability",
+          "required_specification": "10,000 POH or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Print Head Life",
+          "required_specification": "400 million strokes/wire or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 3 years on-site comprehensive warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Equivalent Models",
+          "required_specification": "Equivalent or higher-performance models acceptable",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Printing Technology\nMandatory\nPrintable Columns\n80 columns or higher\nMandatory\nPrint Speed\n347 cps or higher at 10 cpi (High-\nSpeed Draft)\nMandatory\nMulti-copy Printing\n1 original + 3 copies\nMandatory\nPaper Handling\nContinuous stationery and multi-part\nforms with tractor feed\nMandatory\nConnectivity\nUSB, Parallel and Serial\nMandatory\nMTBF / Reliability\n10,000 POH or higher\nMandatory\nPrint Head Life\n400 million strokes/wire or higher\nMandatory\nWarranty\nMinimum 3 years on-site\ncomprehensive warranty\nMandatory\nEquivalent Models\nEquivalent or higher-performance\nmodels acceptable\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Programme For Tuberculosis Control And Chest Diseases"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PROCUREMENT OF DOT MATRIX PRINTERS"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "NPTCCD/IT/2026/05/03"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-25 17:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-05 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-05 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260925112666.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

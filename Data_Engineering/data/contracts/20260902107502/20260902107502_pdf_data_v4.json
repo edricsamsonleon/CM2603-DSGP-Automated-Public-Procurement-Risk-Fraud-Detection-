@@ -1,0 +1,1232 @@
+{
+  "ref_no": "20260902107502",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "title": "Purchase of Spare Parts for TATA SUMO JEEP - UHA 8275 (ENG NO: 4JG2-172719 (ISUZU)/CHASSIS NO: MAT3850033TQR01536)",
+    "quotation_no": "2026 KTB 067",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-04T11:00:00+05:30",
+    "opening_date": "2026-09-11T11:00:00+05:30",
+    "closing_date": "2026-09-11T11:00:00+05:30",
+    "invitation_time": "2026-09-04T10:35:51+05:30",
+    "ref_no": "20260902107502",
+    "dates_original": {
+      "submission_start": "2026-09-04 11:00:00",
+      "opening_date": "2026-09-11 11:00:00",
+      "closing_date": "2026-09-11 11:00:00",
+      "invitation_time": "2026-09-04 10:35:51"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-10",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-11 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "validity_days": 90,
+    "validity_until": "2026-12-10",
+    "submission_deadline": "2026-09-11T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:32:00+05:30",
+  "item_count": 36,
+  "technical_item_count": 36,
+  "annexure_item_count": 36,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PISTON SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Izumi/Alfin",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Izumi/Alfin",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nIzumi/Alfin\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "RING SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "NPR",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NPR",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNPR\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "SLEEVE SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Izumi/Alfin",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Izumi/Alfin",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nIzumi/Alfin\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "MAIN BEARING SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Taiho",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Taiho",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTaiho\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "BIG END BEARING SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Taiho",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Taiho",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTaiho\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "THRUST BEARING SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Taiho",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Taiho",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTaiho\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "PILOT BEARING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "TIMING BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Sun",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Sun",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSun\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "TIMING BELT TENSIONER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "NTN",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNTN\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "TIMING BELT IDLER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "NTN",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNTN\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "INLET VALVE",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Rocky",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Rocky",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nRocky\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "EXHAUST VALVE",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Rocky",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Rocky",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nRocky\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "FAN BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Mitsuba",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Mitsuba",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nMitsuba\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "WATER PUMP ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "GMB",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "GMB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGMB\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "ALTERNATOR OIL PRESSURE HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "NIKOYA",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NIKOYA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNIKOYA\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "ALTERNATOR OIL RETURN HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "NIKOYA",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NIKOYA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNIKOYA\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "TURBO COOLING RUBBER HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "WATER BYPASS RUBBER HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "INJECTOR OVERFLOW RUBBER HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "FRONT CRANK OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "NOK",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NOK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNOK\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "REAR CRANK OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "NOK",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NOK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNOK\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "ENGINE FULL OVERHAUL KIT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Fuji",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Fuji",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nFuji\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "PRESSURE REGULATOR VALVE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "INJECTOR SEET WASHER",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "INJECTOR PUMP HOUSING (4JG2)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "MAIN TIE ROD ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "TVS/TATA",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TVS/TATA",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTVS/TATA\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "GEARBOX MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "ROCKY/RIB",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ROCKY/RIB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nROCKY/RIB\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "REAR REVERSE, BRAKE, PARK, SIG LIGHT ASSY LH/RH (WITH WIRE SHOCKET , BULB HOLDERS) LONG MODEL",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Lumax",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Lumax",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLumax\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 29,
+      "item_name": "REAR NUMBER PLATE LIGHT LED",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 30,
+      "item_name": "12V HEAD LIGHT BULB LED",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Y6H4",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Y6H4",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nY6H4\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 31,
+      "item_name": "DIESEL FLOATER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "TVS",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "TVS",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nTVS\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 32,
+      "item_name": "SUNWISER WITH BRACKET",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C / OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C / OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C / OEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 33,
+      "item_name": "REAR FENDER INNER COVER LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 34,
+      "item_name": "\"VICTA SUMO\" BADGE LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 35,
+      "item_name": "\"TATA 4X4\" BADGE REAR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 36,
+      "item_name": "RELEASED BEARING WITH CARRIER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/NTN",
+      "warranty_text": "25000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "25000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/NTN\nMandatory\nWarranty\n25000 Km or 12 months\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Spare Parts for TATA SUMO JEEP - UHA 8275 (ENG NO: 4JG2-172719 (ISUZU)/CHASSIS NO: MAT3850033TQR01536)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "2026 KTB 067"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-04 11:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "spare part supply term",
+    "payment term",
+    "VAT letter",
+    "Samples Request Ltr",
+    "SPECIAL NOTE",
+    "BID BOND CONDITIONS"
+  ],
+  "documents": [
+    {
+      "filename": "20260902107502.pdf",
+      "role": "main",
+      "page_count": 28,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: spare part supply term, payment term, VAT letter, Samples Request Ltr, SPECIAL NOTE, BID BOND CONDITIONS (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

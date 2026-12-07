@@ -1,0 +1,276 @@
+{
+  "ref_no": "20260730101607",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "sri lanka army - Directorate of Army Medical Procurement Services",
+    "title": "Procurement of Fly Baits Packets",
+    "quotation_no": "DAMPS/EGP/2026/25",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-30T16:30:00+05:30",
+    "opening_date": "2026-08-11T11:15:00+05:30",
+    "closing_date": "2026-08-11T11:15:00+05:30",
+    "invitation_time": "2026-07-30T16:10:48+05:30",
+    "ref_no": "20260730101607",
+    "dates_original": {
+      "submission_start": "2026-07-30 16:30:00",
+      "opening_date": "2026-08-11 11:15:00",
+      "closing_date": "2026-08-11 11:15:00",
+      "invitation_time": "2026-07-30 16:10:48"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:sri lanka army - Directorate of Army Medical Procurement Services",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-09",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 2 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-11 at 11:15",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-11 at 11:15",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements Annexure-3",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10# of the Contract value and should be valid 28 days beyond the warranty period."
+    },
+    "purchaser": "sri lanka army - Directorate of Army Medical Procurement Services",
+    "validity_days": 90,
+    "validity_until": "2026-11-09",
+    "submission_deadline": "2026-08-11T11:15:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Material Safety Data Sheets (MSDS) should be provided",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Copy of the certificate of VAT registration (If applicable for above item/s) & VAT clearance letter should be submitted",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "For the items exempted of VAT, the VAT excluded certificate issued by the Department of Inland Revenue should be submitted",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Submit the all relevant details pertaining to the Bid Bond",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Should provide details on Warranty or replacement policy",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Should provide details on Lead time for delivery, company profile, user reference",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Valid copy of the certificate of registration, registered at the of the pesticide registrar should be provided Yes Annexure-2 # Factor Proof Document Mandatory 1 Sample to be submitted when requested by BEC No",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Should have a minimum shelf life of 2 years at the time of dispatch No",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "When submitting quotations for the items imported by another supplier, needs to submit no objection letter from that supplier with the quotation Yes",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Sample should be submitted as mentioned in the bidding document No",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Availability of ex stock No Yes 6 Produced sample should tally with the item supplied No",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Delivery schedule to be specified No Yes Annexure-3 # Qualification Requirements Proof Document Mandatory 1 The Supplier should have experience in supply of similar items in the past 2 Years Yes",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:45:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "FLY BAITS PACKETS",
+      "cpv_code": "24450000-3",
+      "quantity": 5000.0,
+      "unit": "Packet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Boralesgamuwa",
+      "transportation_services": "Required",
+      "delivery_location": "Boralesgamuwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "The quoted product must be eligible for public health purposes.",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "The product should be in the form of granules, powder or get in a chemical resistant and durable container weighing between 10g to 25g.",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "Product ingredients and the directions to use should be mentioned in each product container.",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "Chemical composition of the product and the toxicology data (LD50 Toxicity level) should be provided.",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "I. Primary Packaging: a) Leak-proof, tamper-evident containers.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "II. Labeling Requirements: a) Clear and legible in English and other relevant languages. b) Should include details regarding active ingredient(s) and their concentration. c) Should include batch number, manufacturing date, expiry date. d) Precautionary statements (eg avoid eye contact, flammable content).",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "III. Storage conditions. a) Should be able to store without losing efficacy between 10°C to 50°C. b) Packaging should be waterproof. c) Should be compatible to transport via Air, Sea and Ground transport methods if necessary.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "IV. Secondary Packaging: a) Durable, water-resistant packaging for storage and transport. b) Include user instructions and safety information leaflet with each secondary packaging.",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "Post-Procurement Requirements a) Training and User Guideline: i. Guideline on application and user techniques and training when necessary. ii. Guideline on dilution methods of the product if applicable iii. Guideline on safety precautions for different environments (eg indoor, outdoor). iv. Safety guideline for accidental human injection, spray or eye contact v. Guideline on storage requirements and directions of storage of the product",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "b) Monitoring and Feedback: i. User experience and efficacy in field conditions will be collected and feedback will be provided to the supplier. Thus, the provider should maintain an open channel for such communication.",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "Delivery and Logistics i. Provider should specify the required delivery timeframe in procurement contracts. ii. Provider should verify integrity of packaging and compliance with specifications.",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "Should not pose a biological hazard to the environment.",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "Should have the quoted efficacy in the specification throughout the product life time till the expiry date is met or the time of the package opened for use (which ever comes the first)",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "The product should have the minimum specified shelf life remaining on arrival at the port of entry, which should also have an 85% (eighty five percent) minimum shelf life at the time of delivery at BMD and surcharge shall be levied for violations.",
+          "mandatory": true
+        },
+        {
+          "component": "Fly Baits Packets",
+          "required_specification": "The produced sample should tally with the item supplied.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Fly Baits\nPackets\nThe quoted product must be eligible for public health\npurposes.\nMandatory\nFly Baits\nPackets\nThe product should be in the form of granules, powder\nor get in a chemical resistant and durable container\nweighing between 10g to 25g.\nMandatory\nFly Baits\nPackets\nProduct ingredients and the directions to use should be\nmentioned in each product container.\nMandatory\nFly Baits\nPackets\nChemical composition of the product and the toxicology\ndata (LD50 Toxicity level) should be provided.\nMandatory\n\nFly Baits\nPackets\nI. Primary Packaging: a) Leak-proof, tamper-evident\ncontainers.\nMandatory\nII. Labeling Requirements: a) Clear and legible in\nEnglish and other relevant languages. b) Should include\ndetails regarding active ingredient(s) and their\nconcentration. c) Should include batch number,\nmanufacturing date, expiry date. d) Precautionary\nstatements (eg avoid eye contact, flammable content).\nMandatory\nIII. Storage conditions. a) Should be able to store\nwithout losing efficacy between 10°C to 50°C. b)\nPackaging should be waterproof. c) Should be\ncompatible to transport via Air, Sea and Ground\ntransport methods if necessary.\nMandatory\nIV. Secondary Packaging: a) Durable, water-resistant\npackaging for storage and transport. b) Include user\ninstructions and safety information leaflet with each\nsecondary packaging.\nMandatory\nFly Baits\nPackets\nPost-Procurement Requirements a) Training and User\nGuideline: i. Guideline on application and user\ntechniques and training when necessary. ii. Guideline on\ndilution methods of the product if applicable iii.\nGuideline on safety precautions for different\nenvironments (eg indoor, outdoor). iv. Safety guideline\nfor accidental human injection, spray or eye contact v.\nGuideline on storage requirements and directions of\nstorage of the product\nMandatory\nb) Monitoring and Feedback: i. User experience and\nefficacy in field conditions will be collected and\nfeedback will be provided to the supplier. Thus, the\nprovider should maintain an open channel for such\ncommunication.\nMandatory\nFly Baits\nPackets\nDelivery and Logistics i. Provider should specify the\nrequired delivery timeframe in procurement contracts. ii.\nProvider should verify integrity of packaging and\ncompliance with specifications.\nMandatory\nFly Baits\nPackets\nShould not pose a biological hazard to the environment.\nMandatory\nFly Baits\nPackets\nShould have the quoted efficacy in the specification\nthroughout the product life time till the expiry date is\nmet or the time of the package opened for use (which\never comes the first)\nMandatory\nFly Baits\nPackets\nThe product should have the minimum specified shelf\nlife remaining on arrival at the port of entry, which\nshould also have an 85% (eighty five percent) minimum\nshelf life at the time of delivery at BMD and surcharge\nshall be levied for violations.\nMandatory\nFly Baits\nPackets\nThe produced sample should tally with the item supplied.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "sri lanka army - Directorate of Army Medical Procurement Services"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of Fly Baits Packets"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DAMPS/EGP/2026/25"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-30 16:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-11 11:15:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-11 11:15:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "24450000-3"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Bid Submission Form",
+    "Invitation for Bid"
+  ],
+  "documents": [
+    {
+      "filename": "20260730101607.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Bid Submission Form, Invitation for Bid (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

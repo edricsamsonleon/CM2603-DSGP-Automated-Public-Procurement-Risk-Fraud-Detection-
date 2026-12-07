@@ -1,0 +1,189 @@
+{
+  "ref_no": "20260909109140",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchase of 04 Nos. of Low Back Office Task Chairs",
+    "quotation_no": "STF/LOG/P/322/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-09T20:45:00+05:30",
+    "opening_date": "2026-09-17T10:30:00+05:30",
+    "closing_date": "2026-09-17T10:30:00+05:30",
+    "invitation_time": "2026-09-09T20:40:59+05:30",
+    "ref_no": "20260909109140",
+    "dates_original": {
+      "submission_start": "2026-09-09 20:45:00",
+      "opening_date": "2026-09-17 10:30:00",
+      "closing_date": "2026-09-17 10:30:00",
+      "invitation_time": "2026-09-09 20:40:59"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-17 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-16",
+    "submission_deadline": "2026-09-17T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:54:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Low Back Office Task Chair",
+      "cpv_code": "39130000-2",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "YES - KADAWATHA",
+      "delivery_location": "YES - KADAWATHA",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum 02 Years comprehensive warranty covering manufacturing defects.",
+      "warranty_months": 24,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Damro OCL 003 or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "To be stated by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "To be stated by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Material & Upholstery",
+          "required_specification": "Premium quality fabric upholstered seat and backrest, accurately designed with neatly tufted lines for enhanced comfort.",
+          "mandatory": true
+        },
+        {
+          "component": "Armrests",
+          "required_specification": "Durable round plastic/polymer armrests for improved convenience.",
+          "mandatory": true
+        },
+        {
+          "component": "Weight Capacity",
+          "required_specification": "Maximum weight bearing capacity: Minimum 80 Kg.",
+          "mandatory": true
+        },
+        {
+          "component": "Base & Mobility",
+          "required_specification": "Heavy-duty 5-star nylon/polyurethane base equipped with smooth-rolling twin wheel castors (360-degree swivel).",
+          "mandatory": true
+        },
+        {
+          "component": "Adjustability",
+          "required_specification": "Pneumatic gas lift mechanism for smooth seat height adjustment.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 02 Years comprehensive warranty covering manufacturing defects.",
+          "mandatory": true
+        },
+        {
+          "component": "Product Photograph",
+          "required_specification": "A clear photograph of the exact model offered must be submitted along with the bid.",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nDamro OCL 003 or equivalent\nMandatory\nCountry Of Origin\nTo be stated by the bidder\nMandatory\nCountry Of\nManufacture\nTo be stated by the bidder\nMandatory\nMaterial &\nUpholstery\nPremium quality fabric upholstered seat and\nbackrest, accurately designed with neatly tufted\nlines for enhanced comfort.\nMandatory\nArmrests\nDurable round plastic/polymer armrests for\nimproved convenience.\nMandatory\nWeight Capacity\nMaximum weight bearing capacity: Minimum\n80 Kg.\nMandatory\nBase & Mobility\nHeavy-duty 5-star nylon/polyurethane base\nequipped with smooth-rolling twin wheel\ncastors (360-degree swivel).\nMandatory\nAdjustability\nPneumatic gas lift mechanism for smooth seat\nheight adjustment.\nMandatory\nWarranty\nMinimum 02 Years comprehensive warranty\ncovering manufacturing defects.\nMandatory\nProduct\nPhotograph\nA clear photograph of the exact model offered\nmust be submitted along with the bid.\nMandatory\nSample\nTo Be Provided When Requested\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of 04 Nos. of Low Back Office Task Chairs"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/322/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-09 20:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-17 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-17 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39130000-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260909109140.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

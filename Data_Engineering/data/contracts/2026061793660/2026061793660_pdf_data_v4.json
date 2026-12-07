@@ -1,0 +1,144 @@
+{
+  "ref_no": "2026061793660",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Procurement Sub Department Sri Lanka Railways",
+    "title": "Flooring Carpet for Chief Engineer (Signal & Telecommunication) Sub Department Of Sri Lanka Railways",
+    "quotation_no": "SRS(B)/MD 1054/26",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-06-17T12:00:00+05:30",
+    "opening_date": "2026-06-25T10:00:00+05:30",
+    "closing_date": "2026-06-25T10:00:00+05:30",
+    "invitation_time": "2026-06-17T11:30:46+05:30",
+    "ref_no": "2026061793660",
+    "dates_original": {
+      "submission_start": "2026-06-17 12:00:00",
+      "opening_date": "2026-06-25 10:00:00",
+      "closing_date": "2026-06-25 10:00:00",
+      "invitation_time": "2026-06-17 11:30:46"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Procurement Sub Department Sri Lanka Railways",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-09-23",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 18 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-06-25 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 06-25 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10# of the Contract value and should be valid 28 days beyond the warranty period."
+    },
+    "purchaser": "Procurement Sub Department Sri Lanka Railways",
+    "validity_days": 90,
+    "validity_until": "2026-09-23",
+    "submission_deadline": "2026-06-25T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:36:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PROCUREMENT FOR THE FLOORING CARPET OF CHIEF ENGINEER (SIGNAL AND TELECOMMUNICATION) SUB DEPARTMENT OF SRI LANKA RAILWAYS",
+      "cpv_code": "39530000-6",
+      "quantity": 6230.0,
+      "unit": "sqft",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 60,
+      "final_destination": "Colombo 09",
+      "transportation_services": "yes",
+      "delivery_location": "Colombo 09",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Flooring Carpet",
+          "required_specification": "1. Please see attached sketch and specification and compliance sheet to be completed by the bidder. 2. Bid can be submitted after inspect of location address: Chief Engineer (Signal & Telecommunication) Sub Department, Dematagoda, Colombo 09. 3. This procurement is connected with attached drawing and specification of e- GP ref: No. 2026040780967. 4. Any clarification, Please contact 011 2 433280 (Procurement Division)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Flooring Carpet\n1. Please see attached sketch and specification and\ncompliance sheet to be completed by the bidder. 2.\nBid can be submitted after inspect of location\naddress: Chief Engineer (Signal &\nTelecommunication) Sub Department, Dematagoda,\nColombo 09. 3. This procurement is connected with\nattached drawing and specification of e- GP ref: No.\n2026040780967. 4. Any clarification, Please contact\n011 2 433280 (Procurement Division)\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement Sub Department Sri Lanka Railways"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Flooring Carpet for Chief Engineer (Signal & Telecommunication) Sub Department Of Sri Lanka Railways"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "SRS(B)/MD 1054/26"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-17 12:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-25 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-25 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39530000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Specification & Compliance sheet",
+    "Drawings"
+  ],
+  "documents": [
+    {
+      "filename": "2026061793660.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Specification & Compliance sheet, Drawings (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

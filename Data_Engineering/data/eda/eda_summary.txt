@@ -1,0 +1,49 @@
+PROMISe procurement data - EDA summary
+============================================
+Procurements: 621 | items: 6110 | award lots: 908
+Buyer organisations: 32 | suppliers: 234
+Tender dates: 2025-07-02 to 2026-10-27
+Award dates:  2026-09-24 to 2026-11-03
+
+1. Contract value (total awarded per procurement, excl. tax)
+   median LKR 108.0k | mean LKR 361.0k | max LKR 21.5m
+   the largest 10% of procurements hold 63% of all value
+   unusually large (above LKR 4.2m, log-IQR rule): 7 procurements - 1 of them have portal value columns that disagree, so check those values first
+
+2. Competition (bids received per award lot)
+   median 5 bids | single-bid lots: 53 (6%)
+   procurements with a single bid on at least one lot: 53 (9%)
+
+3. Bidding window (tender open -> close)
+   median 7.7 days | under 3 days: 6 | under 1 day: 1
+
+4. Buyers
+   most active: SRI LANKA ARMY (336); SRI LANKA NAVY (72); SPECIAL TASK FORCE (62)
+   top 3 buyer organisations = 76% of procurements (sampling note: the award list was scraped in date order, so this reflects the period sampled)
+
+5. Suppliers
+   234 suppliers; top 10 by value hold 41% of all awarded value
+   most wins: IRUKA MOTORS (44); MD ENTERPRISES (PVT) LTD (35); K & K Enterprises (34)
+
+6. Supplier concentration (buyers with 10+ procurements)
+   MALIMA ENTERPRISES (PVT) LTD: L.K MOTORS won 72% of its value (10 procurements, 6 suppliers)
+   NATIONAL WATER SUPPLY & DRAINAGE BOARD: Ocean Green International (pvt)Ltd won 54% of its value (26 procurements, 24 suppliers)
+   SPECIAL TASK FORCE: TESCO INTERNATIONAL won 20% of its value (62 procurements, 37 suppliers)
+
+7. What is bought (items by CPV division)
+   34 Transport equipment & parts: 4950 items (81%)
+   44 Construction materials: 279 items (5%)
+   50 Repair & maintenance services: 232 items (4%)
+
+8. Time from bid closing to award
+   median 45 days | over 90 days: 110 | over 180 days: 22
+
+9. Unit prices (single-item, single-award procurements only)
+   191 reliable unit prices | median LKR 18.0k | range LKR 2 to LKR 2.6m
+
+10. Data-quality flags (rows were kept; filter on these)
+   41  procurements with portal value columns that disagree
+   36  procurements with VAT added in the LKR column
+   25  procurements where a unit price was typed in a value column (official total used)
+   9  procurements with recalled/cancelled items
+   4  procurements whose PDF extraction needs review

@@ -1,0 +1,265 @@
+{
+  "ocid": "ocds-promise-lk-20260907108631",
+  "id": "20260907108631-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA80313",
+      "name": "TESCO INTERNATIONAL",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA80313"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20260907108631",
+    "title": "Purchase of 19 Nos. Heavy - Duty Ceiling Fans",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-07T21:00:00+05:30",
+      "endDate": "2026-09-15T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Heavy - Duty Ceiling Fans",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39000000-2",
+          "description": "Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products"
+        },
+        "quantity": 19.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum of 02 Years Comprehensive Local Agent Warranty against manufacturing defects.",
+          "warranty_months": 24,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "KDK N56RG or Equal.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": "To be stated by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Manufacture",
+              "required_specification": "To be stated by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Fan Size / Sweep Size",
+              "required_specification": "56 inches (1400 mm).",
+              "mandatory": false
+            },
+            {
+              "component": "Number of Blades",
+              "required_specification": "03 Blades.",
+              "mandatory": true
+            },
+            {
+              "component": "Blade Material",
+              "required_specification": "High-grade, aerodynamically designed Steel Blades / Rust-proof sheet steel blades for maximum air delivery.",
+              "mandatory": true
+            },
+            {
+              "component": "Motor Type",
+              "required_specification": "Heavy-duty, condenser motor equipped with a permanently lubricated double ball bearing assembly ensuring durable and noiseless operation.",
+              "mandatory": true
+            },
+            {
+              "component": "Color & Finish",
+              "required_specification": "White with standard factory central body markings. Clean, glossy, and scratch-resistant finish.",
+              "mandatory": true
+            },
+            {
+              "component": "Speed Regulator",
+              "required_specification": "Must be supplied complete with a genuine, high- quality, compact wall-mounted 5-Speed Regulator (Condenser / Capacitor controlled type).",
+              "mandatory": true
+            },
+            {
+              "component": "Power Consumption",
+              "required_specification": "Highly energy-efficient: High Speed: Maximum 75W | Low Speed: 15W.",
+              "mandatory": true
+            },
+            {
+              "component": "Rated Speed (RPM)",
+              "required_specification": "High Speed: 275 RPM (±10# standard tolerance) | Low Speed: 109 RPM.",
+              "mandatory": true
+            },
+            {
+              "component": "Air Delivery",
+              "required_specification": "High capacity air delivery of not less than 225 m³/min.",
+              "mandatory": true
+            },
+            {
+              "component": "Net Weight",
+              "required_specification": "Total net weight of the fan assembly must be 5.6 Kg (to ensure authentic heavy-duty copper-wound motor build quality).",
+              "mandatory": true
+            },
+            {
+              "component": "Operating Voltage",
+              "required_specification": "220V - 230V AC, Single Phase, 50Hz.",
+              "mandatory": true
+            },
+            {
+              "component": "Triple Safety Features",
+              "required_specification": "The offered model must strictly incorporate the following factory-fitted safety mechanisms:1. Safety Wire / Cable: High tensile safety wire securing the fan motor to the ceiling hook.2. Cut-off Safety Switch: Automatically cuts off power supply in case of shaft breakage or severe wobbling.3. Thermal Safety Fuse: Protects the motor from overheating and unexpected current surges.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Photograph",
+              "required_specification": "Bidders must submit a clear photograph of the offered model along with the bid.",
+              "mandatory": true
+            },
+            {
+              "component": "warranty",
+              "required_specification": "Minimum of 02 Years Comprehensive Local Agent Warranty against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To Be Provided When Requested",
+              "mandatory": true
+            },
+            {
+              "component": "Manufacturer's Authorization",
+              "required_specification": "A valid Manufacturer's Authorization Letter or an official authorized dealership certificate obtained from the original manufacturer or their principal local agent must be submitted along with the bid.",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 28
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14968-01-bids",
+        "measure": "bids",
+        "value": 28
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14968-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA80313",
+          "name": "TESCO INTERNATIONAL"
+        }
+      ],
+      "value": {
+        "amount": 371907.9,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14968",
+        "contract_file_no": "STF/LOG/P/359/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 482030.0,
+        "lkr_column_value": 371907.9,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/359/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-15T10:30:00+05:30",
+    "invitation_time": "2026-09-07T20:48:33+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-14",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-14",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-15 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.562,
+    "total_award_value_lkr": 371907.9
+  }
+}

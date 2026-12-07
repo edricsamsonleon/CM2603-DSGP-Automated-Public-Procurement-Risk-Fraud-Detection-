@@ -1,0 +1,680 @@
+{
+  "ocid": "ocds-promise-lk-2026062595425",
+  "id": "2026062595425-compiled",
+  "date": "2026-11-09T11:35:25+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000494"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-99581",
+      "name": "Western Buildmart",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/ 99581"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-75965",
+      "name": "Itura Motors",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 75965"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000494",
+    "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+  },
+  "tender": {
+    "id": "2026062595425",
+    "title": "Purchase of Spare Parts for Suzuki Maruti Sx4 Car - UHA 16123 (ENG NO:M16AN2043192/CHASSIS NO: MA3EFJCIS00200452)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-06-26T15:00:00+05:30",
+      "endDate": "2026-07-06T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "FRONT SHOCK ABSORBER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Gabriel",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Gabriel",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "FRONT SHOCK ABSORBER MOUNT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Tanacity",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Tanacity",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "FRONT SHOCK ABSORBER MOUNT PLATE (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "FRONT SHOCK ABSORBER THRUST BEARING (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "REAR SHOCK ABSORBER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Gabriel",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Gabriel",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "REAR L/R SHOCK ABSORBER BUSH SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "LOWER ARM ASSY (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "ENGINE TOP MOUNT (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "GEAR BOX UNDER REAR MOUNT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Tanacity",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Tanacity",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "GEAR BOX UNDER FRONT MOUNT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Tanacity",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Tanacity",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "12V,5W/10W BULB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "12V,21W ORANGE COLOR BULB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "12V/H 11 FOG LIGHT BULB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "ECU",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Genuine",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Genuine",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "GEAR LEVER BALL (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "GLASS CLIP",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 6
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14693-01-bids",
+        "measure": "bids",
+        "value": 6
+      },
+      {
+        "id": "AW14693-02-bids",
+        "measure": "bids",
+        "value": 6
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14693-01",
+      "status": "active",
+      "date": "2026-10-22T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-99581",
+          "name": "Western Buildmart"
+        }
+      ],
+      "value": {
+        "amount": 2371.8,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14693",
+        "contract_file_no": "2026 CBO 203",
+        "lot_no": "02 L/I",
+        "original_currency": "LKR",
+        "original_value": 2371.8,
+        "lkr_column_value": 2371.8,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14693-02",
+      "status": "active",
+      "date": "2026-10-22T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-75965",
+          "name": "Itura Motors"
+        }
+      ],
+      "value": {
+        "amount": 189450.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14693",
+        "contract_file_no": "2026 CBO 203",
+        "lot_no": "14 L/I",
+        "original_currency": "LKR",
+        "original_value": 189450.0,
+        "lkr_column_value": 189450.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "2026 CBO 203",
+    "funding": "Local",
+    "opening_date": "2026-07-06T11:00:00+05:30",
+    "invitation_time": "2026-06-26T14:22:15+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-10-04",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-04",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-06 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 16,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 9.833,
+    "total_award_value_lkr": 191821.8
+  }
+}

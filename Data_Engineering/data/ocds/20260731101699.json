@@ -1,0 +1,304 @@
+{
+  "ocid": "ocds-promise-lk-20260731101699",
+  "id": "20260731101699-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000495",
+      "name": "sri lanka army - Directorate of Army Medical Procurement Services",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000495"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-P-V-00329344",
+      "name": "PANAMA HARBOUR U S A ( PVT ) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P V 00329344"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000495",
+    "name": "sri lanka army - Directorate of Army Medical Procurement Services"
+  },
+  "tender": {
+    "id": "20260731101699",
+    "title": "Procurement of Larvicide Liquid",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000495",
+      "name": "sri lanka army - Directorate of Army Medical Procurement Services"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-31T13:45:00+05:30",
+      "endDate": "2026-08-12T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PROCUREMENT OF LARVICIDE LIQUID",
+        "classification": {
+          "scheme": "CPV",
+          "id": "24000000-4",
+          "description": "Chemical products"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Ltr"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Boralesgamuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "The quoted product must be eligible for public health purposes.",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "The product should be in the form of a chemical resistant and durable packaging.",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "Product ingredients and the directions to use should be mentioned in each product container.",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "Chemical composition of the product and the toxicology data (LD50 Toxicity level) should be provided.",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "I. Primary Packaging: a) Leak-proof, tamper-evident containers.",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "II. Labeling Requirements: a) Clear and legible in English and other relevant languages. b) Should include details regarding active ingredient(s) and their concentration. c) Should include batch number, manufacturing date, expiry date d) Precautionary statements (eg avoid eye contact, flammable content).",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "III. Storage conditions. a) Should be able to store without losing efficacy between 10°C to 50°C b) Packaging should be waterproof. c) Should be compatible to transport via Air, Sea and Ground transport methods if necessary.",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "IV. Secondary Packaging: a) Durable, water-resistant packaging for storage and transport. b) Include user instructions and safety information leaflet with each secondary packaging.",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "Post-Procurement Requirements a) Training and User Guideline: i. Guideline on application and user techniques and training when necessary. ii. Guideline on dilution methods of the product if applicable iii. Guideline on safety precautions for different environments (eg indoor, outdoor). iv. Safety guideline for accidental human injection, spray or eye contact. v. Guideline on storage requirements and directions of storage of the product.",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "b) Monitoring and Feedback: i. User experience and efficacy in field conditions will be collected and feedback will be provided to the suppler. Thus the provider should maintain an open channel for such communication.",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "Delivery and Logistics i. Provider should specify the required delivery timeframe in procurement contracts. ii. Provider should verify integrity of packaging and compliance with specifications.",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "Should have the quoted efficacy in the specification throughout the product life time till the expiry date is met or the time of the package opened for use (which ever comes the first)",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "The product should have the minimum specified shelf life remaining on arrival at the port of entry, which should also have an 85% (eighty five percent) minimum shelf life at the time of delivery at BMD and surcharge shall be levied for violations.",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "The active ingredient of the product should be Temephos, Pyriproxyfen, Methoprene and Diflubenzuron",
+              "mandatory": true
+            },
+            {
+              "component": "Larvicide Liquids",
+              "required_specification": "The produced sample should tally with the item supplied.",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 1
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14004-01-bids",
+        "measure": "bids",
+        "value": 1
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14004-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-P-V-00329344",
+          "name": "PANAMA HARBOUR U S A ( PVT ) LTD"
+        }
+      ],
+      "value": null,
+      "promise": {
+        "award_row_id": "AW14004",
+        "contract_file_no": "DAMPS/EGP/2026/26",
+        "lot_no": "Larvicide Liquid",
+        "original_currency": "LKR",
+        "original_value": 0.0,
+        "lkr_column_value": 0.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V007108 - PANAMA HARBOUR U S A ( PVT ) LTD",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "DAMPS/EGP/2026/26",
+    "funding": "Local",
+    "opening_date": "2026-08-12T11:00:00+05:30",
+    "invitation_time": "2026-07-31T13:37:29+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-10",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Valid copy of the certificate of registration, registered at the Office of the Pesticide Registrar should be provided.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Copy of the certificate of VAT registration (If applicable for above item/s) & VAT clearance letter should be submitted",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "For the items exempted of VAT, the VAT excluded certificate issued by the Department of Inland Revenue should be submitted",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "MSDS Should be provided",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Submit the all relevant details pertaining to the Bid Bond Yes Annexure-2 # Factor Proof Document Mandatory 1 Sample to be submitted when requested by BEC No",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Should have a minimum shelf life of 2 years at the time of dispatch No",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "When submitting quotations for the items imported by another supplier, needs to submit no objection letter from that supplier with the quotation Yes",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Sample should be submitted as mentioned in the bidding document No",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Availability of ex stock No",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Produced sample should tally with the item supplied No",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Delivery schedule to be specified. No Yes Annexure-3 # Qualification Requirements Proof Document Mandatory 1 The Supplier should have experience in supply of similar items in the past 2 Years Yes",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:sri lanka army - Directorate of Army Medical Procurement Services",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-10",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 2 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-12 at 11:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-12 at 11:00",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements Annexure-3",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10# of the Contract value and should be valid 28 days beyond the warranty period."
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_missing",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 11.885,
+    "total_award_value_lkr": null
+  }
+}

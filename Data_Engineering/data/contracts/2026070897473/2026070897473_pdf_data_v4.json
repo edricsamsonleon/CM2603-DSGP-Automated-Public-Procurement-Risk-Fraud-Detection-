@@ -1,0 +1,980 @@
+{
+  "ref_no": "2026070897473",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "title": "SUPPLY OF ELECTRICAL ITEMS (283)",
+    "quotation_no": "DES/04/2026/100 (283)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-20T12:40:00+05:30",
+    "opening_date": "2026-08-28T10:20:00+05:30",
+    "closing_date": "2026-08-28T10:20:00+05:30",
+    "invitation_time": "2026-08-20T12:38:20+05:30",
+    "ref_no": "2026070897473",
+    "dates_original": {
+      "submission_start": "2026-08-20 12:40:00",
+      "opening_date": "2026-08-28 10:20:00",
+      "closing_date": "2026-08-28 10:20:00",
+      "invitation_time": "2026-08-20 12:38:20"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-28 at 10:20",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "validity_days": 49,
+    "validity_until": "2026-10-16",
+    "submission_deadline": "2026-08-28T10:20:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases, priorty to be given to ex stock suppliers.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make, country & trade name/ brand name/delivery period & warranty period.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price. Yes 9 If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:40:00+05:30",
+  "item_count": 28,
+  "technical_item_count": 28,
+  "annexure_item_count": 28,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Universal Sunk Box",
+      "cpv_code": "31000000-6",
+      "quantity": 52.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Size: 4 inch × 4 inch (? 100 mm × 100 mm ,Type: Universal sunk , Material: High quality ABS plastic",
+          "mandatory": true
+        },
+        {
+          "component": "Brands",
+          "required_specification": "Polycrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nSize: 4 inch × 4 inch (? 100 mm × 100 mm ,Type:\nUniversal sunk , Material: High quality ABS plastic\nMandatory\nBrands\nPolycrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "1 Gang 1 Way Switch",
+      "cpv_code": "31000000-6",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Rating : - 10A , Voltage: 250V AC , Material :- Fire-retardant polycarbonate , Color :- White",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nRating : - 10A , Voltage: 250V AC , Material :-\nFire-retardant polycarbonate , Color :- White\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "10 mm Fan Hook Anchor Bolt",
+      "cpv_code": "31000000-6",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Type: Hook Anchor / Expansion Bolt (Fan Hook) ,Material: Carbon steel / Zinc-plated stee , Applications :- Ceiling fan installation",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nType: Hook Anchor / Expansion Bolt (Fan Hook)\n,Material: Carbon steel / Zinc-plated stee ,\nApplications :- Ceiling fan installation\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "10A 1P MCB",
+      "cpv_code": "31000000-6",
+      "quantity": 4.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Orange ,ACLor Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Ampere rating :- 10A , Pole :- Singlee Pole",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Orange ,ACLor Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nAmpere rating :- 10A , Pole :- Singlee Pole\nMandatory\nBrand\nOrange ,ACLor Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "10A 2P MCB",
+      "cpv_code": "31000000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACL ,orange or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Voltage rating :- 230V / 240V AC , :- 50Hz , Mounting :- DIN rail or panel mounted , Standards :-IEC 60947-3 , BS EN 60947-3 , Breaking Capacity :- 6kA or 10kA",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "ACL ,orange or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nVoltage rating :- 230V / 240V AC , :- 50Hz ,\nMounting :- DIN rail or panel mounted , Standards\n:-IEC 60947-3 , BS EN 60947-3 , Breaking\nCapacity :- 6kA or 10kA\nMandatory\nBrand\nACL ,orange or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "13A Switched Socket",
+      "cpv_code": "31000000-6",
+      "quantity": 30.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Current rating :- 13 Amps , Voltage :- 230V – 250V AC , Standard :- BS 1363-2 , Type :- Switched socket (with ON/OFF control) ,Material :- Polycarbonate , Terminal type :- Screw terminals (L, N, E)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nCurrent rating :- 13 Amps , Voltage :- 230V –\n250V AC , Standard :- BS 1363-2 , Type :-\nSwitched socket (with ON/OFF control) ,Material :-\nPolycarbonate , Terminal type :- Screw terminals\n(L, N, E)\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "2 Gang 1 Way Switch",
+      "cpv_code": "31000000-6",
+      "quantity": 8.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Rating : - 10A , Voltage: 250V AC , Material :- Fire-retardant polycarbonate , Color :- White",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nRating : - 10A , Voltage: 250V AC , Material :-\nFire-retardant polycarbonate , Color :- White\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "2 Pin Ceiling Rose with Round Block",
+      "cpv_code": "31000000-6",
+      "quantity": 14.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Polychrome or equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Type: Ceiling Rose (Round base with connector block) ,Pins/Terminals: 2 Pin / 2 Terminal (L, N,) ,Material :- PVC / Polycarbonate , Mounting: Surface ceiling mounting",
+          "mandatory": true
+        },
+        {
+          "component": "brand",
+          "required_specification": "Polychrome or equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nType: Ceiling Rose (Round base with connector\nblock) ,Pins/Terminals: 2 Pin / 2 Terminal (L, N,)\n,Material :- PVC / Polycarbonate , Mounting:\nSurface ceiling mounting\nMandatory\nbrand\nPolychrome or equivalent\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "20 mm PVC Conduit Clips",
+      "cpv_code": "31000000-6",
+      "quantity": 440.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Polychrome or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Material :- PVC (Polyvinyl Chloride) , Color: Usually black, grey, or white",
+          "mandatory": true
+        },
+        {
+          "component": "brand",
+          "required_specification": "Polychrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nMaterial :- PVC (Polyvinyl Chloride) , Color:\nUsually black, grey, or white\nMandatory\nbrand\nPolychrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "20 mm PVC Conduit Socket",
+      "cpv_code": "31000000-6",
+      "quantity": 180.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Polychrome or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Material :- PVC (Polyvinyl Chloride) , Color: Usually black, grey, or white",
+          "mandatory": true
+        },
+        {
+          "component": "brand",
+          "required_specification": "Polychrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nMaterial :- PVC (Polyvinyl Chloride) , Color:\nUsually black, grey, or white\nMandatory\nbrand\nPolychrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "20 mm PVC 1-way junction box",
+      "cpv_code": "31000000-6",
+      "quantity": 15.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Types available :- Round designs ,Entries :- 2 × 20 mm openings , Type ;- I-type (2-way)",
+          "mandatory": true
+        },
+        {
+          "component": "Brands",
+          "required_specification": "Polycrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nTypes available :- Round designs ,Entries :- 2 × 20\nmm openings , Type ;- I-type (2-way)\nMandatory\nBrands\nPolycrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "20 mm PVC 2-way junction box",
+      "cpv_code": "31000000-6",
+      "quantity": 36.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Types available :- Round designs ,Entries :- 2 × 20 mm openings , Type ;- I-type (2-way)",
+          "mandatory": true
+        },
+        {
+          "component": "Brands",
+          "required_specification": "Polycrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nTypes available :- Round designs ,Entries :- 2 × 20\nmm openings , Type ;- I-type (2-way)\nMandatory\nBrands\nPolycrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "20 mm PVC 3-way junction box",
+      "cpv_code": "31000000-6",
+      "quantity": 75.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Types available :- Round designs ,Entries :- 3 × 20 mm openings",
+          "mandatory": true
+        },
+        {
+          "component": "Brands",
+          "required_specification": "Polycrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nTypes available :- Round designs ,Entries :- 3 × 20\nmm openings\nMandatory\nBrands\nPolycrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "20 mm PVC 4-way junction box",
+      "cpv_code": "31000000-6",
+      "quantity": 20.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Types available :- Round designs ,Entries :- 4 × 20 mm openings",
+          "mandatory": true
+        },
+        {
+          "component": "Brands",
+          "required_specification": "Polycrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nTypes available :- Round designs ,Entries :- 4 × 20\nmm openings\nMandatory\nBrands\nPolycrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "20 mm PVC Electrical Conduit Pipe",
+      "cpv_code": "31000000-6",
+      "quantity": 85.0,
+      "unit": "Length",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Polycrome or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Standard Length :- 4 m , Color : - White / Grey",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Polycrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nStandard Length :- 4 m , Color : - White / Grey\nMandatory\nBrand\nPolycrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "20 mm PVC Flexible Conduit Pipe",
+      "cpv_code": "31000000-6",
+      "quantity": 35.0,
+      "unit": "Mtrs",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Polychrome or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Material :- PVC (Polyvinyl Chloride) , Color: Usually black, grey, or white",
+          "mandatory": true
+        },
+        {
+          "component": "brand",
+          "required_specification": "Polychrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nMaterial :- PVC (Polyvinyl Chloride) , Color:\nUsually black, grey, or white\nMandatory\nbrand\nPolychrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "20A 1P MCB",
+      "cpv_code": "31000000-6",
+      "quantity": 4.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Orange ,ACL or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Ampere rating :- 20A , Pole :- Singlee Pole",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Orange ,ACL or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nAmpere rating :- 20A , Pole :- Singlee Pole\nMandatory\nBrand\nOrange ,ACL or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "3 Gang 1 Way Switch",
+      "cpv_code": "31000000-6",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Rating : - 10A , Voltage: 250V AC , Material :- Fire-retardant polycarbonate , Color :- White",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nRating : - 10A , Voltage: 250V AC , Material :-\nFire-retardant polycarbonate , Color :- White\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "3 Pin Ceiling Rose with Round Block",
+      "cpv_code": "31000000-6",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Type: Ceiling Rose (Round base with connector block) ,Pins/Terminals: 3 Pin / 3 Terminal (L, N, Earth) ,Material :- PVC / Polycarbonate, Mounting: Surface ceiling mounting",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nType: Ceiling Rose (Round base with connector\nblock) ,Pins/Terminals: 3 Pin / 3 Terminal (L, N,\nEarth) ,Material :- PVC / Polycarbonate, Mounting:\nSurface ceiling mounting\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "40A 2P MCB",
+      "cpv_code": "31000000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Orange ,ACL or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Ampere rating :- 40A , Pole :- Double Pole",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Orange ,ACL or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nAmpere rating :- 40A , Pole :- Double Pole\nMandatory\nBrand\nOrange ,ACL or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "40A 2P RCCB",
+      "cpv_code": "31000000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Orange ,ACL or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Ampere rating :- 40A , 30mA , Pole :- Double Pole",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Orange ,ACL or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nAmpere rating :- 40A , 30mA , Pole :- Double Pole\nMandatory\nBrand\nOrange ,ACL or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "70 mm² single bundle clamp",
+      "cpv_code": "31000000-6",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Cable size :- 70 mm² , Type :- Single clamp",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nCable size :- 70 mm² , Type :- Single clamp\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "Batten Holder",
+      "cpv_code": "31000000-6",
+      "quantity": 8.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "orange or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "B22 , pin-type bulbs ,Rated around :- 230–250V ,Typical current :- 3–10A , ACL",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "orange or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nB22 , pin-type bulbs ,Rated around :- 230–250V\n,Typical current :- 3–10A , ACL\nMandatory\nBrand\norange or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "Enclosure Box – 2 Way",
+      "cpv_code": "31000000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Capacity: 2-way (2 module / 2 MCB spaces) , Material :- PVC (insulated type) , Mounting :- Surface ,Protection class :- IP40 – IP65 ,Standards - : IEC 61439-1 / 61439-3 , BS EN 60670",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Capacity: 2-way (2 module / 2 MCB spaces) , Material :- PVC (insulated type) , Mounting :- Surface ,Protection class :- IP40 – IP65 ,Standards - : IEC 61439-1 / 61439-3 , BS EN 60670",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nCapacity: 2-way (2 module / 2 MCB spaces) ,\nMaterial :- PVC (insulated type) , Mounting :-\nSurface ,Protection class :- IP40 – IP65 ,Standards -\n: IEC 61439-1 / 61439-3 , BS EN 60670\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "enclosure Box (900)",
+      "cpv_code": "31000000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Polychrome or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Types :- Wall-Mounted Enclosure ,Protection class :- IP40 – IP65 ,Standards -: IEC 61439-1 / 61439-3 , BS EN 60670",
+          "mandatory": true
+        },
+        {
+          "component": "brand",
+          "required_specification": "Polychrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nTypes :- Wall-Mounted Enclosure ,Protection class\n:- IP40 – IP65 ,Standards -: IEC 61439-1 / 61439-3\n, BS EN 60670\nMandatory\nbrand\nPolychrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "Insulating Tape Roll",
+      "cpv_code": "31000000-6",
+      "quantity": 8.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "orange , Kelani or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Materia : - PVC (Polyviny Chloride) , Width: 18–19 mm (standard) , Available black colors",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "orange , Kelani or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nMateria : - PVC (Polyviny Chloride) , Width:\n18–19 mm (standard) , Available black colors\nMandatory\nBrand\norange , Kelani or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "pin type holder",
+      "cpv_code": "31000000-6",
+      "quantity": 14.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Polychrome or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Voltage rating :- 220–250V AC ,Uses :- pin-type bulbs (B22 base)",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Polychrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nVoltage rating :- 220–250V AC ,Uses :- pin-type\nbulbs (B22 base)\nMandatory\nBrand\nPolychrome or Substantially equivalent\nMandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "20 MM PVC CONDUIT BEND",
+      "cpv_code": "31000000-6",
+      "quantity": 110.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": "Colombo 08",
+      "transportation_services": "No",
+      "delivery_location": "Colombo 08",
+      "delivery_location_source": "final_destination",
+      "brand": "Polychrome or Substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Material :- Rigid PVC , Color :- White / Grey , Angle :- Typically 90°",
+          "mandatory": true
+        },
+        {
+          "component": "brand",
+          "required_specification": "Polychrome or Substantially equivalent",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nMaterial :- Rigid PVC , Color :- White / Grey ,\nAngle :- Typically 90°\nMandatory\nbrand\nPolychrome or Substantially equivalent\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY OF ELECTRICAL ITEMS (283)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DES/04/2026/100 (283)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-20 12:40:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-28 10:20:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-28 10:20:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Note"
+  ],
+  "documents": [
+    {
+      "filename": "2026070897473.pdf",
+      "role": "main",
+      "page_count": 22,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Note (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

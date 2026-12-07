@@ -1,0 +1,466 @@
+{
+  "ocid": "ocds-promise-lk-2026052188809",
+  "id": "2026052188809-compiled",
+  "date": "2026-11-09T11:35:24+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-75123",
+      "name": "Ace Motors",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/75123"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "2026052188809",
+    "title": "MT SPARES",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-05-22T23:00:00+05:30",
+      "endDate": "2026-06-02T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "DICKEY LOCK WITH CABLE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "suzuki sx4 zxi car",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "M16AN2042292",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis Noo",
+              "required_specification": "MA3EFJCIS00194479",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "SHELL COMPLETE ASSY FRONT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "suzuki sx4 zxi car",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "M16AN2042292",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis Noo",
+              "required_specification": "MA3EFJCIS00194479",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "DOOR WEATHER STRIP INNER & OUTER FRONT LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "suzuki sx4 zxi car",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "M16AN2042292",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis Noo",
+              "required_specification": "MA3EFJCIS00194479",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "FRONT BONNET CABLE COMPLETE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "suzuki sx4 zxi car",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "M16AN2042292",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis Noo",
+              "required_specification": "MA3EFJCIS00194479",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "PETROL TANK DOOR LOCK CABLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "suzuki sx4 zxi car",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "M16AN2042292",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis Noo",
+              "required_specification": "MA3EFJCIS00194479",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "01 YEAR",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "validity Period",
+              "required_specification": "60 DAYS",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms As Credit",
+              "required_specification": "CREDIT",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14525-01-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14525-01",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-75123",
+          "name": "Ace Motors"
+        }
+      ],
+      "value": {
+        "amount": 37050.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14525",
+        "contract_file_no": "WNA/APO/FO/MT/2026/1676",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 37050.0,
+        "lkr_column_value": 37050.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/3019 dated 14.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/MT/2026/1676",
+    "funding": "Local",
+    "opening_date": "2026-06-02T14:00:00+05:30",
+    "invitation_time": "2026-05-22T11:03:12+05:30",
+    "validity_days": 45,
+    "validity_until": "2026-07-17",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT REGISTRATION NO",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-07-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-06-02 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 5,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 10.625,
+    "total_award_value_lkr": 37050.0
+  }
+}

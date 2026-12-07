@@ -1,0 +1,198 @@
+{
+  "ref_no": "20261001113632",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Canyon P.S.",
+    "title": "Supplying of 750-15 Tyres for Canyon Power Station",
+    "quotation_no": "LC/CAN/PROC/EGP/2026-011",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-10-06T14:00:00+05:30",
+    "opening_date": "2026-10-14T14:00:00+05:30",
+    "closing_date": "2026-10-14T14:00:00+05:30",
+    "invitation_time": "2026-10-05T15:08:49+05:30",
+    "ref_no": "20261001113632",
+    "dates_original": {
+      "submission_start": "2026-10-06 14:00:00",
+      "opening_date": "2026-10-14 14:00:00",
+      "closing_date": "2026-10-14 14:00:00",
+      "invitation_time": "2026-10-05 15:08:49"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-11-13",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-14 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Canyon P.S.",
+    "validity_days": 30,
+    "validity_until": "2026-11-13",
+    "submission_deadline": "2026-10-14T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Technical Specification",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Registration certificate( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Business Registration Certificate",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:21:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "750-15 TYRE",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Maskeliya",
+      "transportation_services": null,
+      "delivery_location": "Maskeliya",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Size",
+          "required_specification": "750-15",
+          "mandatory": true
+        },
+        {
+          "component": "Type",
+          "required_specification": "Canvas/Cross-Ply or Radial (Tube)",
+          "mandatory": true
+        },
+        {
+          "component": "Minimum Ply Rating",
+          "required_specification": "12 PR or Higher",
+          "mandatory": true
+        },
+        {
+          "component": "Max. Pressure",
+          "required_specification": "85 PSI",
+          "mandatory": true
+        },
+        {
+          "component": "Max. Load",
+          "required_specification": "1360 Kg at 85 PSI",
+          "mandatory": true
+        },
+        {
+          "component": "Brand name",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of manufacture",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Year of Manufacture",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Size\n750-15\nMandatory\nType\nCanvas/Cross-Ply or Radial\n(Tube)\nMandatory\nMinimum Ply Rating\n12 PR or Higher\nMandatory\nMax. Pressure\n85 PSI\nMandatory\nMax. Load\n1360 Kg at 85 PSI\nMandatory\nBrand name\nPlease Specify\nMandatory\nCountry of Origin\nPlease Specify\nMandatory\nCountry of manufacture\nPlease Specify\nMandatory\nYear of Manufacture\nPlease Specify\nMandatory\nWarranty Period\nPlease Specify\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Canyon P.S."
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supplying of 750-15 Tyres for Canyon Power Station"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LC/CAN/PROC/EGP/2026-011"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-06 14:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-14 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-14 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Conditions"
+  ],
+  "documents": [
+    {
+      "filename": "20261001113632.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Conditions (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

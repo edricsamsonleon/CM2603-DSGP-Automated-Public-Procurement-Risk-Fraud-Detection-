@@ -1,0 +1,3918 @@
+{
+  "ocid": "ocds-promise-lk-2026030675113",
+  "id": "2026030675113-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000494"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-P-V-00354485",
+      "name": "MD ENTERPRISES (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P V 00354485"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WP-COL-DP-2024-00530",
+      "name": "IRUKA MOTORS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WP/COL/DP/2024/00530"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA43386",
+      "name": "Sudasinghe Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA43386"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-75-839",
+      "name": "Dana Lanka Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W 75 839"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-C-16605",
+      "name": "Sunray Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W C 16605"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000494",
+    "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+  },
+  "tender": {
+    "id": "2026030675113",
+    "title": "Purchase of Spare Parts for ASHOK LAYLAND (Non-Turbo) BUS - UHA 26289 (ENG NO: WFH398868/CHASSIS NO: SYFE591501)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000494",
+      "name": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-03-09T10:45:00+05:30",
+      "endDate": "2026-03-16T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "HEAD LIGHT L/R ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "FRONT SIGNAL LIGHT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "WIPER BLADE L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Clear/Vision",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Clear/Vision",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "WIPER BONE SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "TVS LUCAS",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "TVS LUCAS",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "WIPER ARM L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Clear/Vison",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Clear/Vison",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "REAR TAIL LIGHT L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "IGNITION SWITCH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "TVS LUCAS",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "TVS LUCAS",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "24 V STARTER MOTOR ASSY (GEAR TYPE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "TVS LUCAS",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "TVS LUCAS",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "24 V ALTERNATOR IC REGULATOR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "TVS LUCAS",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "TVS LUCAS",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "24 V ALTERNATOR DIODE PLATE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "TVS LUCAS",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "TVS LUCAS",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "24 V TEMPERATURE METER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Veethree",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Veethree",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "24 V DIESEL FLOATER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Veethree",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Veethree",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "24 V DIESEL METER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Veethree",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Veethree",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "REVERSE LIGHT SWITCH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "GS Ascort",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "GS Ascort",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "24 V WIPER MOTOR ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "TVS LUCAS",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "TVS LUCAS",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "INNER HOOD LIGHT LED",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "INNER ROUND HOOD LIGHT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "18",
+        "description": "24 V CHARGING INDICATOR ASSY WITH BULB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Golu",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Golu",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "19",
+        "description": "24 V PIANO SWITCH ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "20",
+        "description": "24 V SIGNAL FLASHER UNIT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Super",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Super",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "21",
+        "description": "24 V FOOT BOARD LIGHT ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "22",
+        "description": "HEADLIGHT CERAMIC HOLDER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Veethree",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Veethree",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "23",
+        "description": "24 V REVERSE HORN ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Roots",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Roots",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "24",
+        "description": "24 V AIR HORN ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Roots",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Roots",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "25",
+        "description": "WASHING KIT TANK WITH HOSE NIPPLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Veethree",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Veethree",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "26",
+        "description": "24 V DRIVER COOLING FAN",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Kamei",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Kamei",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "27",
+        "description": "BODY REFLECTORS ORANGE (BOX)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 8.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Eagal",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Eagal",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "28",
+        "description": "24 V 10W BULB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Eagal",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Eagal",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "29",
+        "description": "DASHBOARD INDICATOR HOLDER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "30",
+        "description": "FRONT/REAR BODY SIGNAL LIGHT LED",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "31",
+        "description": "FRONT/REAR NAME BOARD LIGHT LED",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "32",
+        "description": "REAR NUMBER PLATE LIGHT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Bapi",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Bapi",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "33",
+        "description": "FRONT WINDSCREEN BEADING WITH LOCK BEDDING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "34",
+        "description": "FRONT SIDE MIRRORS L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "35",
+        "description": "FRONT CELL LOCK WITH OUTER HANDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "36",
+        "description": "FRONT /REAR LEYLAND LOGO BADGES",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "37",
+        "description": "FRONT/REAR LEYLAND LETTER BADGES",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "38",
+        "description": "REAR MUD CARPETS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "39",
+        "description": "SUN VISOR (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "40",
+        "description": "ENGINE BONNET LOCK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "41",
+        "description": "DRIVER MIRRORS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "42",
+        "description": "BALL MIRRORS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "43",
+        "description": "DRIVER DOOR LOCK WITH INNER/OUTER HANDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "44",
+        "description": "FRONT FACE PLASTIC HANDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "45",
+        "description": "FRONT/REAR NAME BOARD LOCKS WITH HANDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "46",
+        "description": "DRIVER DOOR BODY PRESS BEADING FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 12.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "47",
+        "description": "FRONT /REAR SIDE DOOR M PRESS BEADING FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 14.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "48",
+        "description": "FRONT /REAR SIDE DOOR U PRESS BEADING FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 14.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "49",
+        "description": "REAR SIDE DOOR GLASS (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "50",
+        "description": "FRONT / REAR SIDE DOOR 2\" COLLAR BEADING FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 14.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "51",
+        "description": "FRONT/ REAR SIDE DOOR 4\" COLLAR BEADING FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 14.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "52",
+        "description": "FRONT / REAR SIDE DOOR TOWER BOLTS 12\"",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "53",
+        "description": "FRONT/REAR SIDE DOOR GLASS BEADING LOCK WITH BEADING FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 68.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "54",
+        "description": "FRONT /REAR SIDE DOOR RAINING COVER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "55",
+        "description": "SIDE WINDOW GLASS LOCK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 28.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "56",
+        "description": "SIDE WINDOW PIT GLASS (ACCORDING TO SAMPLE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "57",
+        "description": "SPARE WHEEL DOOR/BATTERY BOX DOOR LOCK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "58",
+        "description": "DRIVER SAFETY BELTS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "59",
+        "description": "BODY BEADING FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 56.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "60",
+        "description": "DRIVER DOOR STOPPER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "61",
+        "description": "DRIVER DOOR HANDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "62",
+        "description": "SIDE WINDOW GLASS BEADING WITH LOCK BIDDING FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 220.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "63",
+        "description": "P BIDDING (BLACK) FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 160.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "64",
+        "description": "P BIDDING (WHITE) FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 120.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "65",
+        "description": "BINDING END BIDDING (ACCORDING SAMPLE) FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 120.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "66",
+        "description": "MUDGUARD PACKING BEADING FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 40.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "67",
+        "description": "REAR BODY PLASTIC HANDLE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "68",
+        "description": "4\" END CAP",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "69",
+        "description": "2\" END CAP",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "70",
+        "description": "RADIATOR COWLING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "71",
+        "description": "RESERVE TANK HOSE (ACCORDING TO SAMPLE) FEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Feet"
+        },
+        "promise": {
+          "brand": "JK Pioneer",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "JK Pioneer",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "72",
+        "description": "DIESEL FILTER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "73",
+        "description": "CHASSIS FILTER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "74",
+        "description": "19 MM BANJO WASHER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "OEM",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "OEM",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "75",
+        "description": "AIR DRYER ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "wabco",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "wabco",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "76",
+        "description": "FOOT VALVE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "wabco",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "wabco",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "77",
+        "description": "AIR INDICATOR METER HOSE PLASTIC",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "78",
+        "description": "FRONT BRAKE DIAPHRAGM L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "wabco",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "wabco",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "79",
+        "description": "DRAIN VALVE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "80",
+        "description": "PRESSURE PLATE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "81",
+        "description": "PILOT BEARING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "82",
+        "description": "GEARBOX PACKING SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "83",
+        "description": "BRASS CONE SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "84",
+        "description": "SYNCHRONIZED LOCK SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "85",
+        "description": "GEAR FORK GUIDE (BRUSH)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "86",
+        "description": "MAIN SHAFT NEEDLE BEARING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "87",
+        "description": "TOP SHAFT NEEDLE BEARING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "88",
+        "description": "REVERSE WHEEL NEEDLE BEARING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "89",
+        "description": "COUNTER SHAFT ROLLER BEARING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "90",
+        "description": "MAIN SHAFT BUSH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "91",
+        "description": "TOP SHAFT NEEDLE RAZOR BUSH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "92",
+        "description": "OIL FILTER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "93",
+        "description": "PISTON SLEEVE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "94",
+        "description": "MAIN BEARING SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "95",
+        "description": "BIG END BEARING SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "96",
+        "description": "THRUST BEARING SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "97",
+        "description": "INLET VALVE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "98",
+        "description": "VALVE GRID",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 12.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "99",
+        "description": "VALVE SHEET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 12.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "100",
+        "description": "VALVE SEAL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 12.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "101",
+        "description": "FRONT CRANK OIL SEAL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "102",
+        "description": "REAR CRANK OIL SEAL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "103",
+        "description": "CRANK OIL SEAL COLLAR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "104",
+        "description": "IDLE WHEEL THRUST WASHER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "105",
+        "description": "CAM SHAFT THRUST PLATE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "106",
+        "description": "IDLE WHEEL BUSH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "107",
+        "description": "CAM BUSH SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "108",
+        "description": "ROD BUSH SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "109",
+        "description": "FULL OVERHAUL PACKING SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "110",
+        "description": "AIR CLEANER HOSE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "111",
+        "description": "ACCELERATOR LEVER BALL JOINT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": "Leyparts",
+          "warranty_text": "6 months",
+          "warranty_months": 6,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "Kosgama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Leyparts",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "6 months",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW15002-01-bids",
+        "measure": "bids",
+        "value": 5
+      },
+      {
+        "id": "AW15002-02-bids",
+        "measure": "bids",
+        "value": 5
+      },
+      {
+        "id": "AW15002-03-bids",
+        "measure": "bids",
+        "value": 5
+      },
+      {
+        "id": "AW15002-04-bids",
+        "measure": "bids",
+        "value": 5
+      },
+      {
+        "id": "AW15002-05-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW15002-01",
+      "status": "active",
+      "date": "2026-11-02T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-P-V-00354485",
+          "name": "MD ENTERPRISES (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 194055.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW15002",
+        "contract_file_no": "2026 AEF 012",
+        "lot_no": "27 L/I",
+        "original_currency": "LKR",
+        "original_value": 194055.0,
+        "lkr_column_value": 194055.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW15002-02",
+      "status": "active",
+      "date": "2026-11-02T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WP-COL-DP-2024-00530",
+          "name": "IRUKA MOTORS"
+        }
+      ],
+      "value": {
+        "amount": 184750.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW15002",
+        "contract_file_no": "2026 AEF 012",
+        "lot_no": "18L/I",
+        "original_currency": "LKR",
+        "original_value": 184750.0,
+        "lkr_column_value": 184750.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW15002-03",
+      "status": "active",
+      "date": "2026-11-02T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA43386",
+          "name": "Sudasinghe Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 12410.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW15002",
+        "contract_file_no": "2026 AEF 012",
+        "lot_no": "05 L/I",
+        "original_currency": "LKR",
+        "original_value": 12410.0,
+        "lkr_column_value": 12410.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW15002-04",
+      "status": "active",
+      "date": "2026-11-02T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-75-839",
+          "name": "Dana Lanka Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 134300.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW15002",
+        "contract_file_no": "2026 AEF 012",
+        "lot_no": "06L/I",
+        "original_currency": "LKR",
+        "original_value": 134300.0,
+        "lkr_column_value": 134299.98,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW15002-05",
+      "status": "active",
+      "date": "2026-11-02T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-C-16605",
+          "name": "Sunray Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 248900.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW15002",
+        "contract_file_no": "2026 AEF 012",
+        "lot_no": "55 L/I",
+        "original_currency": "LKR",
+        "original_value": 248900.0,
+        "lkr_column_value": 248900.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "2026 AEF 012",
+    "funding": "Local",
+    "opening_date": "2026-03-16T11:00:00+05:30",
+    "invitation_time": "2026-03-09T10:36:08+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-06-14",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-06-14",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 3 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-03-16 at 11:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 03-16 at 11:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 111,
+    "award_count": 5,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.01,
+    "total_award_value_lkr": 774415.0
+  }
+}

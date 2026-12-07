@@ -1,0 +1,309 @@
+{
+  "ocid": "ocds-promise-lk-20260902107571",
+  "id": "20260902107571-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000847",
+      "name": "Special Task Force - Computer Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000847"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-P-V-75713",
+      "name": "Dusky International (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P V 75713"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000847",
+    "name": "Special Task Force - Computer Division"
+  },
+  "tender": {
+    "id": "20260902107571",
+    "title": "Purchase no 01 of 3KVA Online UPS",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000847",
+      "name": "Special Task Force - Computer Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-02T16:15:00+05:30",
+      "endDate": "2026-09-09T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PURCHASE NO 01 OF 3KVA ONLINE UPS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30200000-1",
+          "description": "Computer equipment and supplies"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 03 years",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be stated by the bidder",
+              "mandatory": false
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be stated by the bidder",
+              "mandatory": false
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be stated by the bidder",
+              "mandatory": false
+            },
+            {
+              "component": "Capacity (liner Load)",
+              "required_specification": "3KVA 2700W",
+              "mandatory": false
+            },
+            {
+              "component": "Input Voltage Range",
+              "required_specification": "Half load 115V-295±5VAC",
+              "mandatory": false
+            },
+            {
+              "component": "Input Voltage Range",
+              "required_specification": "Full Load 145V-295±5VAC",
+              "mandatory": false
+            },
+            {
+              "component": "Frequency Range",
+              "required_specification": "45.55Hz±0.5%Hz or 55 -65Hz±0.5%Hz (auto sensing )",
+              "mandatory": false
+            },
+            {
+              "component": "Power Factor",
+              "required_specification": "?0.98",
+              "mandatory": false
+            },
+            {
+              "component": "Bypass voltage range",
+              "required_specification": "Rated output voltage -34V",
+              "mandatory": false
+            },
+            {
+              "component": "Bypass voltage range",
+              "required_specification": "Rated output voltage+32V",
+              "mandatory": false
+            },
+            {
+              "component": "Output Voltage",
+              "required_specification": "220V/230V/240V",
+              "mandatory": false
+            },
+            {
+              "component": "Voltage regulation",
+              "required_specification": "±1%",
+              "mandatory": false
+            },
+            {
+              "component": "Frequency",
+              "required_specification": "Synchronized with utility on AC mode: 50/60Hz±0.2Hz on battery mode",
+              "mandatory": false
+            },
+            {
+              "component": "Waveform",
+              "required_specification": "Pure sine wave",
+              "mandatory": false
+            },
+            {
+              "component": "Other Features",
+              "required_specification": "Overload, short circuit & power line noise protections",
+              "mandatory": false
+            },
+            {
+              "component": "Crest factor",
+              "required_specification": "0.12569444444444",
+              "mandatory": false
+            },
+            {
+              "component": "Harmonic distortion",
+              "required_specification": "?3%(liner load) : ?5%(Non liner load)",
+              "mandatory": false
+            },
+            {
+              "component": "Overload capacity",
+              "required_specification": "105%150%:transfer to bypass after 30s:>150%:transfer to bypass after 300ms",
+              "mandatory": false
+            },
+            {
+              "component": "Battery",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "DC Voltage",
+              "required_specification": "72V",
+              "mandatory": false
+            },
+            {
+              "component": "Inbuilt battery of SM",
+              "required_specification": "6.9Ah",
+              "mandatory": false
+            },
+            {
+              "component": "Recharging time",
+              "required_specification": "90% capacity after 8Hrs charging",
+              "mandatory": false
+            },
+            {
+              "component": "Backup",
+              "required_specification": "7-10 mints approximately",
+              "mandatory": false
+            },
+            {
+              "component": "Charge current",
+              "required_specification": "Standard model : 1A",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "Long time model :6A",
+              "mandatory": false
+            },
+            {
+              "component": "Alarm",
+              "required_specification": "Battery low /overload /UPS faults",
+              "mandatory": false
+            },
+            {
+              "component": "Year of Manufacture",
+              "required_specification": "2026 or current",
+              "mandatory": false
+            },
+            {
+              "component": "Manufacture Authorization",
+              "required_specification": "Bidder should provide",
+              "mandatory": false
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 03 years",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 15
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14403-01-bids",
+        "measure": "bids",
+        "value": 15
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14403-01",
+      "status": "active",
+      "date": "2026-10-12T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-P-V-75713",
+          "name": "Dusky International (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 112100.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14403",
+        "contract_file_no": "STF/COMP/DP/56/2026",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 120000.0,
+        "lkr_column_value": 112100.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/COMP/DP/56/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-09T10:00:00+05:30",
+    "invitation_time": "2026-09-02T16:15:33+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-08",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-08",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-09 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.74,
+    "total_award_value_lkr": 112100.0
+  }
+}

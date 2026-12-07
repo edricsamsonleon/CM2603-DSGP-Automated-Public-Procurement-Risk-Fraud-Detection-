@@ -1,0 +1,240 @@
+{
+  "ocid": "ocds-promise-lk-20260731101769",
+  "id": "20260731101769-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-8738",
+      "name": "Robert Agencies (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 8738"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20260731101769",
+    "title": "Purchase of 100 Nos. of Desktop Calculators",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-31T16:15:00+05:30",
+      "endDate": "2026-08-08T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Desktop Calculators",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 2-Years",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "YES - KADAWATHA",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Casio MJ-120D or equivalent standardized model",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Manufacture",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Display Capacity",
+              "required_specification": "12 Digits Extra Large LC-Display",
+              "mandatory": true
+            },
+            {
+              "component": "Power Source",
+              "required_specification": "Two-way power: Solar & Battery (1x LR44)",
+              "mandatory": true
+            },
+            {
+              "component": "Key Types",
+              "required_specification": "Durable Plastic Keys with Key Rollover support",
+              "mandatory": true
+            },
+            {
+              "component": "Review / Check Function",
+              "required_specification": "Minimum 150 Steps Check & Correct feature",
+              "mandatory": true
+            },
+            {
+              "component": "Tax Calculation Function",
+              "required_specification": "Automatic calculation of Price Plus/Less Tax, Discount, and Margin",
+              "mandatory": true
+            },
+            {
+              "component": "Number Display Format",
+              "required_specification": "Localized number display formats (Type A, B, C, and Indian format)",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "Black",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 2-Years",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To Be Provided When Requested",
+              "mandatory": true
+            },
+            {
+              "component": "Manufacturer's Authorization",
+              "required_specification": "If the bidder is not the local authorized agent, a valid Manufacturer's Authorization Letter must be submitted with the tender.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Photograph",
+              "required_specification": "A clear photograph of the offered product model must be submitted with the bid for verification.",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 19
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14806-01-bids",
+        "measure": "bids",
+        "value": 19
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14806-01",
+      "status": "active",
+      "date": "2026-10-27T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-8738",
+          "name": "Robert Agencies (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 396875.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14806",
+        "contract_file_no": "STF/LOG/P/287/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 365000.0,
+        "lkr_column_value": 396875.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/287/2026",
+    "funding": "Local",
+    "opening_date": "2026-08-08T10:30:00+05:30",
+    "invitation_time": "2026-07-31T16:16:01+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-10-07",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-07",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-08 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.76,
+    "total_award_value_lkr": 396875.0
+  }
+}

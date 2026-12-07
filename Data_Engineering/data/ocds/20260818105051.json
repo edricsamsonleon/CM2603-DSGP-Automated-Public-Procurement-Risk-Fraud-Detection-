@@ -1,0 +1,524 @@
+{
+  "ocid": "ocds-promise-lk-20260818105051",
+  "id": "20260818105051-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000826",
+      "name": "Sri Lanka Institute of Textile & Apparel",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000826"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-P-V-2358",
+      "name": "Office Network (pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P V-2358"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W26672",
+      "name": "Shine Technology Solutions (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W26672"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000826",
+    "name": "Sri Lanka Institute of Textile & Apparel"
+  },
+  "tender": {
+    "id": "20260818105051",
+    "title": "Purchasing of Desktop & Printer to Director General",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000826",
+      "name": "Sri Lanka Institute of Textile & Apparel"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-24T14:30:00+05:30",
+      "endDate": "2026-09-07T14:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Desktop",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30213300-8",
+          "description": "Desktop computer"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Should be mentioned",
+          "warranty_text": "Minimum 3 years",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Need to Deliver",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Processor",
+              "required_specification": "Intel Core i5 – 12th gen",
+              "mandatory": true
+            },
+            {
+              "component": "Storage",
+              "required_specification": "512 GB SSD or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Installed RAM",
+              "required_specification": "DDR4 – 16 GB or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Operating system",
+              "required_specification": "Windows 11 Pro (64 Bit License version)",
+              "mandatory": true
+            },
+            {
+              "component": "Network Port",
+              "required_specification": "RJ45",
+              "mandatory": true
+            },
+            {
+              "component": "Network Support",
+              "required_specification": "Wi-Fi & Bluetooth",
+              "mandatory": true
+            },
+            {
+              "component": "USB",
+              "required_specification": "6 ports or more (2/3.2 or higher), keyboard, mouse",
+              "mandatory": true
+            },
+            {
+              "component": "Office Package",
+              "required_specification": "Microsoft Office 2024",
+              "mandatory": true
+            },
+            {
+              "component": "Display Port",
+              "required_specification": "HDMI & VGA",
+              "mandatory": true
+            },
+            {
+              "component": "HDMI",
+              "required_specification": "1.4b",
+              "mandatory": true
+            },
+            {
+              "component": "Power Supply",
+              "required_specification": "230V 50Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Sounds & Graphic",
+              "required_specification": "Onboard",
+              "mandatory": true
+            },
+            {
+              "component": "Optical Drive",
+              "required_specification": "DVD ROM",
+              "mandatory": true
+            },
+            {
+              "component": "Desktop Computer Type",
+              "required_specification": "Tower Type Casing",
+              "mandatory": true
+            },
+            {
+              "component": "Monitor Features",
+              "required_specification": "1600 × 900p LED Screen, 19 Inches, VGA port / HDMI",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 3 years",
+              "mandatory": true
+            },
+            {
+              "component": "Conditions",
+              "required_specification": "Should be a brand new one",
+              "mandatory": true
+            },
+            {
+              "component": "Brand",
+              "required_specification": "Should be mentioned",
+              "mandatory": true
+            },
+            {
+              "component": "Model Number",
+              "required_specification": "Should be mentioned",
+              "mandatory": true
+            },
+            {
+              "component": "Country of origin",
+              "required_specification": "Should be mentioned",
+              "mandatory": true
+            },
+            {
+              "component": "Price",
+              "required_specification": "Should be mentioned",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Printer",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30232100-5",
+          "description": "Printers and plotters"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": "Should be mentioned",
+          "warranty_text": "Minimum 3 Years Manufacturer Warranty",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Need to Deliver",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Brand",
+              "required_specification": "Should be mentioned",
+              "mandatory": true
+            },
+            {
+              "component": "Model Number",
+              "required_specification": "Should be mentioned",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be mentioned",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 3 Years Manufacturer Warranty",
+              "mandatory": true
+            },
+            {
+              "component": "Price",
+              "required_specification": "Should be mentioned",
+              "mandatory": true
+            },
+            {
+              "component": "Functions",
+              "required_specification": "Print, Copy, Scan",
+              "mandatory": true
+            },
+            {
+              "component": "Print Technology",
+              "required_specification": "Monochrome Laser",
+              "mandatory": true
+            },
+            {
+              "component": "Print Speed",
+              "required_specification": "Minimum 38 pages per minute (A4)",
+              "mandatory": true
+            },
+            {
+              "component": "First Print Out Time",
+              "required_specification": "Maximum 5.5 seconds",
+              "mandatory": true
+            },
+            {
+              "component": "Print Resolution",
+              "required_specification": "Up to 1,200 × 1,200 dpi",
+              "mandatory": true
+            },
+            {
+              "component": "Automatic Duplex Printing",
+              "required_specification": "Yes (Built-in Automatic Duplex Printing)",
+              "mandatory": true
+            },
+            {
+              "component": "Processor",
+              "required_specification": "Minimum 800 MHz",
+              "mandatory": true
+            },
+            {
+              "component": "Memory",
+              "required_specification": "Minimum 512 MB",
+              "mandatory": true
+            },
+            {
+              "component": "Display",
+              "required_specification": "LCD Touch Screen or Equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Input Capacity",
+              "required_specification": "Minimum 250-sheet Cassette + 100- sheet Multipurpose Tray",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Output Capacity",
+              "required_specification": "Minimum 150 Sheets",
+              "mandatory": true
+            },
+            {
+              "component": "Automatic Document Feeder (ADF)",
+              "required_specification": "Minimum 50 Sheets",
+              "mandatory": true
+            },
+            {
+              "component": "Scanner Type",
+              "required_specification": "Flatbed with Automatic Document Feeder (ADF)",
+              "mandatory": true
+            },
+            {
+              "component": "Optical Scan Resolution",
+              "required_specification": "Minimum 600 × 600 dpi",
+              "mandatory": true
+            },
+            {
+              "component": "Enhanced Scan Resolution",
+              "required_specification": "Up to 1,200 × 1,200 dpi or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Scan File Formats",
+              "required_specification": "PDF, JPEG, TIFF, PNG",
+              "mandatory": true
+            },
+            {
+              "component": "Copy Speed",
+              "required_specification": "Up to Printer Speed",
+              "mandatory": true
+            },
+            {
+              "component": "Maximum Copies",
+              "required_specification": "Up to 999 Copies",
+              "mandatory": true
+            },
+            {
+              "component": "Reduce / Enlarge",
+              "required_specification": "25% – 400%",
+              "mandatory": true
+            },
+            {
+              "component": "Duplex Copying",
+              "required_specification": "Supported",
+              "mandatory": true
+            },
+            {
+              "component": "Connectivity",
+              "required_specification": "Hi-Speed USB 2.0, Gigabit Ethernet, Wi-Fi (IEEE 802.11 b/g/n or later), Wi- Fi Direct",
+              "mandatory": true
+            },
+            {
+              "component": "Mobile Printing",
+              "required_specification": "Apple AirPrint, Mopria Print Service, Manufacturer's Mobile Print Application",
+              "mandatory": true
+            },
+            {
+              "component": "Network Printing",
+              "required_specification": "Yes",
+              "mandatory": true
+            },
+            {
+              "component": "Print Languages",
+              "required_specification": "UFR II / PCL 5e / PCL 6 / Adobe® PostScript® 3™ or Equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Compatible Operating Systems",
+              "required_specification": "Windows 10/11, Windows Server, macOS, Linux",
+              "mandatory": true
+            },
+            {
+              "component": "Monthly Duty Cycle",
+              "required_specification": "Minimum 80,000 Pages",
+              "mandatory": true
+            },
+            {
+              "component": "Recommended Monthly Print Volume",
+              "required_specification": "750 – 4,000 Pages",
+              "mandatory": true
+            },
+            {
+              "component": "Power Supply",
+              "required_specification": "220–240V AC, 50/60 Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Operating Temperature",
+              "required_specification": "10°C – 30°C",
+              "mandatory": true
+            },
+            {
+              "component": "Operating Humidity",
+              "required_specification": "20% – 80% RH (Non-condensing)",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 14
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14484-01-bids",
+        "measure": "bids",
+        "value": 14
+      },
+      {
+        "id": "AW14484-02-bids",
+        "measure": "bids",
+        "value": 14
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14484-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-P-V-2358",
+          "name": "Office Network (pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 62000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14484",
+        "contract_file_no": "SLITA/PRO/D&N/DG/01/2026",
+        "lot_no": "Printer",
+        "original_currency": "LKR",
+        "original_value": 62000.0,
+        "lkr_column_value": 62000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14484-02",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W26672",
+          "name": "Shine Technology Solutions (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 355000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14484",
+        "contract_file_no": "SLITA/PRO/D&N/DG/01/2026",
+        "lot_no": "Desktop computer",
+        "original_currency": "LKR",
+        "original_value": 355000.0,
+        "lkr_column_value": 355000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "SLITA/PRO/D&N/DG/01/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-07T14:30:00+05:30",
+    "invitation_time": "2026-08-20T15:33:41+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-06",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-06",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-07 at 14:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 14.0,
+    "total_award_value_lkr": 417000.0
+  }
+}

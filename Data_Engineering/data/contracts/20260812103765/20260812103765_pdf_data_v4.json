@@ -1,0 +1,293 @@
+{
+  "ref_no": "20260812103765",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "title": "PURCHASING SPARES FOR SUZUKI MARUTI SX4 CAR UHA-16198 EN-M13AN2043290 CH-MA3EFJCI500200680 401/CAR/26/397",
+    "quotation_no": "401/CAR/26/397",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-12T09:15:00+05:30",
+    "opening_date": "2026-08-19T09:15:00+05:30",
+    "closing_date": "2026-08-19T09:15:00+05:30",
+    "invitation_time": "2026-08-12T09:12:12+05:30",
+    "ref_no": "20260812103765",
+    "dates_original": {
+      "submission_start": "2026-08-12 09:15:00",
+      "opening_date": "2026-08-19 09:15:00",
+      "closing_date": "2026-08-19 09:15:00",
+      "invitation_time": "2026-08-12 09:12:12"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-18",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-19 at 09:15",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "validity_days": 60,
+    "validity_until": "2026-10-18",
+    "submission_deadline": "2026-08-19T09:15:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:45:00+05:30",
+  "item_count": 6,
+  "technical_item_count": 6,
+  "annexure_item_count": 6,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "BRAKE MASTER PUMP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BRAKE MASTER PUMP",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "IR BEST",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "BRAKE MASTER PUMP\n6 MONTHS WARRENTY\nMandatory\nIR BEST\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "BRAKE CALIPER PIN SET",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BRAKE CALIPER PIN SET",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GENUINE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "BRAKE CALIPER PIN SET\n6 MONTHS WARRENTY\nMandatory\nGENUINE\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "REAR BRAKE LINER SHOE SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "REAR BRAKE LINER SHOE SET",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "JFBK",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "REAR BRAKE LINER SHOE\nSET\n6 MONTHS WARRENTY\nMandatory\nJFBK\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "FRONT BRAKE PAD SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "FRONT BRAKE PAD SET",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "FBL",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "FRONT BRAKE PAD SET\n6 MONTHS WARRENTY\nMandatory\nFBL\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "BRAKE CALIPER REPIR KIT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BRAKE CALIPER REPIR KIT 6 MONTHS WARRENTY",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "SEIKEN",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "BRAKE CALIPER REPIR KIT 6 MONTHS WARRENTY\nMandatory\nSEIKEN\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "ABS MODULATOR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ABS MODULATOR",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "RECONDITION",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "ABS MODULATOR\n6 MONTHS WARRENTY\nMandatory\nRECONDITION\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PURCHASING SPARES FOR SUZUKI MARUTI SX4 CAR UHA-16198 EN-M13AN2043290 CH-MA3EFJCI500200680 401/CAR/26/397"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "401/CAR/26/397"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-12 09:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-19 09:15:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-19 09:15:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260812103765.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

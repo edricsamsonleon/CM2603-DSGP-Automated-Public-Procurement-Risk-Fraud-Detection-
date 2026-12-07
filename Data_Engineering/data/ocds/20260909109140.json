@@ -1,0 +1,225 @@
+{
+  "ocid": "ocds-promise-lk-20260909109140",
+  "id": "20260909109140-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV13752",
+      "name": "Nilkamal Eswaran Plastic(PVT) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV13752"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20260909109140",
+    "title": "Purchase of 04 Nos. of Low Back Office Task Chairs",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-09T20:45:00+05:30",
+      "endDate": "2026-09-17T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Low Back Office Task Chair",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39130000-2",
+          "description": "Office furniture"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 02 Years comprehensive warranty covering manufacturing defects.",
+          "warranty_months": 24,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "YES - KADAWATHA",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Damro OCL 003 or equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": "To be stated by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Manufacture",
+              "required_specification": "To be stated by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Material & Upholstery",
+              "required_specification": "Premium quality fabric upholstered seat and backrest, accurately designed with neatly tufted lines for enhanced comfort.",
+              "mandatory": true
+            },
+            {
+              "component": "Armrests",
+              "required_specification": "Durable round plastic/polymer armrests for improved convenience.",
+              "mandatory": true
+            },
+            {
+              "component": "Weight Capacity",
+              "required_specification": "Maximum weight bearing capacity: Minimum 80 Kg.",
+              "mandatory": true
+            },
+            {
+              "component": "Base & Mobility",
+              "required_specification": "Heavy-duty 5-star nylon/polyurethane base equipped with smooth-rolling twin wheel castors (360-degree swivel).",
+              "mandatory": true
+            },
+            {
+              "component": "Adjustability",
+              "required_specification": "Pneumatic gas lift mechanism for smooth seat height adjustment.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 02 Years comprehensive warranty covering manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Photograph",
+              "required_specification": "A clear photograph of the exact model offered must be submitted along with the bid.",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To Be Provided When Requested",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 11
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14981-01-bids",
+        "measure": "bids",
+        "value": 11
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14981-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV13752",
+          "name": "Nilkamal Eswaran Plastic(PVT) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 57152.56,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14981",
+        "contract_file_no": "STF/LOG/P/322/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 96800.0,
+        "lkr_column_value": 57152.56,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/322/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-17T10:30:00+05:30",
+    "invitation_time": "2026-09-09T20:40:59+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-16",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-17 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.573,
+    "total_award_value_lkr": 57152.56
+  }
+}

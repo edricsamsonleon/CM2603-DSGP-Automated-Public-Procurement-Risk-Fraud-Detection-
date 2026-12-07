@@ -1,0 +1,643 @@
+{
+  "ref_no": "2026052188804",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "title": "MICROPHONE WIRELESS",
+    "quotation_no": "WNA/APO/FO/ELE/2026/0619",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-05-22T23:45:00+05:30",
+    "opening_date": "2026-06-02T14:00:00+05:30",
+    "closing_date": "2026-06-02T14:00:00+05:30",
+    "invitation_time": "2026-05-22T09:25:48+05:30",
+    "ref_no": "2026052188804",
+    "dates_original": {
+      "submission_start": "2026-05-22 23:45:00",
+      "opening_date": "2026-06-02 14:00:00",
+      "closing_date": "2026-06-02 14:00:00",
+      "invitation_time": "2026-05-22 09:25:48"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-08-01",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-06-02 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "validity_days": 60,
+    "validity_until": "2026-08-01",
+    "submission_deadline": "2026-06-02T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Registration Letter",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:50:00+05:30",
+  "item_count": 5,
+  "technical_item_count": 5,
+  "annexure_item_count": 5,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "MICROPHONE WIRELESS COLER",
+      "cpv_code": "32000000-3",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Frequency Range",
+          "required_specification": "UHF (e.g. 576.4 MHz-599.9 MHz for Transmitters A, 568.6 MHz-592.1 MHz for Transmitters B",
+          "mandatory": true
+        },
+        {
+          "component": "Audio Modes",
+          "required_specification": "Adjustable Mono & Stereo",
+          "mandatory": true
+        },
+        {
+          "component": "Operation Range",
+          "required_specification": "Up to 100m (300ft) without obstacles",
+          "mandatory": true
+        },
+        {
+          "component": "Audio Output",
+          "required_specification": "3.5mm TRS Female (Lockable) & Headphone Out",
+          "mandatory": true
+        },
+        {
+          "component": "Frequency Response",
+          "required_specification": "40 Hz to 18kHz (+/-3dB)",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "2 x AA Batteries",
+          "mandatory": true
+        },
+        {
+          "component": "Connectivity Technology",
+          "required_specification": "XLR",
+          "mandatory": true
+        },
+        {
+          "component": "Connector Type",
+          "required_specification": "3.5mm Jack, XLR Connector",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Condition",
+          "required_specification": "Minimum 01 Year",
+          "mandatory": true
+        },
+        {
+          "component": "Technical Literature/ Brochures In English",
+          "required_specification": ".",
+          "mandatory": true
+        },
+        {
+          "component": "Payment Terms",
+          "required_specification": "Credit",
+          "mandatory": true
+        },
+        {
+          "component": "Suppliers must be with in Colombo Area",
+          "required_specification": ".",
+          "mandatory": false
+        },
+        {
+          "component": "Validity Period",
+          "required_specification": "60 days",
+          "mandatory": true
+        },
+        {
+          "component": "Specification sheet",
+          "required_specification": "Check Other Related Document",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Frequency Range\nUHF (e.g. 576.4 MHz-599.9 MHz for\nTransmitters A, 568.6 MHz-592.1 MHz\nfor Transmitters B\nMandatory\nAudio Modes\nAdjustable Mono & Stereo\nMandatory\nOperation Range\nUp to 100m (300ft) without obstacles\nMandatory\nAudio Output\n3.5mm TRS Female (Lockable) &\nHeadphone Out\nMandatory\nFrequency Response\n40 Hz to 18kHz (+/-3dB)\nMandatory\nPower\n2 x AA Batteries\nMandatory\nConnectivity Technology\nXLR\nMandatory\nConnector Type\n3.5mm Jack, XLR Connector\nMandatory\nWarranty Condition\nMinimum 01 Year\nMandatory\nTechnical Literature/\nBrochures In English\n.\nMandatory\nPayment Terms\nCredit\nMandatory\nSuppliers must be with in\nColombo Area\n.\nNon Mandatory\nValidity Period\n60 days\nMandatory\nSpecification sheet\nCheck Other Related Document\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "DRY CABINET",
+      "cpv_code": "32000000-3",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item Description",
+          "required_specification": "Humidity Cabinet",
+          "mandatory": true
+        },
+        {
+          "component": "Make",
+          "required_specification": "Supplier should indicate",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Supplier should indicate",
+          "mandatory": true
+        },
+        {
+          "component": "Capacity",
+          "required_specification": "100–300 Liters (or as required)",
+          "mandatory": true
+        },
+        {
+          "component": "Humidity Range",
+          "required_specification": "(± 1- 2 mm )",
+          "mandatory": true
+        },
+        {
+          "component": "Control Accuracy",
+          "required_specification": "±3% to ±5% RH",
+          "mandatory": true
+        },
+        {
+          "component": "Display",
+          "required_specification": "Digital RH & temperature display (LCD/LED)",
+          "mandatory": true
+        },
+        {
+          "component": "Dehumidification",
+          "required_specification": "Maintenance-free electronic/desiccant system",
+          "mandatory": true
+        },
+        {
+          "component": "Recovery Time",
+          "required_specification": "? 2 hours to stabilize set humidity",
+          "mandatory": true
+        },
+        {
+          "component": "Construction",
+          "required_specification": "Powder-coated steel body with anti- corrosion finish",
+          "mandatory": true
+        },
+        {
+          "component": "Door",
+          "required_specification": "Tempered glass door with airtight sealing and lock",
+          "mandatory": true
+        },
+        {
+          "component": "Shelving",
+          "required_specification": "Adjustable shelves (minimum 3)",
+          "mandatory": true
+        },
+        {
+          "component": "Power Supply",
+          "required_specification": "220–240 V AC, 50 Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Power Consumption",
+          "required_specification": "? 50 W",
+          "mandatory": true
+        },
+        {
+          "component": "Operating Conditions",
+          "required_specification": "Temperature: 5°C – 40°C; Ambient Humidity: up to 90% RH; Noise level ? 30 db (Silent Operation)",
+          "mandatory": true
+        },
+        {
+          "component": "Safety Features",
+          "required_specification": "Overload protection; Stable operation for 24-hour continuous use",
+          "mandatory": true
+        },
+        {
+          "component": "Optional (Preferred)",
+          "required_specification": "Alarm for high humidity, Data logging capability, Internal LED Lightig",
+          "mandatory": true
+        },
+        {
+          "component": "Technical Literature/ Brochures In English",
+          "required_specification": ".",
+          "mandatory": true
+        },
+        {
+          "component": "Payment Terms",
+          "required_specification": "Credit",
+          "mandatory": true
+        },
+        {
+          "component": "Suppliers must be with in Colombo Area",
+          "required_specification": ".",
+          "mandatory": false
+        },
+        {
+          "component": "Validity Period",
+          "required_specification": "60 days",
+          "mandatory": true
+        },
+        {
+          "component": "Specification sheet",
+          "required_specification": "Check Other Related Document",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item Description\nHumidity Cabinet\nMandatory\nMake\nSupplier should indicate\nMandatory\nModel\nSupplier should indicate\nMandatory\nCapacity\n100–300 Liters (or as required)\nMandatory\nHumidity Range\n(± 1- 2 mm )\nMandatory\nControl Accuracy\n±3% to ±5% RH\nMandatory\nDisplay\nDigital RH & temperature display\n(LCD/LED)\nMandatory\nDehumidification\nMaintenance-free electronic/desiccant\nsystem\nMandatory\nRecovery Time\n? 2 hours to stabilize set humidity\nMandatory\nConstruction\nPowder-coated steel body with anti-\ncorrosion finish\nMandatory\nDoor\nTempered glass door with airtight sealing\nand lock\nMandatory\nShelving\nAdjustable shelves (minimum 3)\nMandatory\nPower Supply\n220–240 V AC, 50 Hz\nMandatory\nPower Consumption\n? 50 W\nMandatory\nOperating Conditions\nTemperature: 5°C – 40°C; Ambient\nHumidity: up to 90% RH; Noise level ? 30\ndb (Silent Operation)\nMandatory\nSafety Features\nOverload protection; Stable operation for\n24-hour continuous use\nMandatory\nOptional (Preferred)\nAlarm for high humidity, Data logging\ncapability, Internal LED Lightig\nMandatory\nTechnical Literature/\nBrochures In English\n.\nMandatory\nPayment Terms\nCredit\nMandatory\nSuppliers must be with in\nColombo Area\n.\nNon Mandatory\nValidity Period\n60 days\nMandatory\nSpecification sheet\nCheck Other Related Document\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "FLASHER VIDEO LIGHT",
+      "cpv_code": "32000000-3",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Model Versions",
+          "required_specification": "LD75R LED Panel",
+          "mandatory": true
+        },
+        {
+          "component": "Power Consumption",
+          "required_specification": "Approximately 75W",
+          "mandatory": true
+        },
+        {
+          "component": "Color Accuracy Standard",
+          "required_specification": "CRI 96, TLCI 97",
+          "mandatory": true
+        },
+        {
+          "component": "Remote Operation",
+          "required_specification": "Bluetooth, DMX, Wi-Fi",
+          "mandatory": true
+        },
+        {
+          "component": "Color Temperature",
+          "required_specification": "2500 to 8500K",
+          "mandatory": true
+        },
+        {
+          "component": "Cooling System",
+          "required_specification": "Fan",
+          "mandatory": true
+        },
+        {
+          "component": "Power Source",
+          "required_specification": "AC Adapter, External Battery",
+          "mandatory": true
+        },
+        {
+          "component": "Mounting",
+          "required_specification": "Fixture Mount, 5/8'' Receiver",
+          "mandatory": true
+        },
+        {
+          "component": "Make/Model/Country of Origin",
+          "required_specification": "To be indicated",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Condition",
+          "required_specification": "Minimum 01 Year",
+          "mandatory": true
+        },
+        {
+          "component": "Technical Literature/ Brochures In English",
+          "required_specification": ".",
+          "mandatory": true
+        },
+        {
+          "component": "Payment Terms",
+          "required_specification": "Credit",
+          "mandatory": true
+        },
+        {
+          "component": "Suppliers must be with in Colombo Area",
+          "required_specification": ".",
+          "mandatory": false
+        },
+        {
+          "component": "Validity Period",
+          "required_specification": "60 days",
+          "mandatory": true
+        },
+        {
+          "component": "Specification sheet",
+          "required_specification": "Check Other Related Document",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Model Versions\nLD75R LED Panel\nMandatory\nPower Consumption\nApproximately 75W\nMandatory\nColor Accuracy Standard\nCRI 96, TLCI 97\nMandatory\nRemote Operation\nBluetooth, DMX, Wi-Fi\nMandatory\nColor Temperature\n2500 to 8500K\nMandatory\nCooling System\nFan\nMandatory\nPower Source\nAC Adapter, External Battery\nMandatory\nMounting\nFixture Mount, 5/8'' Receiver\nMandatory\nMake/Model/Country of\nOrigin\nTo be indicated\nMandatory\nWarranty Condition\nMinimum 01 Year\nMandatory\nTechnical Literature/\nBrochures In English\n.\nMandatory\nPayment Terms\nCredit\nMandatory\nSuppliers must be with in\nColombo Area\n.\nNon Mandatory\nValidity Period\n60 days\nMandatory\nSpecification sheet\nCheck Other Related Document\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "FLASH LIGHT",
+      "cpv_code": "32000000-3",
+      "quantity": 3.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum 01 Year",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Wireless System",
+          "required_specification": "Built-in 2.4 GHz X wireless radio system for master/slave operation.",
+          "mandatory": true
+        },
+        {
+          "component": "Compatibility",
+          "required_specification": "Compatible with E-TTL / E-TTL II",
+          "mandatory": true
+        },
+        {
+          "component": "Zoom Range",
+          "required_specification": "20-200mm",
+          "mandatory": true
+        },
+        {
+          "component": "Guide Number",
+          "required_specification": "197' (60m) at ISO 100",
+          "mandatory": true
+        },
+        {
+          "component": "Flash Modes",
+          "required_specification": "TTL, CE-TTL II, manual, multi-flash",
+          "mandatory": true
+        },
+        {
+          "component": "Flash Duration",
+          "required_specification": "1/300 to 1/20000 second",
+          "mandatory": true
+        },
+        {
+          "component": "High-Speed Sync",
+          "required_specification": "Up to 1/8000 second",
+          "mandatory": true
+        },
+        {
+          "component": "Power Source",
+          "required_specification": "4 AA batteries",
+          "mandatory": true
+        },
+        {
+          "component": "Year of Release",
+          "required_specification": "2024 or later",
+          "mandatory": true
+        },
+        {
+          "component": "Make/Model/Country of Origin",
+          "required_specification": "To be indicated",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 01 Year",
+          "mandatory": true
+        },
+        {
+          "component": "Technical Literature/ Brochures In English",
+          "required_specification": ".",
+          "mandatory": true
+        },
+        {
+          "component": "Payment Terms",
+          "required_specification": "Credit",
+          "mandatory": true
+        },
+        {
+          "component": "Suppliers must be with in Colombo Area",
+          "required_specification": ".",
+          "mandatory": false
+        },
+        {
+          "component": "Validity Period",
+          "required_specification": "60 days",
+          "mandatory": true
+        },
+        {
+          "component": "Specification sheet",
+          "required_specification": "Check Other Related Document",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Wireless System\nBuilt-in 2.4 GHz X wireless radio system\nfor master/slave operation.\nMandatory\nCompatibility\nCompatible with E-TTL / E-TTL II\nMandatory\nZoom Range\n20-200mm\nMandatory\nGuide Number\n197' (60m) at ISO 100\nMandatory\nFlash Modes\nTTL, CE-TTL II, manual, multi-flash\nMandatory\nFlash Duration\n1/300 to 1/20000 second\nMandatory\n\nHigh-Speed Sync\nUp to 1/8000 second\nMandatory\nPower Source\n4 AA batteries\nMandatory\nYear of Release\n2024 or later\nMandatory\nMake/Model/Country of\nOrigin\nTo be indicated\nMandatory\nWarranty\nMinimum 01 Year\nMandatory\nTechnical Literature/\nBrochures In English\n.\nMandatory\nPayment Terms\nCredit\nMandatory\nSuppliers must be with in\nColombo Area\n.\nNon Mandatory\nValidity Period\n60 days\nMandatory\nSpecification sheet\nCheck Other Related Document\nNon Mandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "LASER RANGE FINDER",
+      "cpv_code": "32000000-3",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item Description",
+          "required_specification": "Laser Range Finder",
+          "mandatory": true
+        },
+        {
+          "component": "Make",
+          "required_specification": "Supplier should indicate",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Supplier should indicate",
+          "mandatory": true
+        },
+        {
+          "component": "Range",
+          "required_specification": "3 – 1000 m",
+          "mandatory": true
+        },
+        {
+          "component": "Accuracy",
+          "required_specification": "±1 – 2 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Laser",
+          "required_specification": "Class 1, 635 nm or 905 nm",
+          "mandatory": true
+        },
+        {
+          "component": "Measurement Speed",
+          "required_specification": "0.1 – 0.5 Seconds, 10 – 25 Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Magnification",
+          "required_specification": "6x – 10x Clear lens with anti-reflection coating",
+          "mandatory": true
+        },
+        {
+          "component": "Display Type",
+          "required_specification": "LCD or OLED",
+          "mandatory": true
+        },
+        {
+          "component": "Environmental Protection",
+          "required_specification": "Waterproof: IP54 – IP67; Operating temperature: -10°C to 50°C",
+          "mandatory": true
+        },
+        {
+          "component": "Additional Features",
+          "required_specification": "• Angle measurement (inclinometer) • Continuous measurement mode • Bluetooth / data output • Memory storage • Tripod mount • Target modes (rain, fog, reflective)",
+          "mandatory": true
+        },
+        {
+          "component": "Power Requirement",
+          "required_specification": "Battery: Rechargeable Li-ion or AA",
+          "mandatory": true
+        },
+        {
+          "component": "Technical Literature/ Brochures In English",
+          "required_specification": ".",
+          "mandatory": true
+        },
+        {
+          "component": "Payment Terms",
+          "required_specification": "Credit",
+          "mandatory": true
+        },
+        {
+          "component": "Suppliers must be with in Colombo Area",
+          "required_specification": ".",
+          "mandatory": false
+        },
+        {
+          "component": "Validity Period",
+          "required_specification": "60 days",
+          "mandatory": true
+        },
+        {
+          "component": "Specification sheet",
+          "required_specification": "Check Other Related Document",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item Description\nLaser Range Finder\nMandatory\nMake\nSupplier should indicate\nMandatory\nModel\nSupplier should indicate\nMandatory\nRange\n3 – 1000 m\nMandatory\nAccuracy\n±1 – 2 mm\nMandatory\nLaser\nClass 1, 635 nm or 905 nm\nMandatory\nMeasurement Speed\n0.1 – 0.5 Seconds, 10 – 25 Hz\nMandatory\nMagnification\n6x – 10x Clear lens with anti-reflection\ncoating\nMandatory\nDisplay Type\nLCD or OLED\nMandatory\nEnvironmental Protection\nWaterproof: IP54 – IP67; Operating\ntemperature: -10°C to 50°C\nMandatory\nAdditional Features\n• Angle measurement (inclinometer) •\nContinuous measurement mode •\nBluetooth / data output • Memory storage\n• Tripod mount • Target modes (rain, fog,\nreflective)\nMandatory\nPower Requirement\nBattery: Rechargeable Li-ion or AA\nMandatory\nTechnical Literature/\nBrochures In English\n.\nMandatory\nPayment Terms\nCredit\nMandatory\n\nSuppliers must be with in\nColombo Area\n.\nNon Mandatory\nValidity Period\n60 days\nMandatory\nSpecification sheet\nCheck Other Related Document\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "MICROPHONE WIRELESS"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "WNA/APO/FO/ELE/2026/0619"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-05-22 23:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-02 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-02 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "32000000-3"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026052188804.pdf",
+      "role": "main",
+      "page_count": 12,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

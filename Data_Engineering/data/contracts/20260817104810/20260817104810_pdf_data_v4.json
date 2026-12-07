@@ -1,0 +1,263 @@
+{
+  "ref_no": "20260817104810",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Institute of Infectious Diseases(IDH)",
+    "title": "Procurement of Android TV BOX (Digital Display Controller)",
+    "quotation_no": "NIID/FA9/ELE.EQU./2024",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-17T13:30:00+05:30",
+    "opening_date": "2026-08-31T10:00:00+05:30",
+    "closing_date": "2026-08-31T10:00:00+05:30",
+    "invitation_time": "2026-08-17T13:24:07+05:30",
+    "ref_no": "20260817104810",
+    "dates_original": {
+      "submission_start": "2026-08-17 13:30:00",
+      "opening_date": "2026-08-31 10:00:00",
+      "closing_date": "2026-08-31 10:00:00",
+      "invitation_time": "2026-08-17 13:24:07"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 47 days from the date of e-Quotation Closing, till 2026-10-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-31 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "National Institute of Infectious Diseases(IDH)",
+    "validity_days": 47,
+    "validity_until": "2026-10-17",
+    "submission_deadline": "2026-08-31T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Vat Registraion Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Brochure",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Authorization Letter",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Warranty Letter",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Proforma Invoice",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:43:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "ANDROID TV BOX (DIGITAL DISPLAY CONTROLLER)",
+      "cpv_code": "32000000-3",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Mulleriyawa New Town",
+      "transportation_services": "Free",
+      "delivery_location": "Mulleriyawa New Town",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "Minimum 2-year manufacturer/supplier warranty, including hardware defects.",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Processor",
+          "required_specification": "64-bit Quad-Core processor, minimum 2.0 GHz or equivalent modern processor.",
+          "mandatory": true
+        },
+        {
+          "component": "Memory (RAM)",
+          "required_specification": "Minimum 8 GB RAM.",
+          "mandatory": true
+        },
+        {
+          "component": "Storage",
+          "required_specification": "Minimum 128 GB SSD. SSD storage is preferred over eMMC for Windows-based devices.",
+          "mandatory": true
+        },
+        {
+          "component": "Operating System",
+          "required_specification": "Licensed Windows 11 Pro 64-bit OR Google- certified Android 12 or higher. The offered operating system shall support secure browser/kiosk operation.",
+          "mandatory": true
+        },
+        {
+          "component": "Display Output",
+          "required_specification": "Minimum 1 × HDMI output; HDMI 2.0 or higher preferred.",
+          "mandatory": true
+        },
+        {
+          "component": "Display Resolution",
+          "required_specification": "Support for at least Full HD (1920 × 1080). 4K support is desirable but not mandatory.",
+          "mandatory": true
+        },
+        {
+          "component": "Wired Network",
+          "required_specification": "Minimum 1 × RJ45 Gigabit Ethernet (10/100/1000 Mbps).",
+          "mandatory": true
+        },
+        {
+          "component": "Wireless Network Dual-band Wi-Fi, 2.4 GHz and 5 GHz; 802.11ac or",
+          "required_specification": "higher preferred.",
+          "mandatory": true
+        },
+        {
+          "component": "Web Browser",
+          "required_specification": "Support for current Microsoft Edge, Google Chrome or equivalent modern browser, including HTML5, JavaScript, CSS, HTTPS/TLS and WebSocket/equivalent real-time communication.",
+          "mandatory": true
+        },
+        {
+          "component": "Kiosk Mode",
+          "required_specification": "Ability to run the designated HHIMS/display web application in full-screen kiosk mode without exposing the normal desktop or browser controls to users.",
+          "mandatory": true
+        },
+        {
+          "component": "Automatic Start",
+          "required_specification": "Automatic boot/start-up after power restoration and automatic launch of the designated display application/web URL.",
+          "mandatory": true
+        },
+        {
+          "component": "Automatic Recovery",
+          "required_specification": "Ability to automatically restart/recover the display application/browser following application failure or interruption.",
+          "mandatory": true
+        },
+        {
+          "component": "24/7 Operation",
+          "required_specification": "Suitable for continuous operation 24 hours per day, 7 days per week.",
+          "mandatory": true
+        },
+        {
+          "component": "Security",
+          "required_specification": "Administrator password protection; ability to restrict unauthorised access and disable unnecessary applications/services.",
+          "mandatory": true
+        },
+        {
+          "component": "Data Protection",
+          "required_specification": "The device shall not require storage of patient- identifiable information locally for normal operation. Communication with the hospital system should use secure HTTPS/TLS where applicable.",
+          "mandatory": true
+        },
+        {
+          "component": "Remote Administration",
+          "required_specification": "Remote administration/troubleshooting capability is desirable for the hospital IT unit.",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "AC power supply suitable for Sri Lankan electrical supply (230 V AC, 50 Hz), with manufacturer- supplied power adapter.",
+          "mandatory": true
+        },
+        {
+          "component": "Accessories",
+          "required_specification": "Power adapter and suitable HDMI cable shall be supplied. Other accessories required for installation/configuration shall be included.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 2-year manufacturer/supplier warranty, including hardware defects.",
+          "mandatory": true
+        },
+        {
+          "component": "Technical Support",
+          "required_specification": "Supplier shall provide installation, initial configuration and technical support during the warranty period.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Processor\n64-bit Quad-Core processor, minimum 2.0 GHz or\nequivalent modern processor.\nMandatory\nMemory (RAM)\nMinimum 8 GB RAM.\nMandatory\nStorage\nMinimum 128 GB SSD. SSD storage is preferred\nover eMMC for Windows-based devices.\nMandatory\nOperating System\nLicensed Windows 11 Pro 64-bit OR Google-\ncertified Android 12 or higher. The offered operating\nsystem shall support secure browser/kiosk operation.\nMandatory\nDisplay Output\nMinimum 1 × HDMI output; HDMI 2.0 or higher\npreferred.\nMandatory\nDisplay\nResolution\nSupport for at least Full HD (1920 × 1080). 4K\nsupport is desirable but not mandatory.\nMandatory\nWired Network\nMinimum 1 × RJ45 Gigabit Ethernet (10/100/1000\nMbps).\nMandatory\nWireless Network Dual-band Wi-Fi, 2.4 GHz and 5 GHz; 802.11ac or\nhigher preferred.\nMandatory\nWeb Browser\nSupport for current Microsoft Edge, Google Chrome\nor equivalent modern browser, including HTML5,\nJavaScript, CSS, HTTPS/TLS and\nWebSocket/equivalent real-time communication.\nMandatory\nKiosk Mode\nAbility to run the designated HHIMS/display web\napplication in full-screen kiosk mode without\nexposing the normal desktop or browser controls to\nusers.\nMandatory\nAutomatic Start\nAutomatic boot/start-up after power restoration and\nautomatic launch of the designated display\napplication/web URL.\nMandatory\nAutomatic\nRecovery\nAbility to automatically restart/recover the display\napplication/browser following application failure or\ninterruption.\nMandatory\n\n24/7 Operation\nSuitable for continuous operation 24 hours per day, 7\ndays per week.\nMandatory\nSecurity\nAdministrator password protection; ability to restrict\nunauthorised access and disable unnecessary\napplications/services.\nMandatory\nData Protection\nThe device shall not require storage of patient-\nidentifiable information locally for normal operation.\nCommunication with the hospital system should use\nsecure HTTPS/TLS where applicable.\nMandatory\nRemote\nAdministration\nRemote administration/troubleshooting capability is\ndesirable for the hospital IT unit.\nMandatory\nPower\nAC power supply suitable for Sri Lankan electrical\nsupply (230 V AC, 50 Hz), with manufacturer-\nsupplied power adapter.\nMandatory\nAccessories\nPower adapter and suitable HDMI cable shall be\nsupplied. Other accessories required for\ninstallation/configuration shall be included.\nMandatory\nWarranty\nMinimum 2-year manufacturer/supplier warranty,\nincluding hardware defects.\nMandatory\nTechnical Support\nSupplier shall provide installation, initial\nconfiguration and technical support during the\nwarranty period.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Institute of Infectious Diseases(IDH)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of Android TV BOX (Digital Display Controller)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "NIID/FA9/ELE.EQU./2024"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-17 13:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-31 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-31 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "32000000-3"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Android TV BOX Other Details"
+  ],
+  "documents": [
+    {
+      "filename": "20260817104810.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Android TV BOX Other Details (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

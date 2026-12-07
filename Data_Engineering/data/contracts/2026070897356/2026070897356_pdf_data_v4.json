@@ -1,0 +1,1421 @@
+{
+  "ref_no": "2026070897356",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "title": "Purchase of Spare Parts for Mitsubishi Pejaro Jeep - UHA 85955 (ENG NO: AC6489/CHASSIS NO: AWCH-00765)",
+    "quotation_no": "2026 CBO 216",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-09T09:00:00+05:30",
+    "opening_date": "2026-07-16T11:00:00+05:30",
+    "closing_date": "2026-07-16T11:00:00+05:30",
+    "invitation_time": "2026-07-09T08:52:11+05:30",
+    "ref_no": "2026070897356",
+    "dates_original": {
+      "submission_start": "2026-07-09 09:00:00",
+      "opening_date": "2026-07-16 11:00:00",
+      "closing_date": "2026-07-16 11:00:00",
+      "invitation_time": "2026-07-09 08:52:11"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-14",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-07-16 at 11:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 07-16 at 11:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "validity_days": 90,
+    "validity_until": "2026-10-14",
+    "submission_deadline": "2026-07-16T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:17:00+05:30",
+  "item_count": 46,
+  "technical_item_count": 46,
+  "annexure_item_count": 46,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "TURBO CHARGER ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Garet",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Garet",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGaret\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "TAPPET COVER ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "TIMING CHAIN",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Genuine",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Genuine",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGenuine\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "TIMING CHAIN TENSIONER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Genuine",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Genuine",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGenuine\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "TIMING CHAIN TENSIONER LEVER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Genuine",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Genuine",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGenuine\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "TIMING CHAIN GUARD",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Genuine",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Genuine",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGenuine\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "OIL PUMP ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "YSK",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "YSK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nYSK\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "OIL FILLER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "VIC",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "VIC",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nVIC\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "SILENCER PACKING (ACCORDING TO SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "OIL COOLER O RING",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "POWER STEERING PUMP O RING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "VACUUM PUMP O RING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "CAM END RUBBER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "16/5 RUBBER HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Meter",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "IDLE WHEEL BUSH (ACCORDING TO SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "10MM BENJO WASHER",
+      "cpv_code": "34000000-7",
+      "quantity": 12.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "INJECTOR SEAT WASHER",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "INJECTOR CHAMBER WASHER",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "INJECTOR OFF LOW WASHER",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "HEATER PLUG",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "HKT",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "HKT",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nHKT\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "TEMPERATURE PLUG",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Nile,Sanky",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Nile,Sanky",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNile,Sanky\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "OIL INDICATOR SWITCH",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Nile,Sanky",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Nile,Sanky",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNile,Sanky\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "WIPER BLADE SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Sakura,NWB",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Sakura,NWB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSakura,NWB\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "REAR WIPER BLADE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Sakura,NWB",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Sakura,NWB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSakura,NWB\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "WASHING HOSE (BLACK)",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Meter",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "WASHING HOSE Y SOCKET , I SOCKET",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "WATER PUMP ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "NPW",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NPW",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNPW\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "FAN BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bando/Mitsuba",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bando/Mitsuba",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBando/Mitsuba\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 29,
+      "item_name": "RADIATOR PRESSURE CAP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Sanky",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Sanky",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSanky\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 30,
+      "item_name": "WHEEL STUD WITH NUT (ACCORDING TO SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 31,
+      "item_name": "GEAR BOX MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 32,
+      "item_name": "FRONT L/R UPPER ARM BOLL JOINT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "555",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "555",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\n555\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 33,
+      "item_name": "REAR STABILIZER BAR D BUSH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 34,
+      "item_name": "REAR STABILIZER BAR LINK BUSH",
+      "cpv_code": "34000000-7",
+      "quantity": 8.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 35,
+      "item_name": "FRONT BRAKE PAD SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "MK Japan/FBL",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "MK Japan/FBL",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nMK Japan/FBL\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 36,
+      "item_name": "FRONT L/R BRAKE CALIPER R/KIT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Sikan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Sikan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSikan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 37,
+      "item_name": "FRONT L/R BRAKE CALIPER PISTON",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "Sikan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Sikan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSikan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 38,
+      "item_name": "CENTER LOCK NOB COWLING",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 39,
+      "item_name": "FRONT REAR L/R INNER WEATHER STRIP",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 40,
+      "item_name": "FRONT REAR L/R OUTER WEATHER STRIP",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 41,
+      "item_name": "SILENCER ASSY COMPLETED",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 42,
+      "item_name": "AC BELT ADJUSTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 43,
+      "item_name": "DASH BOARD CENTER AC AIR COWLING (ACCORDING TO SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 44,
+      "item_name": "DUAL AC AIR COWLING (ACCORDING TO SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 45,
+      "item_name": "SUCTION HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 46,
+      "item_name": "DISCHARGE HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Colombo 02",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Spare Parts for Mitsubishi Pejaro Jeep - UHA 85955 (ENG NO: AC6489/CHASSIS NO: AWCH-00765)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "2026 CBO 216"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-09 09:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-16 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-16 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "spare parts supply term",
+    "vat confirmation",
+    "sample s request",
+    "spacial note",
+    "bid bond request"
+  ],
+  "documents": [
+    {
+      "filename": "2026070897356.pdf",
+      "role": "main",
+      "page_count": 34,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: spare parts supply term, vat confirmation, sample s request, spacial note, bid bond request (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

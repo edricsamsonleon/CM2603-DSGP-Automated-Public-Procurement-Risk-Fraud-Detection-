@@ -1,0 +1,417 @@
+{
+  "ocid": "ocds-promise-lk-20260909109105",
+  "id": "20260909109105-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000651"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-208582",
+      "name": "SM Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 208582"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000651",
+    "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+  },
+  "tender": {
+    "id": "20260909109105",
+    "title": "PURCHASING SPARES FOR SUZUKI MARUTI SX4 CAR UHA-16107 EN-M16AN20426823 CH-MA3EFJL1300195833 401/CAR/26/463",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-09T16:15:00+05:30",
+      "endDate": "2026-09-17T08:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "FRONT LEFT RIGHT SHOCK ABSORBER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "FRONT LEFT RIGHT SHOCK ABSORBER",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "GEBRIAL",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "FRONT SHOCK ABSORBER MOUNT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "FRONT SHOCK ABSORBER MOUNT",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "TENACITY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "FRONT SHOCK ABSORBER MOUNT PLATE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "FRONT SHOCK ABSORBER MOUNT PLATE",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "TENACITY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "FRONT SHOCK ABSORBER THRUST BEARING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "FRONT SHOCK ABSORBER THRUST BEARING",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "ACCORSING TO THE SAMPLE",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "FRONT SHOCK ABSORBER BUMPER MOUNT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "FRONT SHOCK ABSORBER BUMPER MOUNT",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "ACCORSING TO THE SAMPLE",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "FRONT SHOCK ABSORBER DUST BOOTS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "FRONT SHOCK ABSORBER DUST BOOTS",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "ACCORSING TO THE SAMPLE",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "REAR SHOCK ABSORBER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "REAR SHOCK ABSORBER",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "GEBRIAL",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "REAR SHOCK ABSORBER BUSH SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "REAR SHOCK ABSORBER BUSH SET",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8,
+    "lots": [
+      {
+        "id": "lot-8",
+        "title": "Lot 8"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14909-01-bids",
+        "measure": "bids",
+        "value": 8,
+        "relatedLot": "lot-8"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14909-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-208582",
+          "name": "SM Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 82400.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14909",
+        "contract_file_no": "401/CAR/26/463",
+        "lot_no": "08",
+        "original_currency": "LKR",
+        "original_value": 82400.0,
+        "lkr_column_value": 82400.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V005536 - SM Enterprises",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-8"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "401/CAR/26/463",
+    "funding": "Local",
+    "opening_date": "2026-09-17T08:00:00+05:30",
+    "invitation_time": "2026-09-09T15:57:26+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-16",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-17 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 8,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.656,
+    "total_award_value_lkr": 82400.0
+  }
+}

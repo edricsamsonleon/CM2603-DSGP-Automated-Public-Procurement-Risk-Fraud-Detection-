@@ -1,0 +1,481 @@
+{
+  "ref_no": "20260904107923",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Faculty of Engineering (Finance Division) - University of Peradeniya",
+    "title": "Purchasing Vacuum Cleaner, Polisher and High Pressure Washer",
+    "quotation_no": "ENG/DO/2025/30(1)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-22T15:03:00+05:30",
+    "opening_date": "2026-09-30T14:30:00+05:30",
+    "closing_date": "2026-09-30T14:30:00+05:30",
+    "invitation_time": "2026-09-22T15:02:31+05:30",
+    "ref_no": "20260904107923",
+    "dates_original": {
+      "submission_start": "2026-09-22 15:03:00",
+      "opening_date": "2026-09-30 14:30:00",
+      "closing_date": "2026-09-30 14:30:00",
+      "invitation_time": "2026-09-22 15:02:31"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-29",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-30 at 14:30",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Faculty of Engineering (Finance Division) - University of Peradeniya",
+    "validity_days": 90,
+    "validity_until": "2026-12-29",
+    "submission_deadline": "2026-09-30T14:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacture Authorization Letter (Failure to provide, the bid will be rejected)",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Detail Specification of the product (Failure to provide, the bid will be rejected)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "VAT active letter (If VAT applied)",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Sale History of the same product within last 2 years",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:10:00+05:30",
+  "item_count": 3,
+  "technical_item_count": 3,
+  "annexure_item_count": 3,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "VACUUM CLEANNER",
+      "cpv_code": "31000000-6",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Peradeniya",
+      "transportation_services": "Supplier should Deliver the items.",
+      "delivery_location": "Peradeniya",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "1 year or more",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origine",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Speed Controller",
+          "required_specification": "Should be available",
+          "mandatory": true
+        },
+        {
+          "component": "Attachments",
+          "required_specification": "Dusting Bush",
+          "mandatory": true
+        },
+        {
+          "component": "Attachments",
+          "required_specification": "Service Nozzle",
+          "mandatory": true
+        },
+        {
+          "component": "Capacity",
+          "required_specification": "20L",
+          "mandatory": true
+        },
+        {
+          "component": "Type",
+          "required_specification": "Wet and Dry with blower Function",
+          "mandatory": true
+        },
+        {
+          "component": "Easy Drain System",
+          "required_specification": "Should be available",
+          "mandatory": true
+        },
+        {
+          "component": "Dust Full Indicator",
+          "required_specification": "Should be available",
+          "mandatory": true
+        },
+        {
+          "component": "Please attach the details of the item with image",
+          "required_specification": "Please Attach",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "1 year or more",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Limit",
+          "required_specification": "Min 30 days",
+          "mandatory": true
+        },
+        {
+          "component": "Quotation Validity Period",
+          "required_specification": "Min 90 Days",
+          "mandatory": true
+        },
+        {
+          "component": "Advance Payments",
+          "required_specification": "No advance payments",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "230v /50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Copper Motor",
+          "required_specification": "Should be available",
+          "mandatory": true
+        },
+        {
+          "component": "Air Clean Filter",
+          "required_specification": "Should be Available",
+          "mandatory": true
+        },
+        {
+          "component": "Spare parts availability for next 10 years",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify\nMandatory\nModel\nPlease Specify\nMandatory\nCountry of Origine\nPlease Specify\nMandatory\n\nCountry of Manufacture\nPlease Specify\nMandatory\nSpeed Controller\nShould be available\nMandatory\nAttachments\nDusting Bush\nMandatory\nAttachments\nService Nozzle\nMandatory\nCapacity\n20L\nMandatory\nType\nWet and Dry with blower\nFunction\nMandatory\nEasy Drain System\nShould be available\nMandatory\nDust Full Indicator\nShould be available\nMandatory\nPlease attach the details of the\nitem with image\nPlease Attach\nMandatory\nWarranty\n1 year or more\nMandatory\nCredit Limit\nMin 30 days\nMandatory\nQuotation Validity Period\nMin 90 Days\nMandatory\nAdvance Payments\nNo advance payments\nMandatory\nPower\n230v /50Hz\nMandatory\nCopper Motor\nShould be available\nMandatory\nAir Clean Filter\nShould be Available\nMandatory\nSpare parts availability for\nnext 10 years\nPlease Specify\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "POLISHER 13 INCH",
+      "cpv_code": "31000000-6",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Peradeniya",
+      "transportation_services": "Supplier Should Deliver the Items",
+      "delivery_location": "Peradeniya",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "1 year or more",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origine",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Underside Size",
+          "required_specification": "33cm, w/Bumper",
+          "mandatory": true
+        },
+        {
+          "component": "Net Weight",
+          "required_specification": "Aprox 21Kg",
+          "mandatory": true
+        },
+        {
+          "component": "Handle Size",
+          "required_specification": "1m Adjustable Stainless Tube",
+          "mandatory": true
+        },
+        {
+          "component": "Cord",
+          "required_specification": "10m or better",
+          "mandatory": true
+        },
+        {
+          "component": "Motor",
+          "required_specification": "3/1 HP, 220V 60 Cycles",
+          "mandatory": true
+        },
+        {
+          "component": "Brush Speed / Size",
+          "required_specification": "190 RPM or better / Approximately 13 inch",
+          "mandatory": true
+        },
+        {
+          "component": "Please attach the details of the item with image",
+          "required_specification": "Please Attach",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "1 year or more",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Limit",
+          "required_specification": "Min 30 days",
+          "mandatory": true
+        },
+        {
+          "component": "Quotation Validity Period",
+          "required_specification": "Min 90 Days",
+          "mandatory": true
+        },
+        {
+          "component": "Advance Payments",
+          "required_specification": "No advance payments",
+          "mandatory": true
+        },
+        {
+          "component": "Capacity",
+          "required_specification": "750W aprox:",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "230v /50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Supply with pad holder /2 brush",
+          "required_specification": "Should be available",
+          "mandatory": true
+        },
+        {
+          "component": "Automation Mode Automatic",
+          "required_specification": "Should be available",
+          "mandatory": true
+        },
+        {
+          "component": "Spare parts availability for next 10 years",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify\nMandatory\nModel\nPlease Specify\nMandatory\nCountry of Origine\nPlease Specify\nMandatory\nCountry of Manufacture\nPlease Specify\nMandatory\nUnderside Size\n33cm, w/Bumper\nMandatory\nNet Weight\nAprox 21Kg\nMandatory\nHandle Size\n1m Adjustable Stainless Tube\nMandatory\nCord\n10m or better\nMandatory\nMotor\n3/1 HP, 220V 60 Cycles\nMandatory\nBrush Speed / Size\n190 RPM or better /\nApproximately 13 inch\nMandatory\nPlease attach the details of the\nitem with image\nPlease Attach\nMandatory\nWarranty\n1 year or more\nMandatory\n\nCredit Limit\nMin 30 days\nMandatory\nQuotation Validity Period\nMin 90 Days\nMandatory\nAdvance Payments\nNo advance payments\nMandatory\nCapacity\n750W aprox:\nMandatory\nPower\n230v /50Hz\nMandatory\nSupply with pad holder /2\nbrush\nShould be available\nMandatory\nAutomation Mode Automatic\nShould be available\nMandatory\nSpare parts availability for\nnext 10 years\nPlease Specify\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "HIGH PRESSURE WASHER",
+      "cpv_code": "31000000-6",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Peradeniya",
+      "transportation_services": "Supplier Should deliver the item",
+      "delivery_location": "Peradeniya",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "1 year or more",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origine",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Maximum Pressure",
+          "required_specification": "130 Bar",
+          "mandatory": true
+        },
+        {
+          "component": "Adjustable Spray Nozzle",
+          "required_specification": "Available",
+          "mandatory": true
+        },
+        {
+          "component": "Head Pressure Hose",
+          "required_specification": "Min 5m Long",
+          "mandatory": true
+        },
+        {
+          "component": "Professional Form Dispenser",
+          "required_specification": "Available",
+          "mandatory": true
+        },
+        {
+          "component": "Please attach the details of the item with image",
+          "required_specification": "Please attach",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "1 year or more",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Limit",
+          "required_specification": "Min 30 days",
+          "mandatory": true
+        },
+        {
+          "component": "Quotation Validity Period",
+          "required_specification": "Min 90 Days",
+          "mandatory": true
+        },
+        {
+          "component": "Advance Payments",
+          "required_specification": "No advance payments",
+          "mandatory": true
+        },
+        {
+          "component": "Capacity",
+          "required_specification": "1600W",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "230v/50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Accessories",
+          "required_specification": "Short Spray Gun",
+          "mandatory": true
+        },
+        {
+          "component": "Spare parts availability for next 10 years",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify\nMandatory\nModel\nPlease Specify\nMandatory\nCountry of Origine\nPlease Specify\nMandatory\nCountry of Manufacture\nPlease Specify\nMandatory\nMaximum Pressure\n130 Bar\nMandatory\nAdjustable Spray Nozzle\nAvailable\nMandatory\nHead Pressure Hose\nMin 5m Long\nMandatory\nProfessional Form Dispenser\nAvailable\nMandatory\nPlease attach the details of the\nitem with image\nPlease attach\nMandatory\nWarranty\n1 year or more\nMandatory\nCredit Limit\nMin 30 days\nMandatory\nQuotation Validity Period\nMin 90 Days\nMandatory\nAdvance Payments\nNo advance payments\nMandatory\nCapacity\n1600W\nMandatory\nPower\n230v/50Hz\nMandatory\nAccessories\nShort Spray Gun\nMandatory\nSpare parts availability for\nnext 10 years\nPlease Specify\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Faculty of Engineering (Finance Division) - University of Peradeniya"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchasing Vacuum Cleaner, Polisher and High Pressure Washer"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "ENG/DO/2025/30(1)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-22 15:03:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-30 14:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-30 14:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260904107923.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

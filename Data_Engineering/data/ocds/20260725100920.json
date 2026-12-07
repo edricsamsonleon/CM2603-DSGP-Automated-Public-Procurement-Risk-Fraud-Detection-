@@ -1,0 +1,813 @@
+{
+  "ocid": "ocds-promise-lk-20260725100920",
+  "id": "20260725100920-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000350"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-14102",
+      "name": "OA CORPORATION (pvt) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 14102"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-00216436",
+      "name": "SDS Techware (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 00216436"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV76241",
+      "name": "KNC Computer Technologies (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV76241"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000350",
+    "name": "National Water Supply & Drainage Board"
+  },
+  "tender": {
+    "id": "20260725100920",
+    "title": "Supply & Delivery of Computer Accessories - HS/Q/2026/318",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-25T14:15:00+05:30",
+      "endDate": "2026-07-31T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "22\" MONITORS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "36 Months Comprehensive Warranty",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Model No. (Number of Identical unit sold in Sri Lanka)",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Display",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "Screen Size",
+              "required_specification": "22 inches",
+              "mandatory": true
+            },
+            {
+              "component": "Viewable Area inches",
+              "required_specification": "21.5 inches",
+              "mandatory": false
+            },
+            {
+              "component": "Panel Type",
+              "required_specification": "IPS or FHD LED",
+              "mandatory": true
+            },
+            {
+              "component": "True Resolution",
+              "required_specification": "1920x1080",
+              "mandatory": true
+            },
+            {
+              "component": "Display Surface",
+              "required_specification": "Anti-Glare",
+              "mandatory": true
+            },
+            {
+              "component": "Brightness (Max)",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Contrast Ratio (Max)",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Display Colors",
+              "required_specification": "16.7M",
+              "mandatory": true
+            },
+            {
+              "component": "Refresh Rate",
+              "required_specification": "75Hz or better",
+              "mandatory": true
+            },
+            {
+              "component": "Low Blue Light",
+              "required_specification": "Yes",
+              "mandatory": true
+            },
+            {
+              "component": "HDCP Support",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "I/O Ports",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "Single Input",
+              "required_specification": "HDMI,D-SUB,DVI-D",
+              "mandatory": true
+            },
+            {
+              "component": "Power Consumption",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "Power on (Typical)",
+              "required_specification": "<15.7W",
+              "mandatory": true
+            },
+            {
+              "component": "Power Saving Mode",
+              "required_specification": "<0.5W",
+              "mandatory": true
+            },
+            {
+              "component": "Mechanical Design",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "VESA Wall Mounting",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Frameless Design",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "36 Months Comprehensive Warranty",
+              "mandatory": true
+            },
+            {
+              "component": "Brochure",
+              "required_specification": "Should provide brochure of make/model quoted as per above specification",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "1TB SATA HDD (S/N SGH213SPSJ)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand/Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Manufacturer",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "256 GB SATA SSD HARD DISK (S/N SGH252TL08)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Capacity",
+              "required_specification": "256 GB SATA SSD SSD",
+              "mandatory": true
+            },
+            {
+              "component": "Interface",
+              "required_specification": "2.5\"SATA III 6Gb/s, Compatible with SATA I and SATA II",
+              "mandatory": true
+            },
+            {
+              "component": "Operating Systems Support",
+              "required_specification": "All Windowsx86 and 64-bit versions and Linux OS should be supported",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "3 years warranty",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "4TB EXTERNAL HARD DISK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "1. Transcend",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "2. Samsung",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "3. Western Digital",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Capacity",
+              "required_specification": "4 TB External Hard Disk",
+              "mandatory": true
+            },
+            {
+              "component": "Color",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Connection Interface",
+              "required_specification": "USB 3.0 or better",
+              "mandatory": true
+            },
+            {
+              "component": "Operating Systems Support",
+              "required_specification": "All window x86 and 64-bit versions and Linux OS should be supported",
+              "mandatory": true
+            },
+            {
+              "component": "Brochure",
+              "required_specification": "Should provide brochure of make/model quoted as per above specification",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "3 Years Warranty",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "650 VA UPS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "24 Months Warranty for UPS and 12 Months Warranty for Battery",
+          "warranty_months": 24,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Power Rarting",
+              "required_specification": "650VA",
+              "mandatory": true
+            },
+            {
+              "component": "Type",
+              "required_specification": "Line interactive sine wave",
+              "mandatory": true
+            },
+            {
+              "component": "Input Supply",
+              "required_specification": "180V to 250V, Single Phase, 50Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Out Put Supply",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Voltage",
+              "required_specification": "230V",
+              "mandatory": true
+            },
+            {
+              "component": "Frequency",
+              "required_specification": "50Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Wave Form",
+              "required_specification": "True Sine Wave",
+              "mandatory": true
+            },
+            {
+              "component": "Distortion",
+              "required_specification": "Less than 5%",
+              "mandatory": true
+            },
+            {
+              "component": "Battery Back - Up",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Back -up Time",
+              "required_specification": "5-10 Minutes for full typical computer load",
+              "mandatory": true
+            },
+            {
+              "component": "Re-charge time",
+              "required_specification": "2 to 4 hours after fully discharged",
+              "mandatory": true
+            },
+            {
+              "component": "Battery type",
+              "required_specification": "Replaceable maintenance free inbuilt battery system",
+              "mandatory": true
+            },
+            {
+              "component": "No of Sockets",
+              "required_specification": "02 Minimum",
+              "mandatory": true
+            },
+            {
+              "component": "Protection",
+              "required_specification": "Overload, Over/Under Voltage, Battery Low",
+              "mandatory": true
+            },
+            {
+              "component": "Noise",
+              "required_specification": "Noise Less than 55 DBA",
+              "mandatory": true
+            },
+            {
+              "component": "Indicators",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Visuals",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Audible",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "24 Months Warranty for UPS and 12 Months Warranty for Battery",
+              "mandatory": true
+            },
+            {
+              "component": "Spares",
+              "required_specification": "Availability of spare parts and after sales services",
+              "mandatory": true
+            },
+            {
+              "component": "Product Data",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "Make",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Broacher",
+              "required_specification": "Should provid e brochure of make/model quoted as pe above specification",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "1 TB EXTERNAL HARD DISK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Please specify",
+              "mandatory": true
+            },
+            {
+              "component": "Capacity",
+              "required_specification": "1TB External Hard Disk",
+              "mandatory": true
+            },
+            {
+              "component": "Storage Media",
+              "required_specification": "2.5\" HDD",
+              "mandatory": true
+            },
+            {
+              "component": "Interface",
+              "required_specification": "USB 3.1 Gen 1 or USB 3.0",
+              "mandatory": true
+            },
+            {
+              "component": "Brochure",
+              "required_specification": "Should provide brochure of make/model quoted as per above specification",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "2 years warranty",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4,
+    "lots": [
+      {
+        "id": "lot-2",
+        "title": "Lot 2"
+      },
+      {
+        "id": "lot-3",
+        "title": "Lot 3"
+      },
+      {
+        "id": "lot-1456",
+        "title": "Lot 1456"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW13981-01-bids",
+        "measure": "bids",
+        "value": 4,
+        "relatedLot": "lot-1456"
+      },
+      {
+        "id": "AW13982-01-bids",
+        "measure": "bids",
+        "value": 4,
+        "relatedLot": "lot-3"
+      },
+      {
+        "id": "AW13983-01-bids",
+        "measure": "bids",
+        "value": 4,
+        "relatedLot": "lot-2"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW13981-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-14102",
+          "name": "OA CORPORATION (pvt) LTD"
+        }
+      ],
+      "value": {
+        "amount": 196155.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13981",
+        "contract_file_no": "HS/Q/2026/318",
+        "lot_no": "1,4,5,6",
+        "original_currency": "LKR",
+        "original_value": 196155.0,
+        "lkr_column_value": 196155.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-1456"
+      ]
+    },
+    {
+      "id": "AW13982-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-00216436",
+          "name": "SDS Techware (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 18000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13982",
+        "contract_file_no": "HS/Q/2026/318",
+        "lot_no": "03",
+        "original_currency": "LKR",
+        "original_value": 18000.0,
+        "lkr_column_value": 18000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-3"
+      ]
+    },
+    {
+      "id": "AW13983-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV76241",
+          "name": "KNC Computer Technologies (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 38400.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13983",
+        "contract_file_no": "HS/Q/2026/318",
+        "lot_no": "02",
+        "original_currency": "LKR",
+        "original_value": 38400.0,
+        "lkr_column_value": 38400.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-2"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "HS/Q/2026/318",
+    "funding": "Local",
+    "opening_date": "2026-07-31T14:00:00+05:30",
+    "invitation_time": "2026-07-25T11:22:07+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-10-29",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Security amount of Rs. 3,800/- valid of 91 days or Uploaded duly filled declaration forms as per uploaded other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs. 2,487.45 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Should be completely fill of BOQ & Specifications uploaded with our quotation in other related document",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-29",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-07-31 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 07-31 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 6,
+    "award_count": 3,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 5.99,
+    "total_award_value_lkr": 252555.0
+  }
+}

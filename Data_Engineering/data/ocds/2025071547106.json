@@ -1,0 +1,181 @@
+{
+  "ocid": "ocds-promise-lk-2025071547106",
+  "id": "2025071547106-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000527",
+      "name": "Procurement Sub Department Sri Lanka Railways",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000527"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WCO-00744",
+      "name": "Lotus Tradeways",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WCO/00744"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000527",
+    "name": "Procurement Sub Department Sri Lanka Railways"
+  },
+  "tender": {
+    "id": "2025071547106",
+    "title": "10Nos. S11-Class LOCO Starter Motor Field Coil Assembly(Field winding coil set",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000527",
+      "name": "Procurement Sub Department Sri Lanka Railways"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2025-11-13T13:15:00+05:30",
+      "endDate": "2025-12-02T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "S11-Class LOCO Starter Motor Field Coil Assembly(Field winding coil set",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31612200-1",
+          "description": "Starter motors"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos."
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 60,
+          "delivery_location": "Yes",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "S11-Class LOCO Starter Motor Field Coil Assembly(Field winding coil set ( Part No:1945853)",
+              "required_specification": "Warranty - 01 Year",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14971-01-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14971-01",
+      "status": "active",
+      "date": "2026-10-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WCO-00744",
+          "name": "Lotus Tradeways"
+        }
+      ],
+      "value": {
+        "amount": 597000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14971",
+        "contract_file_no": "SRS(B) RJUS 1618/25",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 597000.0,
+        "lkr_column_value": 597000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 59700.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "SRS(B) RJUS 1618/25",
+    "funding": "Local",
+    "opening_date": "2025-12-02T10:00:00+05:30",
+    "invitation_time": "2025-11-13T13:06:50+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-03-02",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "01 Year Warranty",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:Procurement Sub Department Sri Lanka Railways",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-03-02",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 18 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2025-12-02 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2025- 12-02 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10% of the Contract value and should be valid 28 days beyond the warranty period."
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 59700.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 18.865,
+    "total_award_value_lkr": 597000.0
+  }
+}

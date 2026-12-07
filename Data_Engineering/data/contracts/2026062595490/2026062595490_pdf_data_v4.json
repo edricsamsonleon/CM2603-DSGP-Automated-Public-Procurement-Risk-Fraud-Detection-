@@ -1,0 +1,2978 @@
+{
+  "ref_no": "2026062595490",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "title": "Purchase of Spare Parts for ISUZU CREW CAB - UHA 6704 (ENG NO: 0519871 /CHASSIS NO: 225220)",
+    "quotation_no": "2026 ARMD 030",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-06-26T15:00:00+05:30",
+    "opening_date": "2026-07-06T11:00:00+05:30",
+    "closing_date": "2026-07-06T11:00:00+05:30",
+    "invitation_time": "2026-06-26T14:25:24+05:30",
+    "ref_no": "2026062595490",
+    "dates_original": {
+      "submission_start": "2026-06-26 15:00:00",
+      "opening_date": "2026-07-06 11:00:00",
+      "closing_date": "2026-07-06 11:00:00",
+      "invitation_time": "2026-06-26 14:25:24"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-04",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-07-06 at 11:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 07-06 at 11:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "validity_days": 90,
+    "validity_until": "2026-10-04",
+    "submission_deadline": "2026-07-06T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T12:02:00+05:30",
+  "item_count": 93,
+  "technical_item_count": 93,
+  "annexure_item_count": 93,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "GASKET FULL OVERHAUL KIT WITH GASKET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Fuji",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Fuji",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nFuji\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "HEATER PLUG",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "HKT",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "HKT",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nHKT\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "OIL FILTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "VTC",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "VTC",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nVTC\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "WATER PUMP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NPW/ JAPAN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NPW/ JAPAN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNPW/ JAPAN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "OIL COOLER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "HEATER PLUG PLATE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "ACCELERATOR CABLE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "RING GEAR WITH FLY WHEEL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Asco/Exedy",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Asco/Exedy",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nAsco/Exedy\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "TIMING BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Mitsuba/Mitsubishi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Mitsuba/Mitsubishi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nMitsuba/Mitsubishi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "POWER BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Mitsuba/Mitsubishi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Mitsuba/Mitsubishi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nMitsuba/Mitsubishi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "ALTERNATOR BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Mitsuba/Mitsubishi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Mitsuba/Mitsubishi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nMitsuba/Mitsubishi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "THERMOSTAT VALVE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Genuine/Isuzu",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Genuine/Isuzu",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGenuine/Isuzu\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "TIMING BELT ADJUSTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/ NST",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/ NST",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/ NST\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "OIL CAP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "ENGINE MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ROCKY/RBI",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ROCKY/RBI",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nROCKY/RBI\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "FRONT HUB BEARING INNER (L/R)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/ NTN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/ NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/ NTN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "FRONT HUB BEARING OUTER (L/R)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/ NTN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/ NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/ NTN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "FRONT HUB GREASE SEAL (L/R)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NOK",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NOK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNOK\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "FRONT SOCK ABSORBER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "KYB",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "KYB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nKYB\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "REAR SOCK ABSORBER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "KYB",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "KYB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nKYB\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "REAR HUB BEARING INNER (L/R)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/ NTN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/ NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/ NTN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "REAR HUB BEARING OUTER (L/R)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/ NTN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/ NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/ NTN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "FRONT BUMPER MOUNT (L/R)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ROCKY/RBI",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ROCKY/RBI",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nROCKY/RBI\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "REAR HUB OIL SEAL L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NOK",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NOK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNOK\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "REAR HUB GREASE SEAL (L/R)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NOK",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NOK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNOK\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "CLUTCH PLATE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Asco/Exedy",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Asco/Exedy",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nAsco/Exedy\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "PRESSURE PLATE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Asco/Exedy",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Asco/Exedy",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nAsco/Exedy\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "CLUTCH MASTER PUMP ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "FBK/Seikan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "FBK/Seikan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nFBK/Seikan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 29,
+      "item_name": "CLUTCH SLAVE PUMP ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "FBK/Seikan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "FBK/Seikan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nFBK/Seikan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 30,
+      "item_name": "RELEASE BEARING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/ NTN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/ NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/ NTN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 31,
+      "item_name": "PILOT BEARING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/ NTN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/ NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/ NTN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 32,
+      "item_name": "PROPELLER SHAFT CROSS",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "555/GMB",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "555/GMB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\n555/GMB\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 33,
+      "item_name": "GEAR BOX COUPLING OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NOK",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NOK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNOK\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 34,
+      "item_name": "GEAR BOX TOP SHAFT OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NOK",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NOK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNOK\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 35,
+      "item_name": "SUN WHEEL THRUST WASHER SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 36,
+      "item_name": "CROWN WHEEL BEARING",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/ NTN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/ NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/ NTN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 37,
+      "item_name": "PINION BEARING",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/ NTN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/ NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/ NTN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 38,
+      "item_name": "PINION OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NOK",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NOK",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNOK\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 39,
+      "item_name": "GEAR CABLE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C Japan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C Japan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C Japan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 40,
+      "item_name": "GEAR LEVER BUSH SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "555",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "555",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\n555\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 41,
+      "item_name": "GEAR BOX MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ROCKY/RBI",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ROCKY/RBI",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nROCKY/RBI\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 42,
+      "item_name": "LOWER ARM BUSH",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "555",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "555",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\n555\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 43,
+      "item_name": "UPPER ARM BUSH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "555",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "555",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\n555\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 44,
+      "item_name": "LOWER ARM BALL JOINT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "555",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "555",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\n555\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 45,
+      "item_name": "UPPER ARM BALL JOINT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "555",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "555",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\n555\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 46,
+      "item_name": "LOWER ARM BUMPER MOUNT L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 47,
+      "item_name": "FRONT SPRING LEAF BRUSH (L/R)",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 48,
+      "item_name": "REAR SPRING LEAF BRUSH (L/R)",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 49,
+      "item_name": "REAR MAIN SPRING LEAF",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Victory/R/C",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Victory/R/C",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nVictory/R/C\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 50,
+      "item_name": "REAR SPRING LEAF CENTER BOLT L/R",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C Japan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C Japan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C Japan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 51,
+      "item_name": "REAR BRAKE WHEEL CYLINDER ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "IRB",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "IRB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nIRB\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 52,
+      "item_name": "REAR BRAKE LINER WITH SHOE SET",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bosch",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bosch",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBosch\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 53,
+      "item_name": "BRAKE BOOSTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C Japan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C Japan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C Japan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 54,
+      "item_name": "HAND BRAKE CABLE ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 55,
+      "item_name": "BRAKE MASTER PUMP ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "IRB",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "IRB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nIRB\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 56,
+      "item_name": "FRONT BRAKE WHEEL CYLINDER ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "IRB",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "IRB",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nIRB\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 57,
+      "item_name": "FRONT BRAKE LINER WITH SHOE SET",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bosch",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bosch",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBosch\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 58,
+      "item_name": "DIESEL PIPE",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "Meter",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 59,
+      "item_name": "DIESEL FILTER HEAD",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 60,
+      "item_name": "DIESEL FILTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Sakura",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Sakura",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSakura\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 61,
+      "item_name": "INJECTOR NOZZLE",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Denso",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Denso",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nDenso\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 62,
+      "item_name": "POWER STEERING PUMP R/C",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C Japan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C Japan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C Japan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 63,
+      "item_name": "DRAGLINK ARM ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C Japan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C Japan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C Japan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 64,
+      "item_name": "MASTER TIE ROD END",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "555",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "555",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\n555\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 65,
+      "item_name": "RADIATOR CAP",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 66,
+      "item_name": "FAN BELT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Mitsuba/Mitsubishi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Mitsuba/Mitsubishi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nMitsuba/Mitsubishi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 67,
+      "item_name": "RADIATOR TOP HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 68,
+      "item_name": "RADIATOR BOTTOM HOSE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 69,
+      "item_name": "AIR CLEANER FILTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 70,
+      "item_name": "A/C FILTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 71,
+      "item_name": "SILENCER MUFFLER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 72,
+      "item_name": "ALTERNATOR BRUSH WITH IC REGULATOR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "New Era",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "New Era",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNew Era\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 73,
+      "item_name": "HEAD LAMP 12V 100/90W BULB AND HOLDER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 74,
+      "item_name": "FRONT FOG LAMP 12V/70W BULB WITH HOLDER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 75,
+      "item_name": "FRONT SIGNAL AND PARKING 12V/21W BULB WITH HOLDER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 76,
+      "item_name": "REAR SIGNAL LAMP 12V/21W BULB WITH HOLDER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 77,
+      "item_name": "12V 10/21W BULB",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 78,
+      "item_name": "12V 21W BULB",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Eagle",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Eagle",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nEagle\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 79,
+      "item_name": "NUMBER PLATE PARKING LIGHT BULB AND HOLDER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "Lucas/Eagle",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Lucas/Eagle",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLucas/Eagle\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 80,
+      "item_name": "4 PIN RELAY 80A",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C Japan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C Japan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C Japan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 81,
+      "item_name": "10A FUSE",
+      "cpv_code": "34000000-7",
+      "quantity": 8.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 82,
+      "item_name": "20A FUSE",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 83,
+      "item_name": "15A FUSE",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 84,
+      "item_name": "30A FUSE",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 85,
+      "item_name": "25A FUSE",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 86,
+      "item_name": "POWER SHUTTER SWITCH SET",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C Japan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C Japan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C Japan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 87,
+      "item_name": "HORN RIBBON SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "R/C Japan",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "R/C Japan",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nR/C Japan\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 88,
+      "item_name": "STARTER MOTOR INSULATED / NON INSULATED BRUSH",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "New Era",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "New Era",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNew Era\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 89,
+      "item_name": "REAR/FRONT STARTER MOTOR BEARING",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "NSK/NTN",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "NSK/NTN",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nNSK/NTN\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 90,
+      "item_name": "VIPER BLADE ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 91,
+      "item_name": "WASHING KIT NIPPLE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 92,
+      "item_name": "FRONT REAR SIDE MIRROR BRACKET SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty\n6 months\nMandatory\nBrand\nACCORDING TO SAMPLE\nMandatory"
+    },
+    {
+      "item_no": 93,
+      "item_name": "SUN VISOR",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Saliyapura",
+      "delivery_location": "Saliyapura",
+      "delivery_location_source": "transportation_services",
+      "brand": "ACCORDING TO SAMPLE",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "ACCORDING TO SAMPLE",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nACCORDING TO SAMPLE\nMandatory\nWarranty\n6 months\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Spare Parts for ISUZU CREW CAB - UHA 6704 (ENG NO: 0519871 /CHASSIS NO: 225220)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "2026 ARMD 030"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-26 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-06 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-06 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "bid bond request",
+    "spare parts supply term",
+    "vat confirmation",
+    "sample s request",
+    "spacial not"
+  ],
+  "documents": [
+    {
+      "filename": "2026062595490.pdf",
+      "role": "main",
+      "page_count": 62,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: bid bond request, spare parts supply term, vat confirmation, sample s request, spacial not (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

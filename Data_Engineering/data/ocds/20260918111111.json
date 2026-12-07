@@ -1,0 +1,245 @@
+{
+  "ocid": "ocds-promise-lk-20260918111111",
+  "id": "20260918111111-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000586",
+      "name": "Central Engineering Consultancy Bureau",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000586"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV5085",
+      "name": "M.J.R.PEIRIS & SONS (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV5085"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000586",
+    "name": "Central Engineering Consultancy Bureau"
+  },
+  "tender": {
+    "id": "20260918111111",
+    "title": "Supply of Tyre for V/N - PC - 1601",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000586",
+      "name": "Central Engineering Consultancy Bureau"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-21T14:45:00+05:30",
+      "endDate": "2026-09-24T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Radial Tyre 235*75*15",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 40,000km",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Head office -Colombo - 07",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "235 X 75 X 15",
+              "mandatory": true
+            },
+            {
+              "component": "Ply Rating",
+              "required_specification": "06 or 08 Ply",
+              "mandatory": true
+            },
+            {
+              "component": "Year of Manufacture",
+              "required_specification": "2026",
+              "mandatory": true
+            },
+            {
+              "component": "Load Capacity (Load index)",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Tread Pattern",
+              "required_specification": "AT",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 40,000km",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Condition",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Vehicle location for tyre Delivery",
+              "required_specification": "Head office Colombo - 07",
+              "mandatory": true
+            },
+            {
+              "component": "Distance for maximum Km",
+              "required_specification": "Must be located within a 20km of the required location",
+              "mandatory": true
+            },
+            {
+              "component": "Tyre fitting with Wheel Alignment & Wheel Balancing",
+              "required_specification": "Supplier must provide tyre fitting , Wheel Alignment & Wheel Balancing at the time of purchase (free of Charge)",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "05 days",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": "30 days",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 6
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14350-01-bids",
+        "measure": "bids",
+        "value": 6
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14350-01",
+      "status": "active",
+      "date": "2026-10-08T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV5085",
+          "name": "M.J.R.PEIRIS & SONS (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 101000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14350",
+        "contract_file_no": "CB/PO/SUP/489/2026 Vol.2",
+        "lot_no": "Item",
+        "original_currency": "LKR",
+        "original_value": 101000.0,
+        "lkr_column_value": 101000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 25250.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "CB/PO/SUP/389/2026 - V2-P-3",
+    "funding": "Local",
+    "opening_date": "2026-09-24T14:00:00+05:30",
+    "invitation_time": "2026-09-21T14:36:37+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-10-24",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Activation Letter",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-24",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-24 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 25250.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 2.969,
+    "total_award_value_lkr": 101000.0
+  }
+}

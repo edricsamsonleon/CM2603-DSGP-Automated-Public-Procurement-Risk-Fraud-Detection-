@@ -1,0 +1,307 @@
+{
+  "ref_no": "20260820105481",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "title": "SUPPLY OF SAFETY EQUIPMENT(320)",
+    "quotation_no": "DES/04/2026/100 (320 )",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-24T15:25:00+05:30",
+    "opening_date": "2026-09-02T10:35:00+05:30",
+    "closing_date": "2026-09-02T10:35:00+05:30",
+    "invitation_time": "2026-08-24T15:21:57+05:30",
+    "ref_no": "20260820105481",
+    "dates_original": {
+      "submission_start": "2026-08-24 15:25:00",
+      "opening_date": "2026-09-02 10:35:00",
+      "closing_date": "2026-09-02 10:35:00",
+      "invitation_time": "2026-08-24 15:21:57"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-02 at 10:35",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "validity_days": 49,
+    "validity_until": "2026-10-21",
+    "submission_deadline": "2026-09-02T10:35:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 28 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T15:01:00+05:30",
+  "item_count": 3,
+  "technical_item_count": 3,
+  "annexure_item_count": 3,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Protective Gloves (Pair)",
+      "cpv_code": "44000000-0",
+      "quantity": 30.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 28,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Supplier should specify maximum warranty period from the date of supply.",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Material",
+          "required_specification": "Nylon Fabric with Latex Coating(Shrink -enhanced)",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "a.Hand circumference (mm) :175 - 280 mm b.Hand Length :170 - 205 mm c.Weight (Pairs) :45 - 90 g",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Supplier should specify maximum warranty period from the date of supply.",
+          "mandatory": true
+        },
+        {
+          "component": "Specification",
+          "required_specification": "See Annex 'A'",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Material\nNylon Fabric with Latex Coating(Shrink -enhanced)\nMandatory\nSize\na.Hand circumference (mm) :175 - 280 mm b.Hand\nLength :170 - 205 mm c.Weight (Pairs) :45 - 90 g\nMandatory\nWarranty\nSupplier should specify maximum warranty period from\nthe date of supply.\nMandatory\nSpecification\nSee Annex 'A'\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Clear Eye Goggle",
+      "cpv_code": "44000000-0",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 28,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Product Name",
+          "required_specification": "Clear Safety Goggle (Direct Ventilation Economy Type)",
+          "mandatory": true
+        },
+        {
+          "component": "Lens Material",
+          "required_specification": "High-transparency, impact-resistant, optical-grade Polycarbonate (PC) lens",
+          "mandatory": true
+        },
+        {
+          "component": "Frame Material",
+          "required_specification": "Soft, flexible, medical-grade clear PVC (molds comfortably to the shape of the face to ensure a proper seal)",
+          "mandatory": true
+        },
+        {
+          "component": "Ventilation Type",
+          "required_specification": "Direct Perforated Ventilation (multiple micro-holes engineered on the top and sides of the frame for continuous airflow and fog reduction)",
+          "mandatory": true
+        },
+        {
+          "component": "Impact Protection",
+          "required_specification": "Shatter-proof design providing full protection against high-speed flying particles (wood chips, metal filings, dust, and masonry fragments)",
+          "mandatory": true
+        },
+        {
+          "component": "Safety Standards",
+          "required_specification": "Conforms to international industrial safety standards (ANSI Z87.1 / CE EN166)",
+          "mandatory": true
+        },
+        {
+          "component": "Compatibility",
+          "required_specification": "Over-The-Glass (OTG) design; features a spacious inner cavity to fit comfortably over standard prescription eyeglasses",
+          "mandatory": true
+        },
+        {
+          "component": "Fastening Type Adjustable, heavy-duty elastic headband (latex-free) for",
+          "required_specification": "a secure, non-slip fit",
+          "mandatory": true
+        },
+        {
+          "component": "See",
+          "required_specification": "Annex 'B' Picture No.01",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Product Name\nClear Safety Goggle (Direct Ventilation Economy Type)\nMandatory\nLens Material\nHigh-transparency, impact-resistant, optical-grade\nPolycarbonate (PC) lens\nMandatory\nFrame Material\nSoft, flexible, medical-grade clear PVC (molds\ncomfortably to the shape of the face to ensure a proper\nseal)\nMandatory\nVentilation\nType\nDirect Perforated Ventilation (multiple micro-holes\nengineered on the top and sides of the frame for\ncontinuous airflow and fog reduction)\nMandatory\nImpact\nProtection\nShatter-proof design providing full protection against\nhigh-speed flying particles (wood chips, metal filings,\ndust, and masonry fragments)\nMandatory\nSafety\nStandards\nConforms to international industrial safety standards\n(ANSI Z87.1 / CE EN166)\nMandatory\n\nCompatibility\nOver-The-Glass (OTG) design; features a spacious inner\ncavity to fit comfortably over standard prescription\neyeglasses\nMandatory\nFastening Type Adjustable, heavy-duty elastic headband (latex-free) for\na secure, non-slip fit\nMandatory\nSee\nAnnex 'B' Picture No.01\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Welding Hand Shield with Glass",
+      "cpv_code": "44000000-0",
+      "quantity": 3.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 28,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specifications",
+          "required_specification": "Product Type Hand-held welding shield Material High- impact polypropylene (PP) or fiberglass-reinforced plastic Shield Type Hand-held with ergonomic handle Lens Type Fixed welding glass lens Lens Size 108 mm × 51 mm (4¼\" × 2\") or equivalent Outer Cover Lens Clear impact-resistant protective lens Protection UV and IR radiation protection during welding Viewing Window Approx. 108 mm × 51 mm Weight Maximum 350 g Heat Resistance Suitable for welding sparks and radiant heat Application Arc welding, MIG, MAG, TIG, gas welding, cutting operations Features Lightweight, durable, easy lens replacement, full face coverage",
+          "mandatory": true
+        },
+        {
+          "component": "See",
+          "required_specification": "Annex 'B' Picture No.02",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specifications\nProduct Type Hand-held welding shield Material High-\nimpact polypropylene (PP) or fiberglass-reinforced\nplastic Shield Type Hand-held with ergonomic handle\nLens Type Fixed welding glass lens Lens Size 108 mm ×\n51 mm (4¼\" × 2\") or equivalent Outer Cover Lens Clear\nimpact-resistant protective lens Protection UV and IR\nradiation protection during welding Viewing Window\nApprox. 108 mm × 51 mm Weight Maximum 350 g Heat\nResistance Suitable for welding sparks and radiant heat\nApplication Arc welding, MIG, MAG, TIG, gas welding,\ncutting operations Features Lightweight, durable, easy\nlens replacement, full face coverage\nMandatory\nSee\nAnnex 'B' Picture No.02\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY OF SAFETY EQUIPMENT(320)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DES/04/2026/100 (320 )"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 15:25:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-02 10:35:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-02 10:35:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Note",
+    "Annex 'B'",
+    "Annex 'A'"
+  ],
+  "documents": [
+    {
+      "filename": "20260820105481.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Note, Annex 'B', Annex 'A' (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

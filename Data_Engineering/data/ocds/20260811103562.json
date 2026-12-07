@@ -1,0 +1,260 @@
+{
+  "ocid": "ocds-promise-lk-20260811103562",
+  "id": "20260811103562-compiled",
+  "date": "2026-11-09T11:35:28+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000815",
+      "name": "Faculty of Engineering (Finance Division) - University of Peradeniya",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000815"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV15691",
+      "name": "Swarnakalum Grop (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV15691"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000815",
+    "name": "Faculty of Engineering (Finance Division) - University of Peradeniya"
+  },
+  "tender": {
+    "id": "20260811103562",
+    "title": "Purchasing of Single Seater Sofa",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000815",
+      "name": "Faculty of Engineering (Finance Division) - University of Peradeniya"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-31T16:00:00+05:30",
+      "endDate": "2026-09-08T14:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "SINGLE SEATER SOFA",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39000000-2",
+          "description": "Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products"
+        },
+        "quantity": 12.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "2 years comprehensive warranty",
+          "warranty_months": 24,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Peradeniya",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufactured",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Overall Dimension and Lengths",
+              "required_specification": "740 ± 30mm, Width 830 ± 30mm, Height 920 ± 30mm",
+              "mandatory": true
+            },
+            {
+              "component": "Frame",
+              "required_specification": "Solid Treated Wood",
+              "mandatory": true
+            },
+            {
+              "component": "Armrests Full Wooden Armrests with Smooth polished finished",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Legs",
+              "required_specification": "Soil Wooden Legs",
+              "mandatory": true
+            },
+            {
+              "component": "Seat & brackets",
+              "required_specification": "Cushions with upholstered fabric",
+              "mandatory": true
+            },
+            {
+              "component": "Wood Finish",
+              "required_specification": "Dark brown, smooth polish finish",
+              "mandatory": true
+            },
+            {
+              "component": "Load Capacity",
+              "required_specification": "Minimum 120 kg",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "2 years comprehensive warranty",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "min 30 Days",
+              "mandatory": true
+            },
+            {
+              "component": "Quotation Validity Period",
+              "required_specification": "Min 90 days",
+              "mandatory": true
+            },
+            {
+              "component": "Drawing",
+              "required_specification": "see the attachment",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 6
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14815-01-bids",
+        "measure": "bids",
+        "value": 6
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14815-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV15691",
+          "name": "Swarnakalum Grop (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 658020.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14815",
+        "contract_file_no": "2026.36",
+        "lot_no": "sofar",
+        "original_currency": "LKR",
+        "original_value": 658020.0,
+        "lkr_column_value": 658020.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Swarnakelum group (pvt) Ltd for purchasing 12 Nos of Single Seated Sofa sets at the total cost of LKR 658,020.00 + VAT (LKR 776,463.60 Including VAT)",
+        "beneficial_owners": null,
+        "unit_price": 54835.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "ENG/DO/2026/17",
+    "funding": "Local",
+    "opening_date": "2026-09-08T14:30:00+05:30",
+    "invitation_time": "2026-08-31T15:32:20+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-12-07",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Active letter (if applied)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Covering Letter",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Product Details",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-07",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-08 at 14:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 54835.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.938,
+    "total_award_value_lkr": 658020.0
+  }
+}

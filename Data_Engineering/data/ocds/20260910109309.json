@@ -1,0 +1,1078 @@
+{
+  "ocid": "ocds-promise-lk-20260910109309",
+  "id": "20260910109309-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000651"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-11645",
+      "name": "Asiri Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "wඒ/11645"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000651",
+    "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+  },
+  "tender": {
+    "id": "20260910109309",
+    "title": "PURCHASING SPARES FOR BAJAJ 4 STROKE 175CC THREE WHEEL -UHA 21820 EN-AAMBPH79856 CH- MD2AAAAZZPWH30996 401/MCT/26/279",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-10T15:00:00+05:30",
+      "endDate": "2026-09-18T08:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "ROD KIT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ROD KIT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "CRANK BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "CRANK BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "CRANK PLAY WASHER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "CRANK PLAY WASHER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "MAINE SHAFT BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "MAINE SHAFT BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "MAINE SHAFT PLAY WASHER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "MAINE SHAFT PLAY WASHER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "CLUTCH SHAFT BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "CLUTCH SHAFT BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "TIMING CHAIN (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "TIMING CHAIN (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "TIMING CHAIN GUARD (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "TIMING CHAIN GUARD (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "TIMING CHAIN ADJUSTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "TIMING CHAIN ADJUSTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "VALVE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "VALVE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "VALVE OIL SEAL (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "VALVE OIL SEAL (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "OIL SEAL KIT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "OIL SEAL KIT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "STD RING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "STD RING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "BORE FEATHER SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "BORE FEATHER SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "CLUTCH PLATE SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "CLUTCH PLATE SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "PRESSURE PLATE SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "PRESSURE PLATE SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "CLUTCH WARM WITH HOLDER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "CLUTCH WARM WITH HOLDER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "18",
+        "description": "GEAR UNIVERSEL (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "GEAR UNIVERSEL (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "19",
+        "description": "GEAR SELECTOR (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "GEAR SELECTOR (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "20",
+        "description": "COUPLING RUBBER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "COUPLING RUBBER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "21",
+        "description": "DIFFERENTIAL COUPLING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "DIFFERENTIAL COUPLING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "22",
+        "description": "ENGINE COOLING COWLING SET (ACCORDING TO THE SAMPLE AND 6MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ENGINE COOLING COWLING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "23",
+        "description": "ENGINE BOLT SET(ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ENGINE BOLT SET(ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "24",
+        "description": "OIL PUMP (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "OIL PUMP (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "25",
+        "description": "ENGINE O RING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ENGINE O RING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "26",
+        "description": "OVER HOLE PACKING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "OVER HOLE PACKING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "27",
+        "description": "PETROL HOSE METER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.5,
+        "unit": {
+          "name": "METER"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "PETROL HOSE METER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "28",
+        "description": "PETROL FILTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "PETROL FILTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "29",
+        "description": "DOOR LOCK PLATE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "DOOR LOCK PLATE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "30",
+        "description": "SIDE MIRROR (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "SIDE MIRROR (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "31",
+        "description": "12V HORN (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "12V HORN (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "32",
+        "description": "NEUTRAL SWITCH (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "UNIT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "NEUTRAL SWITCH (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 32,
+    "lots": [
+      {
+        "id": "lot-32",
+        "title": "Lot 32"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14906-01-bids",
+        "measure": "bids",
+        "value": 32,
+        "relatedLot": "lot-32"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14906-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-11645",
+          "name": "Asiri Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 42820.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14906",
+        "contract_file_no": "401/MCT/26/279",
+        "lot_no": "32",
+        "original_currency": "LKR",
+        "original_value": 42820.0,
+        "lkr_column_value": 42820.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004455 - Asiri Enterprises",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-32"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "401/MCT/26/279",
+    "funding": "Local",
+    "opening_date": "2026-09-18T08:00:00+05:30",
+    "invitation_time": "2026-09-10T14:56:41+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-17",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-18 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 32,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.708,
+    "total_award_value_lkr": 42820.0
+  }
+}

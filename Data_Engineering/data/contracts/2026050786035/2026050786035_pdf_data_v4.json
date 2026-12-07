@@ -1,0 +1,228 @@
+{
+  "ref_no": "2026050786035",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Anti Filariasis Campaign",
+    "title": "Procurement of 09 nos of Battery Charges",
+    "quotation_no": "38/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-05-07T16:15:00+05:30",
+    "opening_date": "2026-05-25T10:00:00+05:30",
+    "closing_date": "2026-05-25T10:00:00+05:30",
+    "invitation_time": "2026-05-07T16:09:03+05:30",
+    "ref_no": "2026050786035",
+    "dates_original": {
+      "submission_start": "2026-05-07 16:15:00",
+      "opening_date": "2026-05-25 10:00:00",
+      "closing_date": "2026-05-25 10:00:00",
+      "invitation_time": "2026-05-07 16:09:03"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-06-24",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-05-25 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Anti Filariasis Campaign",
+    "validity_days": 30,
+    "validity_until": "2026-06-24",
+    "submission_deadline": "2026-05-25T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Providing free Transport facilities is mandatory",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Need to upload the image of the relevant item to the system under other documents",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Quotation submitted by vendors that do not provided the image of the relevant item will be rejected",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:19:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PROCUREMENT OF 09 NOS OF BATTERY CHARGES",
+      "cpv_code": "38000000-5",
+      "quantity": 9.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 05",
+      "transportation_services": "free transport required",
+      "delivery_location": "Colombo 05",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item Name",
+          "required_specification": "Battery chargers",
+          "mandatory": true
+        },
+        {
+          "component": "Quantity",
+          "required_specification": "9",
+          "mandatory": true
+        },
+        {
+          "component": "Capacity",
+          "required_specification": "25 - 90 Ah",
+          "mandatory": true
+        },
+        {
+          "component": "Voltage",
+          "required_specification": "6V/12V",
+          "mandatory": true
+        },
+        {
+          "component": "Charging current",
+          "required_specification": "6 AMPS",
+          "mandatory": true
+        },
+        {
+          "component": "Load type",
+          "required_specification": "Standard",
+          "mandatory": true
+        },
+        {
+          "component": "Design",
+          "required_specification": "See images and other related documents",
+          "mandatory": true
+        },
+        {
+          "component": "Dimensions",
+          "required_specification": "Approximately 20cm x 11cm x 17cm",
+          "mandatory": true
+        },
+        {
+          "component": "Weight",
+          "required_specification": "Approximately 2 -3 kg",
+          "mandatory": true
+        },
+        {
+          "component": "Features",
+          "required_specification": "An Ammeter should be included",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Switchable fast or standard charge",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Should have solid metal housing",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Should have fuse protection (15A)",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Suitable for charing standard Lead Acid batteries both 6 V and 12 V",
+          "mandatory": true
+        },
+        {
+          "component": "Other Requirement",
+          "required_specification": "Upload relevant product image",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Quotation submitted by vendors that do not provide the image of the relevant item will be rejected",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item Name\nBattery chargers\nMandatory\nQuantity\n9\nMandatory\nCapacity\n25 - 90 Ah\nMandatory\nVoltage\n6V/12V\nMandatory\nCharging current\n6 AMPS\nMandatory\nLoad type\nStandard\nMandatory\nDesign\nSee images and other related documents\nMandatory\nDimensions\nApproximately 20cm x 11cm x 17cm\nMandatory\nWeight\nApproximately 2 -3 kg\nMandatory\nFeatures\nAn Ammeter should be included\nMandatory\nSwitchable fast or standard charge\nMandatory\nShould have solid metal housing\nMandatory\nShould have fuse protection (15A)\nMandatory\nSuitable for charing standard Lead Acid\nbatteries both 6 V and 12 V\nMandatory\nOther Requirement\nUpload relevant product image\nMandatory\nQuotation submitted by vendors that do not\nprovide the image of the relevant item will\nbe rejected\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Anti Filariasis Campaign"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of 09 nos of Battery Charges"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "38/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-05-07 16:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-05-25 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-05-25 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "38000000-5"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Procurement of 09 nos of Battery Charges"
+  ],
+  "documents": [
+    {
+      "filename": "2026050786035.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Procurement of 09 nos of Battery Charges (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

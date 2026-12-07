@@ -1,0 +1,1819 @@
+{
+  "ref_no": "2026042984562",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "title": "Purchase of Spare Parts for ASHOK LEYLAND BUS - UHA 26314 (ENG NO:JNH542203/CHASSIS NO: JNE654857)",
+    "quotation_no": "2026 AEF 031",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-05-13T08:30:00+05:30",
+    "opening_date": "2026-05-20T11:00:00+05:30",
+    "closing_date": "2026-05-20T11:00:00+05:30",
+    "invitation_time": "2026-05-12T14:27:19+05:30",
+    "ref_no": "2026042984562",
+    "dates_original": {
+      "submission_start": "2026-05-13 08:30:00",
+      "opening_date": "2026-05-20 11:00:00",
+      "closing_date": "2026-05-20 11:00:00",
+      "invitation_time": "2026-05-12 14:27:19"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-08-18",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-05-20 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "validity_days": 90,
+    "validity_until": "2026-08-18",
+    "submission_deadline": "2026-05-20T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-10-28T10:31:00+05:30",
+  "item_count": 55,
+  "technical_item_count": 55,
+  "annexure_item_count": 55,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "TIRE ROD BALL JOINT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "STEERING COLUMN SHAFT CROSS ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "REAR BRAKE ACTUTATOR ASSY LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "wabco",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "wabco",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nwabco\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "DRAIN VALVE",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "AIR METER HOSE 5'",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "FRONT BRAKE CAM BUSH SET LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "REAR BRAKE CAM BUSH SET LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "FRONT L/R BRAKE HOSE LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "REAR BRAKE HOSE LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "REAR BRAKE ACTUTATOR PUSH ROD NUT & BOLT LH/RH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "BODY REFLECTOR (ORANGE)",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "HAZARD SWITCH",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "DIESEL FLOATER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "DIESEL METER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Denuji",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Denuji",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nDenuji\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "OIL PRESSURE SENSOR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "BATTERY INDICATOR LAMP 24V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "WIPER WASHING KIT WITH NIPPLE, PIPE",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nOEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "REVERSE HORN 24V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "MAIN SWITCH",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "INNER HOOD LIGHT LED 24V",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "INNER HOOD LIGHT 24V (ROUND)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "DRIVING COOLING FAN 24V",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Remi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Remi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nRemi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "SPEED METER CABLE WITH OUTER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "NAME BOARD LIGHT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "AIR HORN SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Bapi",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Bapi",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nBapi\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "STEERING WHEEL CENTER BADGE (LEYLAND)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "FRONT WINDSCREEN BEADING WITH LOCK BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "FRONT/ REAR LEYLAND LOGO BADGE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 29,
+      "item_name": "FRONT/ REAR ASHOK LEYLAND LETTERS BADGE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 30,
+      "item_name": "REAR WINDSCREEN BEADING WITH LOCK BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 31,
+      "item_name": "DRIVING MIRROR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 32,
+      "item_name": "DRIVER DOOR BODY PRESS BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 15.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 33,
+      "item_name": "DRIVER DOOR STOPPER",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 34,
+      "item_name": "SUN VISOR",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 35,
+      "item_name": "EMERGENCY DOOR LOCK WITH INNER LOCK HANDEL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 36,
+      "item_name": "EMERGENCY DOOR BODY PRESS BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 15.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 37,
+      "item_name": "SIDE DOOR GLASS BEADING WITH LOCK BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 24.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 38,
+      "item_name": "SIDE DOOR RAIN COVER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 39,
+      "item_name": "TOOL BOX DOOR LOCK",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 40,
+      "item_name": "SPARE WHEEL DOOR LOCK",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 41,
+      "item_name": "SIDE WINDOW GLASS LOCK",
+      "cpv_code": "34000000-7",
+      "quantity": 20.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 42,
+      "item_name": "P BEADING (WHITE)",
+      "cpv_code": "34000000-7",
+      "quantity": 60.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 43,
+      "item_name": "P BEADING (BLACK)",
+      "cpv_code": "34000000-7",
+      "quantity": 220.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 44,
+      "item_name": "WIRE CASING BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 60.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 45,
+      "item_name": "BONNET LOCK",
+      "cpv_code": "34000000-7",
+      "quantity": 5.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 46,
+      "item_name": "SIDE WINDOW GLASS BEADING WITH LOCK BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 200.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 47,
+      "item_name": "2'' COLLAR BEEDING",
+      "cpv_code": "34000000-7",
+      "quantity": 14.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 48,
+      "item_name": "SIDE DOOR PRESS PRESS BEADING (U)",
+      "cpv_code": "34000000-7",
+      "quantity": 14.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 49,
+      "item_name": "SIDE DOOR PRESS PRESS BEADING (M)",
+      "cpv_code": "34000000-7",
+      "quantity": 14.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 50,
+      "item_name": "BODY BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 56.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 51,
+      "item_name": "BODY U BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 120.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 52,
+      "item_name": "2'' END CAP",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 53,
+      "item_name": "4\" END CAP",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 54,
+      "item_name": "ENGINE BONNET FLAT BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 12.0,
+      "unit": "Feet",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 55,
+      "item_name": "3/4 ALUMINUM PIPE",
+      "cpv_code": "34000000-7",
+      "quantity": 12.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Kosgama",
+      "delivery_location": "Kosgama",
+      "delivery_location_source": "transportation_services",
+      "brand": "Leyparts/OEM",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Leyparts/OEM",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nLeyparts/OEM\nMandatory\nWarranty\n6 months\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Spare Parts for ASHOK LEYLAND BUS - UHA 26314 (ENG NO:JNH542203/CHASSIS NO: JNE654857)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "2026 AEF 031"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-05-13 08:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-05-20 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-05-20 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "spare part supply term",
+    "payment term",
+    "VAT letter",
+    "SAMPLE"
+  ],
+  "documents": [
+    {
+      "filename": "2026042984562.pdf",
+      "role": "main",
+      "page_count": 37,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: spare part supply term, payment term, VAT letter, SAMPLE (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

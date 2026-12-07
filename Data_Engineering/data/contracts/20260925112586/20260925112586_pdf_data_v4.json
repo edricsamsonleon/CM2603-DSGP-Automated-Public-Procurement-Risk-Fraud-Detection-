@@ -1,0 +1,153 @@
+{
+  "ref_no": "20260925112586",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Hospital - Kandy",
+    "title": "13801501 Infant Ayre T-piece system",
+    "quotation_no": "LP-LKY0001008-1084-2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-25T14:15:00+05:30",
+    "opening_date": "2026-10-02T10:30:00+05:30",
+    "closing_date": "2026-10-02T10:30:00+05:30",
+    "invitation_time": "2026-09-25T14:10:02+05:30",
+    "ref_no": "20260925112586",
+    "dates_original": {
+      "submission_start": "2026-09-25 14:15:00",
+      "opening_date": "2026-10-02 10:30:00",
+      "closing_date": "2026-10-02 10:30:00",
+      "invitation_time": "2026-09-25 14:10:02"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Hospital - Kandy",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-01",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 0 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-10-02 at 10:30",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 10-02 at 10:30",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Hospital - Kandy",
+    "validity_days": 60,
+    "validity_until": "2026-12-01",
+    "submission_deadline": "2026-10-02T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:11:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "13801501 INFANT AYRE T- PIECE SYSTEM",
+      "cpv_code": "33500000-0",
+      "quantity": 20.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": "Kandy",
+      "transportation_services": "yes",
+      "delivery_location": "Kandy",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "13801501 Infant Ayre T-piece system",
+          "required_specification": "nmra",
+          "mandatory": true
+        },
+        {
+          "component": "13801501 Infant Ayre T-piece system",
+          "required_specification": "sample",
+          "mandatory": false
+        },
+        {
+          "component": "13801501 Infant Ayre T-piece system",
+          "required_specification": "Infant Ayres T-Piece System, comprising; 1.6m - 1.8m corugated tube with fresh gas inlet 15M termination, T-piece, 0.5 litre non latex green or blue open ended reservoir bag with 40cm (approx.) corugated tubing, fixed elbow with luer lock port and 22F/15F termination and a 15F spigot for 6mm - 9 mm termination, disposable.",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "13801501 Infant\nAyre T-piece\nsystem\nnmra\nMandatory\n13801501 Infant\nAyre T-piece\nsystem\nsample\nNon Mandatory\n\n13801501 Infant\nAyre T-piece\nsystem\nInfant Ayres T-Piece System, comprising; 1.6m -\n1.8m corugated tube with fresh gas inlet 15M\ntermination, T-piece, 0.5 litre non latex green or blue\nopen ended reservoir bag with 40cm (approx.)\ncorugated tubing, fixed elbow with luer lock port and\n22F/15F termination and a 15F spigot for 6mm - 9\nmm termination, disposable.\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Hospital - Kandy"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "13801501 Infant Ayre T-piece system"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LP-LKY0001008-1084-2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-25 14:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-02 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-02 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "33500000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "LP-LKY0001008-1084-2026"
+  ],
+  "documents": [
+    {
+      "filename": "20260925112586.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: LP-LKY0001008-1084-2026 (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

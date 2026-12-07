@@ -1,0 +1,411 @@
+{
+  "ref_no": "20260801101842",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "title": "SUPPLY OF ELECTRICAL ITEMS (332)",
+    "quotation_no": "DES/04/2026/100 (332)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-05T16:25:00+05:30",
+    "opening_date": "2026-08-13T11:00:00+05:30",
+    "closing_date": "2026-08-13T11:00:00+05:30",
+    "invitation_time": "2026-08-05T16:23:26+05:30",
+    "ref_no": "20260801101842",
+    "dates_original": {
+      "submission_start": "2026-08-05 16:25:00",
+      "opening_date": "2026-08-13 11:00:00",
+      "closing_date": "2026-08-13 11:00:00",
+      "invitation_time": "2026-08-05 16:23:26"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-01",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-13 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "validity_days": 49,
+    "validity_until": "2026-10-01",
+    "submission_deadline": "2026-08-13T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CASH purchases, priorty to be given to ex stock suppliers.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 14 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T15:00:00+05:30",
+  "item_count": 9,
+  "technical_item_count": 9,
+  "annexure_item_count": 9,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "13A Switched Socket",
+      "cpv_code": "31000000-6",
+      "quantity": 5.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Current rating :- 13 Amps , Type :- Switched socket (with ON/OFF control) ,Material :- Polycarbonate , Terminal type :- Screw terminals (L, N, E)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nCurrent rating :- 13 Amps , Type :- Switched\nsocket (with ON/OFF control) ,Material :-\nPolycarbonate , Terminal type :- Screw terminals\n(L, N, E)\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Universal Sunk Box",
+      "cpv_code": "31000000-6",
+      "quantity": 5.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "(Polycrome or Substantially equivalent ]",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Size: 4 inch × 4 inch (? 100 mm × 100 mm , Single (Polycrome or Substantially equivalent ]",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "(Polycrome or Substantially equivalent ]",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nSize: 4 inch × 4 inch (? 100 mm × 100 mm ,\nSingle (Polycrome or Substantially equivalent ]\nMandatory\nBrand\n(Polycrome or Substantially equivalent ]\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Pendent holder - pin type",
+      "cpv_code": "31000000-6",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Polychrome or Substantially equivalent ]",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Uses :- pin-type bulbs (B22 base) , brand :- Polychrome or Substantially equivalent ]",
+          "mandatory": true
+        },
+        {
+          "component": "brand",
+          "required_specification": "Polychrome or Substantially equivalent ]",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nUses :- pin-type bulbs (B22 base) , brand :-\nPolychrome or Substantially equivalent ]\nMandatory\nbrand\nPolychrome or Substantially equivalent ]\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Nomal Push Botton Switch Stop Push Button Switch 22mm N/C",
+      "cpv_code": "31000000-6",
+      "quantity": 3.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "-",
+          "required_specification": "-",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "-\n-\nNon Mandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Nomal Push Botton Switch Stop Push Button Switch 22mm N/O",
+      "cpv_code": "31000000-6",
+      "quantity": 3.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "-",
+          "required_specification": "-",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "-\n-\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "400W Magnet Contacters (25A)",
+      "cpv_code": "31000000-6",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Amp : 25A, Coil voltage : 415V Contactor application : Resistive load & Motor control",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nAmp : 25A, Coil voltage : 415V Contactor\napplication : Resistive load & Motor control\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "Choke Metal Halide - 1000Watts",
+      "cpv_code": "31000000-6",
+      "quantity": 3.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "-",
+          "required_specification": "-",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "-\n-\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "1000W Metal Halide Ignator",
+      "cpv_code": "31000000-6",
+      "quantity": 3.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Specification",
+          "required_specification": "Efficient Heat Dissipation:Maximum body temperature #105? with chrome base material, ensuring longevity,",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Specification\nEfficient Heat Dissipation:Maximum body\ntemperature #105? with chrome base material,\nensuring longevity,\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "Insulating Tape Roll 3/4\"",
+      "cpv_code": "31000000-6",
+      "quantity": 5.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "(Kelani or Substantially equivalent ]",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Colour",
+          "required_specification": "Black colors , (Kelani or Substantially equivalent ]",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "(Kelani or Substantially equivalent ]",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Colour\nBlack colors , (Kelani or Substantially equivalent ]\nMandatory\nBrand\n(Kelani or Substantially equivalent ]\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY OF ELECTRICAL ITEMS (332)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DES/04/2026/100 (332)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-05 16:25:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-13 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-13 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Note"
+  ],
+  "documents": [
+    {
+      "filename": "20260801101842.pdf",
+      "role": "main",
+      "page_count": 11,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Note (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

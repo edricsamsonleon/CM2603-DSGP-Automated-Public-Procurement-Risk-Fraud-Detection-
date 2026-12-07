@@ -1,0 +1,848 @@
+{
+  "ocid": "ocds-promise-lk-20260821105732",
+  "id": "20260821105732-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000651"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WC9964",
+      "name": "VITHMA AUTO SPARES",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WC9964"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000651",
+    "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+  },
+  "tender": {
+    "id": "20260821105732",
+    "title": "PURCHASING SPARES FOR LAND ROVER DIFENDAR PUMA 2.2 JEEP UHA- 18109 EN-14111302422DT224 CH- SALLDHMR7A463646 401/JEEP/26/329",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-21T15:30:00+05:30",
+      "endDate": "2026-08-29T08:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "TIE ROD BALL JOINT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Tie Rod Ball Joint",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "DROP ARM REPAIR KIT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Drop Arm Repair Kit",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "STEERING DAMPER SHOK ABSORBER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Steering Damper Shok Absorber",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "PANHARD BUSH L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Panhard Bush L/R",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "FRONT L/R STABILIZER BAR D BUSH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "front L/R Stabilizer Bar D Bush",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "GEAR BOX MOUNT L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Gear Box Mount L/R",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "GEAR BOX CUPLING OIL SEAL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Gear Box Cupling Oil Seal",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "GEAR BOX MAIN SHAFT OIL SEAL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Gear Box Main Shaft Oil Seal",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "TRANSFER BOX OIL SEAL",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Transfer Box Oil Seal",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "TRANSFER BOX PACKING SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Transfer Box Packing Set",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "TRANSFER BOX TRIRD DIFERENTIAL STAR WHEEL TRUST WASHER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Transfer Box Trird Diferential Star Wheel Trust Washer",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "TRANSFER BOX TRIRD DIFERENTIAL SUN WHEEL WASHER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Transfer Box Trird Diferential Sun Wheel Washer",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "TRANSFER BOX TRIRD DIFERENTIAL STAR WHEEL FITINGS PIN",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Transfer Box Trird Diferential Star Wheel Fitings Pin",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "BritPart",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "County",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Coteco",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "WIPER BLADE SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Wiper Blade Set",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "Hybrid",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "FRONT LEF DOOR LOCK ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Front Lef Door Lock Assy",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "FRONT L/R SAFTY LOCK KNOB COWL, BASE SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Front L/R Safty Lock Knob Cowl, Base Set",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "DOOR UPPOSTING CLIP",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Door Upposting Clip",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "According To The Sample",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 17,
+    "lots": [
+      {
+        "id": "lot-17",
+        "title": "Lot 17"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14280-01-bids",
+        "measure": "bids",
+        "value": 17,
+        "relatedLot": "lot-17"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14280-01",
+      "status": "active",
+      "date": "2026-10-08T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WC9964",
+          "name": "VITHMA AUTO SPARES"
+        }
+      ],
+      "value": {
+        "amount": 125460.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14280",
+        "contract_file_no": "401/JEEP/26/329",
+        "lot_no": "17",
+        "original_currency": "LKR",
+        "original_value": 125460.0,
+        "lkr_column_value": 148042.8,
+        "value_flag": "vat_added_suspected",
+        "value_formula": null,
+        "local_agent": "V004357 - VITHMA AUTO SPARES",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-17"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "401/JEEP/26/329",
+    "funding": "Local",
+    "opening_date": "2026-08-29T08:00:00+05:30",
+    "invitation_time": "2026-08-21T15:28:34+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-10-28",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-28",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-29 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 17,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 1,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_recollected.json"
+    ],
+    "bidding_window_days": 7.688,
+    "total_award_value_lkr": 125460.0
+  }
+}

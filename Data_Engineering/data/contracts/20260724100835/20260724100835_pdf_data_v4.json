@@ -1,0 +1,265 @@
+{
+  "ref_no": "20260724100835",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board - RSC (Western Central)",
+    "title": "Supply & Delivery of Photocopy Machines for RSC (WC)",
+    "quotation_no": "WC/SS/Q/RSC(WC)/ PHOTOCOPY MACHINES /2026/71 – CIPC",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-27T15:45:00+05:30",
+    "opening_date": "2026-08-07T10:00:00+05:30",
+    "closing_date": "2026-08-07T10:00:00+05:30",
+    "invitation_time": "2026-07-27T15:35:57+05:30",
+    "ref_no": "20260724100835",
+    "dates_original": {
+      "submission_start": "2026-07-27 15:45:00",
+      "opening_date": "2026-08-07 10:00:00",
+      "closing_date": "2026-08-07 10:00:00",
+      "invitation_time": "2026-07-27 15:35:57"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board - RSC (Western Central)",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-05",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 12 months starting from the date set forclosing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-07 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-07 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board - RSC (Western Central)",
+    "validity_days": 90,
+    "validity_until": "2026-11-05",
+    "submission_deadline": "2026-08-07T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Security amount of Rs. 30,000/- valid of 91 days or Uploaded duly filled declaration forms as per uploaded other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs. 13,275/- per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": false
+      },
+      {
+        "no": 3,
+        "requirement": "Should be completely fill of Specifications uploaded herewith",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Bidder should submit experiences in similar supplies",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Manufacturer should have minimum of ten years’ experience in manufacturing of the same brand.",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Bidder should provide Valid Manufacturer authorization letter",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:21:00+05:30",
+  "item_count": 3,
+  "technical_item_count": 3,
+  "annexure_item_count": 3,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PHOTOCOPY MACHINE",
+      "cpv_code": "30000000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Pelawatta",
+      "transportation_services": "Delivery Required",
+      "delivery_location": "Pelawatta",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make / Model",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Specifications",
+          "required_specification": "Fill the Specification Attached in Other Related Document",
+          "mandatory": true
+        },
+        {
+          "component": "Authorization",
+          "required_specification": "Valid Manufacturer authorization letter should be provided. (Please Attach Proof Documents)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make / Model\nPlease Specify\nMandatory\nSpecifications\nFill the Specification Attached in Other\nRelated Document\nMandatory\nAuthorization\nValid Manufacturer authorization letter\nshould be provided. (Please Attach Proof\nDocuments)\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "PHOTOCOPY MACHINE (HEAVY DUTY)",
+      "cpv_code": "30000000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Pelawatta",
+      "transportation_services": "Delivery Required",
+      "delivery_location": "Pelawatta",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make / Model",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Specifications",
+          "required_specification": "Fill the Specification Attached in Other Related Document",
+          "mandatory": true
+        },
+        {
+          "component": "Authorization",
+          "required_specification": "Valid Manufacturer authorization letter should be provided. (Please Attach Proof Documents)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make / Model\nPlease Specify\nMandatory\nSpecifications\nFill the Specification Attached in Other\nRelated Document\nMandatory\nAuthorization\nValid Manufacturer authorization letter\nshould be provided. (Please Attach Proof\nDocuments)\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "PHOTOCOPY MACHINE (COLOUR)",
+      "cpv_code": "30000000-9",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Pelawatta",
+      "transportation_services": "Delivery Required",
+      "delivery_location": "Pelawatta",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make / Model",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Specifications",
+          "required_specification": "Fill the Specification Attached in Other Related Document",
+          "mandatory": true
+        },
+        {
+          "component": "Authorization",
+          "required_specification": "Valid Manufacturer authorization letter should be provided. (Please Attach Proof Documents)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make / Model\nPlease Specify\nMandatory\nSpecifications\nFill the Specification Attached in Other\nRelated Document\nMandatory\nAuthorization\nValid Manufacturer authorization letter\nshould be provided. (Please Attach Proof\nDocuments)\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board - RSC (Western Central)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supply & Delivery of Photocopy Machines for RSC (WC)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "WC/SS/Q/RSC(WC)/ PHOTOCOPY MACHINES /2026/71 – CIPC"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-27 15:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-07 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-07 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Specifications for Photocopy Machine",
+    "Specifications for Photocopy Machine HD",
+    "Specifications for Photocopy Machine Colour",
+    "Bond Format",
+    "Declaration"
+  ],
+  "documents": [
+    {
+      "filename": "20260724100835.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Specifications for Photocopy Machine, Specifications for Photocopy Machine HD, Specifications for Photocopy Machine Colour, Bond Format, Declaration (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

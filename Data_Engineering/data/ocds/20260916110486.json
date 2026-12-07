@@ -1,0 +1,333 @@
+{
+  "ocid": "ocds-promise-lk-20260916110486",
+  "id": "20260916110486-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001110",
+      "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S.",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001110"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-11919",
+      "name": "Asean industrial Tradeways",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/11919"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001110",
+    "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S."
+  },
+  "tender": {
+    "id": "20260916110486",
+    "title": "Supplying of Consumable Items for matenance for Samanala Power Station",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001110",
+      "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S."
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-16T14:45:00+05:30",
+      "endDate": "2026-09-23T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "J B WELD METEL 10Z",
+        "classification": {
+          "scheme": "CPV",
+          "id": "24963000-2",
+          "description": "Anti-corrosion products"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "SET"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ginigathena",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item",
+              "required_specification": "J B WELD METEL 10Z",
+              "mandatory": true
+            },
+            {
+              "component": "Tensile strength",
+              "required_specification": "6220 Psi",
+              "mandatory": true
+            },
+            {
+              "component": "Set time",
+              "required_specification": "4 hours",
+              "mandatory": true
+            },
+            {
+              "component": "cure time",
+              "required_specification": "15 hours",
+              "mandatory": true
+            },
+            {
+              "component": "Cure colour",
+              "required_specification": "Dark greay",
+              "mandatory": true
+            },
+            {
+              "component": "maximum temperathre",
+              "required_specification": "287 C",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "J B WELD KWIK 10Z",
+        "classification": {
+          "scheme": "CPV",
+          "id": "24963000-2",
+          "description": "Anti-corrosion products"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "SET"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Item",
+              "required_specification": "J B WELD Kwik 10Z Set",
+              "mandatory": true
+            },
+            {
+              "component": "Tensile strength",
+              "required_specification": "3127 Psi",
+              "mandatory": true
+            },
+            {
+              "component": "Set time",
+              "required_specification": "6 minut",
+              "mandatory": true
+            },
+            {
+              "component": "cure time",
+              "required_specification": "4 hours",
+              "mandatory": true
+            },
+            {
+              "component": "Cure colour",
+              "required_specification": "Dark greay",
+              "mandatory": true
+            },
+            {
+              "component": "maximum temperathre",
+              "required_specification": "149 C",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "LOCKTITE METEL SETA!",
+        "classification": {
+          "scheme": "CPV",
+          "id": "24963000-2",
+          "description": "Anti-corrosion products"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "SET"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Item",
+              "required_specification": "Locktite 3475 metel Set A1",
+              "mandatory": true
+            },
+            {
+              "component": "Chemical type",
+              "required_specification": "Epoxy",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "Gray",
+              "mandatory": true
+            },
+            {
+              "component": "Mixing ratio",
+              "required_specification": "1 : 1",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4,
+    "lots": [
+      {
+        "id": "lot-2",
+        "title": "Lot 2"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14766-01-bids",
+        "measure": "bids",
+        "value": 4,
+        "relatedLot": "lot-2"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14766-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-11919",
+          "name": "Asean industrial Tradeways"
+        }
+      ],
+      "value": {
+        "amount": 47500.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14766",
+        "contract_file_no": "EGL/LC/SPS/NCB/2026-169",
+        "lot_no": "2",
+        "original_currency": "LKR",
+        "original_value": 47500.0,
+        "lkr_column_value": 47500.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-2"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "EGL/LC/SPS/NCB/2026-169",
+    "funding": "Local",
+    "opening_date": "2026-09-23T10:00:00+05:30",
+    "invitation_time": "2026-09-16T14:42:33+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-10-23",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Authorized delership certificate from manufacthre or sole agent",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT certificate",
+        "mandatory": false
+      },
+      {
+        "no": 3,
+        "requirement": "Bisness registration certificate",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-23",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-23 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.802,
+    "total_award_value_lkr": 47500.0
+  }
+}

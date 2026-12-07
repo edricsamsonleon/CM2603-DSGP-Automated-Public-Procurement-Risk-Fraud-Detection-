@@ -1,0 +1,178 @@
+{
+  "ref_no": "2026070897353",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "title": "Purchase of Spare Parts for SPR Multiparameter Patient Monitor - Sr No. SPR21071313252",
+    "quotation_no": "2026 BIO 035",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-09T09:00:00+05:30",
+    "opening_date": "2026-07-16T11:00:00+05:30",
+    "closing_date": "2026-07-16T11:00:00+05:30",
+    "invitation_time": "2026-07-09T08:44:59+05:30",
+    "ref_no": "2026070897353",
+    "dates_original": {
+      "submission_start": "2026-07-09 09:00:00",
+      "opening_date": "2026-07-16 11:00:00",
+      "closing_date": "2026-07-16 11:00:00",
+      "invitation_time": "2026-07-09 08:44:59"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-10-14",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-16 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "validity_days": 90,
+    "validity_until": "2026-10-14",
+    "submission_deadline": "2026-07-16T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:28:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SPO2 PROBE",
+      "cpv_code": "33000000-0",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "Colombo 05",
+      "delivery_location": "Colombo 05",
+      "delivery_location_source": "transportation_services",
+      "brand": "Genuine",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Genuine",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGenuine\nMandatory\nWarranty\n6 months\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "NIBP CUFF",
+      "cpv_code": "33000000-0",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": "Colombo 05",
+      "delivery_location": "Colombo 05",
+      "delivery_location_source": "transportation_services",
+      "brand": "Genuine",
+      "warranty_text": "6 months",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Genuine",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "6 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGenuine\nMandatory\nWarranty\n6 months\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Spare Parts for SPR Multiparameter Patient Monitor - Sr No. SPR21071313252"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "2026 BIO 035"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-09 09:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-16 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-16 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "33000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "spare parts supply term",
+    "payment term",
+    "vat confirmation",
+    "sample s request",
+    "spacial note",
+    "bid bond request"
+  ],
+  "documents": [
+    {
+      "filename": "2026070897353.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: spare parts supply term, payment term, vat confirmation, sample s request, spacial note, bid bond request (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

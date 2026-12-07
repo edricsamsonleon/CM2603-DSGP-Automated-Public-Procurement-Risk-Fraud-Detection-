@@ -1,0 +1,388 @@
+{
+  "ocid": "ocds-promise-lk-20260806102651",
+  "id": "20260806102651-compiled",
+  "date": "2026-11-09T11:35:27+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000651"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-75965",
+      "name": "Itura Motors",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 75965"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000651",
+    "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+  },
+  "tender": {
+    "id": "20260806102651",
+    "title": "PURCHASING SPARES FOR SUZUKI MARUTI SX4 CAR UHA-16179 EN-M16AN2043477 CH-MA3EFJCIS00200894 401/CAR/26/391",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-06T08:15:00+05:30",
+      "endDate": "2026-08-13T08:15:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "LOWER ARM ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "LOWER ARM ASSY",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "ACCORDING TO THE SAMPLE",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "GEAR BOX UNDER REAR MOUNT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "GEAR BOX UNDER REAR MOUNT",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "TANACITY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "GEAR BOX UNDER FRONT MOUNT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "GEAR BOX UNDER FRONT MOUNT",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "TANACITY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "ABS MODULATOR",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ABS MODULATOR",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "RECONDITION",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "BRAKE CALIPER PIN SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "BRAKE CALIPER PIN SET",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "GENUINE",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "REAR BRAKE LINER SHOE SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "REAR BRAKE LINER SHOE SET",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "JFBK",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "REAR HUB ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "REAR HUB ASSY",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "ACCORDING TO THE SAMPLE",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7,
+    "lots": [
+      {
+        "id": "lot-7",
+        "title": "Lot 7"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW13933-01-bids",
+        "measure": "bids",
+        "value": 7,
+        "relatedLot": "lot-7"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW13933-01",
+      "status": "active",
+      "date": "2026-09-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-75965",
+          "name": "Itura Motors"
+        }
+      ],
+      "value": {
+        "amount": 142100.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13933",
+        "contract_file_no": "401/CAR/26/391",
+        "lot_no": "07",
+        "original_currency": "LKR",
+        "original_value": 142100.0,
+        "lkr_column_value": 142100.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004441 - Itura Motors",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-7"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "401/CAR/26/391",
+    "funding": "Local",
+    "opening_date": "2026-08-13T08:15:00+05:30",
+    "invitation_time": "2026-08-06T08:11:22+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-10-12",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-13 at 08:15",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 7,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.0,
+    "total_award_value_lkr": 142100.0
+  }
+}

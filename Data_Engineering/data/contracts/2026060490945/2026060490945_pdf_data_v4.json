@@ -1,0 +1,287 @@
+{
+  "ref_no": "2026060490945",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Police Supplies Division",
+    "title": "Procurement of Supply and Installation 04 Nos. BTU 24000 Spil Type/Wall Mount A/C Machine for Inspector Mess at Habaraduwa",
+    "quotation_no": "LA/S1/277/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-06-04T11:15:00+05:30",
+    "opening_date": "2026-06-12T14:00:00+05:30",
+    "closing_date": "2026-06-12T14:00:00+05:30",
+    "invitation_time": "2026-06-04T11:09:01+05:30",
+    "ref_no": "2026060490945",
+    "dates_original": {
+      "submission_start": "2026-06-04 11:15:00",
+      "opening_date": "2026-06-12 14:00:00",
+      "closing_date": "2026-06-12 14:00:00",
+      "invitation_time": "2026-06-04 11:09:01"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Sri Lanka Police Supplies Division",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-07-31",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-06-12 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 06-12 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Police Supplies Division",
+    "validity_days": 49,
+    "validity_until": "2026-07-31",
+    "submission_deadline": "2026-06-12T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Technical Specifications & Compliance with Specifications",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Manufacturer’s Authorization Letter",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Technical Broachers Yes Annexure-2 # Factor Proof Document Mandatory 1 The Bidder should be inspecting the site and submit the pricing before submitting the bid document No",
+        "mandatory": false
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:18:00+05:30",
+  "item_count": 6,
+  "technical_item_count": 6,
+  "annexure_item_count": 6,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "BTU 24000 A/C MACHINE",
+      "cpv_code": "42000000-6",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Habaraduwa",
+      "transportation_services": "Required",
+      "delivery_location": "Habaraduwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BTU 24000 A/C Machine",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "BTU 24000 A/C\nMachine\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "PVC CASING",
+      "cpv_code": "42000000-6",
+      "quantity": 4.0,
+      "unit": "Set",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Habaraduwa",
+      "transportation_services": "Required",
+      "delivery_location": "Habaraduwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PVC Casing",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "PVC Casing\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "ADDITIONAL COPPER PIPING",
+      "cpv_code": "42000000-6",
+      "quantity": 4.0,
+      "unit": "Meter",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Habaraduwa",
+      "transportation_services": "Required",
+      "delivery_location": "Habaraduwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Additional Copper piping",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Additional Copper\npiping\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "OUTDOOR BRACKET",
+      "cpv_code": "42000000-6",
+      "quantity": 8.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Habaraduwa",
+      "transportation_services": "Required",
+      "delivery_location": "Habaraduwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Outdoor Bracket",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Outdoor Bracket\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "INSTALLATION CHARGES",
+      "cpv_code": "42000000-6",
+      "quantity": 1.0,
+      "unit": "lot",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Habaraduwa",
+      "transportation_services": "Required",
+      "delivery_location": "Habaraduwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Installation Charges",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Installation Charges\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "SERVICE FEES CHARGED UP TO 03 YEARS AFTER THE FREE SERVICE PERIOD",
+      "cpv_code": "42000000-6",
+      "quantity": 4.0,
+      "unit": "lot",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Habaraduwa",
+      "transportation_services": "Required",
+      "delivery_location": "Habaraduwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Service Charges",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Service Charges\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Police Supplies Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of Supply and Installation 04 Nos. BTU 24000 Spil Type/Wall Mount A/C Machine for Inspector Mess at Habaraduwa"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LA/S1/277/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-04 11:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-12 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-12 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "42000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Specification For BTU 24000 AC Machine"
+  ],
+  "documents": [
+    {
+      "filename": "2026060490945.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Specification For BTU 24000 AC Machine (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

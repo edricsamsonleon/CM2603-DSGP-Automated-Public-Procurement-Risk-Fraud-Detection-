@@ -1,0 +1,142 @@
+{
+  "ref_no": "20260813104013",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Hospital - Kandy",
+    "title": "22301201 Drums steril.f.dressing39cmx29cm",
+    "quotation_no": "LP-LKY0001008-920-2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-13T17:45:00+05:30",
+    "opening_date": "2026-10-02T10:30:00+05:30",
+    "closing_date": "2026-10-02T10:30:00+05:30",
+    "invitation_time": "2026-08-13T17:30:13+05:30",
+    "ref_no": "20260813104013",
+    "dates_original": {
+      "submission_start": "2026-08-13 17:45:00",
+      "opening_date": "2026-10-02 10:30:00",
+      "closing_date": "2026-10-02 10:30:00",
+      "invitation_time": "2026-08-13 17:30:13"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-01",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-02 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "National Hospital - Kandy",
+    "validity_days": 60,
+    "validity_until": "2026-12-01",
+    "submission_deadline": "2026-10-02T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:54:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "22301201 DRUMS STERIL.F.DRESSING39CMX29CM",
+      "cpv_code": "33500000-0",
+      "quantity": 1.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kandy",
+      "transportation_services": "yes",
+      "delivery_location": "Kandy",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "22301201 Drums steril.f.dressing39cmx29cm",
+          "required_specification": "nmra",
+          "mandatory": true
+        },
+        {
+          "component": "22301201 Drums steril.f.dressing39cmx29cm",
+          "required_specification": "Sterilizing Drum for Dressings, domed top and bottom for strength, lid fitted with stop to prevent falling right back when opened, perforated sides with airtight closing bands, large size (approx:) 39cm dia: 29cm deep, 18/8 stainless steel.",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "22301201 Drums\nsteril.f.dressing39cmx29cm\nnmra\nMandatory\n22301201 Drums\nsteril.f.dressing39cmx29cm\nSterilizing Drum for Dressings, domed\ntop and bottom for strength, lid fitted\nwith stop to prevent falling right back\nwhen opened, perforated sides with\nairtight closing bands, large size\n(approx:) 39cm dia: 29cm deep, 18/8\nstainless steel.\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Hospital - Kandy"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "22301201 Drums steril.f.dressing39cmx29cm"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LP-LKY0001008-920-2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-13 17:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-02 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-02 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "33500000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Drums steril.f.dressing39cmx29cm"
+  ],
+  "documents": [
+    {
+      "filename": "20260813104013.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Drums steril.f.dressing39cmx29cm (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,913 @@
+{
+  "ocid": "ocds-promise-lk-2026071799473",
+  "id": "2026071799473-compiled",
+  "date": "2026-11-09T11:35:25+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000586",
+      "name": "Central Engineering Consultancy Bureau",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000586"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV10130",
+      "name": "EWIS Peripherals (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV10130"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-P-V-2358",
+      "name": "Office Network (pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P V-2358"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000586",
+    "name": "Central Engineering Consultancy Bureau"
+  },
+  "tender": {
+    "id": "2026071799473",
+    "title": "Supply of A4 & A3 Printers",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000586",
+      "name": "Central Engineering Consultancy Bureau"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-20T10:30:00+05:30",
+      "endDate": "2026-07-27T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "A4 Color Printers",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "No"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "140,000 Copies or 3 Years comprehensive warranty (8 hours x 5 working days, on- site) (details should be clearly specified).",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Head Office Colombo 7",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture To be Specified",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Year of Manufacture",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Print Technology",
+              "required_specification": "Color Laser",
+              "mandatory": true
+            },
+            {
+              "component": "Print speed",
+              "required_specification": "25ppm (A4 Color)",
+              "mandatory": true
+            },
+            {
+              "component": "First Page Out Time",
+              "required_specification": "Less than 15 seconds from Ready/Idle (Color)",
+              "mandatory": true
+            },
+            {
+              "component": "Print Resolution",
+              "required_specification": "600 x 600 dpi or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Automatic Duplex",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Types",
+              "required_specification": "Plain Paper",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Sizes",
+              "required_specification": "A4, A5, A6, B5",
+              "mandatory": true
+            },
+            {
+              "component": "Input Tray Capacity",
+              "required_specification": "Minimum 250 A4 Sheets",
+              "mandatory": true
+            },
+            {
+              "component": "Output Tray Capacity",
+              "required_specification": "Minimum 50 A4 Sheets",
+              "mandatory": true
+            },
+            {
+              "component": "Recommended Paper Count",
+              "required_specification": "Up-to 2500 (Monthly)",
+              "mandatory": true
+            },
+            {
+              "component": "Interface",
+              "required_specification": "2.0 USB, Wi-Fi, Gigabit Ethernet 10/100/1000Mbps",
+              "mandatory": true
+            },
+            {
+              "component": "Supported OS",
+              "required_specification": "Windows 7 / 8 / 10 / 11",
+              "mandatory": true
+            },
+            {
+              "component": "Memory",
+              "required_specification": "256MB or Higher",
+              "mandatory": true
+            },
+            {
+              "component": "Processor",
+              "required_specification": "800MHz or Higher",
+              "mandatory": true
+            },
+            {
+              "component": "Power Requirements",
+              "required_specification": "AC 220-240 Voltage, 50/60 Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Energy Efficiency",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Power Consumption",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Printing Noise Level",
+              "required_specification": "Maximum 55 dB",
+              "mandatory": true
+            },
+            {
+              "component": "Special Features",
+              "required_specification": "Please specify special features & Advantages in quoted system",
+              "mandatory": true
+            },
+            {
+              "component": "Drivers & Supportive CD s & Documents",
+              "required_specification": "Should be Included Hardware Drivers on CD Media",
+              "mandatory": true
+            },
+            {
+              "component": "Dimensions",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Weight",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Manufacturer’s Authorization",
+              "required_specification": "Should be attached.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Experience",
+              "required_specification": "Should have minimum 05 years in selling the quoted brand in Sri Lanka. (attached proof)",
+              "mandatory": true
+            },
+            {
+              "component": "Product Experience",
+              "required_specification": "Should have minimum 05 years’ experience in the market (Attach proof)",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per paper (A4)",
+              "required_specification": "Calculation details / break down should be submitted",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per Drum",
+              "required_specification": "No of Copies",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per Drum",
+              "required_specification": "Price LKR",
+              "mandatory": true
+            },
+            {
+              "component": "Cost for Toner Cartridge",
+              "required_specification": "No of Copies",
+              "mandatory": true
+            },
+            {
+              "component": "Cost for Toner Cartridge",
+              "required_specification": "Price LKR.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "140,000 Copies or 3 Years comprehensive warranty (8 hours x 5 working days, on- site) (details should be clearly specified).",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 1st Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 2nd Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 3rd Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 4th Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 5th Year",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "A3 Color Printer",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "No"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "100,000 Copies or 3 Years comprehensive warranty (8 hours x 5 working days, on- site) (details should be clearly specified).",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Head Office Colombo 7",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture To be Specified",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Year of Manufacture",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Printer Type",
+              "required_specification": "Ink Tank Color Printer (Refillable ink system)",
+              "mandatory": true
+            },
+            {
+              "component": "Print Technology",
+              "required_specification": "Inkjet with advanced print head technology",
+              "mandatory": true
+            },
+            {
+              "component": "Ink System",
+              "required_specification": "Refillable ink tanks",
+              "mandatory": true
+            },
+            {
+              "component": "First Page Out Time",
+              "required_specification": "15 seconds from Ready/Idle (A3 Color)",
+              "mandatory": true
+            },
+            {
+              "component": "Print Speed",
+              "required_specification": "15–20 ppm (A3 Color)",
+              "mandatory": true
+            },
+            {
+              "component": "Print Resolution",
+              "required_specification": "Minimum 1200 × 1200 dpi or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Automatic Duplex",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Minimum Ink Droplet",
+              "required_specification": "1.5 picoliters or better",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Types",
+              "required_specification": "Plain Paper, Photo Paper",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Sizes",
+              "required_specification": "A3+, A3, A4, Legal, Letter, Custom sizes",
+              "mandatory": true
+            },
+            {
+              "component": "Print Size",
+              "required_specification": "Up to A3+ (329 × 483 mm)",
+              "mandatory": true
+            },
+            {
+              "component": "Input Tray Capacity",
+              "required_specification": "Minimum 250 A3 Sheets",
+              "mandatory": true
+            },
+            {
+              "component": "Output Tray Capacity",
+              "required_specification": "Minimum 100 A3 Sheets",
+              "mandatory": true
+            },
+            {
+              "component": "Recommended Paper Count",
+              "required_specification": "Up-to 3000 (Monthly)",
+              "mandatory": true
+            },
+            {
+              "component": "Memory",
+              "required_specification": "1GB or Higher",
+              "mandatory": true
+            },
+            {
+              "component": "Processor",
+              "required_specification": "1GHz or Higher",
+              "mandatory": true
+            },
+            {
+              "component": "Interface",
+              "required_specification": "USB 2.0, Wi-Fi, Gigabit Ethernet 10/100/1000Mbps",
+              "mandatory": true
+            },
+            {
+              "component": "Supported OS",
+              "required_specification": "Windows 7 / 8 / 10 / 11",
+              "mandatory": true
+            },
+            {
+              "component": "Power Requirements",
+              "required_specification": "AC 220-240 Voltage, 50/60 Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Energy Efficiency",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Power Consumption",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Special Features",
+              "required_specification": "Please specify special features & Advantages in quoted system",
+              "mandatory": true
+            },
+            {
+              "component": "Drivers & Supportive CD s & Documents",
+              "required_specification": "Should be Included Hardware Drivers on CD Media",
+              "mandatory": true
+            },
+            {
+              "component": "Dimensions",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Weight",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Manufacturer’s Authorization",
+              "required_specification": "Should be attached.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Experience",
+              "required_specification": "Should have minimum 05 years in selling the quoted brand in Sri Lanka. (attached proof)",
+              "mandatory": true
+            },
+            {
+              "component": "Product Experience",
+              "required_specification": "Should have minimum 05 years’ experience in the market (Attach proof)",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per paper (A4)",
+              "required_specification": "Calculation details / break down should be submitted",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per paper (A3)",
+              "required_specification": "Calculation details / break down should be submitted",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per Drum",
+              "required_specification": "No of Copies",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per Drum",
+              "required_specification": "Price LKR",
+              "mandatory": true
+            },
+            {
+              "component": "Cost for Toner Cartridge",
+              "required_specification": "No of Copies",
+              "mandatory": true
+            },
+            {
+              "component": "Cost for Toner Cartridge",
+              "required_specification": "Price LKR.",
+              "mandatory": true
+            },
+            {
+              "component": "Cost for Refill",
+              "required_specification": "No of Copies",
+              "mandatory": true
+            },
+            {
+              "component": "Cost for Refill",
+              "required_specification": "Price LKR",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "100,000 Copies or 3 Years comprehensive warranty (8 hours x 5 working days, on- site) (details should be clearly specified).",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 1st Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 2nd Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 3rd Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 4th Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 5th Year",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "A4 Black & White Printer",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "No"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "140,000 Copies or 3 Years comprehensive warranty (8 hours x 5 working days, on- site) (details should be clearly specified).",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Head Office Colombo 7",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture To be Specified",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Year of Manufacture",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Print Technology",
+              "required_specification": "Laser, Black & White",
+              "mandatory": true
+            },
+            {
+              "component": "Print speed",
+              "required_specification": "25ppm (A4 B & W)",
+              "mandatory": true
+            },
+            {
+              "component": "First Page Out Time",
+              "required_specification": "Less than 15 seconds from Ready/Idle",
+              "mandatory": true
+            },
+            {
+              "component": "Print Resolution",
+              "required_specification": "600 x 600 dpi or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Automatic Duplex",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Types",
+              "required_specification": "Plain Paper",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Sizes",
+              "required_specification": "A4, A5, A6, B5",
+              "mandatory": true
+            },
+            {
+              "component": "Input Tray Capacity",
+              "required_specification": "Minimum 250 A4 Sheets",
+              "mandatory": true
+            },
+            {
+              "component": "Output Tray Capacity",
+              "required_specification": "Minimum 50 A4 Sheets",
+              "mandatory": true
+            },
+            {
+              "component": "Recommended Paper Count",
+              "required_specification": "Up-to 40000 (Monthly)",
+              "mandatory": true
+            },
+            {
+              "component": "Interface",
+              "required_specification": "2.0 USB, Wi-Fi, Gigabit Ethernet 10/100/1000Mbps",
+              "mandatory": true
+            },
+            {
+              "component": "Supported OS",
+              "required_specification": "Windows 7 / 8 / 10 / 11",
+              "mandatory": true
+            },
+            {
+              "component": "Memory",
+              "required_specification": "256MB or Higher",
+              "mandatory": true
+            },
+            {
+              "component": "Processor",
+              "required_specification": "800MHz or Higher",
+              "mandatory": true
+            },
+            {
+              "component": "Power Requirements",
+              "required_specification": "AC 220-240 Voltage, 50/60 Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Energy Efficiency",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Power Consumption",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Printing Noise Level",
+              "required_specification": "Maximum 55 dB",
+              "mandatory": true
+            },
+            {
+              "component": "Special Features",
+              "required_specification": "Please specify special features & Advantages in quoted system",
+              "mandatory": true
+            },
+            {
+              "component": "Drivers & Supportive CD s & Documents",
+              "required_specification": "Should be Included Hardware Drivers on CD Media",
+              "mandatory": true
+            },
+            {
+              "component": "Dimensions",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Weight",
+              "required_specification": "To be Specified",
+              "mandatory": true
+            },
+            {
+              "component": "Manufacturer’s Authorization",
+              "required_specification": "Should be attached.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Experience",
+              "required_specification": "Should have minimum 05 years in selling the quoted brand in Sri Lanka. (attached proof)",
+              "mandatory": true
+            },
+            {
+              "component": "Product Experience",
+              "required_specification": "Should have minimum 05 years’ experience in the market (Attach proof)",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per paper (A4)",
+              "required_specification": "Calculation details / break down should be submitted",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per Drum",
+              "required_specification": "No of Copies",
+              "mandatory": true
+            },
+            {
+              "component": "Cost per Drum",
+              "required_specification": "Price LKR",
+              "mandatory": true
+            },
+            {
+              "component": "Cost for Toner Cartridge",
+              "required_specification": "No of Copies",
+              "mandatory": true
+            },
+            {
+              "component": "Cost for Toner Cartridge",
+              "required_specification": "Price LKR.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "140,000 Copies or 3 Years comprehensive warranty (8 hours x 5 working days, on- site) (details should be clearly specified).",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 1st Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 2nd Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 3rd Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 4th Year",
+              "mandatory": true
+            },
+            {
+              "component": "Annual Maintenance",
+              "required_specification": "Cost of Annual Maintenance after warranty period - 5th Year",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14709-01-bids",
+        "measure": "bids",
+        "value": 1
+      },
+      {
+        "id": "AW14709-02-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14709-01",
+      "status": "active",
+      "date": "2026-10-22T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV10130",
+          "name": "EWIS Peripherals (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 147000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14709",
+        "contract_file_no": "CB/PO/SQ/2026/33",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 147000.0,
+        "lkr_column_value": 147000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V000056 - EWIS PERIPHERALS (PVT) LTD",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14709-02",
+      "status": "active",
+      "date": "2026-10-22T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-P-V-2358",
+          "name": "Office Network (pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 150000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14709",
+        "contract_file_no": "CB/PO/SQ/2026/33",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 155000.0,
+        "lkr_column_value": 150000.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": "V000047 - Office Network (pvt) Ltd",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "CB/PO/SQ/2026/33",
+    "funding": "Local",
+    "opening_date": "2026-07-27T14:00:00+05:30",
+    "invitation_time": "2026-07-20T10:26:08+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-09-25",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Full fill of the Compliance sheet (Technical Specification Data)",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Bidder shall submit a valid copy of Business Registration",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "VAT Registration Document (submit valid VAT active document issued by the Inland Revenue Department)",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Certificate of Manufacture Authorization",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "05 years market experience in the relevant products (attached proof of Documents)",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-09-25",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-07-27 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 2,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": true,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.146,
+    "total_award_value_lkr": 297000.0
+  }
+}

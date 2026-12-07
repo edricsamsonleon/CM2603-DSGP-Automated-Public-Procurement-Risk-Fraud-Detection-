@@ -1,0 +1,720 @@
+{
+  "ocid": "ocds-promise-lk-2026042182743",
+  "id": "2026042182743-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA201967",
+      "name": "NGRDMOTORS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA201967"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-68136",
+      "name": "K & S Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 68136"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "2026042182743",
+    "title": "MT SPARES",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-04-22T23:00:00+05:30",
+      "endDate": "2026-04-30T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "GASKET MARKER (SILASTIC TUBE)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "BRAKE PAD FRONT LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "SET"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "ALTERNATOR BELT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "ENGINE TAPPET COVER PACKING",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "HOSE TAPPET COVER BREATHER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "TAPPET COVER MOUNTING BOLT WITH RUBBER WASHER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "FUEL FEED PUMP COMPLETE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "TIE ROD END BALL JOINT LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "STEERING RACK END WITH BALL JOINT (LH/RH)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "SET"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "POWER STEERING BELT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "STEERING RACK END WITH BALL JOINT LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "SHOCK ABSORBER COMPLETE ASSY FRONT LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata Winger Van",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "483 DLTC 55 AYY 700470",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis no",
+              "required_specification": "MAT 460072 BUR 00140",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14023-01-bids",
+        "measure": "bids",
+        "value": 3
+      },
+      {
+        "id": "AW14023-02-bids",
+        "measure": "bids",
+        "value": 3
+      },
+      {
+        "id": "AW14023-03-bids",
+        "measure": "bids",
+        "value": 3
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14023-01",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA201967",
+          "name": "NGRDMOTORS"
+        }
+      ],
+      "value": {
+        "amount": 11000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14023",
+        "contract_file_no": "WNA/APO/FO/MT/2026/1479",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 11000.0,
+        "lkr_column_value": 11000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/2872 Dated 28.09.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14023-02",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA201967",
+          "name": "NGRDMOTORS"
+        }
+      ],
+      "value": {
+        "amount": 9440.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14023",
+        "contract_file_no": "WNA/APO/FO/MT/2026/1479",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 9440.0,
+        "lkr_column_value": 9440.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/2873 Dated 28.09.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14023-03",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-68136",
+          "name": "K & S Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 175900.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14023",
+        "contract_file_no": "WNA/APO/FO/MT/2026/1479",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 175900.0,
+        "lkr_column_value": 175900.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/2874 Dated 28.09.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/MT/2026/1479",
+    "funding": "Local",
+    "opening_date": "2026-04-30T14:00:00+05:30",
+    "invitation_time": "2026-04-22T15:58:40+05:30",
+    "validity_days": 45,
+    "validity_until": "2026-06-14",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT REGISTRATION NO",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "WARRANTY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "VALIDITY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "DELIVERY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "COUNTRY OF ORIGIN",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "PAYMENT TERMS AS CREDIT",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-06-14",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-04-30 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 12,
+    "award_count": 3,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.625,
+    "total_award_value_lkr": 196340.0
+  }
+}

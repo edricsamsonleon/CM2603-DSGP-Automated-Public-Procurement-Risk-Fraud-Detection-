@@ -1,0 +1,147 @@
+{
+  "ref_no": "20260910109256",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Medicines Regulatory Authority",
+    "title": "Procurement of Box Files (L)",
+    "quotation_no": "NMRA/PRO/PO/PS/2025 - Volume ii (2026/21)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-10T12:30:00+05:30",
+    "opening_date": "2026-09-17T14:00:00+05:30",
+    "closing_date": "2026-09-17T14:00:00+05:30",
+    "invitation_time": "2026-09-10T12:22:37+05:30",
+    "ref_no": "20260910109256",
+    "dates_original": {
+      "submission_start": "2026-09-10 12:30:00",
+      "opening_date": "2026-09-17 14:00:00",
+      "closing_date": "2026-09-17 14:00:00",
+      "invitation_time": "2026-09-10 12:22:37"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-17 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "National Medicines Regulatory Authority",
+    "validity_days": 30,
+    "validity_until": "2026-10-17",
+    "submission_deadline": "2026-09-17T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:55:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "BOX FILES - LARGE",
+      "cpv_code": "30190000-7",
+      "quantity": 400.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": "Colombo 02",
+      "transportation_services": "should be deliver",
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item Name",
+          "required_specification": "Box File - Large",
+          "mandatory": true
+        },
+        {
+          "component": "Quantity",
+          "required_specification": "400",
+          "mandatory": true
+        },
+        {
+          "component": "Specifications",
+          "required_specification": "The item shall have a 3-inch width, a glossy cover, and stainless steel brackets.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item Name\nBox File - Large\nMandatory\nQuantity\n400\nMandatory\nSpecifications\nThe item shall have a 3-inch width, a\nglossy cover, and stainless steel brackets.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Medicines Regulatory Authority"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of Box Files (L)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "NMRA/PRO/PO/PS/2025 - Volume ii (2026/21)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-10 12:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-17 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-17 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30190000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Clarification please call 0764822886"
+  ],
+  "documents": [
+    {
+      "filename": "20260910109256.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Clarification please call 0764822886 (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

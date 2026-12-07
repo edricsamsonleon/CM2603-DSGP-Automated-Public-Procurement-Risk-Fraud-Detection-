@@ -1,0 +1,289 @@
+{
+  "ocid": "ocds-promise-lk-20260928113029",
+  "id": "20260928113029-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000847",
+      "name": "Special Task Force - Computer Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000847"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W26672",
+      "name": "Shine Technology Solutions (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W26672"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000847",
+    "name": "Special Task Force - Computer Division"
+  },
+  "tender": {
+    "id": "20260928113029",
+    "title": "01 No of POS Printer",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000847",
+      "name": "Special Task Force - Computer Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-28T21:15:00+05:30",
+      "endDate": "2026-10-05T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "POS PRINTER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30200000-1",
+          "description": "Computer equipment and supplies"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Years comprehensive",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be stated by the bidder",
+              "mandatory": false
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be stated by the bidder",
+              "mandatory": false
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be stated by the bidder",
+              "mandatory": false
+            },
+            {
+              "component": "Print Font:",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "Characters Per Inch:",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "22.6cpi / 16.9cpi, Hanji Font: 7.8cpi, Thai Font: 22.6cpi / 16.9cpi",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "Character Size (W x H):",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "0.88 x 2.13 mm / 1.25 x 3 mm, Hanji font: 3 x 3 mm, Thai font: 0.88 x 3 mm / 1.25 x 3 mm",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "Character Set:",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "95 Alphanumeric, 18 set International, 128 x 43 pages (including user-defined page) Hanzi: Simplified Chinese: GB18030-2000: 28,553",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "Bar code: UPC-A, UPC-E, JAN13(EAN13), JAN8(EAN), CODE39, ITF, CODABAR(NW-7), CODE93, CODE128, GS1-128, GS1 DataBar",
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": "Two-dimensional code: PDF417, QRCode, MaxiCode, 2D GS1 DataBar, Composite Symbology",
+              "mandatory": false
+            },
+            {
+              "component": "Overall Dimensions (D x W x H):",
+              "required_specification": "140 x 199 x 146 mm approximately",
+              "mandatory": false
+            },
+            {
+              "component": "Printing Method: Thermal Line Printing",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "Data Buffer:",
+              "required_specification": "4KB or 45bytes",
+              "mandatory": false
+            },
+            {
+              "component": "Dot Density:",
+              "required_specification": "203 x 203 dpi",
+              "mandatory": false
+            },
+            {
+              "component": "Paper:",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "EMI Standards:",
+              "required_specification": "Oceania EMI AS/NZS CSPR22 Class A",
+              "mandatory": false
+            },
+            {
+              "component": "Mass:",
+              "required_specification": "Approx. 1.7kg",
+              "mandatory": false
+            },
+            {
+              "component": "Reliability:",
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "Factory Options:",
+              "required_specification": "Roll paper x 1 roll (for checking the initial movement of the printer), CD-ROM (Drivers, Utility Software, Manuals), Setup guide, Power button cover, Waterproof power button cover, Wall hanging bracket, Screws for wall hanging bracket, Rubber feet for vertical installation, Control panel sheet for vertical installation, 58-mm width paper guide, External power supply (Model: PS-180)",
+              "mandatory": false
+            },
+            {
+              "component": "Year of manufacture",
+              "required_specification": "2026 or current",
+              "mandatory": false
+            },
+            {
+              "component": "Manufacture Authorization",
+              "required_specification": "Bidder should be provided",
+              "mandatory": false
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Years comprehensive",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14837-01-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14837-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W26672",
+          "name": "Shine Technology Solutions (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 35000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14837",
+        "contract_file_no": "STF/COMP/DP/68/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 50000.0,
+        "lkr_column_value": 35000.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/COMP/DP/68/2026",
+    "funding": "Local",
+    "opening_date": "2026-10-05T10:00:00+05:30",
+    "invitation_time": "2026-09-28T21:05:34+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-12-04",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-04",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-05 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.531,
+    "total_award_value_lkr": 35000.0
+  }
+}

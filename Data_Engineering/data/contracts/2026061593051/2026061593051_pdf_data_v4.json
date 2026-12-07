@@ -1,0 +1,174 @@
+{
+  "ref_no": "2026061593051",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "title": "BATTERY LEAD ACID 12V-120A",
+    "quotation_no": "WNA/APO/FO/ELE/2026/2246",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-06-16T01:59:00+05:30",
+    "opening_date": "2026-06-30T14:00:00+05:30",
+    "closing_date": "2026-06-30T14:00:00+05:30",
+    "invitation_time": "2026-06-16T00:35:50+05:30",
+    "ref_no": "2026061593051",
+    "dates_original": {
+      "submission_start": "2026-06-16 01:59:00",
+      "opening_date": "2026-06-30 14:00:00",
+      "closing_date": "2026-06-30 14:00:00",
+      "invitation_time": "2026-06-16 00:35:50"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-08-29",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-06-30 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "validity_days": 60,
+    "validity_until": "2026-08-29",
+    "submission_deadline": "2026-06-30T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Registration letter.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "BR Certificate.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:33:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "BATTERY LEAD ACID 12V - 120A",
+      "cpv_code": "31000000-6",
+      "quantity": 6.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "Yes - Post Tender,SLNS Mahasen,Welisara,Ragama.(Delivery Period-07 Days)",
+      "delivery_location": "Yes - Post Tender,SLNS Mahasen,Welisara,Ragama.(Delivery Period-07 Days)",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Warranty.",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Delivery Period-07 Days.",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Make And Model.",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin.",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Payment Terms as Credit.",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "VAT Registration letter.",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "VAT Active Letter.",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Warranty.\nMandatory\nDelivery Period-07 Days.\nMandatory\nMake And Model.\nMandatory\nCountry Of Origin.\nMandatory\nPayment Terms as Credit.\nMandatory\nVAT Registration letter.\nMandatory\nVAT Active Letter.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "BATTERY LEAD ACID 12V-120A"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "WNA/APO/FO/ELE/2026/2246"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-16 01:59:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-30 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-30 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026061593051.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

@@ -1,0 +1,797 @@
+{
+  "ocid": "ocds-promise-lk-20260912109813",
+  "id": "20260912109813-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000848"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00213766",
+      "name": "CEYLON WISDOM MARKETING (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00213766"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000848",
+    "name": "Special Task Force- Transport Division"
+  },
+  "tender": {
+    "id": "20260912109813",
+    "title": "TOOL-PROCUREMENT",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-12T20:00:00+05:30",
+      "endDate": "2026-09-21T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "TYRE LEVER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ubmission with incomplete specifications",
+              "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+              "mandatory": true
+            },
+            {
+              "component": "Brand Name / Manufacturer / Model",
+              "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Tool Description",
+              "required_specification": "Heavy-Duty Tyre Lever / Tyre Removal Lever suitable for removal and fitting of automotive and motorcycle tyres.",
+              "mandatory": true
+            },
+            {
+              "component": "Length",
+              "required_specification": "Bidder shall clearly state the overall length in mm.",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "High-strength forged steel or equivalent durable material suitable for heavy-duty tyre servicing applications.",
+              "mandatory": true
+            },
+            {
+              "component": "Working End",
+              "required_specification": "Specially shaped/pried end suitable for safely removing and fitting tyre beads without excessive damage to the tyre or tube.",
+              "mandatory": true
+            },
+            {
+              "component": "Handle / Grip",
+              "required_specification": "Suitable non-slip grip or user-safe surface, where applicable to the offered design.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Used, damaged or refurbished tools shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "Minimum 01 Year warranty from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "TYRE PRESSURE GAUGE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            },
+            {
+              "component": "Brand Name / Manufacturer / Model",
+              "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Type",
+              "required_specification": "Heavy-Duty / Professional Tyre Pressure Gauge suitable for workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Pressure Range",
+              "required_specification": "Minimum 0–160 PSI (0–11 bar) or wider range.",
+              "mandatory": true
+            },
+            {
+              "component": "Accuracy",
+              "required_specification": "Accuracy of ±1% of full scale or better.",
+              "mandatory": true
+            },
+            {
+              "component": "Display / Dial",
+              "required_specification": "Clear and easy-to-read pressure scale/dial.",
+              "mandatory": true
+            },
+            {
+              "component": "Pressure Units",
+              "required_specification": "Shall indicate pressure in PSI and/or bar.",
+              "mandatory": true
+            },
+            {
+              "component": "Air Chuck",
+              "required_specification": "Suitable air chuck/nozzle for secure connection to commonly used vehicle and motorcycle tyre valves.",
+              "mandatory": true
+            },
+            {
+              "component": "Hose",
+              "required_specification": "Flexible, durable and pressure-resistant hose suitable for workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Construction",
+              "required_specification": "Durable construction suitable for repeated workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Protection",
+              "required_specification": "Gauge shall have suitable protection against normal workshop impact/damage, where applicable.",
+              "mandatory": true
+            },
+            {
+              "component": "Calibration / Accuracy Certificate",
+              "required_specification": "Calibration certificate or manufacturer's accuracy specification shall be provided if available/requested by the Purchaser.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Used, damaged or refurbished gauges shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "Minimum 01 year warranty from the date of delivery/acceptance against manufacturing defects, or manufacturer's standard warranty if longer.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "4 LB HAMMER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ubmission with incomplete specifications",
+              "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+              "mandatory": true
+            },
+            {
+              "component": "Brand Name / Manufacturer / Model",
+              "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Tool Description",
+              "required_specification": "4 LB Heavy-Duty Hammer suitable for automotive/mechanical workshop applications.",
+              "mandatory": true
+            },
+            {
+              "component": "Hammer Weight",
+              "required_specification": "4 LB (approximately 1.8 kg)",
+              "mandatory": true
+            },
+            {
+              "component": "Hammer Head Material",
+              "required_specification": "High-strength forged steel or equivalent, suitable for heavy-duty workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Handle",
+              "required_specification": "Strong, durable and securely fitted handle suitable for repeated heavy-duty use.",
+              "mandatory": true
+            },
+            {
+              "component": "Grip",
+              "required_specification": "Suitable non-slip grip for safe and comfortable handling.",
+              "mandatory": true
+            },
+            {
+              "component": "Durability",
+              "required_specification": "Suitable for repeated impact applications without excessive deformation, cracking or loosening of the head/handle.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Used, damaged or refurbished tools shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Safety / Quality",
+              "required_specification": "Hammer shall be free from manufacturing defects and suitable for safe normal workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "Minimum 01 Year warranty from the date of delivery",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "TYRE IMPLETETL WITH METER [HD]",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ubmission with incomplete specifications",
+              "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+              "mandatory": true
+            },
+            {
+              "component": "Brand Name / Manufacturer / Model",
+              "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Equipment Description",
+              "required_specification": "Heavy-Duty Tyre Inflator with Pressure Gauge / Meter suitable for workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Application",
+              "required_specification": "Suitable for inflation of automotive and motorcycle tyres.",
+              "mandatory": true
+            },
+            {
+              "component": "Type",
+              "required_specification": "Heavy-Duty / Professional Tyre Inflation Gun with integrated pressure gauge.",
+              "mandatory": true
+            },
+            {
+              "component": "Pressure Gauge",
+              "required_specification": "Integrated, clear and easy-to-read pressure gauge.",
+              "mandatory": true
+            },
+            {
+              "component": "Pressure Range",
+              "required_specification": "Minimum 0–160 PSI (0–11 bar) or wider.",
+              "mandatory": true
+            },
+            {
+              "component": "Accuracy",
+              "required_specification": "Accuracy of ±1% of full scale or better, or manufacturer's specified accuracy.",
+              "mandatory": true
+            },
+            {
+              "component": "Pressure Units",
+              "required_specification": "Pressure indication in PSI and/or bar.",
+              "mandatory": true
+            },
+            {
+              "component": "Air Chuck",
+              "required_specification": "Suitable heavy-duty air chuck compatible with commonly used automotive and motorcycle tyre valves.",
+              "mandatory": true
+            },
+            {
+              "component": "Air Inlet Connection",
+              "required_specification": "Suitable for connection to standard workshop compressed-air systems. Bidder shall state the connection size/type.",
+              "mandatory": true
+            },
+            {
+              "component": "Air Hose",
+              "required_specification": "Flexible, durable and pressure-resistant hose suitable for workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Construction",
+              "required_specification": "Heavy-duty construction suitable for repeated professional/workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Pressure Release / Deflation Function",
+              "required_specification": "Shall have a suitable pressure release/deflation function to allow controlled adjustment of tyre pressure, where applicable to the offered design.",
+              "mandatory": true
+            },
+            {
+              "component": "Calibration / Accuracy",
+              "required_specification": "Manufacturer's accuracy specification and calibration information shall be stated/provided where available.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Used, damaged or refurbished equipment shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "Minimum 01 Year warranty from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "TUBELES PATCH TOOL KIT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "YES - STF CAMP GONAHENA",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "ncomplete Specifications",
+              "required_specification": "Incomplete mandatory technical information shall not be considered for technical evaluation.",
+              "mandatory": true
+            },
+            {
+              "component": "Brand / Manufacturer / Model",
+              "required_specification": "Actual Brand Name, Manufacturer and Model/Part Number shall be stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Tool Kit",
+              "required_specification": "Tubeless Tyre Repair Tool Kit suitable for automotive and motorcycle tyre puncture repair.",
+              "mandatory": true
+            },
+            {
+              "component": "Kit Contents",
+              "required_specification": "Shall include essential reaming tool, insertion tool and suitable repair plugs/strips.",
+              "mandatory": true
+            },
+            {
+              "component": "Material / Quality",
+              "required_specification": "Durable high-strength steel/alloy steel or equivalent, suitable for workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated by bidder with expected delivery period.",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "3/8 AIR PRESSURE HOSE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "Meter"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Incomplete Specifications",
+              "required_specification": "Incomplete mandatory technical information shall not be considered for technical evaluation.",
+              "mandatory": true
+            },
+            {
+              "component": "Brand / Manufacturer / Model",
+              "required_specification": "Actual Brand Name, Manufacturer and Model/Part Number shall be stated.",
+              "mandatory": true
+            },
+            {
+              "component": "Working Pressure",
+              "required_specification": "Suitable for the maximum working pressure of the intended workshop compressed-air system; bidder shall state the rated working pressure.",
+              "mandatory": true
+            },
+            {
+              "component": "Construction",
+              "required_specification": "Durable, flexible and abrasion/oil- resistant, suitable for workshop compressed-air applications.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated by bidder with expected delivery period.",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "TUBE PATCHING IRON",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "ncomplete Specifications",
+              "required_specification": "Incomplete mandatory technical information shall not be considered for technical evaluation.",
+              "mandatory": true
+            },
+            {
+              "component": "Brand / Manufacturer / Model",
+              "required_specification": "Actual Brand Name, Manufacturer and Model/Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Equipment Description",
+              "required_specification": "Electrically Heated Tube Patching Iron / Tyre Tube Vulcanizing Repair Tool suitable for professional tube repair.",
+              "mandatory": true
+            },
+            {
+              "component": "Application",
+              "required_specification": "Suitable for heating and bonding repair patches to rubber inner tubes.",
+              "mandatory": true
+            },
+            {
+              "component": "Rated Voltage",
+              "required_specification": "230 V AC, 50 Hz or suitable for the Purchaser's electrical supply. Bidder shall state the actual rated voltage.",
+              "mandatory": true
+            },
+            {
+              "component": "Power Rating",
+              "required_specification": "Bidder shall clearly state the rated power (W) of the offered model.",
+              "mandatory": true
+            },
+            {
+              "component": "Heating Temperature",
+              "required_specification": "Bidder shall state the maximum/operating temperature range (°C) suitable for tube patching/vulcanizing.",
+              "mandatory": true
+            },
+            {
+              "component": "Heating Control",
+              "required_specification": "Suitable thermostat/temperature control for controlled and uniform heating.",
+              "mandatory": true
+            },
+            {
+              "component": "Heating Plate / Head",
+              "required_specification": "Durable heated plate/head suitable for securely bonding tyre tube repair patches.",
+              "mandatory": true
+            },
+            {
+              "component": "Construction",
+              "required_specification": "Heavy-duty construction suitable for continuous workshop use.",
+              "mandatory": true
+            },
+            {
+              "component": "Safety",
+              "required_specification": "Suitable electrical insulation and over- temperature protection/safety feature.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated by bidder with expected delivery period.",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "RABBER SOLUTION",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "Liter"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Incomplete Specifications",
+              "required_specification": "Incomplete Mandatory Technical Information Shall Not Be Considered For Technical Evaluation",
+              "mandatory": true
+            },
+            {
+              "component": "Brand/Manufacturer/Product",
+              "required_specification": "Actual Brand Name, Manufacturer and Model/Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Product Description",
+              "required_specification": "Rubber Solution/Tyre & Tube Patching Adhesive Suitable for Tyre And Inner - Tube Repair",
+              "mandatory": true
+            },
+            {
+              "component": "Application",
+              "required_specification": "Suitable For Bonding Rubber Patches To Tyre /Inner -Tube Rubber Surfaces",
+              "mandatory": true
+            },
+            {
+              "component": "Packaging",
+              "required_specification": "Supplied In Original, Sealed Manufacturer's Containers",
+              "mandatory": true
+            },
+            {
+              "component": "Date Of Manufacture",
+              "required_specification": "Montt And Year Of Manufacture Shall Be Clearly Stated By The Bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Expiry/Shelf Life",
+              "required_specification": "Expiry Date Or Manufacturer's Specified Shelf Life Shall Be Stated. Product Shall Be Within The Manufacturer's Recommended Shelf Life At Delivery",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New And Unused",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To Be Stated By Bidder With Expected Delivery Period",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 2
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14818-01-bids",
+        "measure": "bids",
+        "value": 2
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14818-01",
+      "status": "active",
+      "date": "2026-10-27T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00213766",
+          "name": "CEYLON WISDOM MARKETING (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 150580.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14818",
+        "contract_file_no": "DC/TPT/DP/143/26",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 150580.0,
+        "lkr_column_value": 150580.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004021 - CEYLON WISDOM MARKETING (PVT) LTD",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/TPT/DP/983/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-21T11:00:00+05:30",
+    "invitation_time": "2026-09-12T19:51:13+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-20",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-20",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-21 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 8,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 8.625,
+    "total_award_value_lkr": 150580.0
+  }
+}

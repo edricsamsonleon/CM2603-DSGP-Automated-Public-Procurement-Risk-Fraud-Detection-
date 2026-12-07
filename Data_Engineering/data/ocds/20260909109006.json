@@ -1,0 +1,224 @@
+{
+  "ocid": "ocds-promise-lk-20260909109006",
+  "id": "20260909109006-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA80313",
+      "name": "TESCO INTERNATIONAL",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA80313"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20260909109006",
+    "title": "Purchase of 350 Nos. Air Freshener Blocks 50g",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-09T12:15:00+05:30",
+      "endDate": "2026-09-17T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Air Freshener Blocks 50g",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39811100-1",
+          "description": "Air freshener"
+        },
+        "quantity": 350.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "YES - KADAWATHA",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Air Wick or Equivalent",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Manufacture",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Fragrance / Variant",
+              "required_specification": "English Rose or Morning Rose Dew",
+              "mandatory": true
+            },
+            {
+              "component": "Net Weight / Volume",
+              "required_specification": "50g per unit",
+              "mandatory": true
+            },
+            {
+              "component": "Form & Type",
+              "required_specification": "Solid/Semi-solid gel formula designed for continuous fragrance release.",
+              "mandatory": true
+            },
+            {
+              "component": "Functionality",
+              "required_specification": "3-in-1 Action: Must effectively neutralize odors, freshen the air, and provide a long- lasting premium aroma.",
+              "mandatory": true
+            },
+            {
+              "component": "Lifespan",
+              "required_specification": "Must provide effective fragrance release for a minimum of 30 days under normal usage.",
+              "mandatory": true
+            },
+            {
+              "component": "Packaging",
+              "required_specification": "Spill-proof, compact carton or plastic container suitable for placed-on surfaces or hanging.",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To Be Provided When Requested",
+              "mandatory": true
+            },
+            {
+              "component": "Product Imagery",
+              "required_specification": "A clear photograph must be included",
+              "mandatory": true
+            },
+            {
+              "component": "Expiry & Shelf Life",
+              "required_specification": "Minimum 12-18 months of shelf life remaining from the date of delivery.",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 13
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14996-01-bids",
+        "measure": "bids",
+        "value": 13
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14996-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA80313",
+          "name": "TESCO INTERNATIONAL"
+        }
+      ],
+      "value": {
+        "amount": 86758.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14996",
+        "contract_file_no": "STF/LOG/P/366/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 87500.0,
+        "lkr_column_value": 86758.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/366/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-17T10:30:00+05:30",
+    "invitation_time": "2026-09-09T11:58:42+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-16",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-17 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.927,
+    "total_award_value_lkr": 86758.0
+  }
+}

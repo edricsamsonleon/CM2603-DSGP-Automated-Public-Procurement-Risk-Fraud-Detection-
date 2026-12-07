@@ -1,0 +1,370 @@
+{
+  "ref_no": "2026061092300",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "title": "SUPPLY OF ELECTRICAL FAN(152)",
+    "quotation_no": "DES/04/2026/100 (152)",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-31T12:20:00+05:30",
+    "opening_date": "2026-08-07T10:10:00+05:30",
+    "closing_date": "2026-08-07T10:10:00+05:30",
+    "invitation_time": "2026-07-31T12:20:30+05:30",
+    "ref_no": "2026061092300",
+    "dates_original": {
+      "submission_start": "2026-07-31 12:20:00",
+      "opening_date": "2026-08-07 10:10:00",
+      "closing_date": "2026-08-07 10:10:00",
+      "invitation_time": "2026-07-31 12:20:30"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-09-25",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-07 at 10:10",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-07 at 10:10",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "validity_days": 49,
+    "validity_until": "2026-09-25",
+    "submission_deadline": "2026-08-07T10:10:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Samples for items which have been should be submitted at the opening of the tender.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 28 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period.",
+        "mandatory": true
+      },
+      {
+        "no": 11,
+        "requirement": "The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:40:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "56'' CEILING FAN WITH REGULATOR",
+      "cpv_code": "31000000-6",
+      "quantity": 4.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": "Colombo 08",
+      "transportation_services": "No",
+      "delivery_location": "Colombo 08",
+      "delivery_location_source": "final_destination",
+      "brand": "KDK/ Panasonic/ Usha or equivalent",
+      "warranty_text": "With minimum 1 year warranty",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Power (Wattage)",
+          "required_specification": "75W",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Speed",
+          "required_specification": "100 rpm - 300 rpm",
+          "mandatory": true
+        },
+        {
+          "component": "Air Delivery",
+          "required_specification": "more than or equivalent225 (m3/min)",
+          "mandatory": true
+        },
+        {
+          "component": "Weight",
+          "required_specification": "5 - 6 Kg",
+          "mandatory": true
+        },
+        {
+          "component": "Number of Blade",
+          "required_specification": "3",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Blades - Metal , Body - ABS Plastic",
+          "mandatory": true
+        },
+        {
+          "component": "Body Finish",
+          "required_specification": "Powder coated / Electroplated / Metallic Paint",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "White",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "KDK/ Panasonic/ Usha or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Standards Compliance",
+          "required_specification": "SLS 814",
+          "mandatory": true
+        },
+        {
+          "component": "warranty",
+          "required_specification": "With minimum 1 year warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Specification",
+          "required_specification": "See Annex \"A\"",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "should be submitted at the opening of the tender or Technical brochure to be supplied with quotation",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Power (Wattage)\n75W\nMandatory\nRated Speed\n100 rpm - 300 rpm\nMandatory\nAir Delivery\nmore than or equivalent225 (m3/min)\nMandatory\nWeight\n5 - 6 Kg\nMandatory\nNumber of Blade\n3\nMandatory\nMaterial\nBlades - Metal , Body - ABS Plastic\nMandatory\nBody Finish\nPowder coated / Electroplated / Metallic\nPaint\nMandatory\nColour\nWhite\nMandatory\nBrand\nKDK/ Panasonic/ Usha or equivalent\nMandatory\nStandards\nCompliance\nSLS 814\nMandatory\nwarranty\nWith minimum 1 year warranty\nMandatory\nSpecification\nSee Annex \"A\"\nMandatory\n\nSample\nshould be submitted at the opening of the\ntender or Technical brochure to be supplied\nwith quotation\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "16\" WALL FAN WITH REMOTE",
+      "cpv_code": "31000000-6",
+      "quantity": 46.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": "Colombo 08",
+      "transportation_services": "No",
+      "delivery_location": "Colombo 08",
+      "delivery_location_source": "final_destination",
+      "brand": "KDK/ Panasonic/ Usha or equivalent",
+      "warranty_text": "With minimum 1 year warranty",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Power consumption",
+          "required_specification": "Less than or equivalent 50W",
+          "mandatory": true
+        },
+        {
+          "component": "Type",
+          "required_specification": "Remote Control Wall Fan",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Speed",
+          "required_specification": "800-1300rpm",
+          "mandatory": true
+        },
+        {
+          "component": "Number of Blades",
+          "required_specification": "3",
+          "mandatory": true
+        },
+        {
+          "component": "Blade Size",
+          "required_specification": "16''",
+          "mandatory": true
+        },
+        {
+          "component": "Speed Levels",
+          "required_specification": "3 Speed Levels",
+          "mandatory": true
+        },
+        {
+          "component": "Air Delivery",
+          "required_specification": "more than or equivalent 80 m3/min",
+          "mandatory": true
+        },
+        {
+          "component": "Weight",
+          "required_specification": "4 -6 Kg",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Blades - ABS Plastic / Metal(Supplier to specify)",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Black",
+          "mandatory": true
+        },
+        {
+          "component": "Motor Type",
+          "required_specification": "Copper Winding",
+          "mandatory": true
+        },
+        {
+          "component": "Control",
+          "required_specification": "Remote Control",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "KDK/ Panasonic/ Usha or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Standards Compliance",
+          "required_specification": "SLS 734",
+          "mandatory": true
+        },
+        {
+          "component": "warranty",
+          "required_specification": "With minimum 1 year warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "should be submitted at the opening of the tender or Technical brochure to be supplied with quotation",
+          "mandatory": true
+        },
+        {
+          "component": "Specification",
+          "required_specification": "See Annex 'B'",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Power consumption\nLess than or equivalent 50W\nMandatory\nType\nRemote Control Wall Fan\nMandatory\nRated Speed\n800-1300rpm\nMandatory\nNumber of Blades\n3\nMandatory\nBlade Size\n16''\nMandatory\nSpeed Levels\n3 Speed Levels\nMandatory\nAir Delivery\nmore than or equivalent 80 m3/min\nMandatory\nWeight\n4 -6 Kg\nMandatory\nMaterial\nBlades - ABS Plastic / Metal(Supplier to\nspecify)\nMandatory\nColour\nBlack\nMandatory\nMotor Type\nCopper Winding\nMandatory\nControl\nRemote Control\nMandatory\nBrand\nKDK/ Panasonic/ Usha or equivalent\nMandatory\nStandards\nCompliance\nSLS 734\nMandatory\nwarranty\nWith minimum 1 year warranty\nMandatory\nSample\nshould be submitted at the opening of the\ntender or Technical brochure to be supplied\nwith quotation\nMandatory\nSpecification\nSee Annex 'B'\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY OF ELECTRICAL FAN(152)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DES/04/2026/100 (152)"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-31 12:20:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-07 10:10:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-07 10:10:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Note",
+    "Annex 'A'",
+    "Annex 'B'"
+  ],
+  "documents": [
+    {
+      "filename": "2026061092300.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Note, Annex 'A', Annex 'B' (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

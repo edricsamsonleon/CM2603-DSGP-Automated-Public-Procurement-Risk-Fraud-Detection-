@@ -1,0 +1,412 @@
+{
+  "ref_no": "20260916110517",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S.",
+    "title": "Supplying of Painting Items for Samanala Power Station",
+    "quotation_no": "EGL/LC/SPS/NCB/2026-164",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-16T15:00:00+05:30",
+    "opening_date": "2026-09-23T10:00:00+05:30",
+    "closing_date": "2026-09-23T10:00:00+05:30",
+    "invitation_time": "2026-09-16T14:43:49+05:30",
+    "ref_no": "20260916110517",
+    "dates_original": {
+      "submission_start": "2026-09-16 15:00:00",
+      "opening_date": "2026-09-23 10:00:00",
+      "closing_date": "2026-09-23 10:00:00",
+      "invitation_time": "2026-09-16 14:43:49"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-23",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-23 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S.",
+    "validity_days": 30,
+    "validity_until": "2026-10-23",
+    "submission_deadline": "2026-09-23T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Athurised deler ship certificate from manufacture or sole agent",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Data sheet of relevent paint from manufacthre",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "vat certificate",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "bisness registration",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:09:00+05:30",
+  "item_count": 5,
+  "technical_item_count": 5,
+  "annexure_item_count": 5,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Emulsion Paint seling white $ Ltr Can",
+      "cpv_code": "30213300-8",
+      "quantity": 4.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item",
+          "required_specification": "Emulsion Paint seling white $ Ltr Can",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "4 Leter Can",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Brillian white",
+          "mandatory": true
+        },
+        {
+          "component": "Standered",
+          "required_specification": "ISO 9001",
+          "mandatory": true
+        },
+        {
+          "component": "Solid content ( %) of paint",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Authorized dealership",
+          "required_specification": "Attach certificate",
+          "mandatory": true
+        },
+        {
+          "component": "quality",
+          "required_specification": "primium quality product of manufacture",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item\nEmulsion Paint seling white $ Ltr\nCan\nMandatory\nSize\n4 Leter Can\nMandatory\nColour\nBrillian white\nMandatory\nStandered\nISO 9001\nMandatory\nSolid content ( %) of\npaint\nspecify\nMandatory\nAuthorized dealership\nAttach certificate\nMandatory\nquality\nprimium quality product of\nmanufacture\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Emulsion Paint off white $ Leter Can",
+      "cpv_code": "30213300-8",
+      "quantity": 6.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item",
+          "required_specification": "Emulsion Paint off white $ Leter Can",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "4 Leter Can",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "off white",
+          "mandatory": true
+        },
+        {
+          "component": "Standered",
+          "required_specification": "ISO 9001",
+          "mandatory": true
+        },
+        {
+          "component": "Solid content ( %) of paint",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Authorized dealership",
+          "required_specification": "Attach certificate",
+          "mandatory": true
+        },
+        {
+          "component": "quality",
+          "required_specification": "Primium qulity product of manufacture",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item\nEmulsion Paint off white $ Leter\nCan\nMandatory\n\nSize\n4 Leter Can\nMandatory\nColour\noff white\nMandatory\nStandered\nISO 9001\nMandatory\nSolid content ( %) of\npaint\nspecify\nMandatory\nAuthorized dealership\nAttach certificate\nMandatory\nquality\nPrimium qulity product of\nmanufacture\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Wethersheld paint 4 Ltr Can ( Green)",
+      "cpv_code": "30213300-8",
+      "quantity": 4.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item",
+          "required_specification": "Wethersheld paint 4 Ltr Can ( Green)",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "4 Leter Can",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "green (Robialac Mist Green ) or Equalent",
+          "mandatory": true
+        },
+        {
+          "component": "Standered",
+          "required_specification": "ISO 9001",
+          "mandatory": true
+        },
+        {
+          "component": "Solid content ( %) of paint",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Authorized dealership",
+          "required_specification": "Attach certificate",
+          "mandatory": true
+        },
+        {
+          "component": "Qulity",
+          "required_specification": "primium qulity of manufacture",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item\nWethersheld paint 4 Ltr Can (\nGreen)\nMandatory\nSize\n4 Leter Can\nMandatory\nColour\ngreen (Robialac Mist Green ) or\nEqualent\nMandatory\nStandered\nISO 9001\nMandatory\nSolid content ( %) of\npaint\nspecify\nMandatory\nAuthorized dealership\nAttach certificate\nMandatory\nQulity\nprimium qulity of manufacture\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Enamal Paint 4 Ltr Can Brown",
+      "cpv_code": "30213300-8",
+      "quantity": 3.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item",
+          "required_specification": "Enamal Paint 4 Ltr Can Brown",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "4 Leter Can",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Teak Brown",
+          "mandatory": true
+        },
+        {
+          "component": "Standered",
+          "required_specification": "ISO 9001",
+          "mandatory": true
+        },
+        {
+          "component": "Solid content ( %) of paint",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Authorized dealership",
+          "required_specification": "Attach certificate",
+          "mandatory": true
+        },
+        {
+          "component": "Qulity",
+          "required_specification": "primium quality product of manufacthre",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item\nEnamal Paint 4 Ltr Can Brown\nMandatory\nSize\n4 Leter Can\nMandatory\nColour\nTeak Brown\nMandatory\nStandered\nISO 9001\nMandatory\nSolid content ( %) of\npaint\nspecify\nMandatory\nAuthorized dealership\nAttach certificate\nMandatory\nQulity\nprimium quality product of\nmanufacthre\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Epoxy floor Paint 4Ltr Can",
+      "cpv_code": "30213300-8",
+      "quantity": 4.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item",
+          "required_specification": "Epoxy floor Paint 4Ltr Can",
+          "mandatory": true
+        },
+        {
+          "component": "Size",
+          "required_specification": "4 Leter Can",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Gray",
+          "mandatory": true
+        },
+        {
+          "component": "Standered",
+          "required_specification": "ISO 9001",
+          "mandatory": true
+        },
+        {
+          "component": "Solid content ( %) of paint",
+          "required_specification": "specify",
+          "mandatory": true
+        },
+        {
+          "component": "Authorized dealership",
+          "required_specification": "Attach certificate",
+          "mandatory": true
+        },
+        {
+          "component": "Quality",
+          "required_specification": "Primium quality of manufacture",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Item\nEpoxy floor Paint 4Ltr Can\nMandatory\nSize\n4 Leter Can\nMandatory\nColour\nGray\nMandatory\nStandered\nISO 9001\nMandatory\nSolid content ( %) of\npaint\nspecify\nMandatory\nAuthorized dealership\nAttach certificate\nMandatory\nQuality\nPrimium quality of manufacture\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S."
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supplying of Painting Items for Samanala Power Station"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "EGL/LC/SPS/NCB/2026-164"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-16 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-23 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-23 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30213300-8"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "EGL. LC. Samanala Power Station Procurement Guildelines (2)"
+  ],
+  "documents": [
+    {
+      "filename": "20260916110517.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: EGL. LC. Samanala Power Station Procurement Guildelines (2) (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

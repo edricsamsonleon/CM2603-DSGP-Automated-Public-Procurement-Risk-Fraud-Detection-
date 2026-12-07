@@ -1,0 +1,371 @@
+{
+  "ocid": "ocds-promise-lk-20260915110334",
+  "id": "20260915110334-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000426"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-P-203390",
+      "name": "Siemen Trading Company",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/P 203390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-93398",
+      "name": "J S Agency",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/93398"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000426",
+    "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+  },
+  "tender": {
+    "id": "20260915110334",
+    "title": "SUPPLY OF ELECTRICAL ITEMS (393)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000426",
+      "name": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-21T14:50:00+05:30",
+      "endDate": "2026-09-28T10:10:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "63A 4P RCCB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 14.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Specifications",
+              "required_specification": "Network frequency 50 Hz [Ue] rated operational voltage 230 V AC 50 Hz Rated breaking and making capacity Idm 1500 A Im 1500 A Rated conditional short-circuit current 10 kA [Ui] rated insulation voltage 250 V [Uimp] rated impulse withstand voltage 6 kV Contact position indicator Yes Control type :Toggle Local signalling Trip indicator ON/OFF indication mounting mode Clip-on Mounting support 35 mm DIN rail 9 mm pitches:8 Height 85 mm Width 72 mm Depth 69 mm 1 Year Warranty (Catalogue Shoud be submitted)",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "3 Phase Phase Faluire Relay(PFR) Measuring Parameter Under Voltage",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Specifications",
+              "required_specification": "Over Voltage, Under Frequency, Over Frequency, Phase Asymmetry, Phase Failure, Phase Sequence Electrical Connection 3Ø-4W Display 3 digits Liquid Crystal Display without backlight Time Ranges Trip Time Delay : 0-99.9 sec, Power ON Delay : 2-99.9 sec, Delay ON Release : 0-99.9sec, Response Time : # 200ms Accuracy Trip Voltage: ±1# of Set Value Output Contact 2 x 1C/O (SPDT) Output Rating NC: 3A@250V AC, NO: 5A@250V AC (Res) Operating Voltage 280 to 520V AC (L-L), 160 to 300V AC (L-N) Size 35mm Mounting Type DIN Rail Mount (1 Year Warranty) (Catalogue Should be Submitted)",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "40A 2P RCCB",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Specifications",
+              "required_specification": "30mA Network frequency 50 Hz [Ue] rated operational voltage 230 V AC 50 Hz Rated breaking and making capacity Idm 1500 A Im 1500 A Rated conditional short- circuit current 10 kA [Ui] rated insulation voltage 250 V [Uimp] rated impulse withstand voltage 6 kV Contact position indicator Yes Control type :Toggle Local signalling Trip indicator ON/OFF indication mounting mode Clip-on Mounting support 35 mm DIN rail 9 mm pitches Height 88 mm Width 72 mm Depth73 mm 1 Year Warranty (Catalogue Shoud be submitted)",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "Screw Type ceiling holder (E27)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 40.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 21,
+          "delivery_location": "No",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "See",
+              "required_specification": "Annex 'A' Picture No.01",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "lots": [
+      {
+        "id": "lot-1234",
+        "title": "Lot 1234"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14524-01-bids",
+        "measure": "bids",
+        "value": 5,
+        "relatedLot": "lot-1234"
+      },
+      {
+        "id": "AW14524-02-bids",
+        "measure": "bids",
+        "value": 2,
+        "relatedLot": "lot-1234"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14524-01",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-P-203390",
+          "name": "Siemen Trading Company"
+        }
+      ],
+      "value": {
+        "amount": 175000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14524",
+        "contract_file_no": "DES/04/2026/100 (393)",
+        "lot_no": "1,2,3,4",
+        "original_currency": "LKR",
+        "original_value": 175000.0,
+        "lkr_column_value": 175000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 4, (1,3, 4) were awarded",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-1234"
+      ]
+    },
+    {
+      "id": "AW14524-02",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-93398",
+          "name": "J S Agency"
+        }
+      ],
+      "value": {
+        "amount": 35000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14524",
+        "contract_file_no": "DES/04/2026/100 (393)",
+        "lot_no": "1,2,3,4",
+        "original_currency": "LKR",
+        "original_value": 35000.0,
+        "lkr_column_value": 35000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Out of items 4, (2) was awarded",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-1234"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "DES/04/2026/100 (393)",
+    "funding": "Local",
+    "opening_date": "2026-09-28T10:10:00+05:30",
+    "invitation_time": "2026-09-21T14:48:41+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-11-16",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-28 at 10:10",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 4,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": true,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.806,
+    "total_award_value_lkr": 210000.0
+  }
+}

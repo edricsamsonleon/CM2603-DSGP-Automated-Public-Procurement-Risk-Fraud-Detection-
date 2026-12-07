@@ -1,0 +1,833 @@
+{
+  "ref_no": "20260831106997",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Transport Division",
+    "title": "RB-4731 MAHINDRA 575 DI - PROCUREMENT OF SPARE PARTS",
+    "quotation_no": "STF/TPT/DP/1148/26",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-31T12:30:00+05:30",
+    "opening_date": "2026-09-10T11:00:00+05:30",
+    "closing_date": "2026-09-10T11:00:00+05:30",
+    "invitation_time": "2026-08-31T12:28:33+05:30",
+    "ref_no": "20260831106997",
+    "dates_original": {
+      "submission_start": "2026-08-31 12:30:00",
+      "opening_date": "2026-09-10 11:00:00",
+      "closing_date": "2026-09-10 11:00:00",
+      "invitation_time": "2026-08-31 12:28:33"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-09",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-10 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Transport Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-09",
+    "submission_deadline": "2026-09-10T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:50:00+05:30",
+  "item_count": 11,
+  "technical_item_count": 11,
+  "annexure_item_count": 11,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "KIN PIN BUSH SET",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "FRONT HUB BEARING INNER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\n\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "FRONT HUB BEARING OUTER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "HUB OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\n\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "TIE ROD BALL JOINT",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "BRACK PRESSER PLEAT COMPLETE",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "BRACK DISC",
+      "cpv_code": "34000000-7",
+      "quantity": 4.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date ofdelivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\n\nWarranty Period\nMinimum 01 Year warranty from the date ofdelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "BONNET BEADING",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "IGNITION SWITCH",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "COMBINATION SWITCH",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\n\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "HEAD LIGHT SWITCH",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Kadawatha",
+      "transportation_services": "YES - STF CAMP GONAHENA",
+      "delivery_location": "Kadawatha",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Submissions with incomplete specifications",
+          "required_specification": "Quotations with incomplete mandatory technical specifications/information shall not be considered for technical evaluation.",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name / Manufacturer / Model / Part No.",
+          "required_specification": "The bidder shall clearly state the actual Brand Name, Manufacturer and Model/Part Number offered. Generic terms such as “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Minimum 01 Year warranty from the date of delivery",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New and Unused",
+          "mandatory": true
+        },
+        {
+          "component": "Stock Availability",
+          "required_specification": "To be clearly stated by the bidder as “In Stock / Available” or “Not in Stock / Available on Order”, together with the expected delivery period.",
+          "mandatory": true
+        },
+        {
+          "component": "vehicle make & model",
+          "required_specification": "mahindra 575 di tractor (4 wheel)",
+          "mandatory": true
+        },
+        {
+          "component": "Vehicle Registration year",
+          "required_specification": "2009",
+          "mandatory": false
+        },
+        {
+          "component": "Engine no",
+          "required_specification": "ENSX1685",
+          "mandatory": false
+        },
+        {
+          "component": "Chassis no",
+          "required_specification": "10VNC116",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Submissions with\nincomplete\nspecifications\nQuotations with incomplete mandatory technical\nspecifications/information shall not be considered\nfor technical evaluation.\nMandatory\nBrand Name /\nManufacturer /\nModel / Part No.\nThe bidder shall clearly state the actual Brand\nName, Manufacturer and Model/Part Number\noffered. Generic terms such as “OEM”, “Original”,\n“Genuine” or country of origin alone shall not be\naccepted as the Brand Name.\nMandatory\nWarranty Period\nMinimum 01 Year warranty from the date of\ndelivery\nMandatory\nCondition\nBrand New and Unused\nMandatory\nStock Availability\nTo be clearly stated by the bidder as “In Stock /\nAvailable” or “Not in Stock / Available on Order”,\ntogether with the expected delivery period.\nMandatory\nvehicle make &\nmodel\nmahindra 575 di tractor (4 wheel)\nMandatory\nVehicle\nRegistration year\n2009\nNon Mandatory\nEngine no\nENSX1685\nNon Mandatory\nChassis no\n10VNC116\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Transport Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "RB-4731 MAHINDRA 575 DI - PROCUREMENT OF SPARE PARTS"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/TPT/DP/1148/26"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-31 12:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-10 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-10 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260831106997.pdf",
+      "role": "main",
+      "page_count": 16,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

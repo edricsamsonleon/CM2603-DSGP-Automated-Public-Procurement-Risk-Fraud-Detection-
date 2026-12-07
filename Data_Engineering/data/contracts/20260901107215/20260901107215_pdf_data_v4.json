@@ -1,0 +1,214 @@
+{
+  "ref_no": "20260901107215",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Department of Management Audit",
+    "title": "Procurement of Clerical Chairs 2026",
+    "quotation_no": "DMA/ADM/07/Proc./Clerical Chairs",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-01T14:00:00+05:30",
+    "opening_date": "2026-09-11T11:15:00+05:30",
+    "closing_date": "2026-09-11T11:00:00+05:30",
+    "invitation_time": "2026-09-01T12:51:04+05:30",
+    "ref_no": "20260901107215",
+    "dates_original": {
+      "submission_start": "2026-09-01 14:00:00",
+      "opening_date": "2026-09-11 11:15:00",
+      "closing_date": "2026-09-11 11:00:00",
+      "invitation_time": "2026-09-01 12:51:04"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Department of Management Audit",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-11",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 0 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-11 at 11:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-11 at 11:15",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Department of Management Audit",
+    "validity_days": 30,
+    "validity_until": "2026-10-11",
+    "submission_deadline": "2026-09-11T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Valid Business Registration Certificate",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Documents to prove five years of Bidder's experience",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "VAT Registration certificate",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "List of institutions to which goods were supplied during the preceding two years",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Brochure of the chair with images",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Warranty Certificate",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:33:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "CLERICAL CHAIRS",
+      "cpv_code": "39100000-3",
+      "quantity": 10.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 01",
+      "transportation_services": "Delivery Required",
+      "delivery_location": "Colombo 01",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "Minimum 1-year manufacture warranty",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Type",
+          "required_specification": "Clerical office chair with medium back",
+          "mandatory": true
+        },
+        {
+          "component": "Seat Material",
+          "required_specification": "High-density molded polyurethane foam mesh upholstery",
+          "mandatory": true
+        },
+        {
+          "component": "Back Rest",
+          "required_specification": "Mid Back - height breathable mesh backrest with lumber support mesh back supporter (Range 20-25 inch)",
+          "mandatory": true
+        },
+        {
+          "component": "Seat Height Adjustment",
+          "required_specification": "Gas lift pneumatic height adjustment (range 15-20 inch)",
+          "mandatory": true
+        },
+        {
+          "component": "Armrest",
+          "required_specification": "Fixed armrest made of polypropylene or padded",
+          "mandatory": true
+        },
+        {
+          "component": "Base",
+          "required_specification": "Heavy duty Nylon or reinforced plastic 5- star base with smooth 360 degree swivel function",
+          "mandatory": true
+        },
+        {
+          "component": "Casters",
+          "required_specification": "Heavy - duty twin - wheel casters suitable for tiled and carpeted floors",
+          "mandatory": true
+        },
+        {
+          "component": "Weight Capacity",
+          "required_specification": "Minimum 100kg",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Black",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 1-year manufacture warranty",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Type\nClerical office chair with medium back\nMandatory\n\nSeat Material\nHigh-density molded polyurethane foam\nmesh upholstery\nMandatory\nBack Rest\nMid Back - height breathable mesh backrest\nwith lumber support mesh back supporter\n(Range 20-25 inch)\nMandatory\nSeat Height\nAdjustment\nGas lift pneumatic height adjustment (range\n15-20 inch)\nMandatory\nArmrest\nFixed armrest made of polypropylene or\npadded\nMandatory\nBase\nHeavy duty Nylon or reinforced plastic 5-\nstar base with smooth 360 degree swivel\nfunction\nMandatory\nCasters\nHeavy - duty twin - wheel casters suitable\nfor tiled and carpeted floors\nMandatory\nWeight Capacity\nMinimum 100kg\nMandatory\nColour\nBlack\nMandatory\nWarranty\nMinimum 1-year manufacture warranty\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Department of Management Audit"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of Clerical Chairs 2026"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DMA/ADM/07/Proc./Clerical Chairs"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-01 14:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 11:15:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39100000-3"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260901107215.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

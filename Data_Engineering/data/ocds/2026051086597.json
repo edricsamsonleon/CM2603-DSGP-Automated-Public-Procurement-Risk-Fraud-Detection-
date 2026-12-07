@@ -1,0 +1,356 @@
+{
+  "ocid": "ocds-promise-lk-2026051086597",
+  "id": "2026051086597-compiled",
+  "date": "2026-11-09T11:35:24+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000848"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA201967",
+      "name": "NGRDMOTORS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA201967"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000848",
+    "name": "Special Task Force- Transport Division"
+  },
+  "tender": {
+    "id": "2026051086597",
+    "title": "DAF-5472 TATA XENON -TATA CAB",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-05-10T13:30:00+05:30",
+      "endDate": "2026-05-18T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "DRAG LINK ARM BALL JOINT L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand Name",
+              "required_specification": "Bidder should Be Provide",
+              "mandatory": true
+            },
+            {
+              "component": "Qulality of spare part",
+              "required_specification": "brand New",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "One Year",
+              "mandatory": true
+            },
+            {
+              "component": "Is this curently in stock",
+              "required_specification": "Bidder should Be Provide",
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model",
+              "required_specification": "Tata Xenon -Tata Cab",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "4973PTC29KTY636915",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "TIE ROD BALL JOINT L/R",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand Name",
+              "required_specification": "Bidder should Be Provide",
+              "mandatory": true
+            },
+            {
+              "component": "Qulality of spare part",
+              "required_specification": "brand New",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "One Year",
+              "mandatory": true
+            },
+            {
+              "component": "Is this curently in stock",
+              "required_specification": "Bidder should Be Provide",
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model",
+              "required_specification": "Tata Xenon -Tata Cab",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "4973PTC29KTY636915",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "STARTOR MOTOR BRUSH HOLDER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand Name",
+              "required_specification": "Bidder should Be Provide",
+              "mandatory": true
+            },
+            {
+              "component": "Qulality of spare part",
+              "required_specification": "brand New",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "One Year",
+              "mandatory": true
+            },
+            {
+              "component": "Is this curently in stock",
+              "required_specification": "Bidder should Be Provide",
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model",
+              "required_specification": "Tata Xenon -Tata Cab",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "4973PTC29KTY636915",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "STARTOR MOTOR BRUSH SET",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand Name",
+              "required_specification": "Bidder should Be Provide",
+              "mandatory": true
+            },
+            {
+              "component": "Qulality of spare part",
+              "required_specification": "brand New",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty Period",
+              "required_specification": "One Year",
+              "mandatory": true
+            },
+            {
+              "component": "Is this curently in stock",
+              "required_specification": "Bidder should Be Provide",
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model",
+              "required_specification": "Tata Xenon -Tata Cab",
+              "mandatory": true
+            },
+            {
+              "component": "Engine no",
+              "required_specification": "4973PTC29KTY636915",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14820-01-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14820-01",
+      "status": "active",
+      "date": "2026-10-27T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA201967",
+          "name": "NGRDMOTORS"
+        }
+      ],
+      "value": {
+        "amount": 34700.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14820",
+        "contract_file_no": "D/TPT/DP/149/26",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 37400.0,
+        "lkr_column_value": 34700.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": "V004837 - NGRDMOTORS",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/TPT/DP/496/2026",
+    "funding": "Local",
+    "opening_date": "2026-05-18T11:00:00+05:30",
+    "invitation_time": "2026-05-10T13:20:48+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-07-17",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-07-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-05-18 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 4,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.896,
+    "total_award_value_lkr": 34700.0
+  }
+}

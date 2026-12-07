@@ -1,0 +1,149 @@
+{
+  "ref_no": "20260929113136",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Defence Headquarters Complex Project - Group I",
+    "title": "Pop Revert Requirement for Block 01 & 02 MVAC Section",
+    "quotation_no": "DHQC/PROC/2026/H/75",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-30T10:00:00+05:30",
+    "opening_date": "2026-10-07T10:00:00+05:30",
+    "closing_date": "2026-10-07T10:00:00+05:30",
+    "invitation_time": "2026-09-30T09:38:05+05:30",
+    "ref_no": "20260929113136",
+    "dates_original": {
+      "submission_start": "2026-09-30 10:00:00",
+      "opening_date": "2026-10-07 10:00:00",
+      "closing_date": "2026-10-07 10:00:00",
+      "invitation_time": "2026-09-30 09:38:05"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2027-01-05",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-07 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Defence Headquarters Complex Project - Group I",
+    "validity_days": 90,
+    "validity_until": "2027-01-05",
+    "submission_deadline": "2026-10-07T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Registration",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Business Registration",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Bid Security Declaration",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T11:55:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "5/32 x 3/4 Aluminuium Pop Rivert",
+      "cpv_code": "44000000-0",
+      "quantity": 5000.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "7",
+      "delivery_location": "7",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Aluminuium Pop Rivert",
+          "required_specification": "5/32 x 3/4",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Aluminuium Pop Rivert\n5/32 x 3/4\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Defence Headquarters Complex Project - Group I"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Pop Revert Requirement for Block 01 & 02 MVAC Section"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DHQC/PROC/2026/H/75"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-30 10:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-07 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-07 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260929113136.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

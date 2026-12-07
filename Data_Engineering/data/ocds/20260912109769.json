@@ -1,0 +1,259 @@
+{
+  "ocid": "ocds-promise-lk-20260912109769",
+  "id": "20260912109769-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000775",
+      "name": "Base Hospital - Wathupitiwala - Admin Division : Western Province",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000775"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV603",
+      "name": "Paperline Trading (PVT)Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV603"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000775",
+    "name": "Base Hospital - Wathupitiwala - Admin Division : Western Province"
+  },
+  "tender": {
+    "id": "20260912109769",
+    "title": "Supply & Delivery of Mosquito Net",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000775",
+      "name": "Base Hospital - Wathupitiwala - Admin Division : Western Province"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-15T10:00:00+05:30",
+      "endDate": "2026-09-28T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "MOSQUITO NET SINGLE BED BLUE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39500000-7",
+          "description": "Textile articles"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Nittambuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Dimensions",
+              "required_specification": "Fits standard single beds (3 ft x 6 ft mattresses)",
+              "mandatory": true
+            },
+            {
+              "component": "Maintenance",
+              "required_specification": "Hand or gentle machine washable, quick-drying fabric",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Frame",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Hanging",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "Blue",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "MOSQUITO NET SINGLE BED PINK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39500000-7",
+          "description": "Textile articles"
+        },
+        "quantity": 7.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Nittambuwa",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Dimensions",
+              "required_specification": "Fits standard single beds (3 ft x 6 ft mattresses)",
+              "mandatory": true
+            },
+            {
+              "component": "Maintenance",
+              "required_specification": "Hand or gentle machine washable, quick-drying fabric",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Frame",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Hanging",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "colour",
+              "required_specification": "Pink",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14730-01-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14730-01",
+      "status": "active",
+      "date": "2026-10-22T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV603",
+          "name": "Paperline Trading (PVT)Ltd"
+        }
+      ],
+      "value": {
+        "amount": 29410.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14730",
+        "contract_file_no": "BHW/AF/P/2026/06/05",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 29410.0,
+        "lkr_column_value": 29410.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "BHW/AF/P/2026/06/05",
+    "funding": "Local",
+    "opening_date": "2026-09-28T10:00:00+05:30",
+    "invitation_time": "2026-09-14T12:42:01+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-11-16",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Non Collusion Affidavit (Should be provideed according to the format attched under other related document ) Yes Annexure-2 ALL ITEM Other factors that will be considered for evaluation are # Factor Proof Document Mandatory 1 Delivery terms - The supplier shall bear all costs and risks associated with the delivery of the goods to Base Hospital, Wathupitiwala No",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "All decisions related to the selection of suppliers,and award rest solely with the Procurement Committee. The committee reserves the right to award the contract to a single supplier or to multiple suppliers, as deemed most advantageous to government No",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-11-16",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-28 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements Annexure-2"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 13.0,
+    "total_award_value_lkr": 29410.0
+  }
+}

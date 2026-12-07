@@ -1,0 +1,246 @@
+{
+  "ref_no": "2026041081684",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "title": "MT SPARES",
+    "quotation_no": "WNA/APO/FO/MT/2026/1387",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-04-12T23:00:00+05:30",
+    "opening_date": "2026-04-28T14:00:00+05:30",
+    "closing_date": "2026-04-28T14:00:00+05:30",
+    "invitation_time": "2026-04-12T13:44:32+05:30",
+    "ref_no": "2026041081684",
+    "dates_original": {
+      "submission_start": "2026-04-12 23:00:00",
+      "opening_date": "2026-04-28 14:00:00",
+      "closing_date": "2026-04-28 14:00:00",
+      "invitation_time": "2026-04-12 13:44:32"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-06-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-04-28 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "validity_days": 45,
+    "validity_until": "2026-06-12",
+    "submission_deadline": "2026-04-28T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT REGISTRATION NO",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "DELIVERY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "COUNTRY OF ORIGIN",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "WARRANTY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "PAYMNET TERMS AS CREDIT",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "VALIDITY PERIOD",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:29:00+05:30",
+  "item_count": 3,
+  "technical_item_count": 3,
+  "annexure_item_count": 3,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "METER SPEEDO CABLE COMPLETE ASSY",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 10,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata SE1613 Truck",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "697 TC 48 AYY 100515",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis No",
+          "required_specification": "MAT 373151 B 1R01644",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata SE1613 Truck\nMandatory\nEngine No\n697 TC 48 AYY 100515\nMandatory\nChassis No\nMAT 373151 B 1R01644\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "SPEEDO METER SENSOR UNIT 12V",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 10,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata SE1613 Truck",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "697 TC 48 AYY 100515",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis No",
+          "required_specification": "MAT 373151 B 1R01644",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata SE1613 Truck\nMandatory\nEngine No\n697 TC 48 AYY 100515\nMandatory\nChassis No\nMAT 373151 B 1R01644\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "AIR METER COMPLETE ASSY",
+      "cpv_code": "50100000-6",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 10,
+      "final_destination": null,
+      "transportation_services": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make/Model",
+          "required_specification": "Tata SE1613 Truck",
+          "mandatory": true
+        },
+        {
+          "component": "Engine No",
+          "required_specification": "697 TC 48 AYY 100515",
+          "mandatory": true
+        },
+        {
+          "component": "Chassis No",
+          "required_specification": "MAT 373151 B 1R01644",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make/Model\nTata SE1613 Truck\nMandatory\nEngine No\n697 TC 48 AYY 100515\nMandatory\nChassis No\nMAT 373151 B 1R01644\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "MT SPARES"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "WNA/APO/FO/MT/2026/1387"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-04-12 23:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-04-28 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-04-28 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "50100000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026041081684.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

@@ -1,0 +1,228 @@
+{
+  "ref_no": "20260811103562",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Faculty of Engineering (Finance Division) - University of Peradeniya",
+    "title": "Purchasing of Single Seater Sofa",
+    "quotation_no": "ENG/DO/2026/17",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-31T16:00:00+05:30",
+    "opening_date": "2026-09-08T14:30:00+05:30",
+    "closing_date": "2026-09-08T14:30:00+05:30",
+    "invitation_time": "2026-08-31T15:32:20+05:30",
+    "ref_no": "20260811103562",
+    "dates_original": {
+      "submission_start": "2026-08-31 16:00:00",
+      "opening_date": "2026-09-08 14:30:00",
+      "closing_date": "2026-09-08 14:30:00",
+      "invitation_time": "2026-08-31 15:32:20"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-07",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-08 at 14:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Faculty of Engineering (Finance Division) - University of Peradeniya",
+    "validity_days": 90,
+    "validity_until": "2026-12-07",
+    "submission_deadline": "2026-09-08T14:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Active letter (if applied)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Covering Letter",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Product Details",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:10:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SINGLE SEATER SOFA",
+      "cpv_code": "39000000-2",
+      "quantity": 12.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Peradeniya",
+      "transportation_services": "Yes, Required",
+      "delivery_location": "Peradeniya",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "2 years comprehensive warranty",
+      "warranty_months": 24,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufactured",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Overall Dimension and Lengths",
+          "required_specification": "740 ± 30mm, Width 830 ± 30mm, Height 920 ± 30mm",
+          "mandatory": true
+        },
+        {
+          "component": "Frame",
+          "required_specification": "Solid Treated Wood",
+          "mandatory": true
+        },
+        {
+          "component": "Armrests Full Wooden Armrests with Smooth polished finished",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Legs",
+          "required_specification": "Soil Wooden Legs",
+          "mandatory": true
+        },
+        {
+          "component": "Seat & brackets",
+          "required_specification": "Cushions with upholstered fabric",
+          "mandatory": true
+        },
+        {
+          "component": "Wood Finish",
+          "required_specification": "Dark brown, smooth polish finish",
+          "mandatory": true
+        },
+        {
+          "component": "Load Capacity",
+          "required_specification": "Minimum 120 kg",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "2 years comprehensive warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Credit Period",
+          "required_specification": "min 30 Days",
+          "mandatory": true
+        },
+        {
+          "component": "Quotation Validity Period",
+          "required_specification": "Min 90 days",
+          "mandatory": true
+        },
+        {
+          "component": "Drawing",
+          "required_specification": "see the attachment",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nPlease Specify\nMandatory\nModel\nPlease Specify\nMandatory\nCountry of Origin\nPlease Specify\nMandatory\nCountry of Manufactured\nPlease Specify\nMandatory\nOverall Dimension and Lengths\n740 ± 30mm, Width 830 ±\n30mm, Height 920 ± 30mm\nMandatory\nFrame\nSolid Treated Wood\nMandatory\nArmrests Full Wooden Armrests\nwith Smooth polished finished\nRequired\nMandatory\nLegs\nSoil Wooden Legs\nMandatory\nSeat & brackets\nCushions with upholstered\nfabric\nMandatory\nWood Finish\nDark brown, smooth polish\nfinish\nMandatory\nLoad Capacity\nMinimum 120 kg\nMandatory\nWarranty\n2 years comprehensive\nwarranty\nMandatory\nCredit Period\nmin 30 Days\nMandatory\nQuotation Validity Period\nMin 90 days\nMandatory\nDrawing\nsee the attachment\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Faculty of Engineering (Finance Division) - University of Peradeniya"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchasing of Single Seater Sofa"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "ENG/DO/2026/17"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-31 16:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-08 14:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-08 14:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39000000-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Drawing"
+  ],
+  "documents": [
+    {
+      "filename": "20260811103562.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Drawing (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

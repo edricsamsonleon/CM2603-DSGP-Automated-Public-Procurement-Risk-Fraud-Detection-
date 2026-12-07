@@ -1,0 +1,178 @@
+{
+  "ocid": "ocds-promise-lk-20260809103216",
+  "id": "20260809103216-compiled",
+  "date": "2026-11-09T11:35:28+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000836",
+      "name": "Sri Lanka Police Supplies Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000836"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-50614",
+      "name": "A & G Traders",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 50614"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000836",
+    "name": "Sri Lanka Police Supplies Division"
+  },
+  "tender": {
+    "id": "20260809103216",
+    "title": "Procurement of 1313Nos.Lanyard (Pc-PS) for sri lanka Police",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000836",
+      "name": "Sri Lanka Police Supplies Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-09T12:00:00+05:30",
+      "endDate": "2026-08-17T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "LANYARD (PC-PS)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "35000000-4",
+          "description": "Security, fire-fighting, police and defence equipment"
+        },
+        "quantity": 1313.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 13",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Lanyard (Pc -PS)",
+              "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 4
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14842-01-bids",
+        "measure": "bids",
+        "value": 4
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14842-01",
+      "status": "active",
+      "date": "2026-10-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-50614",
+          "name": "A & G Traders"
+        }
+      ],
+      "value": {
+        "amount": 492375.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14842",
+        "contract_file_no": "LA/S1/435/2026",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 375.0,
+        "lkr_column_value": 492375.0,
+        "value_flag": "unit_price_in_value_column",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Sample No 349",
+        "beneficial_owners": null,
+        "unit_price": 375.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "LA/S1/435/2026",
+    "funding": "Local",
+    "opening_date": "2026-08-17T14:00:00+05:30",
+    "invitation_time": "2026-08-09T11:56:59+05:30",
+    "validity_days": 49,
+    "validity_until": "2026-10-05",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "01 No Sample Shall be Handed Over to Supplies division, 1st Floor, police headquarters, No 140, Sir Chiththampalam a Garden Mawatha, Colombo 02, Yes Annexure-2 # Factor Proof Document Mandatory 1 sample items Is not required to submitted before the closing at bid, but it should be submitted on or before 1500 hrs on 24.08.2026 to the Supplies Division, 1st Floor, Police Headquarters, No. 141, Chittampalam A. Gardiner Mawatha, Colombo 02, is mandatory. Bids submitted without the required samples shall not be considered for evaluation No",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:Sri Lanka Police Supplies Division",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-05",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-17 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-17 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 375.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 1,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 8.083,
+    "total_award_value_lkr": 492375.0
+  }
+}

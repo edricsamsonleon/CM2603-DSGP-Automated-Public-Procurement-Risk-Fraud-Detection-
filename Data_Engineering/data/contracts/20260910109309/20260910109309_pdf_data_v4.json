@@ -1,0 +1,939 @@
+{
+  "ref_no": "20260910109309",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "title": "PURCHASING SPARES FOR BAJAJ 4 STROKE 175CC THREE WHEEL -UHA 21820 EN-AAMBPH79856 CH- MD2AAAAZZPWH30996 401/MCT/26/279",
+    "quotation_no": "401/MCT/26/279",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-10T15:00:00+05:30",
+    "opening_date": "2026-09-18T08:00:00+05:30",
+    "closing_date": "2026-09-18T08:00:00+05:30",
+    "invitation_time": "2026-09-10T14:56:41+05:30",
+    "ref_no": "20260910109309",
+    "dates_original": {
+      "submission_start": "2026-09-10 15:00:00",
+      "opening_date": "2026-09-18 08:00:00",
+      "closing_date": "2026-09-18 08:00:00",
+      "invitation_time": "2026-09-10 14:56:41"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-17",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-18 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "validity_days": 60,
+    "validity_until": "2026-11-17",
+    "submission_deadline": "2026-09-18T08:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T12:21:00+05:30",
+  "item_count": 32,
+  "technical_item_count": 32,
+  "annexure_item_count": 32,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "ROD KIT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ROD KIT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "ROD KIT (ACCORDING TO THE\nSAMPLE AND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "CRANK BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CRANK BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CRANK BEARING (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "CRANK PLAY WASHER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CRANK PLAY WASHER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CRANK PLAY WASHER (ACCORDING\nTO THE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "MAINE SHAFT BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAINE SHAFT BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "MAINE SHAFT BEARING (ACCORDING\nTO THE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "MAINE SHAFT PLAY WASHER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAINE SHAFT PLAY WASHER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "MAINE SHAFT PLAY WASHER\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "CLUTCH SHAFT BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CLUTCH SHAFT BEARING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CLUTCH SHAFT BEARING\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "TIMING CHAIN (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "TIMING CHAIN (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "TIMING CHAIN (ACCORDING TO THE\nSAMPLE AND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "TIMING CHAIN GUARD (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "TIMING CHAIN GUARD (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "TIMING CHAIN GUARD (ACCORDING\nTO THE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "TIMING CHAIN ADJUSTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "TIMING CHAIN ADJUSTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "TIMING CHAIN ADJUSTER\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "VALVE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "VALVE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "VALVE (ACCORDING TO THE SAMPLE\nAND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "VALVE OIL SEAL (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "VALVE OIL SEAL (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "VALVE OIL SEAL (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "OIL SEAL KIT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "OIL SEAL KIT (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "OIL SEAL KIT (ACCORDING TO THE\nSAMPLE AND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "STD RING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "STD RING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "STD RING SET (ACCORDING TO THE\nSAMPLE AND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "BORE FEATHER SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BORE FEATHER SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "BORE FEATHER SET (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "CLUTCH PLATE SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CLUTCH PLATE SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CLUTCH PLATE SET (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "PRESSURE PLATE SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PRESSURE PLATE SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "PRESSURE PLATE SET (ACCORDING\nTO THE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "CLUTCH WARM WITH HOLDER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "CLUTCH WARM WITH HOLDER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "CLUTCH WARM WITH HOLDER\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "GEAR UNIVERSEL (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "GEAR UNIVERSEL (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "GEAR UNIVERSEL (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "GEAR SELECTOR (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "GEAR SELECTOR (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "GEAR SELECTOR (ACCORDING TO THE\nSAMPLE AND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "COUPLING RUBBER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 6.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "COUPLING RUBBER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "COUPLING RUBBER (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "DIFFERENTIAL COUPLING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "DIFFERENTIAL COUPLING (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "DIFFERENTIAL COUPLING\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "ENGINE COOLING COWLING SET (ACCORDING TO THE SAMPLE AND 6MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ENGINE COOLING COWLING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "ENGINE COOLING COWLING SET\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 23,
+      "item_name": "ENGINE BOLT SET(ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ENGINE BOLT SET(ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "ENGINE BOLT SET(ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 24,
+      "item_name": "OIL PUMP (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "OIL PUMP (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "OIL PUMP (ACCORDING TO THE\nSAMPLE AND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 25,
+      "item_name": "ENGINE O RING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "ENGINE O RING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "ENGINE O RING SET (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 26,
+      "item_name": "OVER HOLE PACKING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "OVER HOLE PACKING SET (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "OVER HOLE PACKING SET\n(ACCORDING TO THE SAMPLE AND 6\nMONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 27,
+      "item_name": "PETROL HOSE METER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.5,
+      "unit": "METER",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PETROL HOSE METER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "PETROL HOSE METER (ACCORDING\nTO THE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 28,
+      "item_name": "PETROL FILTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "PETROL FILTER (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "PETROL FILTER (ACCORDING TO THE\nSAMPLE AND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 29,
+      "item_name": "DOOR LOCK PLATE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "DOOR LOCK PLATE (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "DOOR LOCK PLATE (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 30,
+      "item_name": "SIDE MIRROR (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "SIDE MIRROR (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "SIDE MIRROR (ACCORDING TO THE\nSAMPLE AND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 31,
+      "item_name": "12V HORN (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "12V HORN (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "12V HORN (ACCORDING TO THE\nSAMPLE AND 6 MONTH WARRANTY)\nNon Mandatory"
+    },
+    {
+      "item_no": 32,
+      "item_name": "NEUTRAL SWITCH (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "NEUTRAL SWITCH (ACCORDING TO THE SAMPLE AND 6 MONTH WARRANTY)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "NEUTRAL SWITCH (ACCORDING TO\nTHE SAMPLE AND 6 MONTH\nWARRANTY)\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PURCHASING SPARES FOR BAJAJ 4 STROKE 175CC THREE WHEEL -UHA 21820 EN-AAMBPH79856 CH-MD2AAAAZZPWH30996 401/MCT/26/279"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "401/MCT/26/279"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-10 15:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-18 08:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-18 08:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260910109309.pdf",
+      "role": "main",
+      "page_count": 28,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

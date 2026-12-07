@@ -1,0 +1,288 @@
+{
+  "ocid": "ocds-promise-lk-20260903107744",
+  "id": "20260903107744-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000848"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00241630",
+      "name": "COLOMBO CAPITAL AUTOMOBILES (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00241630"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000848",
+    "name": "Special Task Force- Transport Division"
+  },
+  "tender": {
+    "id": "20260903107744",
+    "title": "65-3403 LAND ROVER TDI 110 - PROCUREMENT OF SPARE PARTS",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000848",
+      "name": "Special Task Force- Transport Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-03T14:00:00+05:30",
+      "endDate": "2026-09-14T11:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "CLUTCH MASTER PUMP",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Incomplete Specifications",
+              "required_specification": "Quotations with incomplete mandatory technical information shall not be considered for technical evaluation.",
+              "mandatory": true
+            },
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Part Description",
+              "required_specification": "Clutch Master Cylinder / Clutch Master Pump suitable for Land Rover Defender TDI Jeep.",
+              "mandatory": true
+            },
+            {
+              "component": "Vehicle Compatibility",
+              "required_specification": "Shall be fully compatible with the specified vehicle and clutch hydraulic system. Bidder shall confirm correct fitment using vehicle details.",
+              "mandatory": true
+            },
+            {
+              "component": "Vehicle Make & Model",
+              "required_specification": "Land Rover Defender TDI Jeep – 1999",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No.",
+              "required_specification": "16L65537B",
+              "mandatory": false
+            },
+            {
+              "component": "Chassis No.",
+              "required_specification": "SALLDHAF7WA141339",
+              "mandatory": false
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "WIPER WHEEL BOX",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Incomplete Specifications",
+              "required_specification": "Quotations with incomplete mandatory technical information shall not be considered for technical evaluation.",
+              "mandatory": true
+            },
+            {
+              "component": "Brand / Manufacturer / Part No.",
+              "required_specification": "Actual Brand Name, Manufacturer and Part Number shall be clearly stated. “OEM”, “Original”, “Genuine” or country of origin alone shall not be accepted as the Brand Name.",
+              "mandatory": true
+            },
+            {
+              "component": "Part Description",
+              "required_specification": "Windscreen Wiper Wheel Box suitable for Land Rover Defender TDI Jeep.",
+              "mandatory": true
+            },
+            {
+              "component": "Vehicle Compatibility",
+              "required_specification": "Shall be fully compatible with the specified vehicle's windscreen wiper linkage/mechanism. Bidder shall confirm correct fitment.",
+              "mandatory": true
+            },
+            {
+              "component": "Vehicle Make & Model",
+              "required_specification": "Land Rover Defender TDI Jeep – 1999",
+              "mandatory": true
+            },
+            {
+              "component": "Product Identification",
+              "required_specification": "Where technically applicable, the product shall bear permanent Brand Name, Manufacturer's Mark, Part Number or other traceable identification on the product itself. Packaging identification alone shall not be sufficient.",
+              "mandatory": true
+            },
+            {
+              "component": "Condition",
+              "required_specification": "Brand New and Unused. Reconditioned, refurbished or used parts shall not be accepted.",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 01 Year from the date of delivery/acceptance against manufacturing defects.",
+              "mandatory": true
+            },
+            {
+              "component": "Stock Availability",
+              "required_specification": "To be stated as “In Stock / Available” or “Not in Stock / Available on Order”, together with expected delivery period.",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14087-01-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14087-01",
+      "status": "active",
+      "date": "2026-09-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00241630",
+          "name": "COLOMBO CAPITAL AUTOMOBILES (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 46500.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14087",
+        "contract_file_no": "D/TPT/DP/311/26",
+        "lot_no": "items",
+        "original_currency": "LKR",
+        "original_value": 46500.0,
+        "lkr_column_value": 46500.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V005901 - COLOMBO CAPITAL AUTOMOBILES (PVT) LTD",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/TPT/DP/1161/26",
+    "funding": "Local",
+    "opening_date": "2026-09-14T11:00:00+05:30",
+    "invitation_time": "2026-09-03T13:59:53+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-13",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-13",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-14 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 10.875,
+    "total_award_value_lkr": 46500.0
+  }
+}

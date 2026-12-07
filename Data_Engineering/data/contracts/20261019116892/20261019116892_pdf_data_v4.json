@@ -1,0 +1,149 @@
+{
+  "ref_no": "20261019116892",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Hospital - Kandy",
+    "title": "21050101 Forceps for Stent Removal, size 3Fr, 70 cm approx. length for use with flexible cystoscope.",
+    "quotation_no": "LP-LKY0001008-1144-2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-10-19T10:30:00+05:30",
+    "opening_date": "2026-10-27T10:30:00+05:30",
+    "closing_date": "2026-10-27T10:30:00+05:30",
+    "invitation_time": "2026-10-19T10:12:41+05:30",
+    "ref_no": "20261019116892",
+    "dates_original": {
+      "submission_start": "2026-10-19 10:30:00",
+      "opening_date": "2026-10-27 10:30:00",
+      "closing_date": "2026-10-27 10:30:00",
+      "invitation_time": "2026-10-19 10:12:41"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Hospital - Kandy",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-26",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 0 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-10-27 at 10:30",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 10-27 at 10:30",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Hospital - Kandy",
+    "validity_days": 60,
+    "validity_until": "2026-12-26",
+    "submission_deadline": "2026-10-27T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T12:23:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "21050101 FORCEPS FOR STENT REMOVAL, SIZE 3FR, 70 CM APPROX. LENGTH FOR USE WITH FLEXIBLE CYSTOSCOPE.",
+      "cpv_code": "33500000-0",
+      "quantity": 2.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": "Kandy",
+      "transportation_services": "yes",
+      "delivery_location": "Kandy",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "21050101 Forceps for Stent Removal, size 3Fr, 70 cm approx. length for use with flexible cystoscope.",
+          "required_specification": "Only suppliers registered with the Medical Supplies Division (MSD) Swastha System are eligible to submit quotations for this tender. Please note that registration with the MSD Swastha System is a mandatory requirement for participation in this tender",
+          "mandatory": true
+        },
+        {
+          "component": "21050101 Forceps for Stent Removal, size 3Fr, 70 cm approx. length for use with flexible cystoscope.",
+          "required_specification": "Valid NMRA Registration Certificate",
+          "mandatory": true
+        },
+        {
+          "component": "21050101 Forceps for Stent Removal, size 3Fr, 70 cm approx. length for use with flexible cystoscope.",
+          "required_specification": "Forceps for Stent Removal, size 3Fr, 70 cm approx. length for use with flexible cystoscope, double action jaws",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "21050101 Forceps for\nStent Removal, size 3Fr,\n70 cm approx. length for\nuse with flexible\ncystoscope.\nOnly suppliers registered with the Medical\nSupplies Division (MSD) Swastha System\nare eligible to submit quotations for this\ntender. Please note that registration with the\nMSD Swastha System is a mandatory\nrequirement for participation in this tender\nMandatory\n\n21050101 Forceps for\nStent Removal, size 3Fr,\n70 cm approx. length for\nuse with flexible\ncystoscope.\nValid NMRA Registration Certificate\nMandatory\n21050101 Forceps for\nStent Removal, size 3Fr,\n70 cm approx. length for\nuse with flexible\ncystoscope.\nForceps for Stent Removal, size 3Fr, 70 cm\napprox. length for use with flexible\ncystoscope, double action jaws\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Hospital - Kandy"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "21050101 Forceps for Stent Removal, size 3Fr, 70 cm approx. length for use with flexible cystoscope."
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LP-LKY0001008-1144-2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-19 10:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-27 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-27 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "33500000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20261019116892.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

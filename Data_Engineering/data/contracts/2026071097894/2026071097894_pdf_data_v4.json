@@ -1,0 +1,168 @@
+{
+  "ref_no": "2026071097894",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Police Supplies Division",
+    "title": "Procurement of 01 no. 55\" Smart Tv for Sri lanka Police (IP/S1/ Mess at Habaraduwa)",
+    "quotation_no": "LA/S1/371/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-10T10:15:00+05:30",
+    "opening_date": "2026-07-17T14:00:00+05:30",
+    "closing_date": "2026-07-17T14:00:00+05:30",
+    "invitation_time": "2026-07-10T10:01:49+05:30",
+    "ref_no": "2026071097894",
+    "dates_original": {
+      "submission_start": "2026-07-10 10:15:00",
+      "opening_date": "2026-07-17 14:00:00",
+      "closing_date": "2026-07-17 14:00:00",
+      "invitation_time": "2026-07-10 10:01:49"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Sri Lanka Police Supplies Division",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-09-04",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-07-17 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 07-17 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Police Supplies Division",
+    "validity_days": 49,
+    "validity_until": "2026-09-04",
+    "submission_deadline": "2026-07-17T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "TECHNICAL BROACHERS",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:18:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "55\" LED SMART TV",
+      "cpv_code": "32000000-3",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 13",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 13",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make",
+          "required_specification": "To be Specified by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "To be Specified by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Year of Manufacture",
+          "required_specification": "To be Specified by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin & Manufacture",
+          "required_specification": "To be Specified by the bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Period",
+          "required_specification": "Two Year Minimum",
+          "mandatory": true
+        },
+        {
+          "component": "Construction",
+          "required_specification": "1. Power Source : AC 100-240 Volts 50Hz 2.Connectivity: Video input ,USB, HDMI, RF connection inputs, AV Inputs, HDM/HDCP Inputs 3.System : PAL /NTSC Re-set able switch 4.Audio Output Power : 10W - 30W 5. Other Audio Features : Clear Voice, 1 Way, 2 Speaker 6.Resolution : 1920 X 1080 or Better 7.TV type : 55\" UHD Smart TV The bidder should provide the technical Literatures and Broachers",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make\nTo be Specified by the bidder\nMandatory\nModel\nTo be Specified by the bidder\nMandatory\nYear of\nManufacture\nTo be Specified by the bidder\nMandatory\nCountry of\nOrigin &\nManufacture\nTo be Specified by the bidder\nMandatory\nWarranty\nPeriod\nTwo Year Minimum\nMandatory\n\nConstruction\n1. Power Source : AC 100-240 Volts 50Hz\n2.Connectivity: Video input ,USB, HDMI, RF\nconnection inputs, AV Inputs, HDM/HDCP Inputs\n3.System : PAL /NTSC Re-set able switch 4.Audio\nOutput Power : 10W - 30W 5. Other Audio Features :\nClear Voice, 1 Way, 2 Speaker 6.Resolution : 1920 X\n1080 or Better 7.TV type : 55\" UHD Smart TV The\nbidder should provide the technical Literatures and\nBroachers\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Police Supplies Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of 01 no. 55\" Smart Tv for Sri lanka Police (IP/S1/ Mess at Habaraduwa)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LA/S1/371/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-10 10:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-17 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-17 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "32000000-3"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026071097894.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

@@ -1,0 +1,209 @@
+{
+  "ocid": "ocds-promise-lk-20260730101517",
+  "id": "20260730101517-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000484",
+      "name": "Sri Lanka Army - directorate of sport",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000484"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-CPC-KDS-2-3-90",
+      "name": "Manahara Arts & Engravers",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "CPC/KDS 2/3/90"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000484",
+    "name": "Sri Lanka Army - directorate of sport"
+  },
+  "tender": {
+    "id": "20260730101517",
+    "title": "Purchasing of Inter Regtl Medals for Sports Ctees 2nd Stage 2026",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000484",
+      "name": "Sri Lanka Army - directorate of sport"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-30T11:15:00+05:30",
+      "endDate": "2026-08-08T12:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "NORMAL MEDALS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "37000000-8",
+          "description": "Musical instruments, sport goods, games, toys, handicraft, art materials and accessories"
+        },
+        "quantity": 1514.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Fully described component description and approved specification requirement chart attached with the other related document to this bid calling.",
+              "required_specification": "Supplier should download the document from other related document sector.",
+              "mandatory": true
+            },
+            {
+              "component": "supplier should fill the specification form attach to this other document sector and upload with supplier documents and Must read conditions before uploading the documents.",
+              "required_specification": "re-upload the duly filled specification form",
+              "mandatory": true
+            },
+            {
+              "component": "supplier should provide samples to the Technical evaluation committee as they request.",
+              "required_specification": "sample providing- handling over /taking over letter",
+              "mandatory": true
+            },
+            {
+              "component": "Supplier should download the Conditions of contract document from other related document sector and prepare the requested documents according to the instructions given",
+              "required_specification": "Supplier should download the Conditions of contract document from other related document sector and prepare the requested documents according to the instructions given",
+              "mandatory": true
+            },
+            {
+              "component": "supplier should mentioned their payment conditions. If not general method will continue.",
+              "required_specification": "payment condition letter",
+              "mandatory": true
+            },
+            {
+              "component": "Bid bond should be submitted by the supplier for the name of director sports - sri lanka army for the period of 6 month orders value 2 million and above.",
+              "required_specification": "Bid bond if rquired ( Orders above 2 milllion)",
+              "mandatory": true
+            },
+            {
+              "component": "Supplier should read the conditions and signed the bond if order value more than 5 lakhs and above.",
+              "required_specification": "Agreement form ( orders above Rs 500000.00)",
+              "mandatory": true
+            },
+            {
+              "component": "Performance bond should be submitted by the supplier for the name of director sports - sri lanka army for the period of 6 month orders value 2 million and above.",
+              "required_specification": "performance bond should be submitted from reputed commercial bank in sri lanka",
+              "mandatory": true
+            },
+            {
+              "component": "Technical Broucher of the Items if Available",
+              "required_specification": "Technical Broucher",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 2
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14103-01-bids",
+        "measure": "bids",
+        "value": 2
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14103-01",
+      "status": "active",
+      "date": "2026-10-01T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-CPC-KDS-2-3-90",
+          "name": "Manahara Arts & Engravers"
+        }
+      ],
+      "value": {
+        "amount": 1324750.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14103",
+        "contract_file_no": "dsport/proc/02/04/2026 (54)",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 0.0,
+        "lkr_column_value": 1324750.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V000806 - Manahara Arts & Engravers",
+        "remarks": "Normal Medals",
+        "beneficial_owners": null,
+        "unit_price": 875.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "D sport/proc/02/04/2026 (54) Purchasing of Inter Regtl Medals for Sports Ctees 2nd Stage 2026",
+    "funding": "Local",
+    "opening_date": "2026-08-08T12:00:00+05:30",
+    "invitation_time": "2026-07-30T11:11:30+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-06",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-06",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-08 at 12:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 875.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 9.031,
+    "total_award_value_lkr": 1324750.0
+  }
+}

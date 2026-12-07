@@ -1,0 +1,220 @@
+{
+  "ref_no": "2026071598929",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Institute of Textile & Apparel",
+    "title": "Purchasing of Network Switches",
+    "quotation_no": "SLITA/PRO/CA/NS/01/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-13T14:00:00+05:30",
+    "opening_date": "2026-08-24T14:00:00+05:30",
+    "closing_date": "2026-08-24T14:00:00+05:30",
+    "invitation_time": "2026-08-13T09:02:41+05:30",
+    "ref_no": "2026071598929",
+    "dates_original": {
+      "submission_start": "2026-08-13 14:00:00",
+      "opening_date": "2026-08-24 14:00:00",
+      "closing_date": "2026-08-24 14:00:00",
+      "invitation_time": "2026-08-13 09:02:41"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-24 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Institute of Textile & Apparel",
+    "validity_days": 49,
+    "validity_until": "2026-10-12",
+    "submission_deadline": "2026-08-24T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:41:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Supplying & Delivery of Network Switch",
+      "cpv_code": "32420000-3",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "Need to Deliver",
+      "delivery_location": "Need to Deliver",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum 3-year manufacturer warranty",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Ports",
+          "required_specification": "24 RJ-45 connectors for 10/100/1000 Mbps",
+          "mandatory": true
+        },
+        {
+          "component": "Expansion",
+          "required_specification": "4 shared Gigabit SFP slots",
+          "mandatory": true
+        },
+        {
+          "component": "Switching Capacity",
+          "required_specification": "Up to 48 Gbps, nonblocking",
+          "mandatory": true
+        },
+        {
+          "component": "Forwarding Rate",
+          "required_specification": "Up to 35.7 mpps (64-byte packets)",
+          "mandatory": true
+        },
+        {
+          "component": "Stacking",
+          "required_specification": "Up to 8 units in a stack (192 ports)",
+          "mandatory": true
+        },
+        {
+          "component": "MAC Table Size",
+          "required_specification": "8,000 addresses",
+          "mandatory": true
+        },
+        {
+          "component": "VLANs",
+          "required_specification": "256 active VLANs (4096 range); 802.1Q tag-based",
+          "mandatory": true
+        },
+        {
+          "component": "Layer 3",
+          "required_specification": "Static routing; 128 static routes; IPv4/IPv6 support",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "100–240V AC, 50–60Hz; includes redundant power supply connector",
+          "mandatory": true
+        },
+        {
+          "component": "Dimensions",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Weight",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 3-year manufacturer warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand new",
+          "mandatory": true
+        },
+        {
+          "component": "Price",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Model Number",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name",
+          "required_specification": "Should be mentioned",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Ports\n24 RJ-45 connectors for 10/100/1000\nMbps\nMandatory\nExpansion\n4 shared Gigabit SFP slots\nMandatory\nSwitching Capacity\nUp to 48 Gbps, nonblocking\nMandatory\nForwarding Rate\nUp to 35.7 mpps (64-byte packets)\nMandatory\nStacking\nUp to 8 units in a stack (192 ports)\nMandatory\nMAC Table Size\n8,000 addresses\nMandatory\nVLANs\n256 active VLANs (4096 range);\n802.1Q tag-based\nMandatory\nLayer 3\nStatic routing; 128 static routes;\nIPv4/IPv6 support\nMandatory\nPower\n100–240V AC, 50–60Hz; includes\nredundant power supply connector\nMandatory\nDimensions\nShould be mentioned\nMandatory\nWeight\nShould be mentioned\nMandatory\nWarranty\nMinimum 3-year manufacturer warranty\nMandatory\nCondition\nBrand new\nMandatory\nPrice\nShould be mentioned\nMandatory\nModel Number\nShould be mentioned\nMandatory\nCountry of Origin\nShould be mentioned\nMandatory\nBrand Name\nShould be mentioned\nMandatory\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Institute of Textile & Apparel"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchasing of Network Switches"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "SLITA/PRO/CA/NS/01/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-13 14:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "32420000-3"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026071598929.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Item 1: 1 empty specification row(s) in the PDF (flag only, no text)"
+  ],
+  "needs_review": false
+}

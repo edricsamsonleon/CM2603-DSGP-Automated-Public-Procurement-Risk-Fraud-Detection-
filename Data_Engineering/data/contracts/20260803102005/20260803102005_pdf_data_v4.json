@@ -1,0 +1,250 @@
+{
+  "ref_no": "20260803102005",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board",
+    "title": "Supply & Delivery of Meter Repairing Materials- HS/Q/2026/331",
+    "quotation_no": "HS/Q/2026/331",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-03T17:30:00+05:30",
+    "opening_date": "2026-08-12T14:00:00+05:30",
+    "closing_date": "2026-08-12T14:00:00+05:30",
+    "invitation_time": "2026-08-03T17:24:40+05:30",
+    "ref_no": "20260803102005",
+    "dates_original": {
+      "submission_start": "2026-08-03 17:30:00",
+      "opening_date": "2026-08-12 14:00:00",
+      "closing_date": "2026-08-12 14:00:00",
+      "invitation_time": "2026-08-03 17:24:40"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-10",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-12 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-12 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board",
+    "validity_days": 90,
+    "validity_until": "2026-11-10",
+    "submission_deadline": "2026-08-12T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Bond to the value of Rs.21,000/= valid for a period of 90 days from the date of closing the quotation(The bid bond details are upload in the other related document)",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs. 13,700.00 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Sample should be submitted along with the quotation and will be returned after the finalization of the quotation if not submitted will be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "General Conditions & Specification & Sketch attached other related document.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:58:00+05:30",
+  "item_count": 3,
+  "technical_item_count": 3,
+  "annexure_item_count": 3,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY & DELIVERY OF METER REPAIRING MATERIALS(PLASTIC END CAP)- HS/Q/2026/331",
+      "cpv_code": "44000000-0",
+      "quantity": 20000.0,
+      "unit": "nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "yes",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Internal Diameter ID",
+          "required_specification": "27mm",
+          "mandatory": true
+        },
+        {
+          "component": "Height",
+          "required_specification": "12.5 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Outer Diameter OD",
+          "required_specification": "28mm",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Internal Diameter ID\n27mm\nMandatory\nHeight\n12.5 mm\nMandatory\nOuter Diameter OD\n28mm\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "SUPPLY & DELIVERY OF METER REPAIRING MATERIALS(SEALING LEAD)- HS/Q/2026/331",
+      "cpv_code": "44000000-0",
+      "quantity": 200.0,
+      "unit": "Kilogram",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "yes",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Diameter",
+          "required_specification": "13.5mm",
+          "mandatory": true
+        },
+        {
+          "component": "Thickness",
+          "required_specification": "6.5mm",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Lead",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Diameter\n13.5mm\nMandatory\nThickness\n6.5mm\nMandatory\nMaterial\nLead\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "SUPPLY & DELIVERY OF METER REPAIRING MATERIALS(SEALING WIRE)- HS/Q/2026/331",
+      "cpv_code": "44000000-0",
+      "quantity": 100.0,
+      "unit": "Roll",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "yes",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Material",
+          "required_specification": "Copper",
+          "mandatory": true
+        },
+        {
+          "component": "Diameter",
+          "required_specification": "1.3mm",
+          "mandatory": true
+        },
+        {
+          "component": "Properties",
+          "required_specification": "Double Wire",
+          "mandatory": true
+        },
+        {
+          "component": "Weight Of Each Roll",
+          "required_specification": "250g",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Material\nCopper\nMandatory\nDiameter\n1.3mm\nMandatory\nProperties\nDouble Wire\nMandatory\nWeight Of Each Roll\n250g\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Supply & Delivery of Meter Repairing Materials- HS/Q/2026/331"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "HS/Q/2026/331"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-03 17:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-12 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-12 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Supply & Delivery of Meter Repairing Materials- HS/Q/2026/331"
+  ],
+  "documents": [
+    {
+      "filename": "20260803102005.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Supply & Delivery of Meter Repairing Materials- HS/Q/2026/331 (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

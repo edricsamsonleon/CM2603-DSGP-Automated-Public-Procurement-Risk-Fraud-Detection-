@@ -1,0 +1,334 @@
+{
+  "ref_no": "20261008114969",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "District Secretariat, Gampaha",
+    "title": "Desktop Computers",
+    "quotation_no": "GAM/DIST/4/18/11",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-10-08T13:30:00+05:30",
+    "opening_date": "2026-10-15T14:30:00+05:30",
+    "closing_date": "2026-10-15T14:30:00+05:30",
+    "invitation_time": "2026-10-08T13:25:22+05:30",
+    "ref_no": "20261008114969",
+    "dates_original": {
+      "submission_start": "2026-10-08 13:30:00",
+      "opening_date": "2026-10-15 14:30:00",
+      "closing_date": "2026-10-15 14:30:00",
+      "invitation_time": "2026-10-08 13:25:22"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:District Secretariat, Gampaha",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-14",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 12 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-10-15 at 14:30",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 10-15 at 14:30",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "District Secretariat, Gampaha",
+    "validity_days": 60,
+    "validity_until": "2026-12-14",
+    "submission_deadline": "2026-10-15T14:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:08:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "DESKTOP COMPUTER",
+      "cpv_code": "30213300-8",
+      "quantity": 14.0,
+      "unit": "Computer",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": "Gampaha",
+      "transportation_services": null,
+      "delivery_location": "Gampaha",
+      "delivery_location_source": "final_destination",
+      "brand": "Specify",
+      "warranty_text": "3 Years Comprehensive onsite manufacturer authorized warranty (Bidders shall have attached a letter from the computer manufacturer showing that the proposed computers are given a comprehensive warranty for Three (03) years from the date of the installation)",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Brand Name",
+          "required_specification": "Specify (Should be an internationally well reputed brand)",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Model Year",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Processor",
+          "required_specification": "Intel® Core i7 Processor ,12th Generation",
+          "mandatory": true
+        },
+        {
+          "component": "Processor- Frequency",
+          "required_specification": "up to 4.8 GHz higher",
+          "mandatory": true
+        },
+        {
+          "component": "Processor-Cache",
+          "required_specification": "12 MB Cache",
+          "mandatory": true
+        },
+        {
+          "component": "Operating System",
+          "required_specification": "Microsoft Windows 11 Professional 64-bit",
+          "mandatory": true
+        },
+        {
+          "component": "Graphics",
+          "required_specification": "Intel® UHD Graphics",
+          "mandatory": true
+        },
+        {
+          "component": "System board / Mother board",
+          "required_specification": "Should be the same quoted model & brand printed on board",
+          "mandatory": true
+        },
+        {
+          "component": "Memory",
+          "required_specification": "8GB (1 x 8GB)",
+          "mandatory": true
+        },
+        {
+          "component": "Memory type",
+          "required_specification": "DDR5 DIMM",
+          "mandatory": true
+        },
+        {
+          "component": "Maximum Memory Capacity",
+          "required_specification": "64 GB",
+          "mandatory": true
+        },
+        {
+          "component": "Hard Disk Capacity",
+          "required_specification": "1TB M.2 2280 NVMe™ PCIe® 4.0 SSD",
+          "mandatory": true
+        },
+        {
+          "component": "Optical drive",
+          "required_specification": "Internal DVD writer 8X",
+          "mandatory": true
+        },
+        {
+          "component": "Wireless & Bluetooth",
+          "required_specification": "Wi-Fi 6E(802.11ax) (Dual band) 2*2 + Bluetooth® 5.3 Wireless Card",
+          "mandatory": true
+        },
+        {
+          "component": "Network adapter",
+          "required_specification": "10/100/1000 Mbps",
+          "mandatory": true
+        },
+        {
+          "component": "Front IO Ports",
+          "required_specification": "1x 3.5mm combo audio jack and 1x USB 3.2 Gen 2 Type-C and 2x USB 3.2 Gen 2 Type-A and 1x 2 in 1 card reader SD / MMC and 1x Smart card reader",
+          "mandatory": true
+        },
+        {
+          "component": "Rear IO Ports",
+          "required_specification": "1x RJ45 Gigabit Ethernet and 1x HDMI 1.4 and 1x DisplayPort 1.4 and 1x 7.1 channel audio (3 ports) and 1x Kensington lock and 4x USB 2.0 Type-A",
+          "mandatory": true
+        },
+        {
+          "component": "Expansion Slot (includes used)",
+          "required_specification": "2x M.2 2280 connector for storage and 1x M.2 connector for Wi-Fi and 2x DDR5 U-DIMM slot",
+          "mandatory": true
+        },
+        {
+          "component": "Audio",
+          "required_specification": "High Definition 7.1 Channel Audio",
+          "mandatory": true
+        },
+        {
+          "component": "Security",
+          "required_specification": "HDD User Password Protection and Security and Kensington Security Slot™ (7x 3mm) and Trusted Platform Module (Firmware TPM)",
+          "mandatory": true
+        },
+        {
+          "component": "Power Supply",
+          "required_specification": "180W power supply 80+",
+          "mandatory": true
+        },
+        {
+          "component": "Regulatory and Environmental Compliance",
+          "required_specification": "ENERGY STAR certified (Issued by internationally authorized body) and Military Grade Certificate should be provided",
+          "mandatory": true
+        },
+        {
+          "component": "Monitor",
+          "required_specification": "21” IPS or above with same brand and Aspect Ratio: 16:9 and Backlight Type: LED and Resolution:1920X1080 and Brightness (Typ.): 250cd/m2 and I/O ports: HDMIx1, VGAx1",
+          "mandatory": true
+        },
+        {
+          "component": "Mouse",
+          "required_specification": "2 or 3 buttons with scroll wheel optical mouse (Wired) - Same brand",
+          "mandatory": true
+        },
+        {
+          "component": "Keyboard",
+          "required_specification": "Wired keyboard - Same brand",
+          "mandatory": true
+        },
+        {
+          "component": "Other installed OS",
+          "required_specification": "Microsoft Office Home & Business 2024",
+          "mandatory": true
+        },
+        {
+          "component": "UPS",
+          "required_specification": "650VA 3 Years Warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Virus Guard",
+          "required_specification": "3 Years",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "3 Years Comprehensive onsite manufacturer authorized warranty (Bidders shall have attached a letter from the computer manufacturer showing that the proposed computers are given a comprehensive warranty for Three (03) years from the date of the installation)",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Agreement",
+          "required_specification": "Attend 1/2 hour and suitable replacement should be provided if repairing time for any breakdown period exceeds 1 hours during warranty.",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacture Authorization Certificates",
+          "required_specification": "Manufacture Authorization Certificate should be submitted as this bid document. The respective Manufacture Authorization certificate must be particularly submitted only for this purpose.",
+          "mandatory": true
+        },
+        {
+          "component": "Company Profile",
+          "required_specification": "Letter should be provided",
+          "mandatory": true
+        },
+        {
+          "component": "Vat Registration",
+          "required_specification": "Vat Registration Document & Audit Finical reports of the past 3 years should be attached",
+          "mandatory": true
+        },
+        {
+          "component": "Business Registration",
+          "required_specification": "Document should be provided",
+          "mandatory": true
+        },
+        {
+          "component": "Brochure",
+          "required_specification": "Supplier should provide brochure of make/model quoted as per above specifications (Original or certified by manufacture)",
+          "mandatory": true
+        },
+        {
+          "component": "Unit Price (Without Vat)",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Vat per Unit",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Total Price (with Vat)",
+          "required_specification": "Specify",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand Name\nSpecify (Should be an internationally well reputed\nbrand)\nMandatory\nBrand\nSpecify\nMandatory\nModel\nSpecify\nMandatory\nModel Year\nSpecify\nMandatory\nProcessor\nIntel® Core i7 Processor ,12th Generation\nMandatory\nProcessor-\nFrequency\nup to 4.8 GHz higher\nMandatory\n\nProcessor-Cache\n12 MB Cache\nMandatory\nOperating System\nMicrosoft Windows 11 Professional 64-bit\nMandatory\nGraphics\nIntel® UHD Graphics\nMandatory\nSystem board /\nMother board\nShould be the same quoted model & brand printed\non board\nMandatory\nMemory\n8GB (1 x 8GB)\nMandatory\nMemory type\nDDR5 DIMM\nMandatory\nMaximum\nMemory Capacity\n64 GB\nMandatory\nHard Disk\nCapacity\n1TB M.2 2280 NVMe™ PCIe® 4.0 SSD\nMandatory\nOptical drive\nInternal DVD writer 8X\nMandatory\nWireless &\nBluetooth\nWi-Fi 6E(802.11ax) (Dual band) 2*2 + Bluetooth®\n5.3 Wireless Card\nMandatory\nNetwork adapter\n10/100/1000 Mbps\nMandatory\nFront IO Ports\n1x 3.5mm combo audio jack and 1x USB 3.2 Gen 2\nType-C and 2x USB 3.2 Gen 2 Type-A and 1x 2 in\n1 card reader SD / MMC and 1x Smart card reader\nMandatory\nRear IO Ports\n1x RJ45 Gigabit Ethernet and 1x HDMI 1.4 and 1x\nDisplayPort 1.4 and 1x 7.1 channel audio (3 ports)\nand 1x Kensington lock and 4x USB 2.0 Type-A\nMandatory\nExpansion Slot\n(includes used)\n2x M.2 2280 connector for storage and 1x M.2\nconnector for Wi-Fi and 2x DDR5 U-DIMM slot\nMandatory\nAudio\nHigh Definition 7.1 Channel Audio\nMandatory\nSecurity\nHDD User Password Protection and Security and\nKensington Security Slot™ (7x 3mm) and Trusted\nPlatform Module (Firmware TPM)\nMandatory\nPower Supply\n180W power supply 80+\nMandatory\nRegulatory and\nEnvironmental\nCompliance\nENERGY STAR certified (Issued by\ninternationally authorized body) and Military Grade\nCertificate should be provided\nMandatory\nMonitor\n21” IPS or above with same brand and Aspect\nRatio: 16:9 and Backlight Type: LED and\nResolution:1920X1080 and Brightness (Typ.):\n250cd/m2 and I/O ports: HDMIx1, VGAx1\nMandatory\nMouse\n2 or 3 buttons with scroll wheel optical mouse\n(Wired) - Same brand\nMandatory\nKeyboard\nWired keyboard - Same brand\nMandatory\nOther installed OS\nMicrosoft Office Home & Business 2024\nMandatory\nUPS\n650VA 3 Years Warranty\nMandatory\nVirus Guard\n3 Years\nMandatory\n\nWarranty\n3 Years Comprehensive onsite manufacturer\nauthorized warranty (Bidders shall have attached a\nletter from the computer manufacturer showing that\nthe proposed computers are given a comprehensive\nwarranty for Three (03) years from the date of the\ninstallation)\nMandatory\nWarranty\nAgreement\nAttend 1/2 hour and suitable replacement should be\nprovided if repairing time for any breakdown\nperiod exceeds 1 hours during warranty.\nMandatory\nManufacture\nAuthorization\nCertificates\nManufacture Authorization Certificate should be\nsubmitted as this bid document. The respective\nManufacture Authorization certificate must be\nparticularly submitted only for this purpose.\nMandatory\nCompany Profile\nLetter should be provided\nMandatory\nVat Registration\nVat Registration Document & Audit Finical reports\nof the past 3 years should be attached\nMandatory\nBusiness\nRegistration\nDocument should be provided\nMandatory\nBrochure\nSupplier should provide brochure of make/model\nquoted as per above specifications (Original or\ncertified by manufacture)\nMandatory\nUnit Price\n(Without Vat)\nSpecify\nMandatory\nVat per Unit\nSpecify\nMandatory\nTotal Price (with\nVat)\nSpecify\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "District Secretariat, Gampaha"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Desktop Computers"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "GAM/DIST/4/18/11"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-08 13:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-15 14:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-15 14:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30213300-8"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20261008114969.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

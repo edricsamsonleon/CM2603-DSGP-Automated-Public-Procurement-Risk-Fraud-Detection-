@@ -1,0 +1,167 @@
+{
+  "ref_no": "2026031776992",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Procurement Sub Department Sri Lanka Railways",
+    "title": "06Nos. M11/ER/Motor Roller Bearing. (Power End) (Store No. M11/ER- 12/01/02) - SRS(B) M11/ER/1547/25",
+    "quotation_no": "SRS(B) M11/ER/1547/25",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-06-11T08:00:00+05:30",
+    "opening_date": "2026-06-25T10:00:00+05:30",
+    "closing_date": "2026-06-25T10:00:00+05:30",
+    "invitation_time": "2026-06-10T22:29:00+05:30",
+    "ref_no": "2026031776992",
+    "dates_original": {
+      "submission_start": "2026-06-11 08:00:00",
+      "opening_date": "2026-06-25 10:00:00",
+      "closing_date": "2026-06-25 10:00:00",
+      "invitation_time": "2026-06-10 22:29:00"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Procurement Sub Department Sri Lanka Railways",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-09-23",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 18 months starting from the date set forclosing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-06-25 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 06-25 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements None",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10# of the Contract value and should be valid 28 days beyond the warranty period. Annexure-2 # Factor Proof Document Mandatory 1 Manufacture Authorization- An Authorization letter from the OEM mentioning that the bearing in the specific tender is manufactured by them. Yes Yes 2 Warranty commitment - Warranty commitment letter from the Bearing Manufacturer Yes Yes 3 Guaranteed life span of the specific bearing - Confirmation letter from the supplier Yes Yes 4 Two Years warranty confirmation - Confirmation letter from the supplier Yes Yes"
+    },
+    "purchaser": "Procurement Sub Department Sri Lanka Railways",
+    "validity_days": 90,
+    "validity_until": "2026-09-23",
+    "submission_deadline": "2026-06-25T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:55:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 0,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "M11 TRACTION MOTOR ROLLER BEARING (POWER END) BC-1-7088 BA) (SKF)",
+      "cpv_code": "44000000-0",
+      "quantity": 6.0,
+      "unit": "Nos.",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 90,
+      "final_destination": "Ratmalana",
+      "transportation_services": "Yes",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": "SKF",
+      "warranty_text": "Two Years",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "SKF",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "BC-1-7088 BA",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Europe (Specific country shall be specified)",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Europe (Specific country shall be specified )",
+          "mandatory": true
+        },
+        {
+          "component": "Condition",
+          "required_specification": "Brand New",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Two Years",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSKF\nMandatory\nModel\nBC-1-7088 BA\nMandatory\nCountry of Origin\nEurope (Specific country shall\nbe specified)\nMandatory\nCountry of Manufacture\nEurope (Specific country shall\nbe specified )\nMandatory\nCondition\nBrand New\nMandatory\nWarranty\nTwo Years\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement Sub Department Sri Lanka Railways"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "06Nos. M11/ER/Motor Roller Bearing. (Power End) (Store No. M11/ER- 12/01/02) - SRS(B) M11/ER/1547/25"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "SRS(B) M11/ER/1547/25"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-11 08:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-25 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-25 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026031776992.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Annexure-ps1 not found; price-schedule cross-check skipped"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,347 @@
+{
+  "ocid": "ocds-promise-lk-20260818105151",
+  "id": "20260818105151-compiled",
+  "date": "2026-11-09T11:35:29+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000826",
+      "name": "Sri Lanka Institute of Textile & Apparel",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000826"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00203963",
+      "name": "ECO PACKAGING INDUSTRIES LANKA PRIVATE LIMITED",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00203963"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000826",
+    "name": "Sri Lanka Institute of Textile & Apparel"
+  },
+  "tender": {
+    "id": "20260818105151",
+    "title": "Printing & Supplying of Letterheads to Lab",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000826",
+      "name": "Sri Lanka Institute of Textile & Apparel"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-24T15:30:00+05:30",
+      "endDate": "2026-09-08T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Letterhead Front: Portrait Orientation",
+        "classification": {
+          "scheme": "CPV",
+          "id": "79800000-2",
+          "description": "Printing and related services"
+        },
+        "quantity": 5000.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Printing & Supplying",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Paper Type",
+              "required_specification": "White Bank Paper",
+              "mandatory": true
+            },
+            {
+              "component": "GSM",
+              "required_specification": "100 gsm",
+              "mandatory": true
+            },
+            {
+              "component": "Paper size",
+              "required_specification": "Standard A4 size",
+              "mandatory": true
+            },
+            {
+              "component": "Color",
+              "required_specification": "4 color",
+              "mandatory": true
+            },
+            {
+              "component": "Artwork",
+              "required_specification": "Should be done by supplier as per the attached sample",
+              "mandatory": true
+            },
+            {
+              "component": "Numbering",
+              "required_specification": "Bottom left side corner as per our numbering order",
+              "mandatory": true
+            },
+            {
+              "component": "Quantity",
+              "required_specification": "5000 Nos",
+              "mandatory": true
+            },
+            {
+              "component": "Printing type",
+              "required_specification": "Offset",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Letterhead Back: Portrait Orientation",
+        "classification": {
+          "scheme": "CPV",
+          "id": "79800000-2",
+          "description": "Printing and related services"
+        },
+        "quantity": 5000.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Printing & Supplying",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Paper Type",
+              "required_specification": "White Bank Paper",
+              "mandatory": true
+            },
+            {
+              "component": "GSM",
+              "required_specification": "100 gsm",
+              "mandatory": true
+            },
+            {
+              "component": "Paper size",
+              "required_specification": "Standard A4 size",
+              "mandatory": true
+            },
+            {
+              "component": "Color",
+              "required_specification": "4 color",
+              "mandatory": true
+            },
+            {
+              "component": "Artwork",
+              "required_specification": "Should be done by supplier as per the attached sample",
+              "mandatory": true
+            },
+            {
+              "component": "Numbering",
+              "required_specification": "Bottom left side corner as per our numbering order",
+              "mandatory": true
+            },
+            {
+              "component": "Quantity",
+              "required_specification": "5000 Nos",
+              "mandatory": true
+            },
+            {
+              "component": "Printing type",
+              "required_specification": "Offset",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "Letterhead Landscape Orientation",
+        "classification": {
+          "scheme": "CPV",
+          "id": "79800000-2",
+          "description": "Printing and related services"
+        },
+        "quantity": 2000.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Printing & Supplying",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Paper Type",
+              "required_specification": "White Bank Paper",
+              "mandatory": true
+            },
+            {
+              "component": "GSM",
+              "required_specification": "100 gsm",
+              "mandatory": true
+            },
+            {
+              "component": "Paper size",
+              "required_specification": "Standard A4 size",
+              "mandatory": true
+            },
+            {
+              "component": "Color",
+              "required_specification": "4 color",
+              "mandatory": true
+            },
+            {
+              "component": "Artwork",
+              "required_specification": "Should be done by supplier as per the attached sample",
+              "mandatory": true
+            },
+            {
+              "component": "Numbering",
+              "required_specification": "Bottom left side corner as per our numbering order",
+              "mandatory": true
+            },
+            {
+              "component": "Quantity",
+              "required_specification": "2000 Nos",
+              "mandatory": true
+            },
+            {
+              "component": "Printing type",
+              "required_specification": "Offset",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14345-01-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14345-01",
+      "status": "active",
+      "date": "2026-09-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00203963",
+          "name": "ECO PACKAGING INDUSTRIES LANKA PRIVATE LIMITED"
+        }
+      ],
+      "value": {
+        "amount": 59880.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14345",
+        "contract_file_no": "SLITA/PRO/LAB/LH/01",
+        "lot_no": "letterheads",
+        "original_currency": "LKR",
+        "original_value": 59880.0,
+        "lkr_column_value": 59880.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "SLITA/PRO/LAB/LH/01",
+    "funding": "Local",
+    "opening_date": "2026-09-08T14:00:00+05:30",
+    "invitation_time": "2026-08-21T11:35:45+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-07",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-07",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-08 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 14.938,
+    "total_award_value_lkr": 59880.0
+  }
+}

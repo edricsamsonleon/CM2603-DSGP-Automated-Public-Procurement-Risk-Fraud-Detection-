@@ -1,0 +1,324 @@
+{
+  "ref_no": "20260801101807",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board",
+    "title": "SUPPLY & DELIVERY OF 05 NOS AIR COOLER & 03 NOS PEDESTAL FAN-HS/Q/2026/335",
+    "quotation_no": "HS/Q/2026/335",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-04T18:30:00+05:30",
+    "opening_date": "2026-08-12T14:00:00+05:30",
+    "closing_date": "2026-08-12T14:00:00+05:30",
+    "invitation_time": "2026-08-04T18:20:27+05:30",
+    "ref_no": "20260801101807",
+    "dates_original": {
+      "submission_start": "2026-08-04 18:30:00",
+      "opening_date": "2026-08-12 14:00:00",
+      "closing_date": "2026-08-12 14:00:00",
+      "invitation_time": "2026-08-04 18:20:27"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-10",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-12 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-12 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board",
+    "validity_days": 90,
+    "validity_until": "2026-11-10",
+    "submission_deadline": "2026-08-12T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Security amount of Rs. 3,082.37 valid of 91 days or Uploaded duly filled declaration forms as per uploaded other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs. 3,082.37 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Please find BOQ, Specification and General Conditions other related document",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "further information please contact AGM (MDTD) - 011- 2108444",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:58:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY & DELIVERY OF AIR COOLER - FLOOR STANDING WITH CASTOR WHEELS",
+      "cpv_code": "31000000-6",
+      "quantity": 5.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "MINIMUM 12 MONTHS WARRANTY FROM THE DATE OF DELIVERY",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "TYPE",
+          "required_specification": "FLOOR STANDING WITH CASTOR WHEELS",
+          "mandatory": true
+        },
+        {
+          "component": "RATED VOLTAGE",
+          "required_specification": "220-240 V",
+          "mandatory": true
+        },
+        {
+          "component": "FREQUENCY",
+          "required_specification": "50 Hz",
+          "mandatory": true
+        },
+        {
+          "component": "POWER CONSUMPTION",
+          "required_specification": "80-150 W",
+          "mandatory": true
+        },
+        {
+          "component": "AIR DELIVERY",
+          "required_specification": "1000-2000 m3/hr",
+          "mandatory": true
+        },
+        {
+          "component": "TANK CAPACITY",
+          "required_specification": "12-25 LITERS",
+          "mandatory": true
+        },
+        {
+          "component": "WATER LEVEL INDICATOR",
+          "required_specification": "REQUIRED",
+          "mandatory": true
+        },
+        {
+          "component": "ICE CHAMBER",
+          "required_specification": "REQUIRED",
+          "mandatory": true
+        },
+        {
+          "component": "REMOTE CONTROL",
+          "required_specification": "REQUIRED",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY",
+          "required_specification": "MINIMUM 12 MONTHS WARRANTY FROM THE DATE OF DELIVERY",
+          "mandatory": true
+        },
+        {
+          "component": "BRAND NAME",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "PLEASE SUBMIT CATALOGUE",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "TYPE\nFLOOR STANDING WITH\nCASTOR WHEELS\nMandatory\nRATED VOLTAGE\n220-240 V\nMandatory\nFREQUENCY\n50 Hz\nMandatory\nPOWER CONSUMPTION\n80-150 W\nMandatory\nAIR DELIVERY\n1000-2000 m3/hr\nMandatory\nTANK CAPACITY\n12-25 LITERS\nMandatory\nWATER LEVEL\nINDICATOR\nREQUIRED\nMandatory\nICE CHAMBER\nREQUIRED\nMandatory\nREMOTE CONTROL\nREQUIRED\nMandatory\nWARRANTY\nMINIMUM 12 MONTHS\nWARRANTY FROM THE DATE\nOF DELIVERY\nMandatory\nBRAND NAME\nPLEASE SPECIFY\nMandatory\nPLEASE SUBMIT\nCATALOGUE\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "SUPPLY & DELIVERY OF PEDESTAL FAN - FLOOR MOUNTED , HEIGHT ADJUSTABLE",
+      "cpv_code": "31000000-6",
+      "quantity": 3.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "MINIMUM 12 MONTHS WARRANTY FROM THE DATE OF DELIVERY",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "FAN TYPE",
+          "required_specification": "PEDESTAL (FLOOR MOUNTED, HEIGHT ADJUSTABLE)",
+          "mandatory": true
+        },
+        {
+          "component": "RATED VOLTAGE",
+          "required_specification": "220-240 V",
+          "mandatory": true
+        },
+        {
+          "component": "FREQUENCY",
+          "required_specification": "50 Hz",
+          "mandatory": true
+        },
+        {
+          "component": "POWER CONSUMPTION",
+          "required_specification": "50-75 W",
+          "mandatory": true
+        },
+        {
+          "component": "SPEED",
+          "required_specification": "1200-1300 rpm",
+          "mandatory": true
+        },
+        {
+          "component": "AIR DELIVERY",
+          "required_specification": "MINIMUM 60-80 m3/min",
+          "mandatory": true
+        },
+        {
+          "component": "DIAMETER",
+          "required_specification": "16''-18''",
+          "mandatory": true
+        },
+        {
+          "component": "NUMBER OF BLADES",
+          "required_specification": "3",
+          "mandatory": true
+        },
+        {
+          "component": "MOTOR",
+          "required_specification": "COPPER",
+          "mandatory": true
+        },
+        {
+          "component": "BLADE MATERIAL",
+          "required_specification": "ALUMINIUM / ABS PLASTIC",
+          "mandatory": true
+        },
+        {
+          "component": "OSCILLATION",
+          "required_specification": "AUTOMATIC HORIZONTAL OSCILLATION",
+          "mandatory": true
+        },
+        {
+          "component": "SPEED LEVELS",
+          "required_specification": "MINIMUM 3 SPEED LEVELS",
+          "mandatory": true
+        },
+        {
+          "component": "NOISE LEVEL",
+          "required_specification": "? 65 dB IN MAXIMUM SPEED",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY",
+          "required_specification": "MINIMUM 12 MONTHS WARRANTY FROM THE DATE OF DELIVERY",
+          "mandatory": true
+        },
+        {
+          "component": "BRAND NAME",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "PLEASE SUBMIT CATALOGUE",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "FAN TYPE\nPEDESTAL (FLOOR MOUNTED,\nHEIGHT ADJUSTABLE)\nMandatory\nRATED VOLTAGE\n220-240 V\nMandatory\nFREQUENCY\n50 Hz\nMandatory\nPOWER CONSUMPTION\n50-75 W\nMandatory\nSPEED\n1200-1300 rpm\nMandatory\nAIR DELIVERY\nMINIMUM 60-80 m3/min\nMandatory\nDIAMETER\n16''-18''\nMandatory\nNUMBER OF BLADES\n3\nMandatory\nMOTOR\nCOPPER\nMandatory\nBLADE MATERIAL\nALUMINIUM / ABS PLASTIC\nMandatory\nOSCILLATION\nAUTOMATIC HORIZONTAL\nOSCILLATION\nMandatory\nSPEED LEVELS\nMINIMUM 3 SPEED LEVELS\nMandatory\nNOISE LEVEL\n? 65 dB IN MAXIMUM SPEED\nMandatory\nWARRANTY\nMINIMUM 12 MONTHS\nWARRANTY FROM THE DATE\nOF DELIVERY\nMandatory\nBRAND NAME\nPLEASE SPECIFY\nMandatory\nPLEASE SUBMIT\nCATALOGUE\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY & DELIVERY OF 05 NOS AIR COOLER & 03 NOS PEDESTAL FAN-HS/Q/2026/335"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "HS/Q/2026/335"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-04 18:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-12 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-12 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "SUPPLY & DELIVERY OF 05 NOS AIR COOLER & 03 NOS PEDESTAL FAN"
+  ],
+  "documents": [
+    {
+      "filename": "20260801101807.pdf",
+      "role": "main",
+      "page_count": 11,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: SUPPLY & DELIVERY OF 05 NOS AIR COOLER & 03 NOS PEDESTAL FAN (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

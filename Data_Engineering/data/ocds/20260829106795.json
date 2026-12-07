@@ -1,0 +1,1195 @@
+{
+  "ocid": "ocds-promise-lk-20260829106795",
+  "id": "20260829106795-compiled",
+  "date": "2026-11-09T11:35:30+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-P-203390",
+      "name": "Siemen Trading Company",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/P 203390"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20260829106795",
+    "title": "Purchas of Hardware Item",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-29T11:45:00+05:30",
+      "endDate": "2026-09-07T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Epi Fix Gum 1 kg (Resin+Hardener)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "kilogram"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Should be State by the bidder",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "1 inch Nail Wire",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "kilogram"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "2 inch Nail Wire",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "kilogram"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "2 inch Concrete Nail",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "kilogram"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "3 inch Concrete Nail",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "kilogram"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "1 inch Concrete Nail",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "kilogram"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "1 inch Panel Pin Brass",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "kilogram"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "3/4 inch Panel Pin Brass",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "kilogram"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "3/4\"",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "Brass",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "3/4 inch Brass Screw Nail",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "Brass",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "3/4\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "1 inch Brass Screw Nail",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "Brass",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "1\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "1 1/2 inch Brass Screw Nail",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Material",
+              "required_specification": "Brass",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "1 1/2\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "3 1/2 inch Self-Drilling Roofing Nail",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 200.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "3 1/2\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "4 inch Self-Drilling Roofing Nail",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 200.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "4\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "4 inch No Leak Tape 10m Roll",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "4\"",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "Multiband Gum",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "liter"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "Ball Door Lock",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 5.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Should be State by the bidder",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "1/8 Pop Rivet (1000 Box)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "18",
+        "description": "5/32 Pop Rivet (1000 Box)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "5/32",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "19",
+        "description": "3/16 Pop Rivet (1000 Box)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "3/16",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "20",
+        "description": "No 60 Canvas Sand Paper (Raino)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "21",
+        "description": "No 80 Canvas Sand Paper (Raino)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "22",
+        "description": "No 100 Canvas Sand Paper (Raino)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 25.0,
+        "unit": {
+          "name": "feet"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "23",
+        "description": "No 120 Sand Paper (Raino)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 15.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "24",
+        "description": "No 180 Sand Paper (Raino)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 15.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "25",
+        "description": "No 320 Sand Paper (Raino)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44000000-0",
+          "description": "Construction structures and materials; auxiliary products to construction (except electric apparatus)"
+        },
+        "quantity": 15.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14977-01-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14977-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-P-203390",
+          "name": "Siemen Trading Company"
+        }
+      ],
+      "value": {
+        "amount": 91260.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14977",
+        "contract_file_no": "STF/LOG/P/308/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 134795.0,
+        "lkr_column_value": 91260.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/308/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-07T10:30:00+05:30",
+    "invitation_time": "2026-08-29T11:51:24+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-06",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-06",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-07 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 25,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 8.948,
+    "total_award_value_lkr": 91260.0
+  }
+}

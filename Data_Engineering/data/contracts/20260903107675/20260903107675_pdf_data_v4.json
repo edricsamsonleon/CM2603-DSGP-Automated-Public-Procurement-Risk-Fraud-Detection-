@@ -1,0 +1,651 @@
+{
+  "ref_no": "20260903107675",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "District Secretariat, Gampaha",
+    "title": "Purchasing Desktop Computer & Multifunction Laser Printer",
+    "quotation_no": "GAM/DIST/4/18/11- P",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-03T13:45:00+05:30",
+    "opening_date": "2026-09-14T14:30:00+05:30",
+    "closing_date": "2026-09-14T14:30:00+05:30",
+    "invitation_time": "2026-09-03T13:34:49+05:30",
+    "ref_no": "20260903107675",
+    "dates_original": {
+      "submission_start": "2026-09-03 13:45:00",
+      "opening_date": "2026-09-14 14:30:00",
+      "closing_date": "2026-09-14 14:30:00",
+      "invitation_time": "2026-09-03 13:34:49"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:District Secretariat, Gampaha",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 91 days from the date of e-Quotation Closing, till 2026-12-14",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 12 months starting from the date set forclosing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-14 at 14:30",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-14 at 14:30",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "District Secretariat, Gampaha",
+    "validity_days": 91,
+    "validity_until": "2026-12-14",
+    "submission_deadline": "2026-09-14T14:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:33:00+05:30",
+  "item_count": 2,
+  "technical_item_count": 2,
+  "annexure_item_count": 2,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Desktop Computer",
+      "cpv_code": "30213300-8",
+      "quantity": 14.0,
+      "unit": "Computer",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": "Specify",
+      "warranty_text": "3 Years Comprehensive onsite manufacturer authorized warranty (Bidders shall have attached a letter from the computer manufacturer showing that the proposed computers are given a comprehensive warranty for Three (03) years from the date of the installation)",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Brand Name",
+          "required_specification": "Specify (Should be an internationally well reputed brand)",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Model Year",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Processor",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Processor- Frequency",
+          "required_specification": "up to 4.8 GHz higher",
+          "mandatory": true
+        },
+        {
+          "component": "Processor-Cache",
+          "required_specification": "12 MB Cache",
+          "mandatory": true
+        },
+        {
+          "component": "Operating System",
+          "required_specification": "Microsoft Windows 11 Professional 64-bit Genuine License DVD",
+          "mandatory": true
+        },
+        {
+          "component": "Graphics",
+          "required_specification": "Intel® UHD Graphics",
+          "mandatory": true
+        },
+        {
+          "component": "System board / Mother board",
+          "required_specification": "Should be the same quoted model & brand printed on board",
+          "mandatory": true
+        },
+        {
+          "component": "Memory",
+          "required_specification": "8GB (1 x 8GB)",
+          "mandatory": true
+        },
+        {
+          "component": "Memory type",
+          "required_specification": "DDR5 DIMM",
+          "mandatory": true
+        },
+        {
+          "component": "Maximum Memory Capacity",
+          "required_specification": "64 GB",
+          "mandatory": true
+        },
+        {
+          "component": "Hard Disk Capacity",
+          "required_specification": "1TB M.2 2280 NVMe™ PCIe® 4.0 SSD",
+          "mandatory": true
+        },
+        {
+          "component": "Optical drive",
+          "required_specification": "Internal DVD writer 8X",
+          "mandatory": true
+        },
+        {
+          "component": "Wireless & Bluetooth",
+          "required_specification": "Wi-Fi 6E(802.11ax) (Dual band) 2*2 + Bluetooth® 5.3 Wireless Card",
+          "mandatory": true
+        },
+        {
+          "component": "Network adapter",
+          "required_specification": "10/100/1000 Mbps",
+          "mandatory": true
+        },
+        {
+          "component": "Front IO Ports",
+          "required_specification": "1x 3.5mm combo audio jack and 1x USB 3.2 Gen 2 Type-C and 2x USB 3.2 Gen 2 Type-A and 1x 2 in 1 card reader SD / MMC and 1x Smart card reader",
+          "mandatory": true
+        },
+        {
+          "component": "Rear IO Ports",
+          "required_specification": "1x RJ45 Gigabit Ethernet and 1x HDMI 1.4 and 1x DisplayPort 1.4 and 1x 7.1 channel audio (3 ports) and 1x Kensington lock and 4x USB 2.0 Type-A",
+          "mandatory": true
+        },
+        {
+          "component": "Expansion Slot (includes used)",
+          "required_specification": "2x M.2 2280 connector for storage and 1x M.2 connector for Wi-Fi and 2x DDR5 U-DIMM slot",
+          "mandatory": true
+        },
+        {
+          "component": "Audio",
+          "required_specification": "High Definition 7.1 Channel Audio",
+          "mandatory": true
+        },
+        {
+          "component": "Security",
+          "required_specification": "HDD User Password Protection and Security and Kensington Security Slot™ (7x 3mm) and Trusted Platform Module (Firmware TPM)",
+          "mandatory": true
+        },
+        {
+          "component": "Power Supply",
+          "required_specification": "180W power supply 80+",
+          "mandatory": true
+        },
+        {
+          "component": "Regulatory and Environmental Compliance",
+          "required_specification": "ENERGY STAR certified (Issued by internationally authorized body) and Military Grade Certificate should be provided",
+          "mandatory": true
+        },
+        {
+          "component": "Monitor",
+          "required_specification": "21” IPS or above with same brand and Aspect Ratio: 16:9 and Backlight Type: LED and Resolution:1920X1080 and Brightness (Typ.): 250cd/m2 and I/O ports: HDMIx1, VGAx1",
+          "mandatory": true
+        },
+        {
+          "component": "Mouse",
+          "required_specification": "2 or 3 buttons with scroll wheel optical mouse (Wired) - Same brand",
+          "mandatory": true
+        },
+        {
+          "component": "Keyboard",
+          "required_specification": "Wired keyboard - Same brand",
+          "mandatory": true
+        },
+        {
+          "component": "Other installed OS",
+          "required_specification": "Genuine Microsoft Office Home & Business 2024",
+          "mandatory": true
+        },
+        {
+          "component": "UPS",
+          "required_specification": "650VA 3 Years Warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Virus Guard",
+          "required_specification": "3 Years",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "3 Years Comprehensive onsite manufacturer authorized warranty (Bidders shall have attached a letter from the computer manufacturer showing that the proposed computers are given a comprehensive warranty for Three (03) years from the date of the installation)",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty Agreement",
+          "required_specification": "Attend 1/2 hour and suitable replacement should be provided if repairing time for any breakdown period exceeds 1 hours during warranty.",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacture Authorization Certificates",
+          "required_specification": "Manufacture Authorization Certificate should be submitted as this bid document. The respective Manufacture Authorization certificate must be particularly submitted only for this purpose.",
+          "mandatory": true
+        },
+        {
+          "component": "Company Profile",
+          "required_specification": "Letter should be provided",
+          "mandatory": true
+        },
+        {
+          "component": "Vat Registration",
+          "required_specification": "Vat Registration Document & Audit Finical reports of the past 3 years should be attached",
+          "mandatory": true
+        },
+        {
+          "component": "Business Registration",
+          "required_specification": "Document should be provided",
+          "mandatory": true
+        },
+        {
+          "component": "Brochure",
+          "required_specification": "Supplier should provide brochure of make/model quoted as per above specifications (Original or certified by manufacture)",
+          "mandatory": true
+        },
+        {
+          "component": "Unit Price (Without Vat)",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Vat per Unit",
+          "required_specification": "Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Total Price (with Vat)",
+          "required_specification": "Specify",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand Name\nSpecify (Should be an internationally well reputed\nbrand)\nMandatory\nBrand\nSpecify\nMandatory\nModel\nSpecify\nMandatory\nModel Year\nSpecify\nMandatory\nProcessor\nMandatory\nProcessor-\nFrequency\nup to 4.8 GHz higher\nMandatory\nProcessor-Cache\n12 MB Cache\nMandatory\nOperating System\nMicrosoft Windows 11 Professional 64-bit Genuine\nLicense DVD\nMandatory\nGraphics\nIntel® UHD Graphics\nMandatory\nSystem board /\nMother board\nShould be the same quoted model & brand printed\non board\nMandatory\nMemory\n8GB (1 x 8GB)\nMandatory\nMemory type\nDDR5 DIMM\nMandatory\nMaximum\nMemory Capacity\n64 GB\nMandatory\nHard Disk\nCapacity\n1TB M.2 2280 NVMe™ PCIe® 4.0 SSD\nMandatory\nOptical drive\nInternal DVD writer 8X\nMandatory\nWireless &\nBluetooth\nWi-Fi 6E(802.11ax) (Dual band) 2*2 + Bluetooth®\n5.3 Wireless Card\nMandatory\nNetwork adapter\n10/100/1000 Mbps\nMandatory\nFront IO Ports\n1x 3.5mm combo audio jack and 1x USB 3.2 Gen 2\nType-C and 2x USB 3.2 Gen 2 Type-A and 1x 2 in\n1 card reader SD / MMC and 1x Smart card reader\nMandatory\nRear IO Ports\n1x RJ45 Gigabit Ethernet and 1x HDMI 1.4 and 1x\nDisplayPort 1.4 and 1x 7.1 channel audio (3 ports)\nand 1x Kensington lock and 4x USB 2.0 Type-A\nMandatory\nExpansion Slot\n(includes used)\n2x M.2 2280 connector for storage and 1x M.2\nconnector for Wi-Fi and 2x DDR5 U-DIMM slot\nMandatory\nAudio\nHigh Definition 7.1 Channel Audio\nMandatory\nSecurity\nHDD User Password Protection and Security and\nKensington Security Slot™ (7x 3mm) and Trusted\nPlatform Module (Firmware TPM)\nMandatory\nPower Supply\n180W power supply 80+\nMandatory\nRegulatory and\nEnvironmental\nCompliance\nENERGY STAR certified (Issued by\ninternationally authorized body) and Military Grade\nCertificate should be provided\nMandatory\n\nMonitor\n21” IPS or above with same brand and Aspect\nRatio: 16:9 and Backlight Type: LED and\nResolution:1920X1080 and Brightness (Typ.):\n250cd/m2 and I/O ports: HDMIx1, VGAx1\nMandatory\nMouse\n2 or 3 buttons with scroll wheel optical mouse\n(Wired) - Same brand\nMandatory\nKeyboard\nWired keyboard - Same brand\nMandatory\nOther installed OS\nGenuine Microsoft Office Home & Business 2024\nMandatory\nUPS\n650VA 3 Years Warranty\nMandatory\nVirus Guard\n3 Years\nMandatory\nWarranty\n3 Years Comprehensive onsite manufacturer\nauthorized warranty (Bidders shall have attached a\nletter from the computer manufacturer showing that\nthe proposed computers are given a comprehensive\nwarranty for Three (03) years from the date of the\ninstallation)\nMandatory\nWarranty\nAgreement\nAttend 1/2 hour and suitable replacement should be\nprovided if repairing time for any breakdown\nperiod exceeds 1 hours during warranty.\nMandatory\nManufacture\nAuthorization\nCertificates\nManufacture Authorization Certificate should be\nsubmitted as this bid document. The respective\nManufacture Authorization certificate must be\nparticularly submitted only for this purpose.\nMandatory\nCompany Profile\nLetter should be provided\nMandatory\nVat Registration\nVat Registration Document & Audit Finical reports\nof the past 3 years should be attached\nMandatory\nBusiness\nRegistration\nDocument should be provided\nMandatory\nBrochure\nSupplier should provide brochure of make/model\nquoted as per above specifications (Original or\ncertified by manufacture)\nMandatory\nUnit Price\n(Without Vat)\nSpecify\nMandatory\nVat per Unit\nSpecify\nMandatory\nTotal Price (with\nVat)\nSpecify\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Multifunction Laser Printer",
+      "cpv_code": "30232100-5",
+      "quantity": 14.0,
+      "unit": "Printer",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 7,
+      "final_destination": null,
+      "transportation_services": "note",
+      "delivery_location": "note",
+      "delivery_location_source": "transportation_services",
+      "brand": "(Should be mentioned by the bidder)",
+      "warranty_text": "Minimum three (3) years manufacturer's comprehensive warranty including free replacement of defective parts and labor.",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Manufacturer",
+          "required_specification": "(Should be mentioned by the bidder)",
+          "mandatory": true
+        },
+        {
+          "component": "Brand",
+          "required_specification": "(Should be mentioned by the bidder)",
+          "mandatory": true
+        },
+        {
+          "component": "Model",
+          "required_specification": "(Should be mentioned by the bidder)",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "(Should be mentioned by the bidder)",
+          "mandatory": true
+        },
+        {
+          "component": "Year of Manufacture",
+          "required_specification": "(Should be mentioned by the bidder)",
+          "mandatory": true
+        },
+        {
+          "component": "Printing Technology",
+          "required_specification": "Monochrome Laser",
+          "mandatory": true
+        },
+        {
+          "component": "Print Speed",
+          "required_specification": "Minimum 30 ppm (A4)",
+          "mandatory": true
+        },
+        {
+          "component": "Print Resolution",
+          "required_specification": "Minimum 600 × 600 dpi",
+          "mandatory": true
+        },
+        {
+          "component": "Enhanced Resolution",
+          "required_specification": "Up to 1200 × 1200 dpi or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Warm-up Time",
+          "required_specification": "Maximum 15 seconds",
+          "mandatory": true
+        },
+        {
+          "component": "First Print Out Time",
+          "required_specification": "Maximum 8 seconds",
+          "mandatory": true
+        },
+        {
+          "component": "Recovery Time (From Sleep Mode) 2.0secs. or less",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Print Language",
+          "required_specification": "UFR II LT",
+          "mandatory": true
+        },
+        {
+          "component": "Automatic Duplex Printing",
+          "required_specification": "Standard",
+          "mandatory": true
+        },
+        {
+          "component": "Available Paper Size for Auto Duplex Print",
+          "required_specification": "A4, Letter, Legal (*1), Indian Legal, Foolscap",
+          "mandatory": true
+        },
+        {
+          "component": "Monthly Duty Cycle",
+          "required_specification": "Minimum 20,000 pages",
+          "mandatory": true
+        },
+        {
+          "component": "Copy Speed",
+          "required_specification": "Same as print speed",
+          "mandatory": true
+        },
+        {
+          "component": "Copy Resolution",
+          "required_specification": "Minimum 600 dpi",
+          "mandatory": true
+        },
+        {
+          "component": "First Copy Time (FCOT) A4",
+          "required_specification": "Approx. 9.0secs.",
+          "mandatory": true
+        },
+        {
+          "component": "Maximum Copies",
+          "required_specification": "Minimum 999",
+          "mandatory": true
+        },
+        {
+          "component": "Zoom",
+          "required_specification": "25%–400%",
+          "mandatory": true
+        },
+        {
+          "component": "ID Copy",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "N-up Copy",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Scan Type",
+          "required_specification": "Color Contact Image Sensor",
+          "mandatory": true
+        },
+        {
+          "component": "Optical Resolution",
+          "required_specification": "Minimum 600 dpi",
+          "mandatory": true
+        },
+        {
+          "component": "Enhanced Resolution",
+          "required_specification": "Up to 9600 dpi",
+          "mandatory": true
+        },
+        {
+          "component": "Maximum Scan Size",
+          "required_specification": "Platen Glass-Up to 216 x 297mm",
+          "mandatory": true
+        },
+        {
+          "component": "Scan Speed",
+          "required_specification": "Platen Glass-Approx. 3.0secs. per sheet (mono) and Approx. 4.0secs. per sheet (color)",
+          "mandatory": true
+        },
+        {
+          "component": "Scan to PC",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Scan to Email",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Scan to USB",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Scan Driver Compatibility",
+          "required_specification": "TWAIN, WIA, ICA",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Input",
+          "required_specification": "Standard Cassette-250 sheets",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Input",
+          "required_specification": "Multi-Purpose Tray 1 sheet",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "100 sheets",
+          "mandatory": true
+        },
+        {
+          "component": "Automatic Document Feeder (ADF)",
+          "required_specification": "Minimum 35 Sheets",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Size",
+          "required_specification": "Standard Cassette-A4, B5, A5, Legal, Letter, Statement, Executive, Government Letter, Government Legal, Foolscap, Indian Legal Custom (Min. 76.2 x 210mm to Max. 216 x 356mm)",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Size",
+          "required_specification": "Multi-Purpose Tray-A4, B5, A5, Legal, Letter, Statement, Executive, Government Letter, Government Legal, Foolscap, Custom (Min. 76.2 x 127mm to Max. 216 x 356mm)",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Type",
+          "required_specification": "Plain, Heavy, Recycled, Color, Bond, Label, Index Card, Envelope",
+          "mandatory": true
+        },
+        {
+          "component": "Standard Interface",
+          "required_specification": "USB 2.0, Built-in Wi-Fi and wired Network",
+          "mandatory": true
+        },
+        {
+          "component": "Compatible Operating Systems",
+          "required_specification": "Microsoft® Windows® 10 (32 / 64-bit), Windows® 8.1 (32 / 64-bit), Windows® 8 (32 / 64- bit), Windows® 7 (32 / 64-bit), Windows Vista® (32 / 64-bit), Mac OS X (*4) 10.6.8~, Linux (*3)",
+          "mandatory": true
+        },
+        {
+          "component": "Software Included",
+          "required_specification": "Printer driver, Scanner driver, MF Scan Utility, Toner Status",
+          "mandatory": true
+        },
+        {
+          "component": "Device Memory",
+          "required_specification": "128MB OR Higher",
+          "mandatory": true
+        },
+        {
+          "component": "Operational Panel",
+          "required_specification": "5-line BW LCD",
+          "mandatory": true
+        },
+        {
+          "component": "Power",
+          "required_specification": "Energy Star certified or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Operating Environment",
+          "required_specification": "Temperature: 10 - 30°C and Humidity: 20 - 80% RH (no condensation)",
+          "mandatory": true
+        },
+        {
+          "component": "Power Requirement",
+          "required_specification": "AC 220 - 240V (±10%), 50 / 60Hz (±2Hz)",
+          "mandatory": true
+        },
+        {
+          "component": "Consumables",
+          "required_specification": "Starter toner included, High-yield toner available, Genuine toner available locally",
+          "mandatory": true
+        },
+        {
+          "component": "Monthly Duty Cycle",
+          "required_specification": "15,000 pages",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum three (3) years manufacturer's comprehensive warranty including free replacement of defective parts and labor.",
+          "mandatory": true
+        },
+        {
+          "component": "Accessories",
+          "required_specification": "Printer shall be supplied with starter toner, power cable, USB cable, installation media or download link, and user documentation.",
+          "mandatory": true
+        },
+        {
+          "component": "Cost per toner cartridge",
+          "required_specification": "(Specify)",
+          "mandatory": true
+        },
+        {
+          "component": "Company Profile",
+          "required_specification": "Letter should be provided",
+          "mandatory": true
+        },
+        {
+          "component": "Vat Registration",
+          "required_specification": "Vat Registration Document & Audit Finical reports of the past 3 years should be attached",
+          "mandatory": true
+        },
+        {
+          "component": "Business Registration",
+          "required_specification": "Document should be provided",
+          "mandatory": true
+        },
+        {
+          "component": "Brochure",
+          "required_specification": "Original brochure or a copy certified by the manufacturer.",
+          "mandatory": true
+        },
+        {
+          "component": "Unit price without TAX(Rs)",
+          "required_specification": "(Should be mentioned by the bidder)",
+          "mandatory": true
+        },
+        {
+          "component": "Unit price with TAX(Rs)",
+          "required_specification": "(Should be mentioned by the bidder)",
+          "mandatory": true
+        },
+        {
+          "component": "Total Price (With Vat)",
+          "required_specification": "(Should be mentioned by the bidder)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Manufacturer\n(Should be mentioned by the bidder)\nMandatory\n\nBrand\n(Should be mentioned by the bidder)\nMandatory\nModel\n(Should be mentioned by the bidder)\nMandatory\nCountry of Origin\n(Should be mentioned by the bidder)\nMandatory\nYear of\nManufacture\n(Should be mentioned by the bidder)\nMandatory\nPrinting\nTechnology\nMonochrome Laser\nMandatory\nPrint Speed\nMinimum 30 ppm (A4)\nMandatory\nPrint Resolution\nMinimum 600 × 600 dpi\nMandatory\nEnhanced\nResolution\nUp to 1200 × 1200 dpi or higher\nMandatory\nWarm-up Time\nMaximum 15 seconds\nMandatory\nFirst Print Out\nTime\nMaximum 8 seconds\nMandatory\nRecovery Time\n(From Sleep Mode) 2.0secs. or less\nMandatory\nPrint Language\nUFR II LT\nMandatory\nAutomatic Duplex\nPrinting\nStandard\nMandatory\nAvailable Paper\nSize for Auto\nDuplex Print\nA4, Letter, Legal (*1), Indian Legal, Foolscap\nMandatory\nMonthly Duty\nCycle\nMinimum 20,000 pages\nMandatory\nCopy Speed\nSame as print speed\nMandatory\nCopy Resolution\nMinimum 600 dpi\nMandatory\nFirst Copy Time\n(FCOT) A4\nApprox. 9.0secs.\nMandatory\nMaximum Copies\nMinimum 999\nMandatory\nZoom\n25%–400%\nMandatory\nID Copy\nRequired\nMandatory\nN-up Copy\nRequired\nMandatory\nScan Type\nColor Contact Image Sensor\nMandatory\nOptical Resolution\nMinimum 600 dpi\nMandatory\nEnhanced\nResolution\nUp to 9600 dpi\nMandatory\nMaximum Scan\nSize\nPlaten Glass-Up to 216 x 297mm\nMandatory\nScan Speed\nPlaten Glass-Approx. 3.0secs. per sheet (mono) and\nApprox. 4.0secs. per sheet (color)\nMandatory\nScan to PC\nRequired\nMandatory\nScan to Email\nRequired\nMandatory\nScan to USB\nRequired\nMandatory\n\nScan Driver\nCompatibility\nTWAIN, WIA, ICA\nMandatory\nPaper Input\nStandard Cassette-250 sheets\nMandatory\nPaper Input\nMulti-Purpose Tray 1 sheet\nMandatory\n100 sheets\nMandatory\nAutomatic\nDocument Feeder\n(ADF)\nMinimum 35 Sheets\nMandatory\nPaper Size\nStandard Cassette-A4, B5, A5, Legal, Letter,\nStatement, Executive, Government Letter,\nGovernment Legal, Foolscap, Indian Legal Custom\n(Min. 76.2 x 210mm to Max. 216 x 356mm)\nMandatory\nPaper Size\nMulti-Purpose Tray-A4, B5, A5, Legal, Letter,\nStatement, Executive, Government Letter,\nGovernment Legal, Foolscap, Custom (Min. 76.2 x\n127mm to Max. 216 x 356mm)\nMandatory\nPaper Type\nPlain, Heavy, Recycled, Color, Bond, Label, Index\nCard, Envelope\nMandatory\nStandard Interface\nUSB 2.0, Built-in Wi-Fi and wired Network\nMandatory\nCompatible\nOperating Systems\nMicrosoft® Windows® 10 (32 / 64-bit),\nWindows® 8.1 (32 / 64-bit), Windows® 8 (32 / 64-\nbit), Windows® 7 (32 / 64-bit), Windows Vista®\n(32 / 64-bit), Mac OS X (*4) 10.6.8~, Linux (*3)\nMandatory\nSoftware Included\nPrinter driver, Scanner driver, MF Scan Utility,\nToner Status\nMandatory\nDevice Memory\n128MB OR Higher\nMandatory\nOperational Panel\n5-line BW LCD\nMandatory\nPower\nEnergy Star certified or equivalent\nMandatory\nOperating\nEnvironment\nTemperature: 10 - 30°C and Humidity: 20 - 80%\nRH (no condensation)\nMandatory\nPower\nRequirement\nAC 220 - 240V (±10%), 50 / 60Hz (±2Hz)\nMandatory\nConsumables\nStarter toner included, High-yield toner available,\nGenuine toner available locally\nMandatory\nMonthly Duty\nCycle\n15,000 pages\nMandatory\nWarranty\nMinimum three (3) years manufacturer's\ncomprehensive warranty including free replacement\nof defective parts and labor.\nMandatory\nAccessories\nPrinter shall be supplied with starter toner, power\ncable, USB cable, installation media or download\nlink, and user documentation.\nMandatory\nCost per toner\ncartridge\n(Specify)\nMandatory\nCompany Profile\nLetter should be provided\nMandatory\n\nVat Registration\nVat Registration Document & Audit Finical reports\nof the past 3 years should be attached\nMandatory\nBusiness\nRegistration\nDocument should be provided\nMandatory\nBrochure\nOriginal brochure or a copy certified by the\nmanufacturer.\nMandatory\nUnit price without\nTAX(Rs)\n(Should be mentioned by the bidder)\nMandatory\nUnit price with\nTAX(Rs)\n(Should be mentioned by the bidder)\nMandatory\nTotal Price (With\nVat)\n(Should be mentioned by the bidder)\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "District Secretariat, Gampaha"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchasing Desktop Computer & Multifunction Laser Printer"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "GAM/DIST/4/18/11- P"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-03 13:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-14 14:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-14 14:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30213300-8",
+        "30232100-5"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260903107675.pdf",
+      "role": "main",
+      "page_count": 13,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

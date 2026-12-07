@@ -1,0 +1,265 @@
+{
+  "ref_no": "20260827106528",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Castle Street Hospital for Women (Finance Division)",
+    "title": "Purchase of 12Nos Laser Printers",
+    "quotation_no": "FM05/08/01/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-31T15:30:00+05:30",
+    "opening_date": "2026-09-10T10:30:00+05:30",
+    "closing_date": "2026-09-10T10:30:00+05:30",
+    "invitation_time": "2026-08-31T14:25:09+05:30",
+    "ref_no": "20260827106528",
+    "dates_original": {
+      "submission_start": "2026-08-31 15:30:00",
+      "opening_date": "2026-09-10 10:30:00",
+      "closing_date": "2026-09-10 10:30:00",
+      "invitation_time": "2026-08-31 14:25:09"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Castle Street Hospital for Women (Finance Division)",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-09",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 0 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-10 at 10:30",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-10 at 10:30",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements Annexure-2"
+    },
+    "purchaser": "Castle Street Hospital for Women (Finance Division)",
+    "validity_days": 60,
+    "validity_until": "2026-11-09",
+    "submission_deadline": "2026-09-10T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Certificate Yes Annexure-2 LASER PRINTERS 17.3 - Other factors that will be considered for evaluation are # Factor Proof Document Mandatory 1 Availability of stocks No No 17.4 - Post Qualification Requirements # Qualification Requirements Proof Document Mandatory 1 The Supplier should have experience in supply of similar items in the past 2 Years Yes",
+        "mandatory": false
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:34:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "LASER PRINTERS",
+      "cpv_code": "30000000-9",
+      "quantity": 12.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 08",
+      "transportation_services": "Goods should be delivered to the CSHW",
+      "delivery_location": "Colombo 08",
+      "delivery_location_source": "final_destination",
+      "brand": "Specify",
+      "warranty_text": "3 (Three) years on-site warranty In case of incurring additional costs, Please furnish a breakdown of the three years 1st Year: 2nd Year: 3rd Year:",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Specify",
+          "mandatory": false
+        },
+        {
+          "component": "Model",
+          "required_specification": "Specify",
+          "mandatory": false
+        },
+        {
+          "component": "Country of Origin",
+          "required_specification": "Specify",
+          "mandatory": false
+        },
+        {
+          "component": "Country of Manufacture/Assembled",
+          "required_specification": "Specify",
+          "mandatory": false
+        },
+        {
+          "component": "Year of Manufacture",
+          "required_specification": "Specify",
+          "mandatory": false
+        },
+        {
+          "component": "Technology",
+          "required_specification": "Laser",
+          "mandatory": false
+        },
+        {
+          "component": "Print Speed",
+          "required_specification": "Black Draft Text 40 PPM or Above",
+          "mandatory": false
+        },
+        {
+          "component": "Print Resolution",
+          "required_specification": "600 x 600 dpi or higher",
+          "mandatory": false
+        },
+        {
+          "component": "Memory",
+          "required_specification": "256MB or higher",
+          "mandatory": true
+        },
+        {
+          "component": "Input paper Tray",
+          "required_specification": "250 sheets, A4 plain paper",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Sizes",
+          "required_specification": "Letter, A4",
+          "mandatory": true
+        },
+        {
+          "component": "Paper Types",
+          "required_specification": "Paper(bond, letterhead, Plain, Preprinted, Recycled, Rough and legal)",
+          "mandatory": true
+        },
+        {
+          "component": "Interface",
+          "required_specification": "USB, Fast Ethernet 10/100, 10/1000",
+          "mandatory": true
+        },
+        {
+          "component": "Duplex Printing",
+          "required_specification": "Auto Duplex Printing",
+          "mandatory": true
+        },
+        {
+          "component": "Duty Cycle",
+          "required_specification": "75000 or Above",
+          "mandatory": true
+        },
+        {
+          "component": "Power Source",
+          "required_specification": "220 - 240 V",
+          "mandatory": true
+        },
+        {
+          "component": "Operating System Support",
+          "required_specification": "Windows 7, Windows 10, Windows 11, mac OS, Linux",
+          "mandatory": true
+        },
+        {
+          "component": "Software",
+          "required_specification": "Printer Driver software with Media kit for Windows 11 and Ubuntu",
+          "mandatory": true
+        },
+        {
+          "component": "Bidders Experience",
+          "required_specification": "The bidder should have successfully sold same similar product for last 2 years ( Bidder should provide documentary evidence to support the above)",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacturer Authorization Certificate",
+          "required_specification": "Manufacturer Authorization Certificate should be provided. ( Originals should be provided on request)",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "3 (Three) years on-site warranty In case of incurring additional costs, Please furnish a breakdown of the three years 1st Year: 2nd Year: 3rd Year:",
+          "mandatory": true
+        },
+        {
+          "component": "Consumable Details",
+          "required_specification": "Specify",
+          "mandatory": false
+        },
+        {
+          "component": "Recommended Toner/s",
+          "required_specification": "Specify",
+          "mandatory": false
+        },
+        {
+          "component": "Average Yield (# of standard Pages)",
+          "required_specification": "Specify",
+          "mandatory": false
+        },
+        {
+          "component": "Unit price of the Toner",
+          "required_specification": "Specify",
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Brand\nSpecify\nNon Mandatory\nModel\nSpecify\nNon Mandatory\nCountry of Origin\nSpecify\nNon Mandatory\nCountry of\nManufacture/Assembled\nSpecify\nNon Mandatory\nYear of Manufacture\nSpecify\nNon Mandatory\nTechnology\nLaser\nNon Mandatory\nPrint Speed\nBlack Draft Text 40 PPM or Above\nNon Mandatory\nPrint Resolution\n600 x 600 dpi or higher\nNon Mandatory\nMemory\n256MB or higher\nMandatory\nInput paper Tray\n250 sheets, A4 plain paper\nMandatory\nPaper Sizes\nLetter, A4\nMandatory\nPaper Types\nPaper(bond, letterhead, Plain,\nPreprinted, Recycled, Rough and\nlegal)\nMandatory\nInterface\nUSB, Fast Ethernet 10/100, 10/1000\nMandatory\nDuplex Printing\nAuto Duplex Printing\nMandatory\nDuty Cycle\n75000 or Above\nMandatory\nPower Source\n220 - 240 V\nMandatory\nOperating System Support\nWindows 7, Windows 10, Windows\n11, mac OS, Linux\nMandatory\nSoftware\nPrinter Driver software with Media kit\nfor Windows 11 and Ubuntu\nMandatory\nBidders Experience\nThe bidder should have successfully\nsold same similar product for last 2\nyears ( Bidder should provide\ndocumentary evidence to support the\nabove)\nMandatory\nManufacturer Authorization\nCertificate\nManufacturer Authorization\nCertificate should be provided. (\nOriginals should be provided on\nrequest)\nMandatory\nWarranty\n3 (Three) years on-site warranty In\ncase of incurring additional costs,\nPlease furnish a breakdown of the\nthree years 1st Year: 2nd Year: 3rd\nYear:\nMandatory\n\nConsumable Details\nSpecify\nNon Mandatory\nRecommended Toner/s\nSpecify\nNon Mandatory\nAverage Yield (# of standard\nPages)\nSpecify\nNon Mandatory\nUnit price of the Toner\nSpecify\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Castle Street Hospital for Women (Finance Division)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of 12Nos Laser Printers"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "FM05/08/01/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-31 15:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-10 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-10 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260827106528.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

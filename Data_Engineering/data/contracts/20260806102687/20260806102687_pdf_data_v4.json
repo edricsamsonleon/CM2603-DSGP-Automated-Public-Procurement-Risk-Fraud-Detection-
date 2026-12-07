@@ -1,0 +1,193 @@
+{
+  "ref_no": "20260806102687",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board",
+    "title": "SUPPLY & DELIVERY OF WATER BOILER - 25 LITER- HS/Q/2026/333",
+    "quotation_no": "HS/Q/2026/333",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-06T11:00:00+05:30",
+    "opening_date": "2026-08-14T14:00:00+05:30",
+    "closing_date": "2026-08-14T14:00:00+05:30",
+    "invitation_time": "2026-08-06T10:58:36+05:30",
+    "ref_no": "20260806102687",
+    "dates_original": {
+      "submission_start": "2026-08-06 11:00:00",
+      "opening_date": "2026-08-14 14:00:00",
+      "closing_date": "2026-08-14 14:00:00",
+      "invitation_time": "2026-08-06 10:58:36"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-14 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board",
+    "validity_days": 90,
+    "validity_until": "2026-11-12",
+    "submission_deadline": "2026-08-14T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Should be completely fill of BOQ & Specifications uploaded with our quotation in other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:56:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY & DELIVERY OF WATER BOILER - 25 LITER",
+      "cpv_code": "42000000-6",
+      "quantity": 1.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "MINIMUM 6 MONTHS",
+      "warranty_months": 6,
+      "specifications": [
+        {
+          "component": "TYPE",
+          "required_specification": "ELECTRIC HOT WATER BOILER",
+          "mandatory": true
+        },
+        {
+          "component": "CAPACITY",
+          "required_specification": "25 L OR MORE",
+          "mandatory": true
+        },
+        {
+          "component": "INPUT VOLTAGE",
+          "required_specification": "220-230 V",
+          "mandatory": true
+        },
+        {
+          "component": "POWER",
+          "required_specification": "25 KW",
+          "mandatory": true
+        },
+        {
+          "component": "INNER TANK MATERIAL",
+          "required_specification": "FOOD-GRADE STAINLESS STEEL SS 303/304 WITH TAP & LID (DOCUMENTARY PROOF OR MANUFACTURER SPECIFICATION MUST BE PROVIDED",
+          "mandatory": true
+        },
+        {
+          "component": "FINISHED",
+          "required_specification": "STAINLESS STEEL",
+          "mandatory": true
+        },
+        {
+          "component": "SAFETY FEATURES",
+          "required_specification": "INDICATOR BULBS, THERMOSTAT CONTROLLER, AUTOMATIC SHUT OFF",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY",
+          "required_specification": "MINIMUM 6 MONTHS",
+          "mandatory": true
+        },
+        {
+          "component": "BRAND NAME",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "PLEASE SUBMIT CATALOGUE",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "TYPE\nELECTRIC HOT WATER BOILER\nMandatory\nCAPACITY\n25 L OR MORE\nMandatory\nINPUT VOLTAGE\n220-230 V\nMandatory\nPOWER\n25 KW\nMandatory\nINNER TANK\nMATERIAL\nFOOD-GRADE STAINLESS STEEL SS\n303/304 WITH TAP & LID\n(DOCUMENTARY PROOF OR\nMANUFACTURER SPECIFICATION MUST\nBE PROVIDED\nMandatory\nFINISHED\nSTAINLESS STEEL\nMandatory\nSAFETY\nFEATURES\nINDICATOR BULBS, THERMOSTAT\nCONTROLLER, AUTOMATIC SHUT OFF\nMandatory\nWARRANTY\nMINIMUM 6 MONTHS\nMandatory\nBRAND NAME\nPLEASE SPECIFY\nMandatory\nPLEASE SUBMIT\nCATALOGUE\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY & DELIVERY OF WATER BOILER - 25 LITER- HS/Q/2026/333"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "HS/Q/2026/333"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-06 11:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-14 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-14 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "42000000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "SUPPLY & DELIVERY OF WATER BOILER - 25 LITER"
+  ],
+  "documents": [
+    {
+      "filename": "20260806102687.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: SUPPLY & DELIVERY OF WATER BOILER - 25 LITER (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

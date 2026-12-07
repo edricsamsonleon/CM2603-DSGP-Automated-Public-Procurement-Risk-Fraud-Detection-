@@ -1,0 +1,261 @@
+{
+  "ref_no": "2026071699198",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Police Supplies Division",
+    "title": "Procurement of 18 Nos. Motherboard And 15 Nos. Solid State Drive (SSD)For Sri lanka Police (Computer Branch -western province)",
+    "quotation_no": "LA/S1/402/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-16T15:15:00+05:30",
+    "opening_date": "2026-07-24T14:00:00+05:30",
+    "closing_date": "2026-07-24T14:00:00+05:30",
+    "invitation_time": "2026-07-16T15:12:23+05:30",
+    "ref_no": "2026071699198",
+    "dates_original": {
+      "submission_start": "2026-07-16 15:15:00",
+      "opening_date": "2026-07-24 14:00:00",
+      "closing_date": "2026-07-24 14:00:00",
+      "invitation_time": "2026-07-16 15:12:23"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Sri Lanka Police Supplies Division",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-09-11",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-07-24 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 07-24 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Police Supplies Division",
+    "validity_days": 49,
+    "validity_until": "2026-09-11",
+    "submission_deadline": "2026-07-24T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Technical Broachers",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Technical Specifications & Compliance with Specifications",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Manufacturer’s Authorization Letter",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:20:00+05:30",
+  "item_count": 5,
+  "technical_item_count": 5,
+  "annexure_item_count": 5,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "LGA 1150 MOTHERBOARD",
+      "cpv_code": "30000000-9",
+      "quantity": 10.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 13",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 13",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "LGA 1150 Motherboards",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "LGA 1150\nMotherboards\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "LGA 1151 MOTHERBOARD",
+      "cpv_code": "30000000-9",
+      "quantity": 5.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 13",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 13",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "LGA 1151 Motherboard",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "LGA 1151\nMotherboard\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "LGA 1155 MOTHERBOARD",
+      "cpv_code": "30000000-9",
+      "quantity": 3.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 13",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 13",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "LGA 1155 Motherboards",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "LGA 1155\nMotherboards\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "512GB SOLID STATE DRIVE",
+      "cpv_code": "30000000-9",
+      "quantity": 5.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 13",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 13",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "512GB Solid State Drive",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "512GB Solid State\nDrive\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "2556GB SOLID STATE DRIVE",
+      "cpv_code": "30000000-9",
+      "quantity": 10.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 13",
+      "transportation_services": "Required",
+      "delivery_location": "Colombo 13",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "256 GB Solid State Drive",
+          "required_specification": "Bidders should complete and submit the technical specifications mentioned in the annexure",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "256 GB Solid State\nDrive\nBidders should complete and submit the\ntechnical specifications mentioned in the\nannexure\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Police Supplies Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of 18 Nos. Motherboard And 15 Nos. Solid State Drive (SSD)For Sri lanka Police (Computer Branch -western province)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "LA/S1/402/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-16 15:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-24 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-24 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Specification"
+  ],
+  "documents": [
+    {
+      "filename": "2026071699198.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Specification (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

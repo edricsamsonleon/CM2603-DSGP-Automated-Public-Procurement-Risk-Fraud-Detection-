@@ -1,0 +1,265 @@
+{
+  "ocid": "ocds-promise-lk-20260918111079",
+  "id": "20260918111079-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000523",
+      "name": "Department of Development Finance",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000523"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-89996",
+      "name": "ALKA DRINKING WATER (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "89996"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000523",
+    "name": "Department of Development Finance"
+  },
+  "tender": {
+    "id": "20260918111079",
+    "title": "Supply, Delivery & Refill of Drinking Water Bottles (19L) for Department of Development Finance",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000523",
+      "name": "Department of Development Finance"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-18T14:00:00+05:30",
+      "endDate": "2026-09-25T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "SUPPLY, DELIVERY & REFILL OF DRINKING WATER BOTTLES (19L)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "41000000-9",
+          "description": "Collected and purified water"
+        },
+        "quantity": 60.0,
+        "unit": {
+          "name": "Bottle"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Colombo 01",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Brand Name",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Manufacturer Name",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Distributer",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Manufacture Date /Expiry Date /Batch Number",
+              "required_specification": "The surface of the bottle should be displayed",
+              "mandatory": true
+            },
+            {
+              "component": "Capacity of the Water Bottle (L) 19 L",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Monthly Requirement",
+              "required_specification": "60 Bottles (19L) Per Month Capacity to Supply & Deliver 15 Water Bottles per week without interruption",
+              "mandatory": true
+            },
+            {
+              "component": "Location (Deliver)",
+              "required_specification": "Room No 137,138,140,1st Floor, Department of Development Finance, Ministry of Finance, Colombo 01 (Every Friday 9.00 am – 4.00 pm & any specific date if needed)",
+              "mandatory": true
+            },
+            {
+              "component": "Time of Contract Period",
+              "required_specification": "Contract shall be valid for one year",
+              "mandatory": true
+            },
+            {
+              "component": "Experience in a similar job",
+              "required_specification": "Bidder should have at least 03 years of experience in the field related to the supply of drinking water bottles. (Client Details, Past Experience Relevant documents etc.) Ability to supply approximately 15-20 bottles per week and deliver to all specified locations",
+              "mandatory": true
+            },
+            {
+              "component": "Registration Certificate",
+              "required_specification": "Submission of Business Registration Certificate VAT Registration Certificate (if available)",
+              "mandatory": true
+            },
+            {
+              "component": "Water Quality Compliance",
+              "required_specification": "P.H. Value 5.0 – 7.0 Purified Valid Registration under the Food (Bottled water registration) Regulation Act.no 26 of 1986. (valid on the date of bid opening.) Submission of Ministry of Health registrationcertificate valid on the date of bid opening. Submissionof a Sri Lanka Standard (SLS) Certificate valid on thedate of bid opening. Submission of a governmentrecognized laboratory test report obtained latest or afterthat 01.01.2026 and valid on the date of bid opening (Physical, Chemical and Microbiological Analysis)",
+              "mandatory": true
+            },
+            {
+              "component": "Source of water filling",
+              "required_specification": "To be specified by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Bottle Quality",
+              "required_specification": "Properly sealed with standard quality and thickness, cleaned surface",
+              "mandatory": true
+            },
+            {
+              "component": "Service after Delivery",
+              "required_specification": "Ability to attend any complaint & urgent service and one to one replacement if any case",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14410-01-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14410-01",
+      "status": "active",
+      "date": "2026-10-13T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-89996",
+          "name": "ALKA DRINKING WATER (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 201600.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14410",
+        "contract_file_no": "DFD/ADM/Proc./General/2026",
+        "lot_no": "720 For one year",
+        "original_currency": "LKR",
+        "original_value": 201600.0,
+        "lkr_column_value": 201600.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 3360.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "DFD/ADM/Proc./General/2026",
+    "funding": "Local",
+    "opening_date": "2026-09-25T14:00:00+05:30",
+    "invitation_time": "2026-09-18T13:05:03+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-11-24",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Valid Registration under the Food (Bottled water registration) Regulation Act.no 26 of 1986.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Ministry of Health registration certificate",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Sri Lanka Standard (SLS) Certificate",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Government recognized laboratory test report",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Business Registration Certificate",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "VAT Registration Certificate (if available)",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-24",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-25 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 3360.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.0,
+    "total_award_value_lkr": 201600.0
+  }
+}

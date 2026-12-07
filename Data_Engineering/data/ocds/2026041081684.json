@@ -1,0 +1,288 @@
+{
+  "ocid": "ocds-promise-lk-2026041081684",
+  "id": "2026041081684-compiled",
+  "date": "2026-11-09T11:35:23+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-A-68136",
+      "name": "K & S Enterprises",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/A 68136"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "2026041081684",
+    "title": "MT SPARES",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-04-12T23:00:00+05:30",
+      "endDate": "2026-04-28T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "METER SPEEDO CABLE COMPLETE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata SE1613 Truck",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "697 TC 48 AYY 100515",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "MAT 373151 B 1R01644",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "SPEEDO METER SENSOR UNIT 12V",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata SE1613 Truck",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "697 TC 48 AYY 100515",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "MAT 373151 B 1R01644",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "AIR METER COMPLETE ASSY",
+        "classification": {
+          "scheme": "CPV",
+          "id": "50100000-6",
+          "description": "Repair, maintenance and associated services of vehicles and related equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 10,
+          "delivery_location": "Post Tender, SLNS Mahasen, Welisara, Ragama",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make/Model",
+              "required_specification": "Tata SE1613 Truck",
+              "mandatory": true
+            },
+            {
+              "component": "Engine No",
+              "required_specification": "697 TC 48 AYY 100515",
+              "mandatory": true
+            },
+            {
+              "component": "Chassis No",
+              "required_specification": "MAT 373151 B 1R01644",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14519-01-bids",
+        "measure": "bids",
+        "value": 3
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14519-01",
+      "status": "active",
+      "date": "2026-10-14T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-A-68136",
+          "name": "K & S Enterprises"
+        }
+      ],
+      "value": {
+        "amount": 21050.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14519",
+        "contract_file_no": "WNA/APO/FO/MT/2026/1387",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 21050.0,
+        "lkr_column_value": 21050.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/Po/2026/3037 dated 14.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/MT/2026/1387",
+    "funding": "Local",
+    "opening_date": "2026-04-28T14:00:00+05:30",
+    "invitation_time": "2026-04-12T13:44:32+05:30",
+    "validity_days": 45,
+    "validity_until": "2026-06-12",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT REGISTRATION NO",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "DELIVERY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "COUNTRY OF ORIGIN",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "WARRANTY PERIOD",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "PAYMNET TERMS AS CREDIT",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "VALIDITY PERIOD",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-06-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-04-28 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 15.625,
+    "total_award_value_lkr": 21050.0
+  }
+}

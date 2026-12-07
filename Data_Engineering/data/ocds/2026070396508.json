@@ -1,0 +1,190 @@
+{
+  "ocid": "ocds-promise-lk-2026070396508",
+  "id": "2026070396508-compiled",
+  "date": "2026-11-09T11:35:25+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000390",
+      "name": "National Water Supply and Drainage Board -Regional manager Office - Matara",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV11358",
+      "name": "PACKSCO CEYLON (PVT) LTD.,",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV11358"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000390",
+    "name": "National Water Supply and Drainage Board -Regional manager Office - Matara"
+  },
+  "tender": {
+    "id": "2026070396508",
+    "title": "Supply & Delivery of A4 Photocopy Paper for Matara Region",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000390",
+      "name": "National Water Supply and Drainage Board -Regional manager Office - Matara"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-22T15:15:00+05:30",
+      "endDate": "2026-08-28T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PHOTOCAPY PAPER A4 (500 SHEETS)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 200.0,
+        "unit": {
+          "name": "PKT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Matara",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "A4 Photo Copy Paper",
+              "required_specification": "80 GSM 500 Sheet Per Pack",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14958-01-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14958-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV11358",
+          "name": "PACKSCO CEYLON (PVT) LTD.,"
+        }
+      ],
+      "value": {
+        "amount": 193520.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14958",
+        "contract_file_no": "M(O&M)/M/Q/2026/735",
+        "lot_no": "A4 Photo Copt Paper",
+        "original_currency": "LKR",
+        "original_value": 193520.0,
+        "lkr_column_value": 193520.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 967.6,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "M(O&M)M/Q/2026/735",
+    "funding": "Local",
+    "opening_date": "2026-08-28T10:00:00+05:30",
+    "invitation_time": "2026-08-22T15:06:31+05:30",
+    "validity_days": 119,
+    "validity_until": "2026-12-25",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bidders those who are adding VAT at the end of their Bids, copy of VAT Registration certificate issued by Commissioner of Inland revenue department shall be forwarded with the Invoice",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "It is mandatory to include the supplier's name, contact telephone number, and email address.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Bid Bond to the value of Rs. 3,100/= valid for a period of 119 days from date of closing the quotation(the bid bond details upload in the other related document)",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Liquidated damages at the rate of Rs.2,064.46 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 119 days from the date of e-Quotation Closing, till 2026-12-25",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-28 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 967.6,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 5.781,
+    "total_award_value_lkr": 193520.0
+  }
+}

@@ -1,0 +1,823 @@
+{
+  "ocid": "ocds-promise-lk-20260928112865",
+  "id": "20260928112865-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000586",
+      "name": "Central Engineering Consultancy Bureau",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000586"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-122129",
+      "name": "Listec Holdings Pvt Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "122129"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-93398",
+      "name": "J S Agency",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/93398"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000586",
+    "name": "Central Engineering Consultancy Bureau"
+  },
+  "tender": {
+    "id": "20260928112865",
+    "title": "Supply of Electric Item and Electronic items",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000586",
+      "name": "Central Engineering Consultancy Bureau"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-10-07T12:45:00+05:30",
+      "endDate": "2026-10-09T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Electronic Ballast 1 ? 36W",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Please mention",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Head office",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture Please Specify (Kindly mention in",
+              "required_specification": "the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Lamp Type / Compatibilty",
+              "required_specification": "1*36W T8 Fluorescent Tube (04 Feet)",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Please mention",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "Head office",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "ELECTRICAL CHOKE 18W",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Please mention",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Colombo 07",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture Please Specify (Kindly mention in",
+              "required_specification": "the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Rated Lamp Wattage",
+              "required_specification": "18 W",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Please mention",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "Head office",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "BULB LED 9W - SCREW TYPE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Please mention",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Colombo 07",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture Please Specify (Kindly mention in",
+              "required_specification": "the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Type",
+              "required_specification": "Screw",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "Day light",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Please mention",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "Head office",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "Electrical Choke 36W",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Please mention",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Head office",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture Please Specify (Kindly mention in",
+              "required_specification": "the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Rated Lamp Wattage",
+              "required_specification": "36W",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Please mention",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "Head office",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "Socket Outlet 13A Surface",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Please mention",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Head office",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture Please Specify (Kindly mention in",
+              "required_specification": "the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Please mention",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "Head office",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "Electronic Ballast 14W",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 15.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Please mention",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Head office",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture Please Specify (Kindly mention in",
+              "required_specification": "the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Lamp Wattage /Type",
+              "required_specification": "14W",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Please mention",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "Head office",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "Bulb Fluorescent 600m T5",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Please mention",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Head office",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture Please Specify (Kindly mention in",
+              "required_specification": "the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Lamp type",
+              "required_specification": "Fluorescent Tube – T5",
+              "mandatory": true
+            },
+            {
+              "component": "Length",
+              "required_specification": "600mm",
+              "mandatory": true
+            },
+            {
+              "component": "Color",
+              "required_specification": "Cool white",
+              "mandatory": true
+            },
+            {
+              "component": "Power",
+              "required_specification": "14 W",
+              "mandatory": true
+            },
+            {
+              "component": "Color Temperature",
+              "required_specification": "4500k",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Please mention",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "Head office",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "Bulb Fluorescent 600m",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 200.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Please mention",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Head office",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture Please Specify (Kindly mention in",
+              "required_specification": "the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Lamp type",
+              "required_specification": "Fluorescent Tube – T8",
+              "mandatory": true
+            },
+            {
+              "component": "Length",
+              "required_specification": "600mm",
+              "mandatory": true
+            },
+            {
+              "component": "Power",
+              "required_specification": "18 W",
+              "mandatory": true
+            },
+            {
+              "component": "Color",
+              "required_specification": "Day light",
+              "mandatory": true
+            },
+            {
+              "component": "Color Temperature",
+              "required_specification": "6500k",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "Head office",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 days",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Please mention",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "Required",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "Electronic Ballast 1 ? 18W",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 20.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Please mention",
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 5,
+          "delivery_location": "Head office",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify (Kindly mention in the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture Please Specify (Kindly mention in",
+              "required_specification": "the remarks column )",
+              "mandatory": true
+            },
+            {
+              "component": "Lamp Type / Compatibilty",
+              "required_specification": "1*18W T8 Fluorescent Tube (02 Feet)",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Please mention",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period",
+              "required_specification": "07 days",
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Location",
+              "required_specification": "Head office",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Period",
+              "required_specification": "45 days",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14629-01-bids",
+        "measure": "bids",
+        "value": 3
+      },
+      {
+        "id": "AW14629-02-bids",
+        "measure": "bids",
+        "value": 3
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14629-01",
+      "status": "active",
+      "date": "2026-10-19T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-122129",
+          "name": "Listec Holdings Pvt Ltd"
+        }
+      ],
+      "value": {
+        "amount": 3850.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14629",
+        "contract_file_no": "CB/PO/SUP/467/2026",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 3850.0,
+        "lkr_column_value": 3850.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14629-02",
+      "status": "active",
+      "date": "2026-10-19T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-93398",
+          "name": "J S Agency"
+        }
+      ],
+      "value": {
+        "amount": 250250.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14629",
+        "contract_file_no": "CB/PO/SUP/467/2026",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 250250.0,
+        "lkr_column_value": 250250.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "CB/PO/SUP/447/2026",
+    "funding": "Local",
+    "opening_date": "2026-10-09T14:00:00+05:30",
+    "invitation_time": "2026-10-07T12:35:22+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-12-08",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Activation Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Please attach catalogue information for each items",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-08",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-09 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 9,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 2.052,
+    "total_award_value_lkr": 254100.0
+  }
+}

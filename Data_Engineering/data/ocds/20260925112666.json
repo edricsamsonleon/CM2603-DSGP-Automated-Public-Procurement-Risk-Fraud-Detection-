@@ -1,0 +1,288 @@
+{
+  "ocid": "ocds-promise-lk-20260925112666",
+  "id": "20260925112666-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001072",
+      "name": "National Programme For Tuberculosis Control And Chest Diseases",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001072"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-126980",
+      "name": "ATECH TECHNOLOGY SOLUTION (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 126980"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001072",
+    "name": "National Programme For Tuberculosis Control And Chest Diseases"
+  },
+  "tender": {
+    "id": "20260925112666",
+    "title": "PROCUREMENT OF DOT MATRIX PRINTERS",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001072",
+      "name": "National Programme For Tuberculosis Control And Chest Diseases"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-25T17:00:00+05:30",
+      "endDate": "2026-10-05T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "DOT MATRIX PRINTERS- 136 COLUMN",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "NO"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 3 years comprehensive warranty",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 05",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Printing Technology",
+              "required_specification": "24-pin Impact Dot Matrix",
+              "mandatory": true
+            },
+            {
+              "component": "Printable Columns",
+              "required_specification": "136 columns",
+              "mandatory": true
+            },
+            {
+              "component": "Print Speed",
+              "required_specification": "480 cps or higher at 10 cpi",
+              "mandatory": true
+            },
+            {
+              "component": "Multi-copy Printing",
+              "required_specification": "1 original + 5 copies",
+              "mandatory": true
+            },
+            {
+              "component": "Connectivity",
+              "required_specification": "USB and Parallel",
+              "mandatory": true
+            },
+            {
+              "component": "Print Head Life",
+              "required_specification": "400 million strokes/wire or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Reliability / MTBF",
+              "required_specification": "20,000 POH or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Operating Voltage",
+              "required_specification": "220–240 V AC, 50 Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 3 years comprehensive warranty",
+              "mandatory": true
+            },
+            {
+              "component": "Equivalent Models",
+              "required_specification": "Equivalent or higher-performance models acceptable",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "DOT MATRIX PRINTERS - 80 COLUMN",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "NO"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "Minimum 3 years on-site comprehensive warranty",
+          "warranty_months": 36,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 05",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Printing Technology",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Printable Columns",
+              "required_specification": "80 columns or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Print Speed",
+              "required_specification": "347 cps or higher at 10 cpi (High- Speed Draft)",
+              "mandatory": true
+            },
+            {
+              "component": "Multi-copy Printing",
+              "required_specification": "1 original + 3 copies",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Handling",
+              "required_specification": "Continuous stationery and multi-part forms with tractor feed",
+              "mandatory": true
+            },
+            {
+              "component": "Connectivity",
+              "required_specification": "USB, Parallel and Serial",
+              "mandatory": true
+            },
+            {
+              "component": "MTBF / Reliability",
+              "required_specification": "10,000 POH or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Print Head Life",
+              "required_specification": "400 million strokes/wire or higher",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "Minimum 3 years on-site comprehensive warranty",
+              "mandatory": true
+            },
+            {
+              "component": "Equivalent Models",
+              "required_specification": "Equivalent or higher-performance models acceptable",
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 9
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14676-01-bids",
+        "measure": "bids",
+        "value": 9
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14676-01",
+      "status": "active",
+      "date": "2026-10-20T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-126980",
+          "name": "ATECH TECHNOLOGY SOLUTION (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 447300.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14676",
+        "contract_file_no": "NPTCCD/IT/2026/14",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 447300.0,
+        "lkr_column_value": 527814.0,
+        "value_flag": "vat_added_suspected",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "NPTCCD/IT/2026/05/03",
+    "funding": "Local",
+    "opening_date": "2026-10-05T14:00:00+05:30",
+    "invitation_time": "2026-09-25T16:47:36+05:30",
+    "validity_days": 90,
+    "validity_until": "2027-01-03",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2027-01-03",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-05 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements Annexure-2 Annexure-2 WORK SHOP FACILITIES Other factors that will be considered for evaluation are # Factor Proof Document Mandatory 1 WORK SHOP FACILITIES Yes Yes TECHNICAL STAFF Other factors that will be considered for evaluation are # Factor Proof Document Mandatory 1 TECHNICAL STAFF No Yes"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 1,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 9.875,
+    "total_award_value_lkr": 447300.0
+  }
+}

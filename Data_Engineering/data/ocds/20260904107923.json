@@ -1,0 +1,604 @@
+{
+  "ocid": "ocds-promise-lk-20260904107923",
+  "id": "20260904107923-compiled",
+  "date": "2026-11-09T11:35:31+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000815",
+      "name": "Faculty of Engineering (Finance Division) - University of Peradeniya",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000815"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-122129",
+      "name": "Listec Holdings Pvt Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "122129"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-11919",
+      "name": "Asean industrial Tradeways",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/11919"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000815",
+    "name": "Faculty of Engineering (Finance Division) - University of Peradeniya"
+  },
+  "tender": {
+    "id": "20260904107923",
+    "title": "Purchasing Vacuum Cleaner, Polisher and High Pressure Washer",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000815",
+      "name": "Faculty of Engineering (Finance Division) - University of Peradeniya"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-22T15:03:00+05:30",
+      "endDate": "2026-09-30T14:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "VACUUM CLEANNER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "1 year or more",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Peradeniya",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origine",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Speed Controller",
+              "required_specification": "Should be available",
+              "mandatory": true
+            },
+            {
+              "component": "Attachments",
+              "required_specification": "Dusting Bush",
+              "mandatory": true
+            },
+            {
+              "component": "Attachments",
+              "required_specification": "Service Nozzle",
+              "mandatory": true
+            },
+            {
+              "component": "Capacity",
+              "required_specification": "20L",
+              "mandatory": true
+            },
+            {
+              "component": "Type",
+              "required_specification": "Wet and Dry with blower Function",
+              "mandatory": true
+            },
+            {
+              "component": "Easy Drain System",
+              "required_specification": "Should be available",
+              "mandatory": true
+            },
+            {
+              "component": "Dust Full Indicator",
+              "required_specification": "Should be available",
+              "mandatory": true
+            },
+            {
+              "component": "Please attach the details of the item with image",
+              "required_specification": "Please Attach",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "1 year or more",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Limit",
+              "required_specification": "Min 30 days",
+              "mandatory": true
+            },
+            {
+              "component": "Quotation Validity Period",
+              "required_specification": "Min 90 Days",
+              "mandatory": true
+            },
+            {
+              "component": "Advance Payments",
+              "required_specification": "No advance payments",
+              "mandatory": true
+            },
+            {
+              "component": "Power",
+              "required_specification": "230v /50Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Copper Motor",
+              "required_specification": "Should be available",
+              "mandatory": true
+            },
+            {
+              "component": "Air Clean Filter",
+              "required_specification": "Should be Available",
+              "mandatory": true
+            },
+            {
+              "component": "Spare parts availability for next 10 years",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "POLISHER 13 INCH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "1 year or more",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Peradeniya",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origine",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Underside Size",
+              "required_specification": "33cm, w/Bumper",
+              "mandatory": true
+            },
+            {
+              "component": "Net Weight",
+              "required_specification": "Aprox 21Kg",
+              "mandatory": true
+            },
+            {
+              "component": "Handle Size",
+              "required_specification": "1m Adjustable Stainless Tube",
+              "mandatory": true
+            },
+            {
+              "component": "Cord",
+              "required_specification": "10m or better",
+              "mandatory": true
+            },
+            {
+              "component": "Motor",
+              "required_specification": "3/1 HP, 220V 60 Cycles",
+              "mandatory": true
+            },
+            {
+              "component": "Brush Speed / Size",
+              "required_specification": "190 RPM or better / Approximately 13 inch",
+              "mandatory": true
+            },
+            {
+              "component": "Please attach the details of the item with image",
+              "required_specification": "Please Attach",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "1 year or more",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Limit",
+              "required_specification": "Min 30 days",
+              "mandatory": true
+            },
+            {
+              "component": "Quotation Validity Period",
+              "required_specification": "Min 90 Days",
+              "mandatory": true
+            },
+            {
+              "component": "Advance Payments",
+              "required_specification": "No advance payments",
+              "mandatory": true
+            },
+            {
+              "component": "Capacity",
+              "required_specification": "750W aprox:",
+              "mandatory": true
+            },
+            {
+              "component": "Power",
+              "required_specification": "230v /50Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Supply with pad holder /2 brush",
+              "required_specification": "Should be available",
+              "mandatory": true
+            },
+            {
+              "component": "Automation Mode Automatic",
+              "required_specification": "Should be available",
+              "mandatory": true
+            },
+            {
+              "component": "Spare parts availability for next 10 years",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "HIGH PRESSURE WASHER",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31000000-6",
+          "description": "Electrical machinery, apparatus, equipment and consumables; lighting"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": "1 year or more",
+          "warranty_months": 12,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Peradeniya",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Make",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origine",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Manufacture",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Maximum Pressure",
+              "required_specification": "130 Bar",
+              "mandatory": true
+            },
+            {
+              "component": "Adjustable Spray Nozzle",
+              "required_specification": "Available",
+              "mandatory": true
+            },
+            {
+              "component": "Head Pressure Hose",
+              "required_specification": "Min 5m Long",
+              "mandatory": true
+            },
+            {
+              "component": "Professional Form Dispenser",
+              "required_specification": "Available",
+              "mandatory": true
+            },
+            {
+              "component": "Please attach the details of the item with image",
+              "required_specification": "Please attach",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty",
+              "required_specification": "1 year or more",
+              "mandatory": true
+            },
+            {
+              "component": "Credit Limit",
+              "required_specification": "Min 30 days",
+              "mandatory": true
+            },
+            {
+              "component": "Quotation Validity Period",
+              "required_specification": "Min 90 Days",
+              "mandatory": true
+            },
+            {
+              "component": "Advance Payments",
+              "required_specification": "No advance payments",
+              "mandatory": true
+            },
+            {
+              "component": "Capacity",
+              "required_specification": "1600W",
+              "mandatory": true
+            },
+            {
+              "component": "Power",
+              "required_specification": "230v/50Hz",
+              "mandatory": true
+            },
+            {
+              "component": "Accessories",
+              "required_specification": "Short Spray Gun",
+              "mandatory": true
+            },
+            {
+              "component": "Spare parts availability for next 10 years",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 8
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14816-01-bids",
+        "measure": "bids",
+        "value": 8
+      },
+      {
+        "id": "AW14816-02-bids",
+        "measure": "bids",
+        "value": 8
+      },
+      {
+        "id": "AW14816-03-bids",
+        "measure": "bids",
+        "value": 8
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14816-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-122129",
+          "name": "Listec Holdings Pvt Ltd"
+        }
+      ],
+      "value": {
+        "amount": 20330.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14816",
+        "contract_file_no": "2026.37",
+        "lot_no": "High Pressure Washer Gun",
+        "original_currency": "LKR",
+        "original_value": 20330.0,
+        "lkr_column_value": 20330.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "High Pressure Washer Gun : Listec Holdings (pvt) Ltd at the total cost of LKR 20,330.00 + VAT (LKR 23,989.40 Including VAT)",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14816-02",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-11919",
+          "name": "Asean industrial Tradeways"
+        }
+      ],
+      "value": {
+        "amount": 178000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14816",
+        "contract_file_no": "2026.37",
+        "lot_no": "Polisher",
+        "original_currency": "LKR",
+        "original_value": 178000.0,
+        "lkr_column_value": 178000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "2. Polisher: Asean Industrial Tradweways at the total cost of LKR 178,000.00 + VAT (LKR 210,040.00 Including VAT)",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    },
+    {
+      "id": "AW14816-03",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-11919",
+          "name": "Asean industrial Tradeways"
+        }
+      ],
+      "value": {
+        "amount": 20000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14816",
+        "contract_file_no": "2026.37",
+        "lot_no": "Vacuum Cleaner",
+        "original_currency": "LKR",
+        "original_value": 20000.0,
+        "lkr_column_value": 20000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "1. Vacuum Cleaner: Asean Industrial Tradweways at the total cost of LKR 20,000.00 + VAT (LKR 23,600.00 Including VAT)",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "ENG/DO/2025/30(1)",
+    "funding": "Local",
+    "opening_date": "2026-09-30T14:30:00+05:30",
+    "invitation_time": "2026-09-22T15:02:31+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-12-29",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacture Authorization Letter (Failure to provide, the bid will be rejected)",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Detail Specification of the product (Failure to provide, the bid will be rejected)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "VAT active letter (If VAT applied)",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Sale History of the same product within last 2 years",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-29",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-30 at 14:30",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 3,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.977,
+    "total_award_value_lkr": 218330.0
+  }
+}

@@ -1,0 +1,713 @@
+{
+  "ref_no": "20260820105459",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "title": "SUPPLY OF TOOLS & EQUIPMENT(308)",
+    "quotation_no": "DES/04/2026/100 ( 308 )",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-24T15:15:00+05:30",
+    "opening_date": "2026-09-02T10:30:00+05:30",
+    "closing_date": "2026-09-02T10:30:00+05:30",
+    "invitation_time": "2026-08-24T15:11:45+05:30",
+    "ref_no": "20260820105459",
+    "dates_original": {
+      "submission_start": "2026-08-24 15:15:00",
+      "opening_date": "2026-09-02 10:30:00",
+      "closing_date": "2026-09-02 10:30:00",
+      "invitation_time": "2026-08-24 15:11:45"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 49 days from the date of e-Quotation Closing, till 2026-10-21",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-02 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH",
+    "validity_days": 49,
+    "validity_until": "2026-10-21",
+    "submission_deadline": "2026-09-02T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please submit the quotation for CREDIT purchases.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "A copy of a letter from the Inland Revenue Department stating the functionality of the VAT registration and a copy of the business registration should be submittede along with the bids.",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Responsive bids/proposals considerd unrealistic compared with the estimates or market rates in the tender document published in the e-GP system may be rejected.",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Delivery Periode Should be 21 Days.",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Validity period of the bid should be minium 49 days.",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "SLS certificate should be submited along with the Bid( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Mentioning the make Country.",
+        "mandatory": true
+      },
+      {
+        "no": 8,
+        "requirement": "Mentioning the make Trade Name & Brand Name.",
+        "mandatory": true
+      },
+      {
+        "no": 9,
+        "requirement": "Mentioning the make Delivery Period.",
+        "mandatory": true
+      },
+      {
+        "no": 10,
+        "requirement": "Mentioning the make Warranty Period. Yes 11 The Liquidated damage shall be 1% of Contract Price per week. The maximum amount of Liquidated damages Shall be 10% of Contract Price.",
+        "mandatory": true
+      },
+      {
+        "no": 12,
+        "requirement": "If there is an individual business at the time of submission of bid, if someone else signs the bid submission form instead of the owner, then a legal letter should be submitted for authorizing it.",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:41:00+05:30",
+  "item_count": 10,
+  "technical_item_count": 10,
+  "annexure_item_count": 10,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "14\" Cutting Disc",
+      "cpv_code": "44000000-0",
+      "quantity": 12.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "PE+ or substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "PE+ or substantially equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Outer diameter",
+          "required_specification": "355 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Inner hole size",
+          "required_specification": "22 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Thickness",
+          "required_specification": "3 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Max. speed",
+          "required_specification": "3,300 rpm",
+          "mandatory": true
+        },
+        {
+          "component": "Application Materials",
+          "required_specification": "Cutting Mild Steel",
+          "mandatory": true
+        },
+        {
+          "component": "Reinforcement",
+          "required_specification": "Double fiber glass Rainforced",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nPE+ or substantially equivalent\nMandatory\nOuter diameter\n355 mm\nMandatory\nInner hole size\n22 mm\nMandatory\nThickness\n3 mm\nMandatory\nMax. speed\n3,300 rpm\nMandatory\nApplication Materials\nCutting Mild Steel\nMandatory\nReinforcement\nDouble fiber glass Rainforced\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "1/8\" mm HSS Drill bit",
+      "cpv_code": "44000000-0",
+      "quantity": 25.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Presto or substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Presto or substantially equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Working length",
+          "required_specification": "30 - 35 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "HSS (High Speed Steel)",
+          "mandatory": true
+        },
+        {
+          "component": "Total length",
+          "required_specification": "60 - 65 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Max Speed",
+          "required_specification": "(Rpm) - 2500 - 3500",
+          "mandatory": true
+        },
+        {
+          "component": "Application Material",
+          "required_specification": "Drilling Steel",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nPresto or substantially equivalent\nMandatory\nWorking length\n30 - 35 mm\nMandatory\nMaterial\nHSS (High Speed Steel)\nMandatory\nTotal length\n60 - 65 mm\nMandatory\nMax Speed\n(Rpm) - 2500 - 3500\nMandatory\nApplication Material\nDrilling Steel\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "5/32\" mm HSS Drill Bit",
+      "cpv_code": "44000000-0",
+      "quantity": 25.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Presto or substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Presto or substantially equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Working length",
+          "required_specification": "43 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "HSS (High Speed Steel)",
+          "mandatory": true
+        },
+        {
+          "component": "Total length",
+          "required_specification": "75 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Max Speed",
+          "required_specification": "(Rpm) - 2500 - 3500",
+          "mandatory": true
+        },
+        {
+          "component": "Application Material",
+          "required_specification": "Drilling Steel",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nPresto or substantially equivalent\nMandatory\nWorking length\n43 mm\nMandatory\nMaterial\nHSS (High Speed Steel)\nMandatory\nTotal length\n75 mm\nMandatory\nMax Speed\n(Rpm) - 2500 - 3500\nMandatory\nApplication Material\nDrilling Steel\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "10 mm HSS Drill bit",
+      "cpv_code": "44000000-0",
+      "quantity": 5.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Presto or substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Presto or substantially equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Working length",
+          "required_specification": "101 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "HSS (High Speed Steel)",
+          "mandatory": true
+        },
+        {
+          "component": "Total length",
+          "required_specification": "151 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Max Speed",
+          "required_specification": "(Rpm) - 1000 - 1500",
+          "mandatory": true
+        },
+        {
+          "component": "Application Material",
+          "required_specification": "Drilling Steel",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nPresto or substantially equivalent\nMandatory\nWorking length\n101 mm\nMandatory\nMaterial\nHSS (High Speed Steel)\nMandatory\nTotal length\n151 mm\nMandatory\nMax Speed\n(Rpm) - 1000 - 1500\nMandatory\nApplication Material\nDrilling Steel\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "14 mm HSS Drill bit",
+      "cpv_code": "44000000-0",
+      "quantity": 10.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Presto or substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Presto or substantially equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Working length",
+          "required_specification": "108 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "HSS (High Speed Steel)",
+          "mandatory": true
+        },
+        {
+          "component": "Total length",
+          "required_specification": "160 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Max Speed",
+          "required_specification": "(Rpm) - 600 - 950",
+          "mandatory": true
+        },
+        {
+          "component": "Application Material",
+          "required_specification": "Drilling Steel",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nPresto or substantially equivalent\nMandatory\nWorking length\n108 mm\nMandatory\nMaterial\nHSS (High Speed Steel)\nMandatory\nTotal length\n160 mm\nMandatory\nMax Speed\n(Rpm) - 600 - 950\nMandatory\nApplication Material\nDrilling Steel\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "18 mm Hammer Drill bit",
+      "cpv_code": "44000000-0",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Hilti or substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Hilti or substantially equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Working length",
+          "required_specification": "200 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Total length",
+          "required_specification": "320 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Conection end",
+          "required_specification": "SDS max",
+          "mandatory": true
+        },
+        {
+          "component": "Working mode",
+          "required_specification": "Hammer Drilling",
+          "mandatory": true
+        },
+        {
+          "component": "Base material",
+          "required_specification": "Reinforced Concrete",
+          "mandatory": true
+        },
+        {
+          "component": "Number of cutting edges 04",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Product material",
+          "required_specification": "Chrome vanadium Steel (Body) Tungsten Carbride Tip (TCT)",
+          "mandatory": true
+        },
+        {
+          "component": "Cutting Tip",
+          "required_specification": "Carbride (Tungsten Carbride )",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nHilti or substantially equivalent\nMandatory\nWorking length\n200 mm\nMandatory\nTotal length\n320 mm\nMandatory\nConection end\nSDS max\nMandatory\nWorking mode\nHammer Drilling\nMandatory\nBase material\nReinforced Concrete\nMandatory\nNumber of cutting edges 04\nMandatory\nProduct material\nChrome vanadium Steel (Body)\nTungsten Carbride Tip (TCT)\nMandatory\nCutting Tip\nCarbride (Tungsten Carbride )\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "24 mm Hammer Drill bit",
+      "cpv_code": "44000000-0",
+      "quantity": 4.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Hilti or substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Hilti or substantially equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Working length",
+          "required_specification": "200 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Total length",
+          "required_specification": "320 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Conection end",
+          "required_specification": "SDS max",
+          "mandatory": true
+        },
+        {
+          "component": "Working mode",
+          "required_specification": "Hammer Drilling",
+          "mandatory": true
+        },
+        {
+          "component": "Base material",
+          "required_specification": "Reinforced Concrete",
+          "mandatory": true
+        },
+        {
+          "component": "Number of cutting edges 04",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Product material",
+          "required_specification": "Chrome vanadium Steel (Body) Tungsten Carbride Tip (TCT)",
+          "mandatory": true
+        },
+        {
+          "component": "Cutting Tip",
+          "required_specification": "Carbride (Tungsten Carbride )",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nHilti or substantially equivalent\nMandatory\nWorking length\n200 mm\nMandatory\nTotal length\n320 mm\nMandatory\nConection end\nSDS max\nMandatory\nWorking mode\nHammer Drilling\nMandatory\nBase material\nReinforced Concrete\nMandatory\nNumber of cutting edges 04\nMandatory\nProduct material\nChrome vanadium Steel (Body)\nTungsten Carbride Tip (TCT)\nMandatory\nCutting Tip\nCarbride (Tungsten Carbride )\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "M12 Magnetic Socket Nut 12mm",
+      "cpv_code": "44000000-0",
+      "quantity": 5.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Material",
+          "required_specification": "Chrome Vanadium Steel Or S2 Alloy Steel",
+          "mandatory": true
+        },
+        {
+          "component": "Drive Type",
+          "required_specification": "Hex Shank Drill / Impact Drill",
+          "mandatory": true
+        },
+        {
+          "component": "Use",
+          "required_specification": "Hex nuts,Self Drilling Screws ,Roofing Screws , Sheet Metal etc.",
+          "mandatory": true
+        },
+        {
+          "component": "See",
+          "required_specification": "Annex 'A' Picture No.01",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Material\nChrome Vanadium Steel Or S2 Alloy\nSteel\nMandatory\nDrive Type\nHex Shank Drill / Impact Drill\nMandatory\nUse\nHex nuts,Self Drilling Screws\n,Roofing Screws , Sheet Metal etc.\nMandatory\n\nSee\nAnnex 'A' Picture No.01\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "3\" Twisted Knot Cub Brush",
+      "cpv_code": "44000000-0",
+      "quantity": 5.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Presto or substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Presto or substantially equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Wire Type",
+          "required_specification": "Swisted Steel Wire",
+          "mandatory": true
+        },
+        {
+          "component": "Application Speed",
+          "required_specification": "Approx. 8000 - 12500 RPM",
+          "mandatory": true
+        },
+        {
+          "component": "Wire Diameter",
+          "required_specification": "Commonly 0.30mm - 0.50mm",
+          "mandatory": true
+        },
+        {
+          "component": "Body Material",
+          "required_specification": "Carbon Steel Wires",
+          "mandatory": true
+        },
+        {
+          "component": "See",
+          "required_specification": "Annex 'A' Picture No.02",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nPresto or substantially equivalent\nMandatory\nWire Type\nSwisted Steel Wire\nMandatory\nApplication Speed\nApprox. 8000 - 12500 RPM\nMandatory\nWire Diameter\nCommonly 0.30mm - 0.50mm\nMandatory\nBody Material\nCarbon Steel Wires\nMandatory\nSee\nAnnex 'A' Picture No.02\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "Rivet Gun",
+      "cpv_code": "44000000-0",
+      "quantity": 2.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "No",
+      "delivery_location": "No",
+      "delivery_location_source": "transportation_services",
+      "brand": "Stanly or substantially equivalent",
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Stanly or substantially equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Material",
+          "required_specification": "Chromium Molybdenum Steel",
+          "mandatory": true
+        },
+        {
+          "component": "Length",
+          "required_specification": "280 - 320 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Width",
+          "required_specification": "145 - 165 mm",
+          "mandatory": true
+        },
+        {
+          "component": "Handle material",
+          "required_specification": "Rubber",
+          "mandatory": true
+        },
+        {
+          "component": "Item weight",
+          "required_specification": "500g or eq",
+          "mandatory": true
+        },
+        {
+          "component": "Application Material",
+          "required_specification": "Steel Metal for Roof Work",
+          "mandatory": true
+        },
+        {
+          "component": "See",
+          "required_specification": "Annex 'A' Picture No.03",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nStanly or substantially equivalent\nMandatory\nMaterial\nChromium Molybdenum Steel\nMandatory\nLength\n280 - 320 mm\nMandatory\nWidth\n145 - 165 mm\nMandatory\nHandle material\nRubber\nMandatory\nItem weight\n500g or eq\nMandatory\nApplication Material\nSteel Metal for Roof Work\nMandatory\nSee\nAnnex 'A' Picture No.03\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "SRI LANKA ARMY - QUARTER MASTER GENERAL BRANCH"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY OF TOOLS & EQUIPMENT(308)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DES/04/2026/100 ( 308 )"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 15:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-02 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-02 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "44000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "General Note",
+    "Annex 'A'"
+  ],
+  "documents": [
+    {
+      "filename": "20260820105459.pdf",
+      "role": "main",
+      "page_count": 13,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: General Note, Annex 'A' (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

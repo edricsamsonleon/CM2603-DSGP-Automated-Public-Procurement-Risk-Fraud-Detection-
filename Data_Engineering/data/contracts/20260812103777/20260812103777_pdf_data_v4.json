@@ -1,0 +1,243 @@
+{
+  "ref_no": "20260812103777",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board",
+    "title": "SUPPLY & DELIVERY OF STAND FAN - 02 NOS- HS/Q/2026/340",
+    "quotation_no": "HS/Q/2026/340",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-12T17:30:00+05:30",
+    "opening_date": "2026-08-21T14:00:00+05:30",
+    "closing_date": "2026-08-21T14:00:00+05:30",
+    "invitation_time": "2026-08-12T17:16:21+05:30",
+    "ref_no": "20260812103777",
+    "dates_original": {
+      "submission_start": "2026-08-12 17:30:00",
+      "opening_date": "2026-08-21 14:00:00",
+      "closing_date": "2026-08-21 14:00:00",
+      "invitation_time": "2026-08-12 17:16:21"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-19",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-21 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board",
+    "validity_days": 90,
+    "validity_until": "2026-11-19",
+    "submission_deadline": "2026-08-21T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Please find BOQ and General Conditions other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Should be completely fill of Specifications uploaded with our quotation in other related document",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:55:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY & DELIVERY OF STAND FAN - 02 NOS",
+      "cpv_code": "39000000-2",
+      "quantity": 2.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": "01 year or more",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Type",
+          "required_specification": "Stand Fan",
+          "mandatory": true
+        },
+        {
+          "component": "Power/Wattage",
+          "required_specification": "60W",
+          "mandatory": true
+        },
+        {
+          "component": "Motor",
+          "required_specification": "60W Motor",
+          "mandatory": true
+        },
+        {
+          "component": "Timer",
+          "required_specification": "7.5 Hours",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Speed",
+          "required_specification": "3 Speed Settings",
+          "mandatory": true
+        },
+        {
+          "component": "Number of Blades",
+          "required_specification": "05 Blades",
+          "mandatory": true
+        },
+        {
+          "component": "Blade Size",
+          "required_specification": "16 Inch Fan Diameter",
+          "mandatory": true
+        },
+        {
+          "component": "Diameter",
+          "required_specification": "16 Inches",
+          "mandatory": true
+        },
+        {
+          "component": "Oscillation (Swing Option)",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Speed",
+          "required_specification": "3 Speed Settings",
+          "mandatory": true
+        },
+        {
+          "component": "Noise Level",
+          "required_specification": "2E + 1 dB",
+          "mandatory": true
+        },
+        {
+          "component": "Special Features",
+          "required_specification": "90 Degree Wide Oscillation, Height Adjustment",
+          "mandatory": true
+        },
+        {
+          "component": "Safety / Protection",
+          "required_specification": "60 watts and Sturdy Base for Safety / Safety Grill",
+          "mandatory": true
+        },
+        {
+          "component": "Remote",
+          "required_specification": "Required",
+          "mandatory": true
+        },
+        {
+          "component": "Voltage",
+          "required_specification": "230 VAC",
+          "mandatory": true
+        },
+        {
+          "component": "Colors",
+          "required_specification": "Black (Preferred)",
+          "mandatory": true
+        },
+        {
+          "component": "Make & Model",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Country of Manufacture",
+          "required_specification": "Please Specify",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "01 year or more",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Type\nStand Fan\nMandatory\nPower/Wattage\n60W\nMandatory\nMotor\n60W Motor\nMandatory\nTimer\n7.5 Hours\nMandatory\nRated Speed\n3 Speed Settings\nMandatory\nNumber of Blades\n05 Blades\nMandatory\nBlade Size\n16 Inch Fan Diameter\nMandatory\nDiameter\n16 Inches\nMandatory\nOscillation (Swing\nOption)\nRequired\nMandatory\nSpeed\n3 Speed Settings\nMandatory\nNoise Level\n2E + 1 dB\nMandatory\nSpecial Features\n90 Degree Wide Oscillation,\nHeight Adjustment\nMandatory\nSafety / Protection\n60 watts and Sturdy Base for\nSafety / Safety Grill\nMandatory\nRemote\nRequired\nMandatory\nVoltage\n230 VAC\nMandatory\nColors\nBlack (Preferred)\nMandatory\nMake & Model\nPlease Specify\nMandatory\nCountry of Manufacture\nPlease Specify\nMandatory\nWarranty\n01 year or more\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY & DELIVERY OF STAND FAN - 02 NOS- HS/Q/2026/340"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "HS/Q/2026/340"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-12 17:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-21 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-21 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39000000-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "SUPPLY & DELIVERY OF STAND FAN - 02 NOS"
+  ],
+  "documents": [
+    {
+      "filename": "20260812103777.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: SUPPLY & DELIVERY OF STAND FAN - 02 NOS (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

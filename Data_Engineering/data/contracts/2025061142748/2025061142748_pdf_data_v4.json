@@ -1,0 +1,149 @@
+{
+  "ref_no": "2025061142748",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Procurement Sub Department Sri Lanka Railways",
+    "title": "500Nos-M5 Class LOCO Auxiliary Generator Carbon Brush.",
+    "quotation_no": "SRS(B) RJAM 1368/24",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2025-11-13T13:30:00+05:30",
+    "opening_date": "2025-12-02T10:00:00+05:30",
+    "closing_date": "2025-12-02T10:00:00+05:30",
+    "invitation_time": "2025-11-13T13:20:05+05:30",
+    "ref_no": "2025061142748",
+    "dates_original": {
+      "submission_start": "2025-11-13 13:30:00",
+      "opening_date": "2025-12-02 10:00:00",
+      "closing_date": "2025-12-02 10:00:00",
+      "invitation_time": "2025-11-13 13:20:05"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:Procurement Sub Department Sri Lanka Railways",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents None",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-03-02",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 18 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2025-12-02 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2025- 12-02 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10# of the Contract value and should be valid 28 days beyond the warranty period."
+    },
+    "purchaser": "Procurement Sub Department Sri Lanka Railways",
+    "validity_days": 90,
+    "validity_until": "2026-03-02",
+    "submission_deadline": "2025-12-02T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T13:57:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 0,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "M5-Class LOCO Auxiliary Generator Carbon Brush, as per Drawing attached herewith. Drawing No. DE-2645/00",
+      "cpv_code": "31161000-2",
+      "quantity": 500.0,
+      "unit": "Nos.",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 60,
+      "final_destination": null,
+      "transportation_services": "Yes",
+      "delivery_location": "Yes",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "M5-Class LOCO Auxiliary Generator Carbon Brush, as per Drawing attached herewith.",
+          "required_specification": "Drawing No. DE-2645/00",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Part No : BC. R16A-MIG",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "M5-Class LOCO Auxiliary\nGenerator Carbon Brush, as per\nDrawing attached herewith.\nDrawing No. DE-2645/00\nMandatory\nPart No : BC. R16A-MIG\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement Sub Department Sri Lanka Railways"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "500Nos-M5 Class LOCO Auxiliary Generator Carbon Brush."
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "SRS(B) RJAM 1368/24"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2025-11-13 13:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2025-12-02 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2025-12-02 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "31161000-2"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Drawing No. DE-2645/00"
+  ],
+  "documents": [
+    {
+      "filename": "2025061142748.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Annexure-ps1 not found; price-schedule cross-check skipped",
+    "Portal lists downloadable documents that are not in the folder: Drawing No. DE-2645/00 (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

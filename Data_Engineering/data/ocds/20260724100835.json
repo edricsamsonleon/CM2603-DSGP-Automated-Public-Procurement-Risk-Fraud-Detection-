@@ -1,0 +1,299 @@
+{
+  "ocid": "ocds-promise-lk-20260724100835",
+  "id": "20260724100835-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000386",
+      "name": "National Water Supply & Drainage Board - RSC (Western Central)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000386"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV10130",
+      "name": "EWIS Peripherals (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV10130"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000386",
+    "name": "National Water Supply & Drainage Board - RSC (Western Central)"
+  },
+  "tender": {
+    "id": "20260724100835",
+    "title": "Supply & Delivery of Photocopy Machines for RSC (WC)",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000386",
+      "name": "National Water Supply & Drainage Board - RSC (Western Central)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-27T15:45:00+05:30",
+      "endDate": "2026-08-07T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PHOTOCOPY MACHINE",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Pelawatta",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make / Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Specifications",
+              "required_specification": "Fill the Specification Attached in Other Related Document",
+              "mandatory": true
+            },
+            {
+              "component": "Authorization",
+              "required_specification": "Valid Manufacturer authorization letter should be provided. (Please Attach Proof Documents)",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "PHOTOCOPY MACHINE (HEAVY DUTY)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Pelawatta",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make / Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Specifications",
+              "required_specification": "Fill the Specification Attached in Other Related Document",
+              "mandatory": true
+            },
+            {
+              "component": "Authorization",
+              "required_specification": "Valid Manufacturer authorization letter should be provided. (Please Attach Proof Documents)",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "PHOTOCOPY MACHINE (COLOUR)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30000000-9",
+          "description": "Office and computing machinery, equipment and supplies except furniture and software packages"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Pelawatta",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make / Model",
+              "required_specification": "Please Specify",
+              "mandatory": true
+            },
+            {
+              "component": "Specifications",
+              "required_specification": "Fill the Specification Attached in Other Related Document",
+              "mandatory": true
+            },
+            {
+              "component": "Authorization",
+              "required_specification": "Valid Manufacturer authorization letter should be provided. (Please Attach Proof Documents)",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 6
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14750-01-bids",
+        "measure": "bids",
+        "value": 6
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14750-01",
+      "status": "active",
+      "date": "2026-10-19T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV10130",
+          "name": "EWIS Peripherals (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 1925000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14750",
+        "contract_file_no": "WC/SS/Q/RSC(WC)/ PHOTOCOPY MACHINES /2026/71 – CIPC",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 1925000.0,
+        "lkr_column_value": 1925000.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WC/SS/Q/RSC(WC)/ PHOTOCOPY MACHINES /2026/71 – CIPC",
+    "funding": "Local",
+    "opening_date": "2026-08-07T10:00:00+05:30",
+    "invitation_time": "2026-07-27T15:35:57+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-05",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Security amount of Rs. 30,000/- valid of 91 days or Uploaded duly filled declaration forms as per uploaded other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs. 13,275/- per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": false
+      },
+      {
+        "no": 3,
+        "requirement": "Should be completely fill of Specifications uploaded herewith",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Bidder should submit experiences in similar supplies",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Manufacturer should have minimum of ten years’ experience in manufacturing of the same brand.",
+        "mandatory": true
+      },
+      {
+        "no": 7,
+        "requirement": "Bidder should provide Valid Manufacturer authorization letter",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board - RSC (Western Central)",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-05",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 12 months starting from the date set forclosing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-07 at 10:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-07 at 10:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 10.76,
+    "total_award_value_lkr": 1925000.0
+  }
+}

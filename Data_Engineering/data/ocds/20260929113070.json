@@ -1,0 +1,210 @@
+{
+  "ocid": "ocds-promise-lk-20260929113070",
+  "id": "20260929113070-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001113",
+      "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Canyon P.S.",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001113"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-00226296",
+      "name": "Micron Technology Holdings (Pvt) Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 00226296"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001113",
+    "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Canyon P.S."
+  },
+  "tender": {
+    "id": "20260929113070",
+    "title": "Supplying of Ethernet Cable ( CAT6) for Canyon Power Station",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001113",
+      "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Canyon P.S."
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-10-01T14:00:00+05:30",
+      "endDate": "2026-10-14T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "ETHERNET CABLE (CAT 6)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "32000000-3",
+          "description": "Radio, television, communication, telecommunication and related equipment"
+        },
+        "quantity": 305.0,
+        "unit": {
+          "name": "Meter"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Maskeliya",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Cable Type",
+              "required_specification": "UTP(CAT 6)",
+              "mandatory": true
+            },
+            {
+              "component": "Conductor Material",
+              "required_specification": "100% Bare Copper(Not CCA)",
+              "mandatory": true
+            },
+            {
+              "component": "Wire Gauge",
+              "required_specification": "23-24 AWG",
+              "mandatory": true
+            },
+            {
+              "component": "Outer Jacket",
+              "required_specification": "PVC",
+              "mandatory": true
+            },
+            {
+              "component": "Compliance",
+              "required_specification": "ISO/IEC 11801",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 11
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14627-01-bids",
+        "measure": "bids",
+        "value": 11
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14627-01",
+      "status": "active",
+      "date": "2026-10-19T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-00226296",
+          "name": "Micron Technology Holdings (Pvt) Ltd"
+        }
+      ],
+      "value": {
+        "amount": 60002.65,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14627",
+        "contract_file_no": "LC/CAN/PROC/EGP/2026-010",
+        "lot_no": "Lot 1",
+        "original_currency": "LKR",
+        "original_value": 60002.65,
+        "lkr_column_value": 60002.65,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 196.73,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "LC/CAN/PROC/EGP/2026-010",
+    "funding": "Local",
+    "opening_date": "2026-10-14T14:00:00+05:30",
+    "invitation_time": "2026-10-01T09:45:39+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-11-13",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Technical Specification",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Registration certificate( If Applicable)",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Business Registration Certificate",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Shall be provided certificates of the quoted product (ANSI/TIA-568.2-D or ISO/IEC 11801) Yes Annexure-2 # Factor Proof Document Mandatory 1 Samples will be checked before purchase No",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-11-13",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-14 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Annexure-2"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 196.73,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 13.0,
+    "total_award_value_lkr": 60002.65
+  }
+}

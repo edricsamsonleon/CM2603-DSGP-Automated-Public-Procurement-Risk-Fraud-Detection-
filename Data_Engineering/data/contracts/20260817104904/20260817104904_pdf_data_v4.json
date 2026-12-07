@@ -1,0 +1,699 @@
+{
+  "ref_no": "20260817104904",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "title": "PURCHASING SPARES FOR TVS APACHI 200CC BIKE UHA- 11748 EN-BRINJ2901306 CH-MD637BR14JZN00631 401/MCT/26/262",
+    "quotation_no": "401/MCT/26/262",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-17T15:45:00+05:30",
+    "opening_date": "2026-08-25T08:00:00+05:30",
+    "closing_date": "2026-08-25T08:00:00+05:30",
+    "invitation_time": "2026-08-17T15:42:25+05:30",
+    "ref_no": "20260817104904",
+    "dates_original": {
+      "submission_start": "2026-08-17 15:45:00",
+      "opening_date": "2026-08-25 08:00:00",
+      "closing_date": "2026-08-25 08:00:00",
+      "invitation_time": "2026-08-17 15:42:25"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-24",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-25 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "validity_days": 60,
+    "validity_until": "2026-10-24",
+    "submission_deadline": "2026-08-25T08:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:22:00+05:30",
+  "item_count": 22,
+  "technical_item_count": 22,
+  "annexure_item_count": 22,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "STARTER CLUTCH ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Starter Clutch Assy",
+          "required_specification": "6 MONTHS WARRENTY.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GENUINE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Starter Clutch Assy\n6 MONTHS\nWARRENTY.\nMandatory\nGENUINE\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "STARTER CLUTCH WHEEL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Starter Clutch Wheel",
+          "required_specification": "6 MONTHS WARRENTY.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GENUINE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Starter Clutch Wheel\n6 MONTHS\nWARRENTY.\nMandatory\nGENUINE\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "COIL PACK ASSY",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Coil Pack Assy",
+          "required_specification": "6 MONTHS WARRENTY.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GENUINE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Coil Pack Assy\n6 MONTHS\nWARRENTY.\nMandatory\nGENUINE\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "REAR BRAKE DISK",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear Brake Disk",
+          "required_specification": "6 MONTHS WARRENTY.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "GENUINE",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Rear Brake Disk\n6 MONTHS\nWARRENTY.\nMandatory\nGENUINE\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Starter Clutch Bolt (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Starter Clutch Bolt (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Starter Clutch Bolt (ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "Coil Pack Housing Packing (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Coil Pack Housing Packing (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Coil Pack Housing Packing\n(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "Oil Seal Set (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Oil Seal Set (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Oil Seal Set (ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "Oil Drain Housing (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Oil Drain Housing (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Oil Drain Housing (ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "Head Light Bulb (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Head Light Bulb (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Head Light Bulb (ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "Rear Signal Light Assy (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear Signal Light Assy (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rear Signal Light Assy\n(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "Spark Plug (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Spark Plug (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Spark Plug (ACCORDING TO THE\nSAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "Rear Brake Pad Set (ACCORDING TOTHE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear Brake Pad Set (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rear Brake Pad Set (ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "Rear Brake Disk Bolt (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 3.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear Brake Disk Bolt (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rear Brake Disk Bolt (ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 14,
+      "item_name": "Front Brake Pad Set (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front Brake Pad Set (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front Brake Pad Set (ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 15,
+      "item_name": "Chain Spocket Set (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Chain Spocket Set (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Chain Spocket Set (ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 16,
+      "item_name": "Rear Spocket Bearing (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear Spocket Bearing (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rear Spocket Bearing (ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 17,
+      "item_name": "Rear Hub Damper Rubber Set (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear Hub Damper Rubber Set (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Rear Hub Damper Rubber Set\n(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 18,
+      "item_name": "Front Hub Bearing Set (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front Hub Bearing Set (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front Hub Bearing Set (ACCORDING\nTO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 19,
+      "item_name": "Front Fork Oil Seal Set (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front Fork Oil Seal Set (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front Fork Oil Seal Set\n(ACCORDING TO THE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 20,
+      "item_name": "Front Foot Rest (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front Foot Rest (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Front Foot Rest (ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 21,
+      "item_name": "Clutch Switch (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Clutch Switch (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Clutch Switch (ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    },
+    {
+      "item_no": 22,
+      "item_name": "Handle Cup Set (ACCORDING TO THE SAMPLE)",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "UNIT",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 3,
+      "final_destination": null,
+      "transportation_services": null,
+      "delivery_location": null,
+      "delivery_location_source": null,
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Handle Cup Set (ACCORDING TO THE SAMPLE)",
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Handle Cup Set (ACCORDING TO\nTHE SAMPLE)\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PURCHASING SPARES FOR TVS APACHI 200CC BIKE UHA-11748 EN-BRINJ2901306 CH-MD637BR14JZN00631 401/MCT/26/262"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "401/MCT/26/262"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-17 15:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-25 08:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-25 08:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260817104904.pdf",
+      "role": "main",
+      "page_count": 18,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

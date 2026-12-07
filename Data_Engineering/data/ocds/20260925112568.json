@@ -1,0 +1,215 @@
+{
+  "ocid": "ocds-promise-lk-20260925112568",
+  "id": "20260925112568-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001110",
+      "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S.",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001110"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PQ-125",
+      "name": "Royal Ceramics Lanka PLC",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PQ 125"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001110",
+    "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S."
+  },
+  "tender": {
+    "id": "20260925112568",
+    "title": "Supplying of Floor Tiles for Samanala Power Station",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001110",
+      "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S."
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-25T15:30:00+05:30",
+      "endDate": "2026-10-02T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Floor Tile : Size 400 mm x 400 mm",
+        "classification": {
+          "scheme": "CPV",
+          "id": "45000000-7",
+          "description": "Construction work"
+        },
+        "quantity": 190.0,
+        "unit": {
+          "name": "nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item",
+              "required_specification": "Floor Tile",
+              "mandatory": true
+            },
+            {
+              "component": "size",
+              "required_specification": "400 mm x 400 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "As Attached image in other related documents",
+              "mandatory": true
+            },
+            {
+              "component": "Manuchehr",
+              "required_specification": "Specity",
+              "mandatory": true
+            },
+            {
+              "component": "Design/ Model",
+              "required_specification": "RP.CAM.0013SP.GL.03( Or equalent Design)",
+              "mandatory": true
+            },
+            {
+              "component": "standered",
+              "required_specification": "ISO 9002 quality management system",
+              "mandatory": true
+            },
+            {
+              "component": "Qulity",
+              "required_specification": "Grade A",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7,
+    "lots": [
+      {
+        "id": "lot-1",
+        "title": "Lot 1"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14774-01-bids",
+        "measure": "bids",
+        "value": 7,
+        "relatedLot": "lot-1"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14774-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PQ-125",
+          "name": "Royal Ceramics Lanka PLC"
+        }
+      ],
+      "value": {
+        "amount": 82681.91,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14774",
+        "contract_file_no": "EGL/LC/SPS/NCB/2026-170",
+        "lot_no": "1",
+        "original_currency": "LKR",
+        "original_value": 82681.91,
+        "lkr_column_value": 82681.91,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V001079 - ROYAL CERAMICS LANKA PLC",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 435.1679,
+        "unit_price_basis": "single_item_single_award"
+      },
+      "relatedLots": [
+        "lot-1"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "EGL/LC/SPS/NCB/2026-170",
+    "funding": "Local",
+    "opening_date": "2026-10-02T10:00:00+05:30",
+    "invitation_time": "2026-09-25T14:57:26+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-11-01",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Certificate of Agency from Royal Ceramic Lanka PLC",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-11-01",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-02 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 435.1679,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.771,
+    "total_award_value_lkr": 82681.91
+  }
+}

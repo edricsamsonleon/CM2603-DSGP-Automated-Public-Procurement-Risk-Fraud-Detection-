@@ -1,0 +1,520 @@
+{
+  "ocid": "ocds-promise-lk-20260916110517",
+  "id": "20260916110517-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001110",
+      "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S.",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001110"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-P-203390",
+      "name": "Siemen Trading Company",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/P 203390"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WK10928",
+      "name": "G.S.C ASSOCIATES",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WK10928"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001110",
+    "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S."
+  },
+  "tender": {
+    "id": "20260916110517",
+    "title": "Supplying of Painting Items for Samanala Power Station",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001110",
+      "name": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S."
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-16T15:00:00+05:30",
+      "endDate": "2026-09-23T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Emulsion Paint seling white $ Ltr Can",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30213300-8",
+          "description": "Desktop computer"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item",
+              "required_specification": "Emulsion Paint seling white $ Ltr Can",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "4 Leter Can",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "Brillian white",
+              "mandatory": true
+            },
+            {
+              "component": "Standered",
+              "required_specification": "ISO 9001",
+              "mandatory": true
+            },
+            {
+              "component": "Solid content ( %) of paint",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Authorized dealership",
+              "required_specification": "Attach certificate",
+              "mandatory": true
+            },
+            {
+              "component": "quality",
+              "required_specification": "primium quality product of manufacture",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Emulsion Paint off white $ Leter Can",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30213300-8",
+          "description": "Desktop computer"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item",
+              "required_specification": "Emulsion Paint off white $ Leter Can",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "4 Leter Can",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "off white",
+              "mandatory": true
+            },
+            {
+              "component": "Standered",
+              "required_specification": "ISO 9001",
+              "mandatory": true
+            },
+            {
+              "component": "Solid content ( %) of paint",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Authorized dealership",
+              "required_specification": "Attach certificate",
+              "mandatory": true
+            },
+            {
+              "component": "quality",
+              "required_specification": "Primium qulity product of manufacture",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "Wethersheld paint 4 Ltr Can ( Green)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30213300-8",
+          "description": "Desktop computer"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item",
+              "required_specification": "Wethersheld paint 4 Ltr Can ( Green)",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "4 Leter Can",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "green (Robialac Mist Green ) or Equalent",
+              "mandatory": true
+            },
+            {
+              "component": "Standered",
+              "required_specification": "ISO 9001",
+              "mandatory": true
+            },
+            {
+              "component": "Solid content ( %) of paint",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Authorized dealership",
+              "required_specification": "Attach certificate",
+              "mandatory": true
+            },
+            {
+              "component": "Qulity",
+              "required_specification": "primium qulity of manufacture",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "Enamal Paint 4 Ltr Can Brown",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30213300-8",
+          "description": "Desktop computer"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item",
+              "required_specification": "Enamal Paint 4 Ltr Can Brown",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "4 Leter Can",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "Teak Brown",
+              "mandatory": true
+            },
+            {
+              "component": "Standered",
+              "required_specification": "ISO 9001",
+              "mandatory": true
+            },
+            {
+              "component": "Solid content ( %) of paint",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Authorized dealership",
+              "required_specification": "Attach certificate",
+              "mandatory": true
+            },
+            {
+              "component": "Qulity",
+              "required_specification": "primium quality product of manufacthre",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "Epoxy floor Paint 4Ltr Can",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30213300-8",
+          "description": "Desktop computer"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Item",
+              "required_specification": "Epoxy floor Paint 4Ltr Can",
+              "mandatory": true
+            },
+            {
+              "component": "Size",
+              "required_specification": "4 Leter Can",
+              "mandatory": true
+            },
+            {
+              "component": "Colour",
+              "required_specification": "Gray",
+              "mandatory": true
+            },
+            {
+              "component": "Standered",
+              "required_specification": "ISO 9001",
+              "mandatory": true
+            },
+            {
+              "component": "Solid content ( %) of paint",
+              "required_specification": "specify",
+              "mandatory": true
+            },
+            {
+              "component": "Authorized dealership",
+              "required_specification": "Attach certificate",
+              "mandatory": true
+            },
+            {
+              "component": "Quality",
+              "required_specification": "Primium quality of manufacture",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 10,
+    "lots": [
+      {
+        "id": "lot-2",
+        "title": "Lot 2"
+      },
+      {
+        "id": "lot-3",
+        "title": "Lot 3"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14764-01-bids",
+        "measure": "bids",
+        "value": 10,
+        "relatedLot": "lot-2"
+      },
+      {
+        "id": "AW14771-01-bids",
+        "measure": "bids",
+        "value": 10,
+        "relatedLot": "lot-3"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14764-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-P-203390",
+          "name": "Siemen Trading Company"
+        }
+      ],
+      "value": {
+        "amount": 29625.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14764",
+        "contract_file_no": "EGL/LC/SPS/NCB/2026-164",
+        "lot_no": "2",
+        "original_currency": "LKR",
+        "original_value": 29625.0,
+        "lkr_column_value": 29625.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004270 - Siemen Trading Company",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-2"
+      ]
+    },
+    {
+      "id": "AW14771-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WK10928",
+          "name": "G.S.C ASSOCIATES"
+        }
+      ],
+      "value": {
+        "amount": 69959.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14771",
+        "contract_file_no": "EGL/LC/SPS/NCB/2026-164",
+        "lot_no": "3",
+        "original_currency": "LKR",
+        "original_value": 69959.0,
+        "lkr_column_value": 69959.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-3"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "EGL/LC/SPS/NCB/2026-164",
+    "funding": "Local",
+    "opening_date": "2026-09-23T10:00:00+05:30",
+    "invitation_time": "2026-09-16T14:43:49+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-10-23",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Athurised deler ship certificate from manufacture or sole agent",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Data sheet of relevent paint from manufacthre",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "vat certificate",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "bisness registration",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-23",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-23 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 5,
+    "award_count": 2,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.792,
+    "total_award_value_lkr": 99584.0
+  }
+}

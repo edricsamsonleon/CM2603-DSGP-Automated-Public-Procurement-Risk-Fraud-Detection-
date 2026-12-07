@@ -1,0 +1,263 @@
+{
+  "ref_no": "20260903107724",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board",
+    "title": "SUPPLY & DELIVERY OF SAFETY SHOES - 16 PAIR- HS/Q/2026/368",
+    "quotation_no": "HS/Q/2026/368",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-03T16:45:00+05:30",
+    "opening_date": "2026-09-16T14:00:00+05:30",
+    "closing_date": "2026-09-16T14:00:00+05:30",
+    "invitation_time": "2026-09-03T16:40:15+05:30",
+    "ref_no": "20260903107724",
+    "dates_original": {
+      "submission_start": "2026-09-03 16:45:00",
+      "opening_date": "2026-09-16 14:00:00",
+      "closing_date": "2026-09-16 14:00:00",
+      "invitation_time": "2026-09-03 16:40:15"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-15",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-16 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-16 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board",
+    "validity_days": 90,
+    "validity_until": "2026-12-15",
+    "submission_deadline": "2026-09-16T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Liquidated damages at the rate of Rs. 1,424.00 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Should be completely fill of BOQ & Specifications uploaded with our quotation in other related document",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Further information Please contact Manager (Stores Management) 011-2634985",
+        "mandatory": false
+      },
+      {
+        "no": 5,
+        "requirement": "Please submit sample shoes with your offer if not submitted will be rejected",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:33:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "SUPPLY & DELIVERY OF SAFETY SHOES",
+      "cpv_code": "18000000-9",
+      "quantity": 16.0,
+      "unit": "Pair",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Ratmalana",
+      "transportation_services": "YES",
+      "delivery_location": "Ratmalana",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "S3 industrial safety shoes with steel toe cap, anti-puncture midsole, water-resistant upper, oil/slip- resistant sole, anti-static properties and complying with EN ISO 20345:2021 or equivalent",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Size – 39,40,41,42",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "Type",
+          "required_specification": "Industrial Safety Shoes",
+          "mandatory": true
+        },
+        {
+          "component": "Safety Toe",
+          "required_specification": "Steel toe cap, impact resistant munimum 200J",
+          "mandatory": true
+        },
+        {
+          "component": "Midsole",
+          "required_specification": "Anti - Puncture steel / cpmposite plate",
+          "mandatory": true
+        },
+        {
+          "component": "Upper",
+          "required_specification": "Genuine leather, water - resistant",
+          "mandatory": true
+        },
+        {
+          "component": "Sole",
+          "required_specification": "PU/PU, oil-resistant and slip-resistant",
+          "mandatory": true
+        },
+        {
+          "component": "Protection",
+          "required_specification": "Anti-static / ESD preferred",
+          "mandatory": true
+        },
+        {
+          "component": "Water Resistance",
+          "required_specification": "Water - resistant upper ; preferably waterproof",
+          "mandatory": true
+        },
+        {
+          "component": "Sole Grip",
+          "required_specification": "SRC/SR slip-resistant tread",
+          "mandatory": true
+        },
+        {
+          "component": "Closure",
+          "required_specification": "Heavy-duty lacing system with durable eyelets",
+          "mandatory": true
+        },
+        {
+          "component": "Collar",
+          "required_specification": "Padded ankle collar",
+          "mandatory": true
+        },
+        {
+          "component": "Lining",
+          "required_specification": "Breathable, moisture- absorbing linimg",
+          "mandatory": true
+        },
+        {
+          "component": "Insole",
+          "required_specification": "Removeable, cushioned and moisture-resistant",
+          "mandatory": true
+        },
+        {
+          "component": "Standard",
+          "required_specification": "EN ISO 20345:2021 or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Safety Class",
+          "required_specification": "S3/S3L",
+          "mandatory": true
+        },
+        {
+          "component": "Sizes",
+          "required_specification": "EU 38 -46 (as required)",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Black",
+          "mandatory": true
+        },
+        {
+          "component": "Brand Name",
+          "required_specification": "please specify",
+          "mandatory": true
+        },
+        {
+          "component": "Please submit sample shoes with your offer if not submitted will be rejected",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "S3 industrial safety shoes with steel toe cap,\nanti-puncture midsole, water-resistant upper,\noil/slip- resistant sole, anti-static properties\nand complying with EN ISO 20345:2021 or\nequivalent\nMandatory\nSize – 39,40,41,42\nMandatory\nType\nIndustrial Safety\nShoes\nMandatory\nSafety Toe\nSteel toe cap, impact\nresistant munimum\n200J\nMandatory\nMidsole\nAnti - Puncture steel /\ncpmposite plate\nMandatory\nUpper\nGenuine leather,\nwater - resistant\nMandatory\nSole\nPU/PU, oil-resistant\nand slip-resistant\nMandatory\nProtection\nAnti-static / ESD\npreferred\nMandatory\nWater Resistance\nWater - resistant\nupper ; preferably\nwaterproof\nMandatory\nSole Grip\nSRC/SR slip-resistant\ntread\nMandatory\nClosure\nHeavy-duty lacing\nsystem with durable\neyelets\nMandatory\nCollar\nPadded ankle collar\nMandatory\nLining\nBreathable, moisture-\nabsorbing linimg\nMandatory\nInsole\nRemoveable,\ncushioned and\nmoisture-resistant\nMandatory\nStandard\nEN ISO 20345:2021\nor equivalent\nMandatory\nSafety Class\nS3/S3L\nMandatory\nSizes\nEU 38 -46 (as\nrequired)\nMandatory\n\nColour\nBlack\nMandatory\nBrand Name\nplease specify\nMandatory\nPlease submit sample shoes with your offer if\nnot submitted will be rejected\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY & DELIVERY OF SAFETY SHOES - 16 PAIR-HS/Q/2026/368"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "HS/Q/2026/368"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-03 16:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-16 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-16 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "18000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "SUPPLY & DELIVERY OF SAFETY SHOES"
+  ],
+  "documents": [
+    {
+      "filename": "20260903107724.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: SUPPLY & DELIVERY OF SAFETY SHOES (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

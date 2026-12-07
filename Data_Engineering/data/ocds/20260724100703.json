@@ -1,0 +1,259 @@
+{
+  "ocid": "ocds-promise-lk-20260724100703",
+  "id": "20260724100703-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000756"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA80313",
+      "name": "TESCO INTERNATIONAL",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA80313"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000756",
+    "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+  },
+  "tender": {
+    "id": "20260724100703",
+    "title": "GUM EFIFIX RESIN",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000756",
+      "name": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-31T23:00:00+05:30",
+      "endDate": "2026-08-11T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "GUM EFIFIX RESIN (500 ML)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "24911200-5",
+          "description": "Adhesives"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period-07 Days.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms as Credit.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "GUM EFIFIX HARDNER (500 ML)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "24911200-5",
+          "description": "Adhesives"
+        },
+        "quantity": 3.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "Yes - Post Tenser, SLNS Mahasen, Welisara, Ragama (Delivery Period 07 Days)",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Warranty.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Delivery Period-07 Days.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Make And Model.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Payment Terms as Credit.",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Validity Period",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 12
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14172-01-bids",
+        "measure": "bids",
+        "value": 12
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14172-01",
+      "status": "active",
+      "date": "2026-10-05T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA80313",
+          "name": "TESCO INTERNATIONAL"
+        }
+      ],
+      "value": {
+        "amount": 9473.94,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14172",
+        "contract_file_no": "WNA/APO/FO/GEN/2026/2685",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 9473.94,
+        "lkr_column_value": 9473.94,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "Order No. WNA/APOW/PO/2026/2980 dated 05.10.2026",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "WNA/APO/FO/GEN/2026/2685",
+    "funding": "Local",
+    "opening_date": "2026-08-11T14:00:00+05:30",
+    "invitation_time": "2026-07-31T18:26:35+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-10-10",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Business Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "VAT Registration Letter",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-10",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-11 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 10.625,
+    "total_award_value_lkr": 9473.94
+  }
+}

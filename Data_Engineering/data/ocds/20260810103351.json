@@ -1,0 +1,289 @@
+{
+  "ocid": "ocds-promise-lk-20260810103351",
+  "id": "20260810103351-compiled",
+  "date": "2026-11-09T11:35:28+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000350"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV603",
+      "name": "Paperline Trading (PVT)Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV603"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000350",
+    "name": "National Water Supply & Drainage Board"
+  },
+  "tender": {
+    "id": "20260810103351",
+    "title": "QUOTATION FOR SUPPLY & DELIVERY OF SAFETY ITEM REQUIREMENTS FOR CENTRAL LABORATORY- HS/Q/2026/338",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000350",
+      "name": "National Water Supply & Drainage Board"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-11T18:30:00+05:30",
+      "endDate": "2026-08-21T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "SUPPLY & DELIVERY OF DISPOSABLE NITRILE GLOVES – 100 PCS PER PACK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "18424300-0",
+          "description": "Disposable gloves"
+        },
+        "quantity": 50.0,
+        "unit": {
+          "name": "pkt"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "SHOULD BE GOOD QUALITY",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Item no 01 shall be Powder free, medium size and chemical resistant",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "All the items shall be originally packed and supplied immediately",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Expired date shall be included and can be used two years after delivery date, without expiring",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "A pair of gloves (Item No 01 and Item No 02) and single tissue paper shall be submitted as sample",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Please submit sample if not submitted offers will be rejected",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "• Please mention the Brand Name also.",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "SUPPLY & DELIVERY OF WHITE COLOUR TISSUES 10 ROLLS PACK",
+        "classification": {
+          "scheme": "CPV",
+          "id": "33700000-7",
+          "description": "Personal care products"
+        },
+        "quantity": 10.0,
+        "unit": {
+          "name": "PKT"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 30,
+          "delivery_location": "Ratmalana",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "SHOULD BE GOOD QUALITY",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "All the items shall be originally packed and supplied immediately",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Expired date shall be included and can be used two years after delivery date, without expiring",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "A pair of gloves (Item No 01 and Item No 02) and single tissue paper shall be submitted as sample",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Please submit sample if not submitted offers will be rejected",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "• Please mention the Brand Name also.",
+              "required_specification": null,
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 2
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW13980-01-bids",
+        "measure": "bids",
+        "value": 2
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW13980-01",
+      "status": "active",
+      "date": "2026-09-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV603",
+          "name": "Paperline Trading (PVT)Ltd"
+        }
+      ],
+      "value": {
+        "amount": 95380.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13980",
+        "contract_file_no": "HS/Q/2026/338",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 95380.0,
+        "lkr_column_value": 95380.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "HS/Q/2026/338",
+    "funding": "Local",
+    "opening_date": "2026-08-21T14:00:00+05:30",
+    "invitation_time": "2026-08-11T18:18:02+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-11-19",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Bid Security amount of Rs. 3,000.00 valid of 91 days or Uploaded duly filled declaration forms as per uploaded other related document",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Liquidated damages at the rate of Rs. 2,000 per day and not exceeding 10% of the total value of the order would be levied for each day of delay after 30 days from date of award",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Please mention office address or upload office letter head",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Please find BOQ and General Conditions other related document",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "A pair of gloves (Item No 01 and Item No 02) and single tissue paper shall be submitted as sample",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Further information please contact AGM (L/S) Tel – 011- 2611133",
+        "mandatory": false
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-19",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 6 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-21 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-21 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 9.812,
+    "total_award_value_lkr": 95380.0
+  }
+}

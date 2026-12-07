@@ -1,0 +1,304 @@
+{
+  "ref_no": "20260806102797",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "National Water Supply & Drainage Board RSC - Central",
+    "title": "SUPPLY & DELIVERY OF IT EQUIPMENT FOR AMPITIYA WSS AT CENTRAL EAST REGION",
+    "quotation_no": "RSC-C/MCE/SUP/2026/42",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-14T16:30:00+05:30",
+    "opening_date": "2026-08-25T14:00:00+05:30",
+    "closing_date": "2026-08-25T14:00:00+05:30",
+    "invitation_time": "2026-08-14T16:16:10+05:30",
+    "ref_no": "20260806102797",
+    "dates_original": {
+      "submission_start": "2026-08-14 16:30:00",
+      "opening_date": "2026-08-25 14:00:00",
+      "closing_date": "2026-08-25 14:00:00",
+      "invitation_time": "2026-08-14 16:16:10"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:National Water Supply & Drainage Board RSC - Central",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-23",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 3 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-25 at 14:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-25 at 14:00",
+      "17.3": "- Other factors that will be considered for evaluation are",
+      "17.4": "- Post Qualification Requirements None"
+    },
+    "purchaser": "National Water Supply & Drainage Board RSC - Central",
+    "validity_days": 90,
+    "validity_until": "2026-11-23",
+    "submission_deadline": "2026-08-25T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "YOUR OFFER SHOULD BE VALID FOR 90 DAYS FROM THE DATE OF CLOSING, AND THE SUPPLY SHOULD BE EFFECTED WITHIN 45 DAYS FROM THE RECEIPT OF THE ORDER TO THE IT SECTION AT KUNDASALE.",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "LIQUIDATED DAMAGES FOR ANY DELAY WILL BE 1% OF THE CONTRACT VALUE PER WEEK, NOT EXCEEDING 10% OF THE TOTAL CONTRACT VALUE",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-10-28T10:39:00+05:30",
+  "item_count": 5,
+  "technical_item_count": 5,
+  "annexure_item_count": 5,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "INTEL CORE I5 - 14400 14TH GENERATION PROCESSOR WITH INTEGRATED GRAPHICS MINIMUM 3 YEAR WARRANTY",
+      "cpv_code": "30000000-9",
+      "quantity": 1.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 45,
+      "final_destination": "Kundasale",
+      "transportation_services": "FREE DELIVERY TO THE IT SECTION AT KUNDASALE",
+      "delivery_location": "Kundasale",
+      "delivery_location_source": "final_destination",
+      "brand": "PLEASE SPECIFY",
+      "warranty_text": "PLEASE SPECIFY",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BRAND",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "MODEL",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "BRAND\nPLEASE SPECIFY\nMandatory\nMODEL\nPLEASE SPECIFY\nMandatory\nWARRANTY\nPLEASE SPECIFY\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "COMPATIBLE LGA 1700 H610 OR BETTER MOTHERBOARD, DDR4 SUPPORT M.2 SLOT, VGA/DISPLAY OUTPUT, MINIMUM 3 YEAR WARRANTY",
+      "cpv_code": "30000000-9",
+      "quantity": 1.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 45,
+      "final_destination": "Kundasale",
+      "transportation_services": "FREE DELIVERY TO IT SECTION AT KUNDASALE",
+      "delivery_location": "Kundasale",
+      "delivery_location_source": "final_destination",
+      "brand": "PLEASE SPECIFY",
+      "warranty_text": "PLEASE SPECIFY",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BRAND",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "MODEL",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "BRAND\nPLEASE SPECIFY\nMandatory\nMODEL\nPLEASE SPECIFY\nMandatory\nWARRANTY\nPLEASE SPECIFY\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "8 GB DDR4 3200MHZ DESKTOP MEMORY, RECOGNIZED BRAND, MINIMUM 3 YEAR WARRANTY",
+      "cpv_code": "30000000-9",
+      "quantity": 1.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 45,
+      "final_destination": "Kundasale",
+      "transportation_services": "FREE DELIVERY TO IT SECTION AT KUNDASALE",
+      "delivery_location": "Kundasale",
+      "delivery_location_source": "final_destination",
+      "brand": "PLEASE SPECIFY",
+      "warranty_text": "PLEASE SPECIFY",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BRAND",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "MODEL",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "BRAND\nPLEASE SPECIFY\nMandatory\nMODEL\nPLEASE SPECIFY\nMandatory\nWARRANTY\nPLEASE SPECIFY\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "512GB SATA III SSD, SATA III, RECOGNIZED BRAND, MINIMUM 3 YEARS WARRANTY",
+      "cpv_code": "30000000-9",
+      "quantity": 1.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 45,
+      "final_destination": null,
+      "transportation_services": "FREE DELIVERY TO IT SECTION AT KUNDASALE",
+      "delivery_location": "FREE DELIVERY TO IT SECTION AT KUNDASALE",
+      "delivery_location_source": "transportation_services",
+      "brand": "PLEASE SPECIFY",
+      "warranty_text": "PLEASE SPECIFY",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BRAND",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "MODEL",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "BRAND\nPLEASE SPECIFY\nMandatory\nMODEL\nPLEASE SPECIFY\nMandatory\nWARRANTY\nPLEASE SPECIFY\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "650W ATX POWER SUPPLY, 80 PLUS BRONZE CERTIFIED, RECOGNIZED BRAND, MINIMUM 3 YEAR WARRANTY",
+      "cpv_code": "30000000-9",
+      "quantity": 1.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 45,
+      "final_destination": "Kundasale",
+      "transportation_services": "FREE DELIVERY TO IT SECTION AT KUNDASALE",
+      "delivery_location": "Kundasale",
+      "delivery_location_source": "final_destination",
+      "brand": "PLEASE SPECIFY",
+      "warranty_text": "PLEASE SPECIFY",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "BRAND",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "MODEL",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        },
+        {
+          "component": "WARRANTY",
+          "required_specification": "PLEASE SPECIFY",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "BRAND\nPLEASE SPECIFY\nMandatory\nMODEL\nPLEASE SPECIFY\nMandatory\nWARRANTY\nPLEASE SPECIFY\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "National Water Supply & Drainage Board RSC - Central"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "SUPPLY & DELIVERY OF IT EQUIPMENT FOR AMPITIYA WSS AT CENTRAL EAST REGION"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "RSC-C/MCE/SUP/2026/42"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-14 16:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-25 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-25 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260806102797.pdf",
+      "role": "main",
+      "page_count": 12,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

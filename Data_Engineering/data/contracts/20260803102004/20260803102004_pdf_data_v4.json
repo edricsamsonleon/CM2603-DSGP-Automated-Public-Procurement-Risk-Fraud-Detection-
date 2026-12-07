@@ -1,0 +1,297 @@
+{
+  "ref_no": "20260803102004",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "sri lanka army - Directorate of Army Medical Procurement Services",
+    "title": "Procurement of Hepatitis A & B Vaccine 1000 Doses EGP/2026/29",
+    "quotation_no": "DAMPS/EGP/2026/29",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-03T13:15:00+05:30",
+    "opening_date": "2026-08-17T11:15:00+05:30",
+    "closing_date": "2026-08-17T11:15:00+05:30",
+    "invitation_time": "2026-08-03T12:59:46+05:30",
+    "ref_no": "20260803102004",
+    "dates_original": {
+      "submission_start": "2026-08-03 13:15:00",
+      "opening_date": "2026-08-17 11:15:00",
+      "closing_date": "2026-08-17 11:15:00",
+      "invitation_time": "2026-08-03 12:59:46"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "1": "The Purchaser is:sri lanka army - Directorate of Army Medical Procurement Services",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Required b. Manufacturer's Authorization Form Required c. Quotation Securing Declaration Form Required Section VI. Conditions of Contract Required Section VII. Contract Data Section VIII. Contract Forms Required a. Letter of Acceptance Required b. Contract Agreement Form Required c. Performance Security Form Not Required d. Advance Payment Security Form Not Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Manufacturer's Authorization Letter Quotation Securing Declaration Form Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.3": "Manufacturer's Authorization Letter is required",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-15",
+      "10.1": "Quotation Securing Declaration is required",
+      "10.4": "The Period of Suspension is 2 months starting from the date set for closing of this quotation",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-08-17 at 11:15",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 08-17 at 11:15",
+      "17.3": "- Other factors that will be considered for evaluation are Annexure-2",
+      "17.4": "- Post Qualification Requirements Annexure-3",
+      "22": "Performance Security in provided format is required. It shall be issued by a Commercial Bank operating in Sri Lanka and approved by the Central Bank of Sri Lanka in 10# of the Contract value and should be valid 28 days beyond the warranty period."
+    },
+    "purchaser": "sri lanka army - Directorate of Army Medical Procurement Services",
+    "validity_days": 90,
+    "validity_until": "2026-11-15",
+    "submission_deadline": "2026-08-17T11:15:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Need valid NMRA registration certificate for 1 year from e quotation opening date",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Copy of the certificate of VAT registration (If applicable for above item/s) & VAT clearance letter should be submitted",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "For the items exempted of VAT, the VAT excluded certificate issued by the Department of Inland Revenue should be submitted",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Submit the all relevant details pertaining to the Bid Bond",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Should provide details on Warranty or replacement policy",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Should provide details on Lead time for delivery, company profile, user references Yes Annexure-2 # Factor Proof Document Mandatory 1 Sample to be submitted when requested by BEC No",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Should have a minimum shelf life of 2 years at the time of dispatch No",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "When submitting quotations for the items imported by another supplier, needs to submit no objection letter from that supplier with the quotation No",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Sample should be submitted as mentioned in the bidding document No",
+        "mandatory": true
+      },
+      {
+        "no": 5,
+        "requirement": "Availability of ex stock No",
+        "mandatory": true
+      },
+      {
+        "no": 6,
+        "requirement": "Produced sample should tally with the item supplied No Yes 7 Delivery schedule to be specified No Yes Annexure-3 # Qualification Requirements Proof Document Mandatory 1 The Supplier should have experience in supply of similar items in the past 2 Years No",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:25:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PROCUREMENT OF HEPATITIS A & B VACCINE 1000 DOSES",
+      "cpv_code": "33000000-0",
+      "quantity": 1000.0,
+      "unit": "Doses",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": "Boralesgamuwa",
+      "transportation_services": "required",
+      "delivery_location": "Boralesgamuwa",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "This Vaccine should be in a single use vial.",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "i. Vaccine should be Hepatitis A and B combined with specifications for both antigens. Formulation: Liquid, ready-to-use (preferred) or Lyophilized (requires reconstitution with a provided diluent). ii. Potency: Hepatitis A Vaccine: 720–1440 ELISA units (adults) or equivalent. iii. Hepatitis B Vaccine: 20 µg of Hepatitis B surface antigen (HBsAg) per dose. iv. Dosage and Presentation: Single-dose vials or prefilled syringes",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "i. Common adjuvant: Aluminum hydroxide or aluminum phosphate. ii. Preservatives, if used, should comply with safety standards (e.g. thiomersal in multi-dose vials).",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "The product should be from fresh stocks and each consignment should be prepared preferably from a single batch. Each batch should accompany a certificate of analysis, lot release certificate issued by a laboratory accredited by National Control Authority and Summary protocol of vaccine production and quality control test data should be submitted for protocol review.",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "The product should have the minimum specified shelf life remaining on arrival at the port of entry, which should also have an 85% (eighty five percent) minimum shelf life at the time of delivery at BMD and surcharge shall be levied for violations.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Packing Should be include batch number, manufacturing date, expiring date",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "The vaccine should also comply with the general requirements for vaccines in the BP, USP or pharmacopoeia of the country of origin. Meets recognized pharmacopeial requirements (e.g. WHO TRS, US Pharmacopeia, European Pharmacopeia).",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Should provide at least the minimum immunogenic dose under WHO standards and Antigen Content should be Clearly specified and should have WHO Prequalification.",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "Clearly specified used Adjuvants and Preservatives and safety data should be provided.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Should have Information on details in efficacy of vaccine and any reported adverse reactions. Information on potential side effects and adverse event reporting mechanisms.",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "i. Cold chain Monitors or any other temperature monitoring devices should be included for each 1000 doses and the Cold Chain should be maintained according to the Manufacturer’s instructions during storage, transport and delivery of vaccines. ii. Confirmation must be provided to ensure temperature stability during transport and storage to ensure WHO recommended cold chain practices.",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Should maintain efficacy at recommended temperatures during storage (typically 2–8°C). Vaccines should not be frozen. Should be stored in a dry dark place",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "Preferably each vial should contain a suitable vaccine vial Monitor.",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "i. Primary Packaging should be Vials or prefilled syringes made from medical-grade materials. ii. Clear markings indicating Vaccine type, Antigen content per dose, Lot number and expiry date. iii. Secondary Packaging should be Durable to protect primary packaging during transportation. iv. Secondary Packaging should include clear instructions for storage, handling, and administration. v. Labeling should be done in English(and local language if required) Specifying storageconditions, administration route, dose, and expiry date.",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "Vaccine Should be packed according to the WHO guidelines on international packaging and shipping of Vaccines for EPI (WHO/EPI/05.23, Dec.2005).",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "Manufacturer to provide technical assistance for vaccine handling, storage, and administration.GMP certificates, Lot release certificates, Stability data and quality assurance reports.",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "Should provide details on Warranty or replacement policy",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "Should provide details on Lead time for delivery, company profile, user references.",
+          "mandatory": true
+        },
+        {
+          "component": "Hepatitis A & B Vaccine",
+          "required_specification": "i. Should provide training materials/guidelines for healthcare workers on vaccine storage, handling, and administration. ii. Pharmacovigilance: Establish a mechanism for monitoring and reporting adverse events following immunization (AEFI).",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Hepatitis A &\nB Vaccine\nThis Vaccine should be in a single use vial.\nMandatory\nHepatitis A &\nB Vaccine\ni. Vaccine should be Hepatitis A and B combined with\nspecifications for both antigens. Formulation: Liquid,\nready-to-use (preferred) or Lyophilized (requires\nreconstitution with a provided diluent). ii. Potency:\nHepatitis A Vaccine: 720–1440 ELISA units (adults) or\nequivalent. iii. Hepatitis B Vaccine: 20 µg of Hepatitis B\nsurface antigen (HBsAg) per dose. iv. Dosage and\nPresentation: Single-dose vials or prefilled syringes\nMandatory\n\nHepatitis A &\nB Vaccine\ni. Common adjuvant: Aluminum hydroxide or aluminum\nphosphate. ii. Preservatives, if used, should comply with\nsafety standards (e.g. thiomersal in multi-dose vials).\nMandatory\nHepatitis A &\nB Vaccine\nThe product should be from fresh stocks and each\nconsignment should be prepared preferably from a single\nbatch. Each batch should accompany a certificate of\nanalysis, lot release certificate issued by a laboratory\naccredited by National Control Authority and Summary\nprotocol of vaccine production and quality control test\ndata should be submitted for protocol review.\nMandatory\nHepatitis A &\nB Vaccine\nThe product should have the minimum specified shelf life\nremaining on arrival at the port of entry, which should\nalso have an 85% (eighty five percent) minimum shelf\nlife at the time of delivery at BMD and surcharge shall be\nlevied for violations.\nMandatory\nPacking Should be include batch number, manufacturing\ndate, expiring date\nMandatory\nThe vaccine should also comply with the general\nrequirements for vaccines in the BP, USP or\npharmacopoeia of the country of origin. Meets\nrecognized pharmacopeial requirements (e.g. WHO TRS,\nUS Pharmacopeia, European Pharmacopeia).\nMandatory\nShould provide at least the minimum immunogenic dose\nunder WHO standards and Antigen Content should be\nClearly specified and should have WHO Prequalification.\nMandatory\nHepatitis A &\nB Vaccine\nClearly specified used Adjuvants and Preservatives and\nsafety data should be provided.\nMandatory\nShould have Information on details in efficacy of vaccine\nand any reported adverse reactions. Information on\npotential side effects and adverse event reporting\nmechanisms.\nMandatory\nHepatitis A &\nB Vaccine\ni. Cold chain Monitors or any other temperature\nmonitoring devices should be included for each 1000\ndoses and the Cold Chain should be maintained according\nto the Manufacturer’s instructions during storage,\ntransport and delivery of vaccines. ii. Confirmation must\nbe provided to ensure temperature stability during\ntransport and storage to ensure WHO recommended cold\nchain practices.\nMandatory\nShould maintain efficacy at recommended temperatures\nduring storage (typically 2–8°C). Vaccines should not be\nfrozen. Should be stored in a dry dark place\nMandatory\nHepatitis A &\nB Vaccine\nPreferably each vial should contain a suitable vaccine vial\nMonitor.\nMandatory\n\nHepatitis A &\nB Vaccine\ni. Primary Packaging should be Vials or prefilled syringes\nmade from medical-grade materials. ii. Clear markings\nindicating Vaccine type, Antigen content per dose, Lot\nnumber and expiry date. iii. Secondary Packaging should\nbe Durable to protect primary packaging during\ntransportation. iv. Secondary Packaging should include\nclear instructions for storage, handling, and\nadministration. v. Labeling should be done in English(and\nlocal language if required) Specifying storageconditions,\nadministration route, dose, and expiry date.\nMandatory\nHepatitis A &\nB Vaccine\nVaccine Should be packed according to the WHO\nguidelines on international packaging and shipping of\nVaccines for EPI (WHO/EPI/05.23, Dec.2005).\nMandatory\nHepatitis A &\nB Vaccine\nManufacturer to provide technical assistance for vaccine\nhandling, storage, and administration.GMP certificates,\nLot release certificates, Stability data and quality\nassurance reports.\nMandatory\nHepatitis A &\nB Vaccine\nShould provide details on Warranty or replacement policy\nMandatory\nHepatitis A &\nB Vaccine\nShould provide details on Lead time for delivery,\ncompany profile, user references.\nMandatory\nHepatitis A &\nB Vaccine\ni. Should provide training materials/guidelines for\nhealthcare workers on vaccine storage, handling, and\nadministration. ii. Pharmacovigilance: Establish a\nmechanism for monitoring and reporting adverse events\nfollowing immunization (AEFI).\nMandatory\nNon\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "sri lanka army - Directorate of Army Medical Procurement Services"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of Hepatitis A & B Vaccine 1000 Doses EGP/2026/29"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DAMPS/EGP/2026/29"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-03 13:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-17 11:15:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-17 11:15:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "33000000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Bid invitation form",
+    "Bid submission form"
+  ],
+  "documents": [
+    {
+      "filename": "20260803102004.pdf",
+      "role": "main",
+      "page_count": 11,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Item 1: 1 empty specification row(s) in the PDF (flag only, no text)",
+    "Portal lists downloadable documents that are not in the folder: Bid invitation form, Bid submission form (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

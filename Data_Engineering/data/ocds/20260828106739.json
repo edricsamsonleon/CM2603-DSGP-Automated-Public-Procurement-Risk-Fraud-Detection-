@@ -1,0 +1,963 @@
+{
+  "ocid": "ocds-promise-lk-20260828106739",
+  "id": "20260828106739-compiled",
+  "date": "2026-11-09T11:35:30+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001163",
+      "name": "Malima Enterprises (Pvt) Ltd",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001163"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-CC-15692",
+      "name": "L.K MOTORS",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/CC/15692"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001163",
+    "name": "Malima Enterprises (Pvt) Ltd"
+  },
+  "tender": {
+    "id": "20260828106739",
+    "title": "Body Spare Parts for NAHA 8330",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001163",
+      "name": "Malima Enterprises (Pvt) Ltd"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-14T13:00:00+05:30",
+      "endDate": "2026-09-23T14:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Front door panel LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "note",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Front door panel LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Side mirror with arm LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Side mirror with arm LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "Shell with badge complete assy front",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Shell with badge complete assy front",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "Bonnet rubber mount",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Bonnet rubber mount",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "Front door fresh beading LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Front door fresh beading LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "Front door weather strip inner& outer LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Front door weather strip inner& outer LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "Door lock safety knob LH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Door lock safety knob LH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "Side ventilation cover (plastic) LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Side ventilation cover (plastic) LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "Cabby hall lock",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Cabby hall lock",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "10",
+        "description": "Mud flaps front & rear set",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Mud flaps front & rear set",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "11",
+        "description": "Silencer rubber mount",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Silencer rubber mount",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "12",
+        "description": "Front shell with badg complete assy",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Front shell with badg complete assy",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "13",
+        "description": "Sun visor LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Sun visor LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "14",
+        "description": "Door winder with handle complete assy LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Door winder with handle complete assy LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "15",
+        "description": "Door lock outer handle LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Door lock outer handle LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "16",
+        "description": "Door lock inner handle with plastic cover LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Door lock inner handle with plastic cover LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "17",
+        "description": "Door lock complet assy LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Door lock complet assy LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "18",
+        "description": "Rear widscreen beading",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Rear widscreen beading",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "19",
+        "description": "Fuel tank key barrel with key",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Fuel tank key barrel with key",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "20",
+        "description": "Center mirror",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Center mirror",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "21",
+        "description": "Door boddy edge press beading front LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Door boddy edge press beading front LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "22",
+        "description": "Door glass U channel beading LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Door glass U channel beading LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "23",
+        "description": "Door handle inner",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Door handle inner",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "24",
+        "description": "Rear cut glass frame complete assy LH/RH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Rear cut glass frame complete assy LH/RH",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "25",
+        "description": "Front cab mount with nut & boalt",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Front cab mount with nut & boalt",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "26",
+        "description": "Cut glass lock",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Cut glass lock",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "27",
+        "description": "Front wheel arch plastic cover",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Front wheel arch plastic cover",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "28",
+        "description": "Bonnet lock with cable complete assy",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34330000-9",
+          "description": "Spare parts for goods vehicles, vans and cars"
+        },
+        "quantity": 1.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": null,
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Bonnet lock with cable complete assy",
+              "required_specification": null,
+              "mandatory": false
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 2
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14880-01-bids",
+        "measure": "bids",
+        "value": 2
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14880-01",
+      "status": "active",
+      "date": "2026-10-28T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-CC-15692",
+          "name": "L.K MOTORS"
+        }
+      ],
+      "value": {
+        "amount": 71135.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14880",
+        "contract_file_no": "MEPL/246/8330/2026",
+        "lot_no": "Items",
+        "original_currency": "LKR",
+        "original_value": 71135.0,
+        "lkr_column_value": 71135.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V000010 - DIMO Private Limited",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "11",
+    "funding": "Local",
+    "opening_date": "2026-09-23T14:00:00+05:30",
+    "invitation_time": "2026-09-14T12:48:36+05:30",
+    "validity_days": 30,
+    "validity_until": "2026-10-23",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Registration Letter",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Warranty period",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-10-23",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-23 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 28,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 9.042,
+    "total_award_value_lkr": 71135.0
+  }
+}

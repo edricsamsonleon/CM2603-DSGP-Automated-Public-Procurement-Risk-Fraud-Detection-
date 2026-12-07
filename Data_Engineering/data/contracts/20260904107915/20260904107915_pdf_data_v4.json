@@ -1,0 +1,510 @@
+{
+  "ref_no": "20260904107915",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "title": "PURCHASING SPARES FOR MITSUBISHI LANCER CAR UHA-16061 EN-4G13HY0728 CH-JMYSNCSA7U004722 401/CAR/26/443",
+    "quotation_no": "401/CAR/26/443",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-04T09:45:00+05:30",
+    "opening_date": "2026-09-11T09:45:00+05:30",
+    "closing_date": "2026-09-11T09:45:00+05:30",
+    "invitation_time": "2026-09-04T09:33:31+05:30",
+    "ref_no": "20260904107915",
+    "dates_original": {
+      "submission_start": "2026-09-04 09:45:00",
+      "opening_date": "2026-09-11 09:45:00",
+      "closing_date": "2026-09-11 09:45:00",
+      "invitation_time": "2026-09-04 09:33:31"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-10",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-11 at 09:45",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+    "validity_days": 60,
+    "validity_until": "2026-11-10",
+    "submission_deadline": "2026-09-11T09:45:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:24:00+05:30",
+  "item_count": 13,
+  "technical_item_count": 13,
+  "annexure_item_count": 13,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "GEAR BOX UNDER REAR MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Gear Box Under Rear Mount",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Gear Box Under Rear Mount\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "GEAR BOX UNDER FRONT MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Gear Box Under Front Mount 6 MONTHS WARRENTY",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Gear Box Under Front Mount 6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "ENGINE TOP MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Engine Top Mount",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Engine Top Mount\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "GEAR BOX TOP MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Gear Box Top Mount",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Gear Box Top Mount\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "FRONT SHOK ABSORBER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Front Shok Absorber",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "KYB",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Front Shok Absorber\n6 MONTHS WARRENTY\nMandatory\nKYB\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "SHOK ABSORBER MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Shok Absorber Mount",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "KYB",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Shok Absorber Mount\n6 MONTHS WARRENTY\nMandatory\nKYB\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "SHOK ABSORBER DUST BOOT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Shok Absorber Dust Boot",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Shok Absorber Dust Boot\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "SHOK ABSORBER BUMPER MOUNT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Shok Absorber Bumper Mount",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "KYB",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Shok Absorber Bumper\nMount\n6 MONTHS WARRENTY\nMandatory\nKYB\nMandatory"
+    },
+    {
+      "item_no": 9,
+      "item_name": "SHOK ABSORBER TRUST BEARING",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Shok Absorber Trust Bearing 6 MONTHS WARRENTY",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Shok Absorber Trust Bearing 6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 10,
+      "item_name": "REAR SHOK ABSORBER",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Rear Shok Absorber",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "KYB",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Rear Shok Absorber\n6 MONTHS WARRENTY\nMandatory\nKYB\nMandatory"
+    },
+    {
+      "item_no": 11,
+      "item_name": "BUMPER MOUNT WITH DUST BOOT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Bumper Mount With Dust Boot",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Bumper Mount With Dust\nBoot\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 12,
+      "item_name": "STEERING RACK BOOT",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Steering Rack Boot",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "According To The Sample",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Steering Rack Boot\n6 MONTHS WARRENTY\nMandatory\nAccording To The Sample\nMandatory"
+    },
+    {
+      "item_no": 13,
+      "item_name": "LOWER ARM BUSH",
+      "cpv_code": "34000000-7",
+      "quantity": 2.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Colombo 02",
+      "transportation_services": null,
+      "delivery_location": "Colombo 02",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Lower Arm Bush",
+          "required_specification": "6 MONTHS WARRENTY",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "RBI",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Lower Arm Bush\n6 MONTHS WARRENTY\nMandatory\nRBI\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "PURCHASING SPARES FOR MITSUBISHI LANCER CAR UHA-16061 EN-4G13HY0728 CH-JMYSNCSA7U004722 401/CAR/26/443"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "401/CAR/26/443"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-04 09:45:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 09:45:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 09:45:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260904107915.pdf",
+      "role": "main",
+      "page_count": 13,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

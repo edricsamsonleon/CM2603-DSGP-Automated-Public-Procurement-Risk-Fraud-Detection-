@@ -1,0 +1,224 @@
+{
+  "ocid": "ocds-promise-lk-20260824106045",
+  "id": "20260824106045-compiled",
+  "date": "2026-11-09T11:35:30+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001142",
+      "name": "Defence Headquarters Complex Project - Group I",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001142"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-W-P-203390",
+      "name": "Siemen Trading Company",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "W/P 203390"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001142",
+    "name": "Defence Headquarters Complex Project - Group I"
+  },
+  "tender": {
+    "id": "20260824106045",
+    "title": "Material Requirement for Aluminum work at Security Building VVIP Entrance",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001142",
+      "name": "Defence Headquarters Complex Project - Group I"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-24T12:15:00+05:30",
+      "endDate": "2026-09-02T10:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Glass Sheet / Size 8' x4'/ Thk 5mm/ colour - clear",
+        "classification": {
+          "scheme": "CPV",
+          "id": "14820000-5",
+          "description": "Glass"
+        },
+        "quantity": 6.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "7",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Glass Sheet",
+              "required_specification": "Size 8' x4'/ Thk 5mm/ colour -clear",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "(00357) Corner Joint (Coner Cleat) Complete set (GIESSE or Same Quality brand",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44100000-1",
+          "description": "Construction materials and associated items"
+        },
+        "quantity": 60.0,
+        "unit": {
+          "name": "Nos"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 7,
+          "delivery_location": "7",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "(00357) Corner Joint",
+              "required_specification": "(Coner Cleat) Complete set (GIESSE or Same Quality brand",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7,
+    "lots": [
+      {
+        "id": "lot-1",
+        "title": "Lot 1"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW15030-01-bids",
+        "measure": "bids",
+        "value": 7,
+        "relatedLot": "lot-1"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW15030-01",
+      "status": "active",
+      "date": "2026-10-26T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-W-P-203390",
+          "name": "Siemen Trading Company"
+        }
+      ],
+      "value": {
+        "amount": 54600.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW15030",
+        "contract_file_no": "DHQC/2025/H/84/A/04",
+        "lot_no": "1",
+        "original_currency": "LKR",
+        "original_value": 54600.0,
+        "lkr_column_value": 54600.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": "hardware Items",
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-1"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "DHQC/2025/H/84/A/04",
+    "funding": "Local",
+    "opening_date": "2026-09-02T10:00:00+05:30",
+    "invitation_time": "2026-08-24T11:58:35+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-12-01",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Registration",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Business Registration",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Bid Security Declaration",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-01",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-02 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 2,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 8.906,
+    "total_award_value_lkr": 54600.0
+  }
+}

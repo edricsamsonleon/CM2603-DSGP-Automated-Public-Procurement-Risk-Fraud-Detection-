@@ -1,0 +1,325 @@
+{
+  "ocid": "ocds-promise-lk-20261002113875",
+  "id": "20261002113875-compiled",
+  "date": "2026-11-09T11:35:33+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV-9395",
+      "name": "Metropolitan Technologies Pvt. Ltd",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV 9395"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20261002113875",
+    "title": "Purchas of 02 Nos. Photocopy Machine",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-10-02T18:00:00+05:30",
+      "endDate": "2026-10-10T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Photocopy Machine",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30120000-6",
+          "description": "Photocopying and offset printing equipment"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes - Kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Origin",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Country Of Manufacture",
+              "required_specification": "Should be stated by the bidder.",
+              "mandatory": true
+            },
+            {
+              "component": "Machine Type",
+              "required_specification": "A3 Monochrome Laser Multifunctional",
+              "mandatory": true
+            },
+            {
+              "component": "Core Functions",
+              "required_specification": "Print, Copy, Scan, Send, and Optional Fax",
+              "mandatory": true
+            },
+            {
+              "component": "Control Panel",
+              "required_specification": "7-inch TFT LCD WVGA Colour Touch Panel",
+              "mandatory": true
+            },
+            {
+              "component": "Processor / Memory / Storage 3.0 GB RAM / 30 GB eMMC Storage",
+              "required_specification": null,
+              "mandatory": true
+            },
+            {
+              "component": "Print & Copy Speed (A4)",
+              "required_specification": "1-sided: Up to 25 ppm / 2-sided: Up to 16.7 ppm",
+              "mandatory": true
+            },
+            {
+              "component": "Print & Copy Resolution",
+              "required_specification": "600 x 600 dpi",
+              "mandatory": true
+            },
+            {
+              "component": "Print & Copy Speed (A3)",
+              "required_specification": "1-sided: Up to 12 ppm / 2-sided: Up to 7.5 ppm",
+              "mandatory": true
+            },
+            {
+              "component": "Warm-up Time",
+              "required_specification": "From Power On: 12 seconds or less / From Sleep Mode: 10 seconds or less",
+              "mandatory": true
+            },
+            {
+              "component": "First-Copy-Out Time (A4)",
+              "required_specification": "Platen Cover: Approx. 7.4 seconds or less",
+              "mandatory": true
+            },
+            {
+              "component": "Multiple Copies & Zoom",
+              "required_specification": "Up to 9,999 copies; Variable Zoom: 25# to 400# (1# increments)",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Capacity (Standard)",
+              "required_specification": "Total 350 sheets (Multi-Purpose Tray: 100 sheets, Paper Cassette: 250 sheets)",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Capacity (Maximum)",
+              "required_specification": "Up to 600 sheets (with optional Cassette Feeding Module-AM1)",
+              "mandatory": true
+            },
+            {
+              "component": "Paper Output Capacity",
+              "required_specification": "Standard: 250 sheets (80 gsm)",
+              "mandatory": true
+            },
+            {
+              "component": "Supported Paper Sizes",
+              "required_specification": "A3, A4, A4R, A5, A5R, B4, B5, B5R, Envelopes (COM10, Monarch, DL, ISO-C5)",
+              "mandatory": true
+            },
+            {
+              "component": "Supported Paper Weights",
+              "required_specification": "Multi-Purpose Tray: 60 to 157 gsm; Paper Cassette: 64 to 90 gsm; Duplex: 60 to 90 gsm",
+              "mandatory": true
+            },
+            {
+              "component": "Document Feeder Scan Speed",
+              "required_specification": "1-sided: 35 ipm (BW/CL, 300 dpi); 2-sided: 70 ipm (BW/CL, 300 dpi)",
+              "mandatory": true
+            },
+            {
+              "component": "ScanDestinations &Formats",
+              "required_specification": "Standard: E-mail/iFax (SMTP), SMB 3.1.1, FTP, WebDAV, Scan to USB/Mobile/Cloud; Formats: TIFF, JPEG, PDF (Searchable, Compact,Encrypted, PDF/A-1b), XPS, Office Open XML(Word, PowerPoint)",
+              "mandatory": true
+            },
+            {
+              "component": "Connectivity / Interface",
+              "required_specification": "1000Base-T/100Base-TX/10Base-T Ethernet, Wireless LAN (IEEE 802.11 b/g/n), USB 2.0 (Host x3, Device x1)",
+              "mandatory": true
+            },
+            {
+              "component": "Page Description Languages",
+              "required_specification": "Standard: UFR II; Optional: PCL6/PCL5, Adobe PostScript 3",
+              "mandatory": true
+            },
+            {
+              "component": "Dimensions (W x D x H)",
+              "required_specification": "627 x 665 x 522 mm (with Platen Cover)",
+              "mandatory": true
+            },
+            {
+              "component": "Installation Space (W x D)",
+              "required_specification": "1,065 x 1,285 mm",
+              "mandatory": true
+            },
+            {
+              "component": "Weight",
+              "required_specification": "Approx. 35.2 kg (including platen cover and regular toner)",
+              "mandatory": true
+            },
+            {
+              "component": "Power Source & Consumption",
+              "required_specification": "220-240V, 50/60Hz, 2.8A; Maximum: Approx. 1,500 W, Sleep Mode: Approx. 0.9 W",
+              "mandatory": true
+            },
+            {
+              "component": "Security Features",
+              "required_specification": "Verify System at Start-up, Encrypted PDF support, TLS 1.3, User Authentication",
+              "mandatory": true
+            },
+            {
+              "component": "Toner Model & Yield",
+              "required_specification": "Canon NPG-59 Black Toner; Yield: Approx. 10,200 impressions (A4)",
+              "mandatory": true
+            },
+            {
+              "component": "Warranty & Support",
+              "required_specification": "Minimum 1-Year Comprehensive Warranty with free service agreement (or state as required).",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To Be Provided When Requested",
+              "mandatory": true
+            },
+            {
+              "component": "Product Imagery",
+              "required_specification": "A clear photograph must be included",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 7
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14859-01-bids",
+        "measure": "bids",
+        "value": 7
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14859-01",
+      "status": "active",
+      "date": "2026-10-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV-9395",
+          "name": "Metropolitan Technologies Pvt. Ltd"
+        }
+      ],
+      "value": {
+        "amount": 420000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14859",
+        "contract_file_no": "STF/LOG/P/398/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 480000.0,
+        "lkr_column_value": 420000.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/398/2026",
+    "funding": "Local",
+    "opening_date": "2026-10-10T10:30:00+05:30",
+    "invitation_time": "2026-10-02T17:56:49+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-12-09",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization Letter",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-12-09",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-10 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.688,
+    "total_award_value_lkr": 420000.0
+  }
+}

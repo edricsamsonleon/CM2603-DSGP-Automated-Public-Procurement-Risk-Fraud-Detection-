@@ -1,0 +1,214 @@
+{
+  "ref_no": "20260907108636",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchase of 05 Nos. 43 Inches Full HD Smart LED TVs",
+    "quotation_no": "STF/LOG/P/358/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-07T21:30:00+05:30",
+    "opening_date": "2026-09-15T10:30:00+05:30",
+    "closing_date": "2026-09-15T10:30:00+05:30",
+    "invitation_time": "2026-09-07T21:29:07+05:30",
+    "ref_no": "20260907108636",
+    "dates_original": {
+      "submission_start": "2026-09-07 21:30:00",
+      "opening_date": "2026-09-15 10:30:00",
+      "closing_date": "2026-09-15 10:30:00",
+      "invitation_time": "2026-09-07 21:29:07"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-11-14",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-15 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-11-14",
+    "submission_deadline": "2026-09-15T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer’s Authorization Letter",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:22:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "43 Inches Full HD Smart LED TV",
+      "cpv_code": "32324000-0",
+      "quantity": 5.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "YES - KADAWATHA",
+      "delivery_location": "YES - KADAWATHA",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum 03 Years Comprehensive Warranty",
+      "warranty_months": 36,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Abans or equivalent",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be Stated by the Bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be Stated by the Bidder",
+          "mandatory": true
+        },
+        {
+          "component": "Display Size",
+          "required_specification": "43 Inches (108 cm) diagonal",
+          "mandatory": true
+        },
+        {
+          "component": "Display Type & Resolution",
+          "required_specification": "LED Display, Full HD (1920 x 1080) or 4K UHD",
+          "mandatory": true
+        },
+        {
+          "component": "Backlight Type",
+          "required_specification": "Direct LED",
+          "mandatory": true
+        },
+        {
+          "component": "Smart TV Features Built-in Wi-Fi, Web Browser, Screen Mirroring /",
+          "required_specification": "AirPlay",
+          "mandatory": true
+        },
+        {
+          "component": "Operating System",
+          "required_specification": "webOS / Android TV / Google TV",
+          "mandatory": true
+        },
+        {
+          "component": "Audio Output",
+          "required_specification": "20W (10W + 10W) with Dolby Audio / Surround Sound",
+          "mandatory": true
+        },
+        {
+          "component": "Connectivity / Ports",
+          "required_specification": "HDMI Ports x 2 (minimum), USB Ports x 1 (minimum)",
+          "mandatory": true
+        },
+        {
+          "component": "Other Connectivity RF Input (Antenna), Ethernet (LAN) Port,",
+          "required_specification": "Bluetooth",
+          "mandatory": true
+        },
+        {
+          "component": "Power Supply & Consumption",
+          "required_specification": "AC 100-240V ~ 50/60Hz, Built-in Surge Protection",
+          "mandatory": true
+        },
+        {
+          "component": "Accessories",
+          "required_specification": "Magic Remote / Standard Remote Control with Batteries, Wall Mount Bracket with Installation Accessories, User Manual, Power Cord",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 03 Years Comprehensive Warranty",
+          "mandatory": true
+        },
+        {
+          "component": "Sample Requirements",
+          "required_specification": "Bidders shall submit a sample TV unit along with the user manual and accessories for technical evaluation, if requested by the Procurement Committee / Technical Evaluation Committee (TEC).",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacturer’s Authorization",
+          "required_specification": "Bidders who are not the Original Equipment Manufacturer (OEM) shall submit a valid Manufacturer’s Authorization Letter issued by the OEM, confirming authorization to supply, install, and provide warranty/after-sales services for the offered TV model.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nAbans or equivalent\nMandatory\nCountry Of Origin\nShould be Stated by the Bidder\nMandatory\nCountry Of\nManufacture\nShould be Stated by the Bidder\nMandatory\nDisplay Size\n43 Inches (108 cm) diagonal\nMandatory\nDisplay Type &\nResolution\nLED Display, Full HD (1920 x 1080) or 4K UHD\nMandatory\nBacklight Type\nDirect LED\nMandatory\nSmart TV Features Built-in Wi-Fi, Web Browser, Screen Mirroring /\nAirPlay\nMandatory\nOperating System\nwebOS / Android TV / Google TV\nMandatory\nAudio Output\n20W (10W + 10W) with Dolby Audio / Surround\nSound\nMandatory\nConnectivity /\nPorts\nHDMI Ports x 2 (minimum), USB Ports x 1\n(minimum)\nMandatory\nOther Connectivity RF Input (Antenna), Ethernet (LAN) Port,\nBluetooth\nMandatory\nPower Supply &\nConsumption\nAC 100-240V ~ 50/60Hz, Built-in Surge\nProtection\nMandatory\nAccessories\nMagic Remote / Standard Remote Control with\nBatteries, Wall Mount Bracket with Installation\nAccessories, User Manual, Power Cord\nMandatory\nWarranty\nMinimum 03 Years Comprehensive Warranty\nMandatory\nSample\nRequirements\nBidders shall submit a sample TV unit along with\nthe user manual and accessories for technical\nevaluation, if requested by the Procurement\nCommittee / Technical Evaluation Committee\n(TEC).\nMandatory\nManufacturer’s\nAuthorization\nBidders who are not the Original Equipment\nManufacturer (OEM) shall submit a valid\nManufacturer’s Authorization Letter issued by the\nOEM, confirming authorization to supply, install,\nand provide warranty/after-sales services for the\noffered TV model.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of 05 Nos. 43 Inches Full HD Smart LED TVs"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/358/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-07 21:30:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-15 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-15 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "32324000-0"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260907108636.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

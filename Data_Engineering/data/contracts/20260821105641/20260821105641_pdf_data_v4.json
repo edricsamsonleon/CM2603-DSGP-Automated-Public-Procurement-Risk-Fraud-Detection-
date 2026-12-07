@@ -1,0 +1,278 @@
+{
+  "ref_no": "20260821105641",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Defence Headquarters Complex Project - Group I",
+    "title": "Cover Plate Requirement for bus Riser Openings - block 02",
+    "quotation_no": "DHQC/PROC/2026/H/59",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-08-24T11:00:00+05:30",
+    "opening_date": "2026-09-04T10:00:00+05:30",
+    "closing_date": "2026-09-04T10:00:00+05:30",
+    "invitation_time": "2026-08-24T10:52:43+05:30",
+    "ref_no": "20260821105641",
+    "dates_original": {
+      "submission_start": "2026-08-24 11:00:00",
+      "opening_date": "2026-09-04 10:00:00",
+      "closing_date": "2026-09-04 10:00:00",
+      "invitation_time": "2026-08-24 10:52:43"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-03",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-04 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Defence Headquarters Complex Project - Group I",
+    "validity_days": 90,
+    "validity_until": "2026-12-03",
+    "submission_deadline": "2026-09-04T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT Registration",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Business Registration",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:17:00+05:30",
+  "item_count": 6,
+  "technical_item_count": 6,
+  "annexure_item_count": 6,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "MILD STEEL CHEQUERED PLATE (8FT X 4 FT AND 3MM THICKNESS)",
+      "cpv_code": "44450000-9",
+      "quantity": 12.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": "Battaramulla",
+      "transportation_services": "14",
+      "delivery_location": "Battaramulla",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Mild Steel Chequered Plate",
+          "required_specification": "(8Ft x 4 Ft and 3mm Thickness)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Mild Steel Chequered Plate\n(8Ft x 4 Ft and 3mm\nThickness)\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "Anti Corrosive Paint 4L can (Light Grey)",
+      "cpv_code": "44800000-8",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "21",
+      "delivery_location": "21",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Anti Corrosive Paint",
+          "required_specification": "4L can (Light Grey)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Anti Corrosive Paint\n4L can (Light Grey)\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "Silicon Glue Sealant 300ml tube (Clear)",
+      "cpv_code": "39812500-2",
+      "quantity": 20.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "14",
+      "delivery_location": "14",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Silicon Glue Sealant",
+          "required_specification": "300ml tube (Clear)",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Silicon Glue Sealant\n300ml tube (Clear)\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "Tinner 4L Can",
+      "cpv_code": "44832200-3",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "14",
+      "delivery_location": "14",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Tinner",
+          "required_specification": "4L Can",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Tinner\n4L Can\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "Paint Brush 2''",
+      "cpv_code": "39224210-3",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "14",
+      "delivery_location": "14",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Paint",
+          "required_specification": "Brush 2''",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Paint\nBrush 2''\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "Paint Brush 1''",
+      "cpv_code": "39224210-3",
+      "quantity": 2.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "14",
+      "delivery_location": "14",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Paint",
+          "required_specification": "Brush 1''",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Paint\nBrush 1''\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Defence Headquarters Complex Project - Group I"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Cover Plate Requirement for bus Riser Openings - block 02"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "DHQC/PROC/2026/H/59"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-24 11:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-04 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-04 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "39224210-3",
+        "39812500-2",
+        "44450000-9",
+        "44800000-8",
+        "44832200-3"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260821105641.pdf",
+      "role": "main",
+      "page_count": 9,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

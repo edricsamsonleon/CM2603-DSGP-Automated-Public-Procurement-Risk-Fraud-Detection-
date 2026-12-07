@@ -1,0 +1,249 @@
+{
+  "ref_no": "20260731101669",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Anti Filariasis Campaign",
+    "title": "Procurement of 150 nos.test kits of Qualitative detection kit for Wuchereria bancrofti antigen",
+    "quotation_no": "65/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-31T01:00:00+05:30",
+    "opening_date": "2026-08-14T10:00:00+05:30",
+    "closing_date": "2026-08-14T10:00:00+05:30",
+    "invitation_time": "2026-07-31T00:47:43+05:30",
+    "ref_no": "20260731101669",
+    "dates_original": {
+      "submission_start": "2026-07-31 01:00:00",
+      "opening_date": "2026-08-14 10:00:00",
+      "closing_date": "2026-08-14 10:00:00",
+      "invitation_time": "2026-07-31 00:47:43"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-11-12",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-14 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Anti Filariasis Campaign",
+    "validity_days": 90,
+    "validity_until": "2026-11-12",
+    "submission_deadline": "2026-08-14T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Free transportation needed",
+        "mandatory": true
+      },
+      {
+        "no": 2,
+        "requirement": "Product warranty needed",
+        "mandatory": true
+      },
+      {
+        "no": 3,
+        "requirement": "Product image needed",
+        "mandatory": true
+      },
+      {
+        "no": 4,
+        "requirement": "Original product description needed",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-10-28T10:34:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PROCUREMENT OF 150 NOS.TEST KITS OF QUALITATIVE DETECTION KIT FOR WUCHERERIA BANCROFTI ANTIGEN",
+      "cpv_code": "38000000-5",
+      "quantity": 150.0,
+      "unit": "Kit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 60,
+      "final_destination": "Colombo 05",
+      "transportation_services": "Free Transportation needed",
+      "delivery_location": "Colombo 05",
+      "delivery_location_source": "final_destination",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Item Name",
+          "required_specification": "Qualitative detection kit for Wuchereria bancrofti antigen",
+          "mandatory": true
+        },
+        {
+          "component": "Quantity",
+          "required_specification": "150 test kits",
+          "mandatory": true
+        },
+        {
+          "component": "Final Destination",
+          "required_specification": "Anti Filariasis Campaign office, Colombo 05",
+          "mandatory": true
+        },
+        {
+          "component": "Specimen type",
+          "required_specification": "Whole blood / Serum / Plasma",
+          "mandatory": true
+        },
+        {
+          "component": "Specimen volume",
+          "required_specification": "20?l (Whole blood), 10?l (Serum / Plasma)",
+          "mandatory": true
+        },
+        {
+          "component": "Testing time",
+          "required_specification": "10 - 20 mins",
+          "mandatory": true
+        },
+        {
+          "component": "Sensitivity",
+          "required_specification": "100% (99/99) [95% CI, 96.3- 100%]",
+          "mandatory": true
+        },
+        {
+          "component": "Specificity",
+          "required_specification": "95.3% (181/190) [95% CI, 91.2-97.8%]",
+          "mandatory": true
+        },
+        {
+          "component": "Storage condition",
+          "required_specification": "2 – 40°C / 36 –104°F",
+          "mandatory": true
+        },
+        {
+          "component": "Expiry date",
+          "required_specification": "Minimum 1 Year",
+          "mandatory": false
+        },
+        {
+          "component": "Overall Accuracy",
+          "required_specification": "97",
+          "mandatory": true
+        },
+        {
+          "component": "Storage condition",
+          "required_specification": "Business Registration",
+          "mandatory": true
+        },
+        {
+          "component": "Pack size",
+          "required_specification": "VAT Registration",
+          "mandatory": true
+        },
+        {
+          "component": "Expiry date",
+          "required_specification": "NMRA approval letter (for the product mentioned here)",
+          "mandatory": true
+        },
+        {
+          "component": "Other requirment",
+          "required_specification": "5 year working experiences",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "Manufactures authorization Letter",
+          "mandatory": false
+        },
+        {
+          "component": null,
+          "required_specification": "NMRA approval letter (for the product mentioned here)",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": "5 year working experiences",
+          "mandatory": true
+        },
+        {
+          "component": null,
+          "required_specification": null,
+          "mandatory": false
+        }
+      ],
+      "technical_specifications_raw": "Item Name\nQualitative detection kit for\nWuchereria bancrofti antigen\nMandatory\nQuantity\n150 test kits\nMandatory\nFinal Destination\nAnti Filariasis Campaign\noffice, Colombo 05\nMandatory\nSpecimen type\nWhole blood / Serum / Plasma\nMandatory\nSpecimen volume\n20?l (Whole blood), 10?l\n(Serum / Plasma)\nMandatory\nTesting time\n10 - 20 mins\nMandatory\nSensitivity\n100% (99/99) [95% CI, 96.3-\n100%]\nMandatory\nSpecificity\n95.3% (181/190) [95% CI,\n91.2-97.8%]\nMandatory\nStorage condition\n2 – 40°C / 36 –104°F\nMandatory\nExpiry date\nMinimum 1 Year\nNon Mandatory\nOverall Accuracy\n97\nMandatory\nStorage condition\nBusiness Registration\nMandatory\nPack size\nVAT Registration\nMandatory\nExpiry date\nNMRA approval letter (for the\nproduct mentioned here)\nMandatory\nOther requirment\n5 year working experiences\nMandatory\nManufactures authorization\nLetter\nNon Mandatory\nNMRA approval letter (for the\nproduct mentioned here)\nMandatory\n5 year working experiences\nMandatory\n\nNon Mandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Anti Filariasis Campaign"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Procurement of 150 nos.test kits of Qualitative detection kit for Wuchereria bancrofti antigen"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "65/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-31 01:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-14 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-14 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "38000000-5"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Procurement of 150 nos.test kits of Qualitative detection kit for Wuchereria bancrofti antigen"
+  ],
+  "documents": [
+    {
+      "filename": "20260731101669.pdf",
+      "role": "main",
+      "page_count": 8,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Item 1: 1 empty specification row(s) in the PDF (flag only, no text)",
+    "Portal lists downloadable documents that are not in the folder: Procurement of 150 nos.test kits of Qualitative detection kit for Wuchereria bancrofti antigen (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

@@ -1,0 +1,228 @@
+{
+  "ocid": "ocds-promise-lk-20260916110621",
+  "id": "20260916110621-compiled",
+  "date": "2026-11-09T11:35:32+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P001072",
+      "name": "National Programme For Tuberculosis Control And Chest Diseases",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P001072"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WA-93154",
+      "name": "UNIVERSAL TRADING COMPANY",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WA/93154"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P001072",
+    "name": "National Programme For Tuberculosis Control And Chest Diseases"
+  },
+  "tender": {
+    "id": "20260916110621",
+    "title": "Quotation calling for printing and supply office identity cards",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P001072",
+      "name": "National Programme For Tuberculosis Control And Chest Diseases"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-09-16T16:20:00+05:30",
+      "endDate": "2026-09-23T16:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "PVE CARD BOTH SIDE PRINT",
+        "classification": {
+          "scheme": "CPV",
+          "id": "22000000-0",
+          "description": "Printed matter and related products"
+        },
+        "quantity": 32.0,
+        "unit": {
+          "name": "Number"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "Colombo 05",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "Front",
+              "required_specification": "4 color",
+              "mandatory": true
+            },
+            {
+              "component": "Back",
+              "required_specification": "1 color Black",
+              "mandatory": true
+            },
+            {
+              "component": "Printing",
+              "required_specification": "Digital printing",
+              "mandatory": true
+            },
+            {
+              "component": "Layout",
+              "required_specification": "Vertical or horizontal printing",
+              "mandatory": true
+            },
+            {
+              "component": "card size",
+              "required_specification": "R80",
+              "mandatory": true
+            },
+            {
+              "component": "Height",
+              "required_specification": "85.6mm",
+              "mandatory": true
+            },
+            {
+              "component": "Width",
+              "required_specification": "54mm",
+              "mandatory": true
+            },
+            {
+              "component": "Thickness",
+              "required_specification": "0.76mm",
+              "mandatory": true
+            },
+            {
+              "component": "Clips",
+              "required_specification": "should be available",
+              "mandatory": true
+            },
+            {
+              "component": "Lanyard without printng",
+              "required_specification": "red color should be available",
+              "mandatory": true
+            },
+            {
+              "component": "Sample ID Card",
+              "required_specification": "should be available",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 32
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14781-01-bids",
+        "measure": "bids",
+        "value": 32
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14781-01",
+      "status": "active",
+      "date": "2026-10-20T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WA-93154",
+          "name": "UNIVERSAL TRADING COMPANY"
+        }
+      ],
+      "value": {
+        "amount": 17600.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14781",
+        "contract_file_no": "AM/ID/2019",
+        "lot_no": null,
+        "original_currency": "LKR",
+        "original_value": 550.0,
+        "lkr_column_value": 17600.0,
+        "value_flag": "unit_price_in_value_column",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": 550.0,
+        "unit_price_basis": "single_item_single_award"
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "NPTCCD/CCC/2026/01",
+    "funding": "Local",
+    "opening_date": "2026-09-23T16:00:00+05:30",
+    "invitation_time": "2026-09-16T16:14:46+05:30",
+    "validity_days": 90,
+    "validity_until": "2026-12-22",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Business registration",
+        "mandatory": true
+      }
+    ],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "1": "The Purchaser is:National Programme For Tuberculosis Control And Chest Diseases",
+      "2.1": "The document consists with following Sections: Section I. Instruction to Vendors (ITV) Section II. Data Sheet Section III. Schedule of Requirements Required Section IV. Technical Specifications and Compliance with Specifications Section V. Quotation Submission Form/s a. e-Quotation Submission Form Not Required b. Manufacturer's Authorization Form Not Required c. Quotation Securing Declaration Form Not Required Section VI. Conditions of Contract Not Required Section VII. Contract Data Section VIII. Contract Forms Not Required a. Letter of Acceptance Not Required b. Contract Agreement Form Not Required c. Performance Security Form Not Required d. Advance Payment Security Form Required e. Purchase Order Form",
+      "3": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule Other Documents Annexure-1",
+      "5.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "8.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-22",
+      "12.1": "Deadline for Submission of e-Quotation is on 2026-09-23 at 16:00",
+      "14.2": "The Purchaser shall conduct the online Opening of e-Quotation on 2026- 09-23 at 16:00",
+      "17.3": "- Other factors that will be considered for evaluation are None",
+      "17.4": "- Post Qualification Requirements None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 1,
+    "award_count": 1,
+    "unit_price_status": "single_item_single_award",
+    "unit_price_lkr": 550.0,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 1,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 6.986,
+    "total_award_value_lkr": 17600.0
+  }
+}

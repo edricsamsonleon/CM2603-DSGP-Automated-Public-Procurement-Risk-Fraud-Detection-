@@ -1,0 +1,272 @@
+{
+  "ocid": "ocds-promise-lk-20260727101172",
+  "id": "20260727101172-compiled",
+  "date": "2026-11-09T11:35:26+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000651"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-WC-20229",
+      "name": "EVOLVE ENTERPRISES",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "WC 20229"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000651",
+    "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+  },
+  "tender": {
+    "id": "20260727101172",
+    "title": "PURCHASING SPARES FOR NISSAN URVAN VAN UHA- 21562 EN-YD25327769A CH-JNUC4E26Z0002191 401/VC/26/192",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000651",
+      "name": "Sri Lanka Army - Sri Lanka Electrical and Mechanical Engineers Base Workshop colombo"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-07-27T15:15:00+05:30",
+      "endDate": "2026-08-04T08:00:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "REAR LEAF SPRING SAILANS BUSH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "REAR LEAF SPRING SAILANS BUSH",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "RIB",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "JAPAN",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "TENACITY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "REAR LEAF SPRING RUBBER BUSH",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 4.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "REAR LEAF SPRING RUBBER BUSH",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "JAPA",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "RIB",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "TENACITY",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "LEFT RIGHT RACK BOOTS",
+        "classification": {
+          "scheme": "CPV",
+          "id": "34000000-7",
+          "description": "Transport equipment and auxiliary products to transportation"
+        },
+        "quantity": 2.0,
+        "unit": {
+          "name": "Unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 3,
+          "delivery_location": "Colombo 02",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Not Required",
+          "specifications": [
+            {
+              "component": "LEFT RIGHT RACK BOOTS",
+              "required_specification": "6 MONTHS WARRENTY",
+              "mandatory": true
+            },
+            {
+              "component": null,
+              "required_specification": "ACCORDING TO THE SAMPLE",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 3,
+    "lots": [
+      {
+        "id": "lot-3",
+        "title": "Lot 3"
+      }
+    ]
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW13930-01-bids",
+        "measure": "bids",
+        "value": 3,
+        "relatedLot": "lot-3"
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW13930-01",
+      "status": "active",
+      "date": "2026-09-29T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-WC-20229",
+          "name": "EVOLVE ENTERPRISES"
+        }
+      ],
+      "value": {
+        "amount": 18440.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW13930",
+        "contract_file_no": "401/VC/26/192",
+        "lot_no": "03",
+        "original_currency": "LKR",
+        "original_value": 18440.0,
+        "lkr_column_value": 18440.0,
+        "value_flag": null,
+        "value_formula": null,
+        "local_agent": "V004313 - EVOLVE ENTERPRISES",
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      },
+      "relatedLots": [
+        "lot-3"
+      ]
+    }
+  ],
+  "promise": {
+    "quotation_no": "401/VC/26/192",
+    "funding": "Local",
+    "opening_date": "2026-08-04T08:00:00+05:30",
+    "invitation_time": "2026-07-27T14:59:06+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-10-03",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-03",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-04 at 08:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 3,
+    "award_count": 1,
+    "unit_price_status": "multi_item_no_unit_price",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 0,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.698,
+    "total_award_value_lkr": 18440.0
+  }
+}

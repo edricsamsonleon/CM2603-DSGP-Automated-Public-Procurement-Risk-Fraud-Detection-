@@ -1,0 +1,364 @@
+{
+  "ref_no": "20260902107474",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "title": "Purchase of Spare Parts for LAND ROVER TDI JEEP - UHA 18033 (ENG NO: 16L5302P/CHASSIS NO: SALLDHMF76F060926)",
+    "quotation_no": "2026 KTB 066",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-09-04T11:00:00+05:30",
+    "opening_date": "2026-09-11T11:00:00+05:30",
+    "closing_date": "2026-09-11T11:00:00+05:30",
+    "invitation_time": "2026-09-04T10:36:35+05:30",
+    "ref_no": "20260902107474",
+    "dates_original": {
+      "submission_start": "2026-09-04 11:00:00",
+      "opening_date": "2026-09-11 11:00:00",
+      "closing_date": "2026-09-11 11:00:00",
+      "invitation_time": "2026-09-04 10:36:35"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Bidders may quote for any of the items according to their capacity to perform the contract. However, the number of items should be complied with 100% of the quantity requested for each item.",
+      "7.1": "The e-Quotation Validity Period is 90 days from the date of e-Quotation Closing, till 2026-12-10",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-09-11 at 11:00",
+      "10.1c": "Other factors that will be considered for evaluation are Post Qualification Requirements None"
+    },
+    "purchaser": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering",
+    "validity_days": 90,
+    "validity_until": "2026-12-10",
+    "submission_deadline": "2026-09-11T11:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:31:00+05:30",
+  "item_count": 8,
+  "technical_item_count": 8,
+  "annexure_item_count": 8,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "PISTON ASSEMBLY SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "B/P or GAPC",
+      "warranty_text": "50000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "B/P or GAPC",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "50000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nB/P or GAPC\nMandatory\nWarranty\n50000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "SLEEVE SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "GAPC ( Germax Parts)",
+      "warranty_text": "50000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "GAPC ( Germax Parts)",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "50000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nGAPC ( Germax Parts)\nMandatory\nWarranty\n50000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "MAIN BEARING SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "B/P",
+      "warranty_text": "50000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "B/P",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "50000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nB/P\nMandatory\nWarranty\n50000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "BIG END BEARING SET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "B/P",
+      "warranty_text": "50000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "B/P",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "50000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nB/P\nMandatory\nWarranty\n50000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 5,
+      "item_name": "FRONT/REAR CRANK OIL SEAL",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "Dowty (UK)",
+      "warranty_text": "50000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "Dowty (UK)",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "50000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nDowty (UK)\nMandatory\nWarranty\n50000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 6,
+      "item_name": "GASKET",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "B/P",
+      "warranty_text": "50000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "B/P",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "50000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nB/P\nMandatory\nWarranty\n50000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 7,
+      "item_name": "GASKET TOP KIT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "B/P",
+      "warranty_text": "50000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "B/P",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "50000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nB/P\nMandatory\nWarranty\n50000 Km or 12 months\nMandatory"
+    },
+    {
+      "item_no": 8,
+      "item_name": "GASKET BOTTOM KIT",
+      "cpv_code": "34000000-7",
+      "quantity": 1.0,
+      "unit": "Number",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Not Required",
+      "delivery_days_from_acceptance": 21,
+      "final_destination": null,
+      "transportation_services": "Moratuwa",
+      "delivery_location": "Moratuwa",
+      "delivery_location_source": "transportation_services",
+      "brand": "B/P",
+      "warranty_text": "50000 Km or 12 months",
+      "warranty_months": 12,
+      "specifications": [
+        {
+          "component": "Brand",
+          "required_specification": "B/P",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "50000 Km or 12 months",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Brand\nB/P\nMandatory\nWarranty\n50000 Km or 12 months\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Army - Directorate of Electrical and Mechanical Engineering"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of Spare Parts for LAND ROVER TDI JEEP - UHA 18033 (ENG NO: 16L5302P/CHASSIS NO: SALLDHMF76F060926)"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "2026 KTB 066"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-04 11:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 11:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-09-11 11:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "34000000-7"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "spare part supply term",
+    "VAT letter",
+    "payment term",
+    "SPECIAL NOTE",
+    "BID BOND CONDITIONS",
+    "Samples Request Ltr"
+  ],
+  "documents": [
+    {
+      "filename": "20260902107474.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: spare part supply term, VAT letter, payment term, SPECIAL NOTE, BID BOND CONDITIONS, Samples Request Ltr (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

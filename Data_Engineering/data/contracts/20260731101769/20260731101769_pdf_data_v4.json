@@ -1,0 +1,204 @@
+{
+  "ref_no": "20260731101769",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Special Task Force- Logistic Division",
+    "title": "Purchase of 100 Nos. of Desktop Calculators",
+    "quotation_no": "STF/LOG/P/287/2026",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-07-31T16:15:00+05:30",
+    "opening_date": "2026-08-08T10:30:00+05:30",
+    "closing_date": "2026-08-08T10:30:00+05:30",
+    "invitation_time": "2026-07-31T16:16:01+05:30",
+    "ref_no": "20260731101769",
+    "dates_original": {
+      "submission_start": "2026-07-31 16:15:00",
+      "opening_date": "2026-08-08 10:30:00",
+      "closing_date": "2026-08-08 10:30:00",
+      "invitation_time": "2026-07-31 16:16:01"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-07",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-08 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Special Task Force- Logistic Division",
+    "validity_days": 60,
+    "validity_until": "2026-10-07",
+    "submission_deadline": "2026-08-08T10:30:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "Manufacturer's Authorization",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:08:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Desktop Calculators",
+      "cpv_code": "30000000-9",
+      "quantity": 100.0,
+      "unit": "Unit",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 14,
+      "final_destination": null,
+      "transportation_services": "YES - KADAWATHA",
+      "delivery_location": "YES - KADAWATHA",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": "Minimum 2-Years",
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Make & Model",
+          "required_specification": "Casio MJ-120D or equivalent standardized model",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Origin",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Country Of Manufacture",
+          "required_specification": "Should be stated by the bidder.",
+          "mandatory": true
+        },
+        {
+          "component": "Display Capacity",
+          "required_specification": "12 Digits Extra Large LC-Display",
+          "mandatory": true
+        },
+        {
+          "component": "Power Source",
+          "required_specification": "Two-way power: Solar & Battery (1x LR44)",
+          "mandatory": true
+        },
+        {
+          "component": "Key Types",
+          "required_specification": "Durable Plastic Keys with Key Rollover support",
+          "mandatory": true
+        },
+        {
+          "component": "Review / Check Function",
+          "required_specification": "Minimum 150 Steps Check & Correct feature",
+          "mandatory": true
+        },
+        {
+          "component": "Tax Calculation Function",
+          "required_specification": "Automatic calculation of Price Plus/Less Tax, Discount, and Margin",
+          "mandatory": true
+        },
+        {
+          "component": "Number Display Format",
+          "required_specification": "Localized number display formats (Type A, B, C, and Indian format)",
+          "mandatory": true
+        },
+        {
+          "component": "Colour",
+          "required_specification": "Black",
+          "mandatory": true
+        },
+        {
+          "component": "Warranty",
+          "required_specification": "Minimum 2-Years",
+          "mandatory": true
+        },
+        {
+          "component": "Sample",
+          "required_specification": "To Be Provided When Requested",
+          "mandatory": true
+        },
+        {
+          "component": "Manufacturer's Authorization",
+          "required_specification": "If the bidder is not the local authorized agent, a valid Manufacturer's Authorization Letter must be submitted with the tender.",
+          "mandatory": true
+        },
+        {
+          "component": "Product Photograph",
+          "required_specification": "A clear photograph of the offered product model must be submitted with the bid for verification.",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Make & Model\nCasio MJ-120D or equivalent standardized\nmodel\nMandatory\nCountry Of Origin\nShould be stated by the bidder.\nMandatory\nCountry Of\nManufacture\nShould be stated by the bidder.\nMandatory\nDisplay Capacity\n12 Digits Extra Large LC-Display\nMandatory\nPower Source\nTwo-way power: Solar & Battery (1x LR44)\nMandatory\nKey Types\nDurable Plastic Keys with Key Rollover\nsupport\nMandatory\nReview / Check\nFunction\nMinimum 150 Steps Check & Correct feature\nMandatory\nTax Calculation\nFunction\nAutomatic calculation of Price Plus/Less\nTax, Discount, and Margin\nMandatory\nNumber Display\nFormat\nLocalized number display formats (Type A,\nB, C, and Indian format)\nMandatory\nColour\nBlack\nMandatory\nWarranty\nMinimum 2-Years\nMandatory\nSample\nTo Be Provided When Requested\nMandatory\nManufacturer's\nAuthorization\nIf the bidder is not the local authorized\nagent, a valid Manufacturer's Authorization\nLetter must be submitted with the tender.\nMandatory\nProduct Photograph\nA clear photograph of the offered product\nmodel must be submitted with the bid for\nverification.\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Special Task Force- Logistic Division"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Purchase of 100 Nos. of Desktop Calculators"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "STF/LOG/P/287/2026"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-07-31 16:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-08 10:30:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-08-08 10:30:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30000000-9"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "20260731101769.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}

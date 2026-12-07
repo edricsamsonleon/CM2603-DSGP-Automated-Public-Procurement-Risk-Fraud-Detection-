@@ -1,0 +1,576 @@
+{
+  "ocid": "ocds-promise-lk-20260811103680",
+  "id": "20260811103680-compiled",
+  "date": "2026-11-09T11:35:28+05:30",
+  "tag": [
+    "compiled"
+  ],
+  "initiationType": "tender",
+  "language": "en",
+  "parties": [
+    {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division",
+      "roles": [
+        "buyer",
+        "procuringEntity"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "P000846"
+      }
+    },
+    {
+      "id": "LK-PROMISE-SUP-PV00227117",
+      "name": "BETTER WAY (PVT) LTD",
+      "roles": [
+        "supplier"
+      ],
+      "identifier": {
+        "scheme": "LK-PROMISE",
+        "id": "PV00227117"
+      }
+    }
+  ],
+  "buyer": {
+    "id": "LK-PROMISE-P000846",
+    "name": "Special Task Force- Logistic Division"
+  },
+  "tender": {
+    "id": "20260811103680",
+    "title": "Purchas of Stationary",
+    "status": "complete",
+    "procuringEntity": {
+      "id": "LK-PROMISE-P000846",
+      "name": "Special Task Force- Logistic Division"
+    },
+    "procurementMethodDetails": "Invitation for Quotations / Shopping",
+    "mainProcurementCategory": "goods",
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "tenderPeriod": {
+      "startDate": "2026-08-11T21:45:00+05:30",
+      "endDate": "2026-08-19T10:30:00+05:30"
+    },
+    "items": [
+      {
+        "id": "1",
+        "description": "Sticky note pkt (7.6x7.6cm/100 sheet)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30190000-7",
+          "description": "Various office equipment and supplies"
+        },
+        "quantity": 500.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes- kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": false
+            },
+            {
+              "component": "Size",
+              "required_specification": "7.6 x 7.6cm/100 sheet",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "2",
+        "description": "Sticky note pkt (12mm x 44mm/255 sheet)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30190000-7",
+          "description": "Various office equipment and supplies"
+        },
+        "quantity": 500.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes- kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": false
+            },
+            {
+              "component": "Size",
+              "required_specification": "12mm x 44mm/255 sheet",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "3",
+        "description": "Sticky note Strip 3x3 inch Cocour 5 color 76mmx76mm",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30190000-7",
+          "description": "Various office equipment and supplies"
+        },
+        "quantity": 500.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes- kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": false
+            },
+            {
+              "component": "Size",
+              "required_specification": "76mm x 76mm",
+              "mandatory": true
+            },
+            {
+              "component": "color",
+              "required_specification": "5 color",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "4",
+        "description": "White board duster",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30190000-7",
+          "description": "Various office equipment and supplies"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes- kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": false
+            },
+            {
+              "component": "Size",
+              "required_specification": "7.6 x 7.6cm/100 sheet",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "5",
+        "description": "Stapler Remover SR 35",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30190000-7",
+          "description": "Various office equipment and supplies"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes- kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "6",
+        "description": "Document bag (A4 Zipper file bag)",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30190000-7",
+          "description": "Various office equipment and supplies"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes- kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": false
+            },
+            {
+              "component": "Size",
+              "required_specification": "A4 zipper file bag",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "7",
+        "description": "Sharpener",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30190000-7",
+          "description": "Various office equipment and supplies"
+        },
+        "quantity": 100.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes- kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "8",
+        "description": "Pencil holder 9cmx9.5cm Cylinder type",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30190000-7",
+          "description": "Various office equipment and supplies"
+        },
+        "quantity": 150.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes- kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": false
+            },
+            {
+              "component": "Size",
+              "required_specification": "9cmx9.5cm cylinder type",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "9",
+        "description": "Binder Clip 15mm",
+        "classification": {
+          "scheme": "CPV",
+          "id": "30190000-7",
+          "description": "Various office equipment and supplies"
+        },
+        "quantity": 300.0,
+        "unit": {
+          "name": "unit"
+        },
+        "promise": {
+          "brand": null,
+          "warranty_text": null,
+          "warranty_months": null,
+          "delivery_days_from_acceptance": 14,
+          "delivery_location": "yes- kadawatha",
+          "allow_partial_quantities": "No",
+          "manufacturer_authorization": "Required",
+          "specifications": [
+            {
+              "component": "Make & Model",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Country of Origin",
+              "required_specification": "Should be State by the bidder",
+              "mandatory": true
+            },
+            {
+              "component": "Important",
+              "required_specification": "Globally Recognized Brands Only",
+              "mandatory": true
+            },
+            {
+              "component": "Sample",
+              "required_specification": "To be Provided when requested",
+              "mandatory": false
+            },
+            {
+              "component": "Size",
+              "required_specification": "15mm",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "numberOfTenderers": 5
+  },
+  "bids": {
+    "statistics": [
+      {
+        "id": "AW14989-01-bids",
+        "measure": "bids",
+        "value": 5
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "AW14989-01",
+      "status": "active",
+      "date": "2026-10-30T00:00:00+05:30",
+      "suppliers": [
+        {
+          "id": "LK-PROMISE-SUP-PV00227117",
+          "name": "BETTER WAY (PVT) LTD"
+        }
+      ],
+      "value": {
+        "amount": 411000.0,
+        "currency": "LKR"
+      },
+      "promise": {
+        "award_row_id": "AW14989",
+        "contract_file_no": "STF/LOG/P/278/2026",
+        "lot_no": "item",
+        "original_currency": "LKR",
+        "original_value": 472500.0,
+        "lkr_column_value": 411000.0,
+        "value_flag": "value_columns_disagree",
+        "value_formula": null,
+        "local_agent": null,
+        "remarks": null,
+        "beneficial_owners": null,
+        "unit_price": null,
+        "unit_price_basis": null
+      }
+    }
+  ],
+  "promise": {
+    "quotation_no": "STF/LOG/P/278/2026",
+    "funding": "Local",
+    "opening_date": "2026-08-19T10:30:00+05:30",
+    "invitation_time": "2026-08-11T21:43:27+05:30",
+    "validity_days": 60,
+    "validity_until": "2026-10-18",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [],
+    "currency": "LKR",
+    "vat_rate_percent": 18.0,
+    "data_sheet_clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 60 days from the date of e-Quotation Closing, till 2026-10-18",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-08-19 at 10:30",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    }
+  },
+  "quality": {
+    "pdf_needs_review": false,
+    "pdf_warnings": [],
+    "award_warnings": [],
+    "notice_json_format": "notice",
+    "item_count": 9,
+    "award_count": 1,
+    "unit_price_status": "award_value_uncertain",
+    "unit_price_lkr": null,
+    "bid_counts_differ_between_lots": false,
+    "awards_vat_added_suspected": 0,
+    "awards_value_columns_disagree": 1,
+    "awards_unit_price_in_value_column": 0,
+    "award_source": [
+      "stage1_awards_batch2.json"
+    ],
+    "bidding_window_days": 7.531,
+    "total_award_value_lkr": 411000.0
+  }
+}

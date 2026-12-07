@@ -1,0 +1,208 @@
+{
+  "ref_no": "20261009115283",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S.",
+    "title": "Sever Power Supply",
+    "quotation_no": "EGL/LC/SPS/NCB/2026/185",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-10-12T16:15:00+05:30",
+    "opening_date": "2026-10-19T10:00:00+05:30",
+    "closing_date": "2026-10-19T10:00:00+05:30",
+    "invitation_time": "2026-10-09T16:13:57+05:30",
+    "ref_no": "20261009115283",
+    "dates_original": {
+      "submission_start": "2026-10-12 16:15:00",
+      "opening_date": "2026-10-19 10:00:00",
+      "closing_date": "2026-10-19 10:00:00",
+      "invitation_time": "2026-10-09 16:13:57"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents None",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 30 days from the date of e-Quotation Closing, till 2026-11-18",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-10-19 at 10:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S.",
+    "validity_days": 30,
+    "validity_until": "2026-11-18",
+    "submission_deadline": "2026-10-19T10:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": []
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:08:00+05:30",
+  "item_count": 1,
+  "technical_item_count": 1,
+  "annexure_item_count": 1,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "Sever power suply module",
+      "cpv_code": "30237280-5",
+      "quantity": 2.0,
+      "unit": "NOS",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 30,
+      "final_destination": null,
+      "transportation_services": "Yes",
+      "delivery_location": "Yes",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "Manufacture",
+          "required_specification": "Hewlett Packard Enterprise",
+          "mandatory": true
+        },
+        {
+          "component": "Product Type",
+          "required_specification": "server Poer supply Module",
+          "mandatory": true
+        },
+        {
+          "component": "Regulatory Model Number",
+          "required_specification": "HSTNS-PL48-B",
+          "mandatory": true
+        },
+        {
+          "component": "Generic Part Number",
+          "required_specification": "775592-001",
+          "mandatory": false
+        },
+        {
+          "component": "Part Number",
+          "required_specification": "775593-201",
+          "mandatory": true
+        },
+        {
+          "component": "Spare Part Number",
+          "required_specification": "830219-001",
+          "mandatory": true
+        },
+        {
+          "component": "Option Kit Number",
+          "required_specification": "775595-B21",
+          "mandatory": true
+        },
+        {
+          "component": "Rated Power",
+          "required_specification": "900W class",
+          "mandatory": true
+        },
+        {
+          "component": "Input Voltage (AC)",
+          "required_specification": "200–240V",
+          "mandatory": true
+        },
+        {
+          "component": "Input Frequency",
+          "required_specification": "50Hz",
+          "mandatory": true
+        },
+        {
+          "component": "Input Current",
+          "required_specification": "5A at 200–240V",
+          "mandatory": true
+        },
+        {
+          "component": "Maximum Output Power",
+          "required_specification": "960W at 200–240V",
+          "mandatory": true
+        },
+        {
+          "component": "DC Output",
+          "required_specification": "400V DC, 2.4A maximum",
+          "mandatory": true
+        },
+        {
+          "component": "Auxiliary DC Output",
+          "required_specification": "3.3V DC, 0.1A maximum",
+          "mandatory": true
+        },
+        {
+          "component": "DC Input Capability",
+          "required_specification": "240V DC",
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "Manufacture\nHewlett Packard Enterprise\nMandatory\nProduct Type\nserver Poer supply Module\nMandatory\nRegulatory Model Number\nHSTNS-PL48-B\nMandatory\nGeneric Part Number\n775592-001\nNon Mandatory\nPart Number\n775593-201\nMandatory\nSpare Part Number\n830219-001\nMandatory\nOption Kit Number\n775595-B21\nMandatory\nRated Power\n900W class\nMandatory\nInput Voltage (AC)\n200–240V\nMandatory\nInput Frequency\n50Hz\nMandatory\nInput Current\n5A at 200–240V\nMandatory\nMaximum Output Power\n960W at 200–240V\nMandatory\nDC Output\n400V DC, 2.4A maximum\nMandatory\nAuxiliary DC Output\n3.3V DC, 0.1A maximum\nMandatory\nDC Input Capability\n240V DC\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Electricity Generation Lanka (Private) Limited - Laxapana Complex, Samanala P.S."
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "Sever Power Supply"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "EGL/LC/SPS/NCB/2026/185"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-12 16:15:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-19 10:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-10-19 10:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "30237280-5"
+      ]
+    }
+  },
+  "portal_attachments_listed": [
+    "Incorporation Certificate",
+    "VAT Certificate"
+  ],
+  "documents": [
+    {
+      "filename": "20261009115283.pdf",
+      "role": "main",
+      "page_count": 7,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [
+    "Portal lists downloadable documents that are not in the folder: Incorporation Certificate, VAT Certificate (folder has 1 PDF(s))"
+  ],
+  "needs_review": false
+}

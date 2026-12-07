@@ -1,0 +1,397 @@
+{
+  "ref_no": "2026060190488",
+  "extraction_method": "pymupdf_text_sections_v4",
+  "primary_details": {
+    "procurement_method": "Invitation for Quotations / Shopping",
+    "procurement_type": "Goods",
+    "project": null,
+    "buyer": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "title": "MT SPARES",
+    "quotation_no": "WNA/APO/FO/MT/2026/1846",
+    "funding": "Local",
+    "description": null,
+    "submission_start": "2026-06-05T23:00:00+05:30",
+    "opening_date": "2026-06-16T14:00:00+05:30",
+    "closing_date": "2026-06-16T14:00:00+05:30",
+    "invitation_time": "2026-06-05T20:30:16+05:30",
+    "ref_no": "2026060190488",
+    "dates_original": {
+      "submission_start": "2026-06-05 23:00:00",
+      "opening_date": "2026-06-16 14:00:00",
+      "closing_date": "2026-06-16 14:00:00",
+      "invitation_time": "2026-06-05 20:30:16"
+    }
+  },
+  "data_sheet": {
+    "clauses": {
+      "3.1": "Quotation shall be submitted online, using the following Form(s) provided: Section III - Schedule of Requirements Section IV - Technical Specifications & Compliance with Specifications Section V - e-Quotation Submission Form and Price Schedule",
+      "3.2": "Other Documents Annexure-1",
+      "6.1": "Vendors shall quote for full quantity of all the items. e-Quotation evaluation and award will be made for the total price quoted.",
+      "7.1": "The e-Quotation Validity Period is 45 days from the date of e-Quotation Closing, till 2026-07-31",
+      "8.1": "Deadline for Submission of e-Quotation is on 2026-06-16 at 14:00",
+      "10.1c": "Other factors that will be considered for evaluation are None"
+    },
+    "purchaser": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)",
+    "validity_days": 45,
+    "validity_until": "2026-07-31",
+    "submission_deadline": "2026-06-16T14:00:00+05:30",
+    "must_quote_full_quantity_per_item": true,
+    "annexure_1_requirements": [
+      {
+        "no": 1,
+        "requirement": "VAT RAGISTRE NO",
+        "mandatory": true
+      }
+    ]
+  },
+  "price_schedule": {
+    "currency": "LKR",
+    "vat_rate_percent": 18.0
+  },
+  "pdf_generated_at": "2026-11-03T14:36:00+05:30",
+  "item_count": 4,
+  "technical_item_count": 4,
+  "annexure_item_count": 4,
+  "items": [
+    {
+      "item_no": 1,
+      "item_name": "ALTERNATOR COMPLETE ASSY 12V 90AMP",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 10,
+      "final_destination": null,
+      "transportation_services": "Y-Post tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Y-Post tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "DOUBLE CAB Model & Type: L 200 Make: MITSUBISHI Country of Origin",
+          "mandatory": false
+        },
+        {
+          "component": "VEHICAL NO",
+          "required_specification": "NAHA6447 Civil No 252-8983",
+          "mandatory": false
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "4D 56 JD 9859",
+          "mandatory": false
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "JAYJNK 340 WP 006443",
+          "mandatory": false
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD",
+          "required_specification": "7 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nDOUBLE CAB Model & Type: L 200\nMake: MITSUBISHI Country of Origin\nNon Mandatory\nVEHICAL NO\nNAHA6447 Civil No 252-8983\nNon Mandatory\nENGINE NO\n4D 56 JD 9859\nNon Mandatory\nCHASSIS NO\nJAYJNK 340 WP 006443\nNon Mandatory\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\nDELIVERY PERIOD\n7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    },
+    {
+      "item_no": 2,
+      "item_name": "ALTERNATOR OIL PRESSURE HOSE",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 10,
+      "final_destination": null,
+      "transportation_services": "Y-Post tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Y-Post tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "DOUBLE CAB Model & Type: L 200 Make: MITSUBISHI Country of Origin",
+          "mandatory": false
+        },
+        {
+          "component": "VEHICAL NO",
+          "required_specification": "NAHA6447 Civil No 252-8983",
+          "mandatory": false
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "4D 56 JD 9859",
+          "mandatory": false
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "JAYJNK 340 WP 006443",
+          "mandatory": false
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD",
+          "required_specification": "7 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nDOUBLE CAB Model & Type: L 200\nMake: MITSUBISHI Country of Origin\nNon Mandatory\nVEHICAL NO\nNAHA6447 Civil No 252-8983\nNon Mandatory\nENGINE NO\n4D 56 JD 9859\nNon Mandatory\nCHASSIS NO\nJAYJNK 340 WP 006443\nNon Mandatory\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\nDELIVERY PERIOD\n7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\n\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    },
+    {
+      "item_no": 3,
+      "item_name": "ALTERNATOR OIL DISCHARGE HOSE",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 10,
+      "final_destination": null,
+      "transportation_services": "Y-Post tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Y-Post tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "DOUBLE CAB Model & Type: L 200 Make: MITSUBISHI Country of Origin",
+          "mandatory": false
+        },
+        {
+          "component": "VEHICAL NO",
+          "required_specification": "NAHA6447 Civil No 252-8983",
+          "mandatory": false
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "4D 56 JD 9859",
+          "mandatory": false
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "JAYJNK 340 WP 006443",
+          "mandatory": false
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD",
+          "required_specification": "7 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nDOUBLE CAB Model & Type: L 200\nMake: MITSUBISHI Country of Origin\nNon Mandatory\nVEHICAL NO\nNAHA6447 Civil No 252-8983\nNon Mandatory\nENGINE NO\n4D 56 JD 9859\nNon Mandatory\nCHASSIS NO\nJAYJNK 340 WP 006443\nNon Mandatory\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\nDELIVERY PERIOD\n7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    },
+    {
+      "item_no": 4,
+      "item_name": "ALTERNATOR SOCKET 2 PIN",
+      "cpv_code": "50100000-6",
+      "quantity": 1.0,
+      "unit": "Nos",
+      "unit_hint": null,
+      "allow_partial_quantities": "No",
+      "manufacturer_authorization": "Required",
+      "delivery_days_from_acceptance": 10,
+      "final_destination": null,
+      "transportation_services": "Y-Post tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location": "Y-Post tender, SLNS Mahasen, Welisara, Ragama",
+      "delivery_location_source": "transportation_services",
+      "brand": null,
+      "warranty_text": null,
+      "warranty_months": null,
+      "specifications": [
+        {
+          "component": "MAKE/ MODLE",
+          "required_specification": "DOUBLE CAB Model & Type: L 200 Make: MITSUBISHI Country of Origin",
+          "mandatory": false
+        },
+        {
+          "component": "VEHICAL NO",
+          "required_specification": "NAHA6447 Civil No 252-8983",
+          "mandatory": false
+        },
+        {
+          "component": "ENGINE NO",
+          "required_specification": "4D 56 JD 9859",
+          "mandatory": false
+        },
+        {
+          "component": "CHASSIS NO",
+          "required_specification": "JAYJNK 340 WP 006443",
+          "mandatory": false
+        },
+        {
+          "component": "WARRANTY PERIOD",
+          "required_specification": "ONE YEAR",
+          "mandatory": true
+        },
+        {
+          "component": "DELIVERY PERIOD",
+          "required_specification": "7 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "VALIDITY PERIOD",
+          "required_specification": "60 DAYS",
+          "mandatory": true
+        },
+        {
+          "component": "COUNTRY OF ORIGIN",
+          "required_specification": null,
+          "mandatory": true
+        },
+        {
+          "component": "PAYMENT TERMS",
+          "required_specification": "CREDIT",
+          "mandatory": true
+        },
+        {
+          "component": "VAT REGISTER NO",
+          "required_specification": null,
+          "mandatory": true
+        }
+      ],
+      "technical_specifications_raw": "MAKE/ MODLE\nDOUBLE CAB Model & Type: L 200\nMake: MITSUBISHI Country of Origin\nNon Mandatory\nVEHICAL NO\nNAHA6447 Civil No 252-8983\nNon Mandatory\nENGINE NO\n4D 56 JD 9859\nNon Mandatory\nCHASSIS NO\nJAYJNK 340 WP 006443\nNon Mandatory\nWARRANTY\nPERIOD\nONE YEAR\nMandatory\nDELIVERY PERIOD\n7 DAYS\nMandatory\nVALIDITY PERIOD\n60 DAYS\nMandatory\n\nCOUNTRY OF\nORIGIN\nMandatory\nPAYMENT TERMS\nCREDIT\nMandatory\nVAT REGISTER NO\nMandatory"
+    }
+  ],
+  "source_comparison": {
+    "procurement_method": {
+      "matches_scraped": true,
+      "scraped_value": "Invitation for Quotations / Shopping"
+    },
+    "procurement_type": {
+      "matches_scraped": true,
+      "scraped_value": "Goods"
+    },
+    "buyer": {
+      "matches_scraped": true,
+      "scraped_value": "Sri Lanka Navy - Commodore Superintendent Logistics Department (West)"
+    },
+    "title": {
+      "matches_scraped": true,
+      "scraped_value": "MT SPARES"
+    },
+    "quotation_no": {
+      "matches_scraped": true,
+      "scraped_value": "WNA/APO/FO/MT/2026/1846"
+    },
+    "funding": {
+      "matches_scraped": true,
+      "scraped_value": "Local"
+    },
+    "submission_start": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-05 23:00:00"
+    },
+    "opening_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-16 14:00:00"
+    },
+    "closing_date": {
+      "matches_scraped": true,
+      "scraped_value": "2026-06-16 14:00:00"
+    },
+    "cpv_codes": {
+      "matches_scraped": true,
+      "scraped_value": [
+        "50100000-6"
+      ]
+    }
+  },
+  "portal_attachments_listed": [],
+  "documents": [
+    {
+      "filename": "2026060190488.pdf",
+      "role": "main",
+      "page_count": 10,
+      "pages_needing_ocr_review": []
+    }
+  ],
+  "warnings": [],
+  "info": [],
+  "needs_review": false
+}
